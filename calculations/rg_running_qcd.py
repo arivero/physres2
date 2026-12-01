@@ -35,6 +35,9 @@ Conventions (all stated once here):
     Both are prescriptions; their difference is quoted as a convention
     uncertainty.
 
+For electroweak inverse-down Koide running and finite SM/MSSM thresholds,
+see calculations/inverse_koide_threshold.py and inverse_koide_thresholds.tex.
+
 Report part (python3 calculations/rg_running_qcd.py): the flavour table at
 the published reference scales and at a common scale, before/after the
 one-loop fix, at 1/2/3 loops, both prescriptions, with uncertainties.

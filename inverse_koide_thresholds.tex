@@ -1,0 +1,308 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref}
+\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=black,citecolor=black}
+\newcommand{\K}{K_{\mathrm{inv}}}
+\newcommand{\msb}{\overline{\mathrm{MS}}}
+\title{Finite supersymmetric thresholds for the inverse down-quark Koide relation}
+\author{Physics research notes}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+On the SMDR 1.3 reference trajectory the inverse down-quark Koide ratio reaches
+$2/3$ at $280.23$ TeV. We find the exact finite matching condition on the two
+independent down-quark mass ratios and a criterion for a continuous crossing
+above a supersymmetric threshold. In an aligned one-loop MSSM with matching
+at $3$ TeV and $\tan\beta=10$, the interval
+$0.02528<\eta_b\leq0.11204$ produces one upward crossing through
+$10^{16}$ GeV for vanishing light-family thresholds. A five-percent bottom
+correction gives a root at $1.109\times10^6$ GeV. A stronger condition arises
+when the pion-normalized inverse spectrum must also reproduce the
+charged-lepton trace. On the central benchmark that joint condition
+requires a light-family threshold splitting, which a bottom correction alone
+cannot supply.
+\end{abstract}
+
+\section{The shape and its scale derivative}
+
+For three positive Yukawa eigenvalues $y_d<y_s<y_b$ in the same effective
+theory at the same scale, define
+\begin{equation}
+ x=\sqrt{y_d/y_s},\quad z=\sqrt{y_d/y_b},\quad
+ \K=\frac{1+x^2+z^2}{(1+x+z)^2}.
+\end{equation}
+This is the ordinary Koide ratio applied to inverse masses. A common Higgs
+expectation value and a common mass running factor cancel. Pure QCD at fixed
+active flavour content consequently preserves the shape. The electroweak and
+Yukawa evolution of the ratios enters the Standard Model (SM) test.
+
+Writing $p_i=y_i^{-1/2}/\sum_j y_j^{-1/2}$ and
+$\gamma_i=d\ln y_i/d\ln Q$, differentiation gives an exact identity
+\begin{equation}
+ \frac{d\K}{d\ln Q}
+ =\sum_i p_i(\K-p_i)\gamma_i
+ =\sum_{i<j}p_ip_j(p_i-p_j)(\gamma_j-\gamma_i).
+ \label{eq:cov}
+\end{equation}
+Every flavour-independent term drops out. In a one-loop SM with aligned quark
+Yukawas the nonuniversal part of $16\pi^2\gamma_i$ is
+$\tfrac32(y_{d_i}^2-y_{u_i}^2)$. In the MSSM it is
+$3y_{d_i}^2+y_{u_i}^2$ \cite{MV}. The top term reverses sign.
+With mixing, the up-sector contribution to the down eigenvalue contains
+$\sum_a |V_{ai}|^2 y_{u_a}^2$. The ordered one-loop MSSM result below
+assumes alignment ($V=I$). More generally Eq.~\eqref{eq:cov} proves growth
+whenever the down anomalous dimensions are increasing in mass order.
+
+\section{Reproducing the SM crossing}
+
+Rivero reported an SMDR crossing near $280$ TeV and a second estimate of
+$10.18$ TeV obtained by interpolation of a printed REAP table
+\cite{Rivero,AHS}. We use the distributed SMDR~1.3 reference model with
+$Q_0=172.4$ GeV, $m_d(2\,\mathrm{GeV})=4.70$ MeV,
+$m_s(2\,\mathrm{GeV})=93.5$ MeV and $m_b(m_b)=4.183$ GeV as the low-scale
+input conventions \cite{SMDR}. At $Q_0$ the fitted $\msb$ Yukawas are
+$(y_d,y_s,y_b)=(1.4724091371\times10^{-5},2.9291581783\times10^{-4},0.01550800810)$.
+The benchmark is defined by the full-precision values in the input file.
+Each SMDR evaluation starts there and evolves the full SM in its implemented
+flavour approximation. Loop-order setting 5 includes known partial
+five-loop contributions. Setting 1 on the same fitted inputs tests the
+effect of the evolution order.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+$Q$ & $y_s/y_d$ & $y_b/y_s$ & $\K$ (setting 5)\\
+\midrule
+$M_Z$        &19.89364&53.25604&0.667503421\\
+$1$ TeV      &19.89364&52.20249&0.667187449\\
+$3$ TeV      &19.89364&51.80788&0.667066718\\
+$10$ TeV     &19.89364&51.42090&0.666947027\\
+$100$ TeV    &19.89363&50.78229&0.666746639\\
+$280$ TeV    &19.89363&50.53082&0.666666728\\
+$1.22\times10^{19}$ GeV &19.89362&46.74321&0.665389262\\
+\bottomrule
+\end{tabular}
+\end{center}
+Direct bisection gives $Q_*=280.227$ TeV at setting 5 and $357.298$ TeV
+at setting 1. The setting-5 slope is $-7.51094\times10^{-5}$ per unit $\ln Q$
+at the crossing. Varying only $\ln y_s(Q_0)$ by $\mp 10^{-4}$ shifts
+the root to $249.630$ and $314.835$ TeV. Thus
+$\partial\ln Q_*/\partial\ln y_s(Q_0)\simeq1160.33$ with the other boundary
+parameters fixed. A variation of $m_s/m_d$ has to specify which other
+independent ratio is held fixed to define such a derivative.
+
+Table~2 of Antusch, Hinze and Saad \cite{AHS} gives
+$(10^5 y_d,10^4 y_s,10^2 y_b)=(1.22,2.42,1.246)$ at $10$ TeV and
+$(1.12,2.22,1.130)$ at $100$ TeV. Linear interpolation of the resulting
+$\K$ in $\ln Q$ gives $10.1765$ TeV. Using the last digits of each
+printed central value as rounding cells yields the envelopes
+$[0.666060,0.667279]$ at $10$ TeV and $[0.665745,0.667074]$ at $100$ TeV.
+Both cells contain $2/3$. These are deterministic enclosures from printing
+precision, constructed by extremizing over each box. The two tables come
+from different running and input procedures. Printed numbers alone cannot
+assign their root difference to rounding or supply a statistical interval.
+
+The top-only example in the motivating discussion starts at $91.188$ GeV with
+\[
+(y_d,y_s,y_b)=(1.54\times10^{-5},3.06\times10^{-4},0.01630).
+\]
+
+It holds $x$ fixed and evolves $d\ln z/d\ln Q=
+3(0.9983)y_t^2/(64\pi^2)$ with one-loop SM gauge and top evolution,
+$y_t=0.955$ and GUT-normalized $(g_1,g_2,g_3)=(0.46123,0.65096,1.2123)$
+at the boundary. The masses imply $\K(M_Z)=0.6673850303$.
+If $\K$ is integrated separately via $\dot K=(\partial_z\K)\dot z$,
+$K-\K(x,z)$ is exactly constant. The algebraic initialization gives a
+$104.906$ TeV root. Initializing $K_0=0.66750$ on these same masses adds
+$0.000114970$ at all scales and gives $484.055$ TeV. This difference
+quantifies the cost of treating a derived observable as an independent datum.
+
+\section{Exact matching condition}
+
+Put $y_i^-=y_i^+\cos\beta(1+\eta_i)$ at the matching scale $M$, where the
+superscripts label the lower and upper EFT and $1+\eta_i>0$.
+This parametrizes net finite corrections in a specified matching
+prescription. A common first-two-family correction is a frequently used
+approximation to the enhanced MSSM thresholds \cite{AHS,AM}.
+Then
+\begin{equation}
+ x^+=x^-\sqrt{\frac{1+\eta_s}{1+\eta_d}},\qquad
+ z^+=z^-\sqrt{\frac{1+\eta_b}{1+\eta_d}} .
+\end{equation}
+The sign of $\K-2/3$ is the sign of
+$F=1+x^2+z^2-4x-4z-4xz$.
+At fixed $x$, $\partial_z F=2z-4(1+x)<0$ on $0<z\leq x<1$.
+Solving gives the ordered root
+\begin{equation}
+ z_*(x)=\frac{1-4x+x^2}{2(1+x)+\sqrt{3(1+4x+x^2)}}.
+ \label{eq:curve}
+\end{equation}
+This root lies in $0<z_*\leq x$ for
+$(3\sqrt{2}-4)/2\leq x<2-\sqrt{3}$, as follows from $F(x,0)>0$
+and $F(x,x)\leq0$. On that branch equality immediately above the
+threshold is equivalent to
+\begin{equation}
+ \frac{1+\eta_b}{1+\eta_d}
+ =\left[\frac{z_*(x^+)}{z^-}\right]^2.
+ \label{eq:thresh}
+\end{equation}
+A larger left side puts the matched point below $2/3$. The
+critical $\eta_b$ for $\eta_d=\eta_s=0$ at $M=1,3,10,100$ TeV is,
+respectively, $0.033089$, $0.025279$, $0.017620$, $0.004981$.
+A finite jump with the two endpoints strictly on opposite sides leaves equality
+unattained at the matching surface. Above $M$, a continuous
+strictly increasing trajectory crosses once on $(M,L]$ exactly when
+$\K(M^+)<2/3\leq\K(L)$.
+
+\paragraph{Uniqueness in the bottom threshold.}
+In the aligned one-loop MSSM, ordered positive up, down and charged-lepton
+eigenvalues stay ordered. Within a sector the nonuniversal terms in
+$16\pi^2\,d\ln y_i/d\ln Q$ are
+$3u_i^2+d_i^2$, $3d_i^2+u_i^2$ and $3e_i^2$, respectively.
+Here $(u_i,d_i,e_i)$ are the three sector Yukawas in generation $i$.
+The common terms are Yukawa traces with positive coefficients minus
+gauge terms. The ordering is preserved by these equations at each
+possible equality boundary. Equation~\eqref{eq:cov} therefore makes
+$\K$ strictly increasing in $Q$.
+
+There is also an ordering with respect to the initial bottom Yukawa.
+Differentiate the log-Yukawa equations with respect to $\ln y_b(M^+)$,
+holding the other initial values fixed. Initially the responses $h_i$
+are zero except $h_b=1$. The variational equations preserve nonnegative,
+generation-ordered responses within each sector. Indeed each
+$y_i^2$ becomes $2y_i^2h_i$ under differentiation, the differentiated
+trace is common and nonnegative, and the one-loop gauge response
+vanishes. At a boundary $h_i=h_{i+1}$, the ordered products in the
+nonuniversal terms keep the difference nonnegative.
+The initial strict bottom response remains strictly larger than the
+lightest down response for finite scales. Replacing $\gamma_i$ in
+Eq.~\eqref{eq:cov} by $h_i$ proves that $\K(L)$ increases strictly
+with $y_b(M^+)$ and hence decreases strictly with $\eta_b$. These
+arguments apply while the aligned ordering and perturbative solution
+exist. They turn an endpoint sign check into a unique threshold interval.
+
+\section{A low-scale example}
+
+Set $M=3$ TeV, $L=10^{16}$ GeV and $\tan\beta=10$.
+The lower couplings are the setting-5 SMDR values. For the upper
+one-loop MSSM keep all nine aligned Yukawas with $\eta_d=\eta_s=0$.
+Use net tree-level up and lepton Yukawa matching and the finite
+down matching above. The boundary gauge convention is
+$g_1=\sqrt{5/3}\,g'$, $g_a^{\overline{\rm DR}}=
+g_a^{\msb}[1+C_a(g_a^{\msb})^2/(96\pi^2)]$ with $C=(0,2,3)$
+\cite{MVreg}. All net Yukawa thresholds are inputs. Evaluating
+them for a particular soft spectrum would require its loop matching.
+Solving the two endpoint equations yields
+\[
+ 0.025278687<\eta_b\leq0.112040632
+\]
+for a continuous crossing in $(M,L]$ in this family.
+
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+$\eta_b$ & $\K(M^+)$ & $\K(L)$ & upward root (GeV)\\
+\midrule
+0     & 0.667066718 & 0.668351229 & ---\\
+0.025278687 & $2/3$ & 0.667962149 & at matching only\\
+0.05  & 0.666280713 & 0.667586882 & $1.10901\times10^6$\\
+0.10  & 0.665515307 & 0.666842934 & $2.57487\times10^{13}$\\
+0.112040632 & 0.665333907 & $2/3$ & $10^{16}$\\
+0.25  & 0.663329461 & 0.664719964 & ---\\
+\bottomrule
+\end{tabular}
+\end{center}
+The displayed endpoints are rounded. For $\eta_b=0.05$ the finite jump
+is $-0.000786005$ at $M$, followed by a continuous equality more than
+two decades above $M$. A sign reversal in the beta function thus cannot
+exclude a low supersymmetry scale from the inverse-Koide condition alone.
+
+\section{The pion normalization fixes a second ratio}
+
+The November 2026 manuscript \emph{Testing the Pion-Normalized Inverse
+Down-Quark Koide Relation} proposes the additional hypotheses $M_i=(f_{\pi^+}/2)
+(y_dy_sy_b)^{1/3}/y_i$, $\sum_i M_i=6 A$ and $\K=2/3$, where
+$A=(m_e+m_\mu+m_\tau)/6$ uses pole masses. Let $z_i=\sqrt{M_i/A}$.
+The trace and cone give $\sum z_i^2=6$, $\sum z_i=3$, and the normalization
+gives $\prod z_i=(f_{\pi^+}/(2A))^{3/2}$. The three ordered charges are
+therefore the roots of $z^3-3z^2+3z/2-(f_{\pi^+}/(2A))^{3/2}=0$.
+With $A=313.850$ MeV and the specified decay input $f_{\pi^+}=130.56$ MeV from the PDG leptonic-decay extraction \cite{PDG},
+the joint target is
+\[
+ R_{sd}=(z_d/z_s)^2=19.75290716,\qquad
+ R_{bs}=(z_s/z_b)^2=52.90390763.
+\]
+Conversely, using the lattice ratio $R_{bs}=53.94(12)$
+\cite{Bazavov} to solve this cubic and trace on the positive branch
+predicts $f_{\pi^+}=129.9584$ MeV and $R_{sd}=19.69448$. These are
+conditional predictions of the three hypotheses.
+
+On the SMDR benchmark $y_b/y_s$ reaches $52.90391$ at $187.691$ GeV,
+where $\K=0.667398823$. At the SM Koide root the target fails in the
+other direction. Inverting the cone using only $y_b/y_s$ gives a
+projected $f_{\pi^+}=130.9745$ MeV at 1 TeV and $131.9870$ MeV at 280 TeV.
+This projection rebuilds the light ratio from the cone. The actual
+running $y_s/y_d$ must be tested separately. The lattice ratio, the
+full SM boundary at $M_Z$ and their active-flavour conventions cannot
+be interchanged when assigning scales to these intersections.
+
+At an aligned threshold the joint condition has the exact solution
+\begin{equation}
+ \frac{1+\eta_s}{1+\eta_d}=\frac{(y_s/y_d)^-}{R_{sd}},\qquad
+ \frac{1+\eta_b}{1+\eta_s}=\frac{(y_b/y_s)^-}{R_{bs}}.
+\end{equation}
+For $M=3$ TeV and $\eta_d=0$ it requires $\eta_s=+0.0071246$,
+$\eta_b=-0.0137404$. If $\eta_s=\eta_d$, the light ratio instead
+starts at $19.89364$ and increases above the threshold because
+$16\pi^2 d\ln(y_s/y_d)/d\ln Q=3(y_s^2-y_d^2)+y_c^2-y_u^2>0$.
+Thus every allowed bottom correction preserving the ordered, aligned flow
+misses the joint central target at or above $M$, including those which
+restore the Koide crossing alone. Different light inputs, flavour
+splittings, mixing, higher orders, or a different identification of
+the low-energy normalization at high scale require a new test.
+
+The numerical digits throughout specify computations on fixed central
+inputs. The lattice $m_b/m_s$ determination used a decay constant for
+scale setting \cite{Bazavov}. A probabilistic comparison would require
+joint uncertainties and the pure-QCD to charged-pion decay convention.
+No such joint error model enters these threshold bounds.
+
+\section*{Reproduction}
+
+From the repository root run \texttt{python3 calculations/inverse\_koide\_threshold.py}
+with NumPy and SciPy. It uses full-precision SMDR snapshots in the
+adjacent \texttt{inverse\_koide\_smdr.dat}. To regenerate the snapshots
+using the \href{https://www.niu.edu/spmartin/SMDR/}{official SMDR~1.3 distribution},
+build its libraries (\texttt{make libs}), set \texttt{D} to its absolute
+build directory, then run
+\begin{verbatim}
+cc -std=c99 -fcommon -I"$D" calculations/inverse_koide_smdr.c \
+   -L"$D" -lsmdr -l3vil -ltsil -lm -o /tmp/inverse_koide_smdr
+/tmp/inverse_koide_smdr "$D/benchmark_data/ReferenceModel.dat" \
+   > /tmp/inverse_koide_smdr.dat
+\end{verbatim}
+The source benchmark SHA-256 is
+\texttt{\scriptsize 1d3d97b11a76d7327a08939c46f9617d22e2bdab45cb77046bc3cae009f3b7e9}.
+The exporter solves for each root by repeated direct SMDR evaluation.
+The Python calculation integrates in $\ln Q$ and solves on the
+continuous upper-EFT trajectory.
+
+\begin{thebibliography}{9}
+\bibitem{Rivero} A. Rivero, ``New sum rules of the Koide type,''
+Phys. Lett. B 877 (2026) 140510, \href{https://arxiv.org/abs/2606.10060}{arXiv:2606.10060}.
+\bibitem{AHS} S. Antusch, K. Hinze and S. Saad, ``Updated Running Quark and Lepton
+Parameters at Various Scales,'' \href{https://arxiv.org/abs/2510.01312}{arXiv:2510.01312}, in particular Table 2 and Eqs.~(9)--(12).
+\bibitem{SMDR} S. P. Martin and D. G. Robertson, ``Standard Model parameters in
+the tadpole-free pure $\msb$ scheme,'' \href{https://arxiv.org/abs/1907.02500}{arXiv:1907.02500}.
+\bibitem{MV} S. P. Martin and M. T. Vaughn, ``Two-loop renormalization group equations
+for soft supersymmetry-breaking couplings,'' \href{https://arxiv.org/abs/hep-ph/9311340}{hep-ph/9311340}.
+\bibitem{AM} S. Antusch and V. Maurer, ``Running quark and lepton parameters
+at various scales,'' \href{https://arxiv.org/abs/1306.6879}{arXiv:1306.6879}.
+\bibitem{MVreg} S. P. Martin and M. T. Vaughn, ``Regularization dependence of
+running couplings in softly broken supersymmetry,'' \href{https://arxiv.org/abs/hep-ph/9308222}{hep-ph/9308222}.
+\bibitem{Bazavov} A. Bazavov et al., ``Up-, down-, strange-, charm-, and bottom-quark
+masses from four-flavor lattice QCD,'' \href{https://arxiv.org/abs/1802.04248}{arXiv:1802.04248}.
+\bibitem{PDG} Particle Data Group, \href{https://pdg.lbl.gov/2026/reviews/rpp2026-rev-pseudoscalar-meson-decay-cons.pdf}{Leptonic decays of charged pseudoscalar mesons}, 2026 Review of Particle Physics, Eq.~(71.23).
+\end{thebibliography}
+\end{document}
