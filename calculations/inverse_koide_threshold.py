@@ -127,13 +127,18 @@ def rounded_table():
     print(f"REAP two-row K interpolation in log Q: {1e4 * 10**fraction:.4f} GeV")
 
 
+def pion_target(A=313.850, f_pion=130.56):
+    """Positive-branch (ys/yd, yb/ys) from exact Koide, trace and f_pion/2."""
+    product = (f_pion/(2*A))**1.5
+    delta = np.arccos((1 + 2*product)/np.sqrt(2))/3
+    d, b, s = 1 + np.sqrt(2)*np.cos(delta + 2*np.pi*np.arange(3)/3)
+    return (d/s)**2, (s/b)**2
+
+
 def joint_shape(sm):
     """The extra trace and pion normalization fix both independent ratios."""
     A = 313.850
-    product = (130.56/(2*A))**1.5
-    delta = np.arccos((1 + 2*product)/np.sqrt(2))/3
-    d, b, s = 1 + np.sqrt(2)*np.cos(delta + 2*np.pi*np.arange(3)/3)
-    target_sd, target_bs = (d/s)**2, (s/b)**2
+    target_sd, target_bs = pion_target(A)
     print(f"Joint pion target: ys/yd={target_sd:.8f}, yb/ys={target_bs:.8f}")
     for q in [MZ, 1e3, MATCH, 2.8e5]:
         yd, ys, yb = sm[q][DOWN]
