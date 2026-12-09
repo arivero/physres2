@@ -5,6 +5,8 @@ Systematic reading of A. Rivero's papers since 2006 to extract the full sBootstr
 
 The [flavour and colour matching calculation](results/flavour_colour_matching.md) compares the neutral and charged junctions, the admissible scalar pairs, and the anomaly tests.
 
+The [pion-to-Ds width test](results/goldstino_width_transfer.md) gives the helicity and lifetime consequences of a single Goldstino sector.
+
 ## Papers to read (chronological since 2006)
 
 ### arXiv
