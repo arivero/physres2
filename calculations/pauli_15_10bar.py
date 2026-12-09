@@ -611,6 +611,8 @@ representation constraint arises differently.
 
 output = """# Pauli Exclusion and the 15 vs 10-bar of SU(5) Flavor
 
+**Historical calculation.** The [charge and Pauli matching note](flavour_colour_matching.md#which-scalar-pair-can-pass-the-generation-count) corrects the flavour convention and the mixed-flavour discussion below. For fundamental quarks the antisymmetric pair is a $\\mathbf{10}$. Its local operator obeys $O_{ij}=-O_{ji}$ for different flavours as well.
+
 ## Setup
 
 Five quark flavors (u, d, s, c, b) form the fundamental **5** of SU(5)_flavor.

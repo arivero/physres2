@@ -3,6 +3,8 @@
 ## Purpose
 Systematic reading of A. Rivero's papers since 2006 to extract the full sBootstrap program goals, open problems, and computational targets for agent swarm design.
 
+The [flavour and colour matching calculation](results/flavour_colour_matching.md) compares the neutral and charged junctions, the admissible scalar pairs, and the anomaly tests.
+
 ## Papers to read (chronological since 2006)
 
 ### arXiv
