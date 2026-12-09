@@ -46,6 +46,23 @@ This translation assumes the local operator describes the measured momenta and t
 
 A canonical elementary state $E$ and a composite $C$ of the same electroweak representation can mix through $W=\bar C(\mu E+M C)$ for real masses. The light combination $(ME-\mu C)/\sqrt{M^2+\mu^2}$ has the common unbroken gauge charge. At finite momentum its current is the matrix element of the full current in that combination. It contains the composite diagonal form factor and, if allowed, an elementary–composite transition form factor. A limit on a mixing angle from a Z pole or a four-lepton fit therefore needs the matched current at that momentum.
 
+### Charged-root mixing and the flavour-changing contact term
+
+Take the full invariant flag metric at its origin, with first-column coordinates $x_j=z_{j1}$ for $j=2,3,4$ and $S_j=\sum_{k<j}f_k^2$. On this slice the leading Gram minor is $\Delta_k=1+\sum_{j>k}|x_j|^2$. Expanding $K=\sum_k f_k^2\log\Delta_k$ gives the quartic terms
+$$
+K_4=-\frac12\sum_j S_j|x_j|^4-\sum_{a<b}S_a|x_a|^2|x_b|^2.
+$$
+In the curvature convention $R=\partial\bar\partial g-g^{-1}(\partial g)(\bar\partial g)$, the full connection product vanishes for these components. Its holomorphic connection would require a root with the sum of two first-column weights, which is absent because the sum has coefficient $-2$ at the first weight. This also excludes connection contributions through roots outside the slice. In the canonical root frame, torus weights require matching holomorphic and antiholomorphic index multisets. Thus $H_j=R_{j\bar j j\bar j}=-2/S_j$ and, for $S_a<S_b$, $M=R_{a\bar a b\bar b}=-1/S_b$, with the other mixed entries obtained by the Kähler index symmetries.
+
+For orthonormal roots $r_a,r_b$, take the real rotation $e=c\,r_a+s\,r_b$, $\mu=-s\,r_a+c\,r_b$, with $c=\cos\vartheta$ and $s=\sin\vartheta$. The full contraction is
+$$
+R_{\mu\bar e e\bar e}=sc\big[H_b s^2-H_a c^2+2M(c^2-s^2)\big]
+=2sc^3\left(\frac1{S_a}-\frac1{S_b}\right).
+$$
+The root sectional curvatures alone give a spurious zero at $\tan^2\vartheta=S_b/S_a$. The mixed term removes that zero for $0<\vartheta<\pi/2$ and $S_a<S_b$. [Archived manuscript, four-lepton formula](https://github.com/arivero/chatpublic/blob/27b30b5eaeead5a6cf4c863aa211c5bfb9edb220/discussions/2026-10-11-quark-antiquark-open-string/references/received-2026-12-09/fc.tex#L329)
+
+For real composite overlaps $\eta_e,\eta_\mu$ of canonical left-handed mass eigenstates along these directions, the curvature contribution to the $\mu\to3e$ amplitude is proportional to $\eta_\mu\eta_e^3R_{\mu\bar e e\bar e}$. This matching assumes the flavour-breaking interactions permit the transition and preserve the leading flag metric at the matching vacuum. The local operator applies below the relevant matching thresholds. A rate inferred from this contribution alone also requires control of other Wilson coefficients and their interference.
+
 ## A signed mass tuple has a second observable
 
 For the rank-two seed, $Q=(1+x)/(1+\sqrt{x})^2$ with $x=m_{\rm heavy}/m_{\rm light}\ge1$. The ordered root at $Q=2/3$ is $x=(2+\sqrt3)^2$ and $dQ/dx=(1-1/\sqrt{x})/(1+\sqrt{x})^3=0.00691$ there. A tolerance of $10^{-3}$ in $Q$ thus allows about one percent in the mass ratio. An apparent numerical match can be tested with the normalization $M_0=(\sum_i\epsilon_i\sqrt{m_i})^2/9$ when the model fixes it independently. With the illustrative masses in MeV $(134.9768,1968.35,2984.1)$ for $(\pi^0,D_s,\eta_c)$ and $(139.57039,1968.35,5279.41)$ for $(\pi^+,D_s,B^+)$, the signs $(-,+,+)$ give $(Q,M_0)=(0.66638,848.3\ {\rm MeV})$ and $(0.66736,1229.9\ {\rm MeV})$. The positive charged-lepton tuple gives $M_0\simeq313.85$ MeV. A common charged-lepton normalization fails for these assignments. Both meson combinations already appear in the [existing sign scan](meson_statistics.md). A significance for the selected tuples would require fixing the tested list, correlated flavour multiplets, signs and null distribution.
