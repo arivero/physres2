@@ -121,7 +121,7 @@ From all papers, the bottleneck problems for agent attack:
 
 2. **SO(32) Branching Rules** (2407.05397, vixra_1901.0074): Complete decomposition SO(32)→SU(5)×SU(3)×U(1); verify no other group works.
 
-3. **Meson Matrix Constraint** (vixra_1302.0006): Find all 8 simultaneous Koide triplet solutions; connect to polynomial resolvent.
+3. **Meson matrix constraint** (viXra 1302.0006). [All eight simultaneous Koide equations are classified](results/mild-susy/README.md) ([PDF](results/mild-susy/mild-susy.pdf), §§7–9). A fixed sign for each state allows one split row. Independent signs per triple give exactly four spectra with two split rows. The next physical problem is to derive the relative strange sign on the four selected links from a common set of operators.
 
 4. **Mass Formula Calibration** (2407.05397): Optimize α, K parameters to match both slepton AND squark spectra; verify pair degeneracy.
 
