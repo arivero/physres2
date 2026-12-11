@@ -7,6 +7,8 @@ The [flavour and colour matching calculation](results/flavour_colour_matching.md
 
 The [pion-to-Ds width test](results/goldstino_width_transfer.md) gives the helicity and lifetime consequences of a single Goldstino sector.
 
+The [rank-two baryonic vacuum](results/nonet_baryon_branch.md) retains a zero flavour eigenvalue at a shifted soft scale. In the stated local metric a quadratic determinant stabilizes it for small breaking, while a pure cubic gives a saddle. [PDF](results/nonet_baryon_branch.pdf) · [Symbolic check](calculations/nonet_baryon_branch.py)
+
 ## Papers to read (chronological since 2006)
 
 ### arXiv
