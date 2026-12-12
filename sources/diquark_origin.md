@@ -1,68 +1,27 @@
 # A possible origin of the q=4/3 diquark
 
-**Author:** Alejandro Rivero (BIFI, Universidad de Zaragoza)
-**arXiv:** 1111.7230 [hep-ph]
-**Submitted:** November 14, 2011
+**Alejandro Rivero · [arXiv:1111.7230v2](https://arxiv.org/abs/1111.7230) · submitted 14 November 2011, revised 3 December 2011**
 
-## Abstract
+Source summary, corrected 12 December 2026. The 2011 discussion of the Tevatron top asymmetry is historical motivation.
 
-Between the new physics candidates proposed to explain the $t\bar{t}$ asymmetry measured in the Tevatron, there are some scalar diquarks with electric charge +4/3. These are also needed to classify all scalars of the supersymmetric standard model with three generations under global flavour symmetry.
+## Flavour labels in §2
 
----
+The paper uses five flavour labels, two up-like and three down-like. In the ordering $(u,c\,;\,d,s,b)$ the flavour adjoint comes from $5\otimes\bar5$ after removing a singlet. It contains two charged sixes and twelve neutral entries. The symmetric pair contains fifteen entries. In the quark convention their charges are
 
-## Introduction
+| Pair | Number | Charge |
+|---|---:|---:|
+| Two up-like | 3 | $+4/3$ |
+| One of each | 6 | $+1/3$ |
+| Two down-like | 6 | $-2/3$ |
 
-The forward-backward $t\bar{t}$ asymmetry at the Tevatron motivates new physics. Among candidates, scalar diquarks with charge +4/3 are favored. This paper proposes these emerge **uniquely** from a flavour-symmetric construction of SUSY scalars with exactly 3 generations and 5 light quarks.
+Conjugating reverses the signs. The text uses conjugate conventions for the squark sixes. The three exceptional labels are $uu,(uc+cu)/\sqrt2,cc$. Counting them does not identify a fermion partner. The paper discusses other odd generation counts and the special economy of three generations. The later [self-consistency equations](scalars_SO32.md) specify the extra assumptions needed for uniqueness.
 
----
+At the end of §2 the paper distinguishes ordinary QCD diquarks within baryons from independent states with a different binding mechanism. Footnote 1 credits Mitchell Porter for the observation motivating this distinction.
 
-## Flavour in SUSY Scalars
+## Masses and symmetry breaking in §§3–4
 
-A flavour SU(5) symmetry classifies the 24 sleptons in the SSM (with right-handed neutrinos):
+The 2011 paper asks whether traces of a flavour mass formula could remain after supersymmetry breaking. It discusses a vanishing electron and up-quark mass as a starting point, the different baryon-minus-lepton assignments and the possibility that the extra scalars enter a symmetry-breaking sector. These are proposals.
 
-$$5 \otimes \bar{5} = 24 \oplus 1$$
+## Later operator test
 
-Branching to $SU(3) \times SU(2)$:
-
-$$24 = (1,1) + (3,1) + (2,3) + (2,\bar{3}) + (1,8)$$
-
-Assigning electric charge +2/3 to the SU(3) piece and -1/3 to SU(2) gives sextets of charge +1, -1, and twelve charge-zero states.
-
-For squarks:
-
-$$\bar{5} \otimes \bar{5} = 15 \oplus 10$$
-
-with:
-
-$$15 = (3,1) + (2,3) + (1,6)$$
-
-This gives one sextet of charge $-1/3$ and one of charge $+2/3$. The $(3,1)$ triplet consists of **three scalars with charge +4/3** — the same kind of particle expected to solve the Tevatron asymmetry.
-
-The SU(3) piece of the 24 comes from quarks $(d, s, b)$ and the SU(2) piece from $(u, c)$. The construction is **unique** and exhausts exactly for three generations.
-
-The 15 multiplet contains three extra scalars not in the standard model. Being odd in number they cannot be arranged in Dirac supermultiplets.
-
----
-
-## A Mass Spectrum
-
-The $m_e = m_u = 0$ spectrum might serve as a starting point for supersymmetric spectrum searches. Left-right models suggest superpartners might be positioned at the $b$ quark's energy scale.
-
----
-
-## Towards Technicolor
-
-The diquarks have:
-- $Q_v = \frac{1}{2}(B-L) = \frac{1}{3}$ from non-chiral B-L interaction
-- $Q_{ch} = +1$ chiral component
-
-Condensation might eliminate the vector component, making diquarks resemble gauge supermultiplet scalars (colour-neutral, integer electric charge). Treating B-L differently suggests skepticism toward R-symmetry. With colour neutrality, three chiral supermultiplets could be formed where one scalar becomes the W/Z extra degree of freedom and another surfaces as Higgs.
-
----
-
-## Main Results
-
-- The charge +4/3 diquark required by Tevatron anomaly explanations arises **naturally and uniquely** from flavour SU(5) symmetry applied to SUSY scalars.
-- The construction works **only for 3 generations** with 5 light quarks (u, c, d, s, b).
-- There is a potential Technicolor interpretation where these diquarks condense.
-- The J=0 colour-$\bar{3}$ diquark theorem: **flavour must be antisymmetric $10$ regardless of L,S values** (consequence of Fermi statistics applied to colour antisymmetric pair).
+An earlier version of this summary attributed a universal exclusion of symmetric spin-zero diquarks to this paper. No such theorem appears in the cited preprint. The nonrelativistic single-mode restriction must be distinguished from the negative-parity rotation scalar with a static colour line. See [the soft-pion calculation](../results/odd-diquark/README.md) for the operator and its threshold. That calculation is separate from the 2011 article.

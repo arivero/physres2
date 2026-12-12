@@ -1,6 +1,18 @@
 # sBootstrap Program Notes
 
+## Odd-parity diquarks and pion thresholds
+
+[Static-source and soft-pion test](results/odd-diquark/README.md) · [PDF](results/odd-diquark/odd-diquark.pdf) · [Spin, flavour and volume checks](results/odd-diquark/soft.py)
+
+In the static colour construction the charge-$4/3$ sources $uu,uc,cc$
+carry leading soft-pion weights $1,3/4,0$ relative to their matching
+positive references. The middle channel predicts a charged to neutral
+ratio of two. Removing this contribution and measuring a normalized
+spinor pole are distinct tasks. [Open question](https://github.com/arivero/physres2/issues/8)
+
 ## Which cancellations survive compositeness?
+
+[Weak-current and kinetic test in DualSM](https://github.com/arivero/dualsm/blob/25fa33815a40b3f86aac15ac936b2846ff47916b/papers/KAON-CURRENT.md)
 
 [Stationary vacuum and pion logarithms](results/axial-vacuum/README.md) · [PDF](results/axial-vacuum/axial-vacuum.pdf) · [Full Hessian](results/axial-vacuum/stationary.py) · [Constrained branch](results/axial-vacuum/constraint.py)
 

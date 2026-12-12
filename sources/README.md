@@ -81,7 +81,7 @@ Not part of the core sBootstrap program. Kept for reference.
 ## Quick Reference
 
 - **Bootstrap constraints**: `rs = 2N`, `r(r+1)/2 = 2N`, `r² + s² - 1 = 4N` → unique N=3, r=3, s=2
-- **SU(5) flavor quarks**: u, c (up-type); d, s, b (down-type); top = "elephant" (non-composite)
+- **SU(5) flavor quarks**: u, c (up-type); d, s, b (down-type); top = "elephant" (absent from the constituent list)
 - **SO(32) adjoint 496**: decomposes to (24,1ᶜ) + [15,3̄ᶜ] + [15̄,3ᶜ] + ...
 - **Koide Q = 2/3**: holds for (e,μ,τ) and (−√s,√c,√b); chains predict quarks from (m_e, m_μ)
-- **q = ±4/3 diquark**: 3 extra scalars per generation from Sym²(5) under SU(5)
+- **q = ±4/3 diquark**: three flavour labels in total from the symmetric up-type pair, with their conjugates. [Odd-parity source and continuum](../results/odd-diquark/README.md)

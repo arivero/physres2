@@ -50,17 +50,24 @@ $$4N = k_u^2 + k_d^2 - 1 \quad (11)$$
 
 Five "turtle" quarks $(u, c, d, s, b)$ + one "elephant" quark (top) that does not participate in composites.
 
-Three extra scalar quarks of charge $\pm 4/3$ emerge from all turtle combinations.
+The symmetric up pairs give three extra charge-$+4/3$ colour antitriplet labels and their conjugates.
 
 ---
 
-## Discussion on Related Groups
+## Related groups and parity
 
-- **SU(15):** Does not produce the same clean 3-generation structure.
-- **SU(8):** Does not achieve the same elegance.
-- **E8 × E8:** Does not provide the correct decomposition.
+The desired branching already occurs inside the $SO(30)$ sector.
+The routes through $SU(15)$ and $SU(16)$ supply the relevant
+representations. The paper discusses possible reasons to enlarge the
+group and considers routes through $SU(8)$ and $E_8\times E_8$. In the
+particular $SO(16)$ descent the flavour fifteen is missing. This leaves
+other embeddings open. See [§§II and VII–VIII](https://arxiv.org/pdf/2407.05397#page=6).
 
-Only SO(32) gives the clean $\mathbf{(1,24,1^c)} + \mathbf{[1,15,\bar{3}^c]} + \mathbf{[1,\bar{15},3^c]}$ structure.
+Section VIII distinguishes a higher binding scale from ordinary QCD
+and points out the odd parity of the direct symmetric diquark candidate.
+A [later static-line calculation](../results/odd-diquark/README.md)
+identifies a spin-zero operator and a soft-pion contribution that must
+be separated before interpreting its spectrum.
 
 ---
 
@@ -83,9 +90,9 @@ $$z_2 = -\tfrac{1}{\sqrt{3}}\sin\alpha$$
 $$z_3 = -\tfrac{1}{2}\cos\alpha + \tfrac{1}{2\sqrt{3}}\sin\alpha$$
 $$z_0 = \pm\tfrac{1}{\sqrt{6}}$$
 
-For $\alpha = 0.745821$, the formula recovers exactly $m_e, m_\mu, m_\tau$ using $k = m_e + m_\mu + m_\tau$.
+Section VI uses $\alpha=0.745821$ and $k=m_e+m_\mu+m_\tau$ to reproduce the charged-lepton triplet at the quoted precision.
 
-At $\alpha = 0$: exact mass pairs throughout all representations (unbroken SUSY condition).
+At $\alpha=0$ the ordinary scalar slots fall into pairs. This is a degeneracy test. A current and partner assignment are still required.
 
 Squark mass analysis gives:
 
@@ -105,6 +112,6 @@ Producing: $(u,c,t) = (0, 470.8, 1883)$ MeV and $(d,s,b) = (15.8, 313.85, 1553.4
 2. A self-consistency ("turtles all the way down") postulate uniquely determines $N=3$.
 3. The decomposition identifies five "light" turtle quarks and one heavy elephant (top).
 4. Classical mass formulas produce equal-mass pairs required by unbroken SUSY.
-5. Each generation produces two extra $\pm 4/3$ scalar quarks — phenomenologically exotic but theoretically necessary.
+5. There are three extra up-pair labels in total, one per generation in the count. Counting the conjugate representation separately reverses the charges.
 6. **"Supersymmetry could be hiding in plain sight, not broken but distorted."**
-7. Related groups SO(30), SU(15), SU(8), E8 × E8 are discussed but none achieve the same elegance.
+7. The motivation for the lift from the smaller branching and a satisfactory exceptional-group construction remain open.
