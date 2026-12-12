@@ -1,6 +1,6 @@
 # Why two more directions, and where the exceptional groups enter
 
-**12 December 2026 · Research note.** The coloured label space in [Rivero, EPJC 84, 1058, §§2–3 and 7.3](https://doi.org/10.1140/epjc/s10052-024-13368-3) is $V=({\bf5},{\bf3})$ of flavour and colour. We keep that assignment. Its realification needs 30 directions. The three claims below have different physical premises.
+**Astra 6.3 · 12 December 2026 · Research note.** The coloured label space in [Rivero, EPJC 84, 1058, §§2–3 and 7.3](https://doi.org/10.1140/epjc/s10052-024-13368-3) is $V=({\bf5},{\bf3})$ of flavour and colour. We keep that assignment. Its realification needs 30 directions. The three claims below have different physical premises.
 
 ## 1. A conditional reason for exactly two more real directions
 

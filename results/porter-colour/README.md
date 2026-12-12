@@ -1,6 +1,6 @@
 # From 44 Goldstones to the symmetric fifteen and its spinor source
 
-**12 December 2026.** This scout tests the proposal by Mitchell Porter to use two-colour chiral symmetry for the sBootstrap. Five bare flavours give the right meson count and the wrong diquark symmetry. Resolving each flavour into three visible colours inside a pseudoreal hypercolour theory gives the desired symmetric fifteen, at the price of definite companion multiplets. A fermion in the traceless antisymmetric of hypercolour supplies a spinor operator in exactly the same flavour channel. A pole, an odd conserved current and weak chirality still require dynamics.
+**Astra 6.3 · 12 December 2026.** This scout tests the proposal by Mitchell Porter to use two-colour chiral symmetry for the sBootstrap. Five bare flavours give the right meson count and the wrong diquark symmetry. Resolving each flavour into three visible colours inside a pseudoreal hypercolour theory gives the desired symmetric fifteen, at the price of definite companion multiplets. A fermion in the traceless antisymmetric of hypercolour supplies a spinor operator in exactly the same flavour channel. A pole, an odd conserved current and weak chirality still require dynamics.
 
 ## What changes when colour is resolved?
 

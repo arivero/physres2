@@ -1,6 +1,6 @@
 # Can the Higgs select dd and bb as the two top partners?
 
-**PhysRes2 and DualSM · 12 December 2026**
+**Astra 6.3 · PhysRes2 and DualSM · 12 December 2026**
 
 In [*Supersymmetry with composite bosons*, p. 2](https://arxiv.org/pdf/hep-ph/0512065#page=2), Alejandro Rivero asks for Higgs couplings strong enough to turn the diquark count into cancellation of quark loops. The charged mesons and down-type diquarks use the same pairs of flavours. That fact lets us test the Higgs interaction across the three charged sectors.
 

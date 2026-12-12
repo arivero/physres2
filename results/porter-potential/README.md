@@ -1,6 +1,6 @@
 # Does a symmetric Koide potential select a chain?
 
-**12 December 2026.** [Mitchell Porter, 31 March 2012, post 40](https://www.physicsforums.com/threads/what-is-new-with-koide-sum-rules.551549/post-3842923) asks whether equal pressure on every triple of six real numbers selects some ordering with the overlapping mass relations of [Rivero](https://arxiv.org/abs/1111.7232). The minimization problem is Porter's. This note gives a computer-assisted solution, then constructs a different potential that realizes the four relations. The distinction matters for model building. A symmetric potential can produce a large hierarchy while choosing the wrong correlations.
+**Astra 6.3 · 12 December 2026.** [Mitchell Porter, 31 March 2012, post 40](https://www.physicsforums.com/threads/what-is-new-with-koide-sum-rules.551549/post-3842923) asks whether equal pressure on every triple of six real numbers selects some ordering with the overlapping mass relations of [Rivero](https://arxiv.org/abs/1111.7232). The minimization problem is Porter's. This note gives a computer-assisted solution, then constructs a different potential that realizes the four relations. The distinction matters for model building. A symmetric potential can produce a large hierarchy while choosing the wrong correlations.
 
 ## The answer
 

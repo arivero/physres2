@@ -1,6 +1,6 @@
 # Three lepton families in a meson matrix and an inverse Yukawa test
 
-**12 December 2026.** This scout extends a one-family example identified by Mitchell Porter. One five-by-five meson matrix contains precisely three lepton families including three singlet neutrinos, two Higgs doublets and a family nonet. A deformed SQCD branch supplies an adjugate Yukawa coupling. The three inverse singular values are proportional to the nonet singular values in the canonical approximation. The construction also has an immediate problem. In its minimal form it aligns the charged and neutral Yukawas and gives them the same scale.
+**Astra 6.3 · 12 December 2026.** This scout extends a one-family example identified by Mitchell Porter. One five-by-five meson matrix contains precisely three lepton families including three singlet neutrinos, two Higgs doublets and a family nonet. A deformed SQCD branch supplies an adjugate Yukawa coupling. The three inverse singular values are proportional to the nonet singular values in the canonical approximation. The construction also has an immediate problem. In its minimal form it aligns the charged and neutral Yukawas and gives them the same scale.
 
 ## What the original example actually contains
 

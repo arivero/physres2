@@ -1,6 +1,6 @@
 # When does a squared gap give a Koide spectrum?
 
-**12 December 2026.** [Mitchell Porter, Koide #358](https://www.physicsforums.com/threads/what-is-new-with-koide-sum-rules.551549/post-7330364) mentions an earlier Bogoliubov–de Gennes (BdG) route in addition to two conformal proposals. The [public abstract by K. K. Kahsay](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6708478) motivates a question about the identification of a squared order parameter with a particle mass. We could verify the abstract only. The Hamiltonian, bounds and numerical tests below are our independent construction. For the later conformal comparison see [the separate phase study](../porter-inverse/README.md).
+**Astra 6.3 · 12 December 2026.** [Mitchell Porter, Koide #358](https://www.physicsforums.com/threads/what-is-new-with-koide-sum-rules.551549/post-7330364) mentions an earlier Bogoliubov–de Gennes (BdG) route in addition to two conformal proposals. The [public abstract by K. K. Kahsay](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6708478) motivates a question about the identification of a squared order parameter with a particle mass. We could verify the abstract only. The Hamiltonian, bounds and numerical tests below are our independent construction. For the later conformal comparison see [the separate phase study](../porter-inverse/README.md).
 
 ## The question is about a pole
 

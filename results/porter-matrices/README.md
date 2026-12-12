@@ -1,6 +1,6 @@
 # Two Yukawa sectors and four overlapping Koide triples
 
-**12 December 2026.** [Mitchell Porter, Koide #290](https://www.physicsforums.com/threads/what-is-new-with-koide-sum-rules.551549/post-7128060) asks for a potential on two matrices. [Post 291](https://www.physicsforums.com/threads/what-is-new-with-koide-sum-rules.551549/post-7142275) adds a common three-vector Fourier basis. There is a spectral solution to the first question. The second proposal, taken literally for physical left-handed quarks, would require $|V_{ub}|=1$. The distinction gives a way to combine a mass constraint with a nontrivial weak mixing texture.
+**Astra 6.3 · 12 December 2026.** [Mitchell Porter, Koide #290](https://www.physicsforums.com/threads/what-is-new-with-koide-sum-rules.551549/post-7128060) asks for a potential on two matrices. [Post 291](https://www.physicsforums.com/threads/what-is-new-with-koide-sum-rules.551549/post-7142275) adds a common three-vector Fourier basis. There is a spectral solution to the first question. The second proposal, taken literally for physical left-handed quarks, would require $|V_{ub}|=1$. The distinction gives a way to combine a mass constraint with a nontrivial weak mixing texture.
 
 ## A potential on the two matrices
 

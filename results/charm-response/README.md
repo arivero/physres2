@@ -1,6 +1,6 @@
 # Can QCD supply the meson couplings that cancel lepton loops?
 
-**PhysRes2 and DualSM · 12 December 2026**
+**Astra 6.3 · PhysRes2 and DualSM · 12 December 2026**
 
 A charged meson spectrum can [cancel the quadratic and logarithmic terms](../pole-loops/README.md) of the muon and tau determinant if we choose its Higgs couplings. QCD offers an independent test. Vary the Higgs expectation value $v$ at fixed dimensionless couplings in the ultraviolet. How do the masses of $D^+$ and $D_s^+$ respond?
 

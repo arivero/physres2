@@ -1,6 +1,6 @@
 # Can strings supply both the partners and the loop cancellation?
 
-**PhysRes2 and DualSM · 12 December 2026**
+**Astra 6.3 · PhysRes2 and DualSM · 12 December 2026**
 
 In a definite Type I open-string vacuum we can place both colour endpoints of a quark on one string and both ends of a lepton on a colour-traced string. The lowest scalar and spinor modes are then partners under a four-dimensional supercharge. This requires no new hypercolour force. The physical problem is that the complete spectrum contains additional states and the chosen diagonal colour group does not emerge alone.
 

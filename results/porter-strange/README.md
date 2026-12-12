@@ -1,6 +1,6 @@
 # Can one flavour current select both strange partners?
 
-**12 December 2026.** [Mitchell Porter, pairing #298](https://www.physicsforums.com/threads/pairing-mechanism-for-low-energy-supersymmetry-in-string-theory.485247/post-6335928) noticed a change of endpoint in [Nielsen and Brodsky, Table 4 and pp. 15–16](https://arxiv.org/pdf/1802.09652#page=15). Two tensor mesons with the same displayed flavour composition are assigned different baryons. The authors discuss both choices and explicitly flag the second parent as tentative. This leads to a question about **transition strengths** beyond the mass comparison.
+**Astra 6.3 · 12 December 2026.** [Mitchell Porter, pairing #298](https://www.physicsforums.com/threads/pairing-mechanism-for-low-energy-supersymmetry-in-string-theory.485247/post-6335928) noticed a change of endpoint in [Nielsen and Brodsky, Table 4 and pp. 15–16](https://arxiv.org/pdf/1802.09652#page=15). Two tensor mesons with the same displayed flavour composition are assigned different baryons. The authors discuss both choices and explicitly flag the second parent as tentative. This leads to a question about **transition strengths** beyond the mass comparison.
 
 | Tensor parent in Table 4 | Baryon | Endpoint replacing the antistrange |
 |---|---|---|

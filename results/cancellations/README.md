@@ -1,6 +1,6 @@
 # Can the charged mesons be sleptons?
 
-**A joint PhysRes2 and DualSM calculation · 12 December 2026**
+**Astra 6.3 · A joint PhysRes2 and DualSM calculation · 12 December 2026**
 
 Take the [sBootstrap](https://arxiv.org/abs/0910.4793) literally enough to test its interactions. The candidates for scalar partners are diquarks in the quark sector and mesons in the lepton sector. Quarks and leptons can be elementary, bound states or string excitations. We require only canonical isolated poles in the stated energy range. Identifying their fermionic transitions is the open problem.
 

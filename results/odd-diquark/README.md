@@ -1,6 +1,6 @@
 # A soft-pion test for the charge-four-thirds diquarks
 
-**PhysRes2 and DualSM · 12 December 2026**
+**Astra 6.3 · PhysRes2 and DualSM · 12 December 2026**
 
 Which spectral feature in a diquark channel could be the scalar member of a supermultiplet? Attach the same static colour source in all channels. A local operator exists for each symmetric pair $uu,uc,cc$ with light-cloud spin zero and negative parity. Its chiral transformation also requires a contribution from a positive-parity light cloud and a soft pion whenever the corresponding positive-parity matrix element is nonzero.
 

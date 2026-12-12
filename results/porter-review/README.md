@@ -1,6 +1,6 @@
 # Mitchell Porter on low-energy supersymmetry and Koide mass relations
 
-**Review of 262 contributions, 12 December 2026.** [Search all posts](https://arivero.github.io/physres2/porter/) · [Printable PDF](../../docs/porter-review.pdf) · [Pairing pages](#pairing-page-by-page) · [Koide pages](#koide-page-by-page) · [Source register](references/README.md) · [Scope and checks](method.md)
+**Review by Astra 6.3 of 262 contributions, 12 December 2026.** [Search all posts](https://arivero.github.io/physres2/porter/) · [Printable PDF](../../docs/porter-review.pdf) · [Pairing pages](#pairing-page-by-page) · [Koide pages](#koide-page-by-page) · [Source register](references/README.md) · [Scope and checks](method.md)
 
 The [pairing discussion](https://www.physicsforums.com/threads/pairing-mechanism-for-low-energy-supersymmetry-in-string-theory.485247/) has 165 posts by Mitchell Porter among 356 visible posts. The [Koide discussion](https://www.physicsforums.com/threads/what-is-new-with-koide-sum-rules.551549/) has 97 among 358. Both run to twelve pages in the snapshot. Every Porter post has its own entry, including questions, corrections, four handwritten attachments and replies that introduce no reference. Post numbers beginning with P and K refer to the two threads respectively. The questions and observations are credited to Porter. The calculations and judgments in this review are separate work.
 

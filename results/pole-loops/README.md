@@ -1,6 +1,6 @@
 # Can measured mesons cancel lepton loops?
 
-**PhysRes2 and DualSM · 12 December 2026**
+**Astra 6.3 · PhysRes2 and DualSM · 12 December 2026**
 
 Yes, in a precise one-loop sense. Take the four charged mesons $\pi,K,D,D_s$ as scalar poles and the muon and tau as Dirac fermions. A local Higgs response can cancel the field-dependent quadratic and logarithmic terms of their combined determinant using the measured masses. A strictly positive **finite** response remains. We construct the coupling, minimize the finite term over all complex rotations and give two ways to test the price of the cancellation.
 

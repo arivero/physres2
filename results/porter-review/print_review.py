@@ -23,7 +23,7 @@ template = r"""
 \definecolor{line}{HTML}{C8D6D1}
 \definecolor{muted}{HTML}{4B5F67}
 \hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,
- pdftitle={Mitchell Porter on pairing and Koide mass relations},
+ pdfauthor={Astra 6.3},pdftitle={Mitchell Porter on pairing and Koide mass relations},
  pdfsubject={Post-by-post research review, 12 December 2026},bookmarksopen=false}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
@@ -73,7 +73,7 @@ __BARS__
 \quad /\quad \hyperlink{contents}{Browse both threads}
 \quad /\quad \hyperlink{studies}{Read the calculations}\par
 \vspace{5pt}\ruleline
-{\sffamily 12 December 2026\hfill Source links and repository evidence included}
+{\sffamily Review by Astra 6.3 \quad / \quad 12 December 2026\hfill Source links and repository evidence included}
 \clearpage
 """
 chars = {"&":r"\&","#":r"\#","$":r"\$","%":r"\%","_":r"\_",

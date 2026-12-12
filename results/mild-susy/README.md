@@ -1,6 +1,6 @@
 # Koide spectra under QCD-scale supersymmetry breaking
 
-**Research note · 12 December 2026**
+**Astra 6.3 · Research note · 12 December 2026**
 
 AI-assisted mathematical work on Alejandro Rivero's [*Folding a pattern*](https://vixra.org/abs/1302.0006) and [the composite supersymmetry proposal](https://arxiv.org/pdf/0910.4793#page=6).
 

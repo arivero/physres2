@@ -1,6 +1,6 @@
 # Can quark preons alone give three chiral families?
 
-**12 December 2026.** [Mitchell Porter, post 342](https://www.physicsforums.com/threads/pairing-mechanism-for-low-energy-supersymmetry-in-string-theory.485247/post-7238626) suggests removing the lepton preons in the chiral $SU(15)_p$ model of [Dobrescu, Tables 1–2](https://arxiv.org/pdf/2112.15132v1#page=2). The proposed truncation gives no net lepton doublet or charged singlet. More strongly, the coloured part of the target spectrum alone fixes the complete colourless preon content, including the number of sterile singlets. This conclusion needs the unbroken weak group. It disappears on restriction to electric charge.
+**Astra 6.3 · 12 December 2026.** [Mitchell Porter, post 342](https://www.physicsforums.com/threads/pairing-mechanism-for-low-energy-supersymmetry-in-string-theory.485247/post-7238626) suggests removing the lepton preons in the chiral $SU(15)_p$ model of [Dobrescu, Tables 1–2](https://arxiv.org/pdf/2112.15132v1#page=2). The proposed truncation gives no net lepton doublet or charged singlet. More strongly, the coloured part of the target spectrum alone fixes the complete colourless preon content, including the number of sterile singlets. This conclusion needs the unbroken weak group. It disappears on restriction to electric charge.
 
 ## What is assumed
 

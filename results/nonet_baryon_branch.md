@@ -1,6 +1,6 @@
 # A rank-two flavour vacuum on the baryonic branch
 
-**11 December 2026.** A flavour eigenvalue can pass through zero on a
+**Astra 6.3 · 11 December 2026.** A flavour eigenvalue can pass through zero on a
 supersymmetric family while its signed Koide norm stays fixed. The
 parameter moving the root is a coupling. At fixed couplings the seven
 complex flat directions leave the eigenvalues unchanged. A positive

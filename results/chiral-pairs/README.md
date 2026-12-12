@@ -1,6 +1,6 @@
 # Three quark doublets from diquarks and three lepton doublets from mesons
 
-**PhysRes2 and DualSM · 12 December 2026**
+**Astra 6.3 · PhysRes2 and DualSM · 12 December 2026**
 
 This scout constructs a confining supersymmetric parent with the desired particle assignments. A quark and its scalar partner are components of a colour-carrying pair superfield. A lepton and its scalar partner are components of a colour-singlet meson. The top has no constituent label. Its mass can nevertheless be transferred to a diquark through the Higgs field.
 

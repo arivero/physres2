@@ -1,6 +1,6 @@
 # Fermion partners of the SO(32) diquark spectrum
 
-**12 December 2026 · AI-assisted research note.** We take the scalar diquarks in [A. Rivero, European Physical Journal C 84, 1058 (2024)](https://doi.org/10.1140/epjc/s10052-024-13368-3) as the starting spectrum. We ask which fermions an electrically neutral odd transition can put in correspondence with them. We construct a full map on the twelve ordinary coloured labels, derive a sharp constraint when the masses are imposed, and test a neutral-spinor construction for the remaining three. All counts below are per colour, with conjugate charges implicit.
+**Astra 6.3 · 12 December 2026 · AI-assisted research note.** We take the scalar diquarks in [A. Rivero, European Physical Journal C 84, 1058 (2024)](https://doi.org/10.1140/epjc/s10052-024-13368-3) as the starting spectrum. We ask which fermions an electrically neutral odd transition can put in correspondence with them. We construct a full map on the twelve ordinary coloured labels, derive a sharp constraint when the masses are imposed, and test a neutral-spinor construction for the remaining three. All counts below are per colour, with conjugate charges implicit.
 
 ## What the published article already supplies
 

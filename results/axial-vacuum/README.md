@@ -1,6 +1,6 @@
 # Can a supersymmetric meson vacuum reproduce chiral QCD?
 
-**PhysRes2 and DualSM · 12 December 2026**
+**Astra 6.3 · PhysRes2 and DualSM · 12 December 2026**
 
 If mesons carry the scalar partners of leptons, a proposed vacuum has to explain why pions exist, how their masses vary and why they live so long. The same strong interaction that generates a fermion mass can open rapid meson decays. This note tests those requirements before adding the [electromagnetic supermultiplet](https://github.com/arivero/dualsm/blob/fa82db7410380d40f8a8030ed9496b2e9973aa4c/papers/COMPOSITE-PHOTINO.md).
 

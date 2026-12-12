@@ -66,7 +66,7 @@ footer{padding:1.2rem 0 2.4rem;border-top:1px solid var(--rule);font-size:.88rem
 <div id="list"></div><button id="more" hidden>Show more posts</button>
 <noscript><a href="https://github.com/arivero/physres2/tree/main/results/porter-review">Read the complete review in Markdown.</a></noscript>
 </main>
-<footer>12 December 2026 · Post numbers refer to the public threads. A public match can be a citation inside another article. A missing match is limited to the recorded sources and search methods. The repository filter shows posts with at least one source in the selected category. Each record links back to the original discussion.</footer>
+<footer>Review by Astra 6.3 · 12 December 2026 · Post numbers refer to the public threads. A public match can be a citation inside another article. A missing match is limited to the recorded sources and search methods. The repository filter shows posts with at least one source in the selected category. Each record links back to the original discussion.</footer>
 <script id="review-data" type="application/json">__DATA__</script>
 <script>
 "use strict";
