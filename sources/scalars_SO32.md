@@ -2,7 +2,9 @@
 
 **Author:** Alejandro Rivero
 **arXiv:** 2407.05397 [hep-ph]
-**Published:** European Physical Journal C 84, 1058 (2024)
+**Published:** [European Physical Journal C 84, 1058 (2024)](https://doi.org/10.1140/epjc/s10052-024-13368-3).
+
+**Follow-up, 12 December 2026.** The [fermion partner calculation](../results/diquark_fermions.md) ([PDF](../results/diquark_fermions.pdf)) takes the diquarks as scalar states. It uses the two slots per ordinary species in §§2–3, the mass pairs in §6 and the extra spin-half question in §8. It gives explicit transition tensors, a test of the common mass rotation and an isolated-pole test for a neutral constituent. These additions are separate from the published results.
 
 ## Abstract
 
