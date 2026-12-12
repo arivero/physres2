@@ -8,6 +8,8 @@ This project tests Alejandro Rivero's [composite supersymmetry proposal](https:/
 
 [A confined spinor with moving endpoints](results/adjoint-recoil/README.md) · [PDF](results/adjoint-recoil/README.pdf) · [Numerical test](results/adjoint-recoil/recoil.py). The electric string gives a discrete odd state in one dimension. Even a normalized transition with over 99 percent of its strength in that state can fail the energy test.
 
+[Adding a pion channel](results/adjoint-recoil/pion-channel.md) · [PDF](results/adjoint-recoil/pion-channel.pdf) · [Finite boxes](results/adjoint-recoil/pion_channel.py). When both lowest levels approach a scattering threshold the normalized transition can tend to one as both compact residues vanish.
+
 ## Which cancellations survive?
 
 A one-loop cancellation survives in explicit composite models. Demonstrating it for the observed hadrons requires their **couplings**. Equal counts of bosons and fermions settle only the leading vacuum term.
