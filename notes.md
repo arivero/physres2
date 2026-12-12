@@ -42,6 +42,10 @@ admits a chain, even with separate sign choices for each window.
 A singlet construction admits a chain by adding an ordering field.
 [PDF](results/porter-potential/porter-potential.pdf)
 
+[The proposed down-sector half-angle](results/porter-inverse/README.md)
+fixes both quark ratios when combined with inverse Koide. The additional
+pion normalization gives a distinct target. [Interactive comparison](https://arivero.github.io/physres2/porter/phase.html) · [PDF](results/porter-inverse/porter-inverse.pdf)
+
 **Start with the origin of the flavour relation.** The [fixed-meson calculation](results/fixed-meson/README.md) can transmit an input $K(d)=2/3$ to a charged triplet. What selects $d$ and the same normalization for its singlet and octet parts? The earlier [classification](results/mild-susy/README.md) also distinguishes an exact relation throughout a deformation from one holding only at its endpoints.
 
 1. **Derive the two nonet couplings and their mass operator** ([dualsm #8](https://github.com/arivero/dualsm/issues/8)). An untested candidate uses two exchanged triangles of bifundamentals sharing one flavour node. A length-two loop can supply a mass term and a length-three loop a cubic. Test whether singlet and traceless multiplier equations actually leave $Y_\pm=sI\pm H$, $\operatorname{tr}H=0$, with common trace coefficients. Enumerate all permitted contractions and solve for the eliminated fields. The decisive step is to couple a charged pair to one square without spoiling the exchange protection. Equal access to both squares would cancel the term linear in $H$. No brane realization or complete microscopic symmetry has been established.

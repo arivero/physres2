@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two mass ratios, one phase · Koide notebook</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#16344a;background:#faf9f5;font:16px/1.5 system-ui,sans-serif}
+main{width:min(1060px,93%);margin:2rem auto 3rem}
+a{color:#006c71}h1{font:clamp(2rem,4.7vw,3.8rem)/1.04 Georgia,serif;margin:.7em 0 .23em;letter-spacing:-.03em}
+header{border-top:4px solid #16344a;padding:.7rem 0;display:flex;justify-content:space-between;font-size:.87rem}
+h2{font-size:1.04rem;margin:.5rem 0}p{max-width:76ch}p.lead{font-size:1.1rem;margin:0 0 1.4rem}
+.layout{display:grid;grid-template-columns: minmax(0,1.95fr) minmax(265px,1fr);gap:1.25rem}
+figure{margin:0;padding:1rem;background:white;border:1px solid #dfded7}svg{display:block;width:100%;height:auto;font:15px system-ui}
+figcaption,small,footer{font-size:.875rem;line-height:1.5}figcaption{padding:0 .6rem}aside{padding:1.1rem;background:#edf3f1}
+button,select{font:inherit;font-size:.88rem;color:#16344a;background:white;padding:.48rem .6rem;border:1px solid #aebfbc;border-radius:4px;cursor:pointer}
+button:hover,button:focus,select:focus{border-color:#006c71;background:#f8fffe}input,select{width:100%;accent-color:#006c71}
+label{font-weight:620;font-size:.95rem}output{color:#006c71}button{margin:.25rem .25rem .25rem 0}
+dl{font-variant-numeric:tabular-nums;display:grid;grid-template-columns:auto auto;gap:.32rem;margin:1.15rem 0;padding:.8rem 0;border-block:1px solid #becfcb}
+dd{margin:0;text-align:right;font-weight:650}footer{margin-top:1.2rem;border-top:1px solid #bbb;padding-top:1rem}
+.legend{display:flex;gap:.9rem;flex-wrap:wrap;font-size:.84rem;margin:.1rem .5rem}.teal{color:#006b6b}.red{color:#ad411e}.blue{color:#38599a}
+@media(max-width:780px){.layout{grid-template-columns:1fr}main{margin-top:1rem}figure{padding:.35rem}aside{padding:1rem}svg{font-size:17px}}
+</style></head>
+<body><main>
+<header><b>FLAVOUR / RESEARCH NOTE</b><a href="https://github.com/arivero/physres2/tree/main/results/porter-inverse">Derivation &amp; code ↗</a></header>
+<h1>Two mass ratios, one phase</h1>
+<p class="lead">If inverse Koide holds exactly, choosing the phase of the <em>direct</em> square roots fixes both down-quark mass ratios. Move the phase along the curve and see where a second assumption places the spectrum.</p>
+<div class="layout"><figure>
+<div class="legend"><span class="teal">━ Inverse Koide</span><span class="blue">● SMDR rows</span><span>◇ Lattice</span><span class="red">◎ Selected target</span></div>
+<svg viewBox="0 0 620 435" role="img" aria-labelledby="plotTitle desc">
+<title id="plotTitle">Strange to down mass ratio against bottom to strange mass ratio</title>
+<desc id="desc">The inverse relation slopes down across a nearly horizontal set of ten Standard Model running benchmarks. One ninth of a radian lies above and to their left.</desc>
+<g id="grid"></g><g id="data"></g><g id="marker"></g></svg>
+<figcaption>The ten blue points are separate central values. The diamond and ellipse are a historical lattice result and its unit Mahalanobis contour in the two ratios. The lattice and running conventions differ. The orange dashes show the two shifts from the selected running row.</figcaption>
+</figure>
+<aside>
+<label for="angle">Direct phase in radians</label>
+<div><output id="alpha"></output></div><input id="angle" type="range" min="0.0985" max="0.112" step="0.000001" value="0.111111">
+<button id="half">1/9</button><button id="pion">Pion normalization</button><button id="row">Match b/s</button>
+<dl aria-live="polite">
+<dt>Bottom / strange</dt><dd id="bs"></dd>
+<dt>Strange / down</dt><dd id="sd"></dd>
+<dt>Inverse phase</dt><dd id="beta"></dd>
+<dt>Direct Koide ratio</dt><dd id="direct"></dd>
+<dt>Implied f<sub>π</sub></dt><dd id="fp"></dd>
+</dl>
+<label for="sm">Running benchmark</label><select id="sm"></select>
+<p id="compare"></p>
+<small>Matching b/s moves the target onto the cone at the selected heavy ratio. It leaves s/d as a test. The decay constant assumes the extra trace and pion normalization with A = 313.850 MeV.</small>
+</aside></div>
+<footer>Reading <a href="https://www.physicsforums.com/threads/what-is-new-with-koide-sum-rules.551549/post-7309524">Mitchell Porter, Koide #326</a> ·
+<a href="https://arxiv.org/abs/2606.10060">Inverse mass relation</a> ·
+<a href="https://github.com/arivero/physres2/blob/737b31bf4327316b84a67f4351fa2c8db8ca06c6/calculations/inverse_koide_smdr.dat">SMDR input</a> ·
+<a href="https://arxiv.org/abs/1802.04248">Bazavov et al., Table IV</a>. Historical comparisons, without a statistical fit to the running rows.</footer>
+</main><script>
+"use strict";
+const rows=[
+["MZ",53.256041973,19.893644484],["172.4 GeV",52.943566564,19.893643041],
+["1 TeV",52.202493683,19.893639617],["3 TeV",51.807876376,19.893637795],
+["10 TeV",51.420898186,19.893636012],["100 TeV",50.782291111,19.893633079],
+["280 TeV",50.530817500,19.893631929],["1000 TeV",50.243415226,19.893630618],
+["10¹⁶ GeV",47.255053175,19.893617279],["1.22 × 10¹⁹ GeV",46.743214082,19.893615060]];
+const el=id=>document.getElementById(id);
+const teal="#006b6b",red="#ad411e",blue="#38599a",ink="#16344a";
+const x=a=>75+(a-43)*43,y=b=>375-(b-19.5)*345;
+function draw(id,name,attrs,content=""){
+ const node=document.createElementNS("http://www.w3.org/2000/svg",name);
+ for(const [k,v] of Object.entries(attrs))node.setAttribute(k,v);
+ node.textContent=content;el(id).appendChild(node);return node
+}
+function line(id,x1,y1,x2,y2,stroke="#e1e4e6",style=""){
+ draw(id,"line",{x1,y1,x2,y2,stroke,"stroke-dasharray":style,"stroke-width":style?1.8:1})
+}
+function label(id,X,Y,s,anchor="middle",color=ink){
+ return draw(id,"text",{x:X,y:Y,fill:color,"text-anchor":anchor},s)
+}
+for(let a=43;a<=55;a+=2){line("grid",x(a),30,x(a),375);label("grid",x(a),396,a)}
+for(let i=195;i<=205;i+=2){line("grid",75,y(i/10),591,y(i/10));label("grid",63,y(i/10)+5,(i/10).toFixed(1),"end")}
+label("grid",330,425,"Bottom / strange");
+label("grid",17,203,"Strange / down").setAttribute("transform","rotate(-90 17 203)");
+function required(a){const t=1/Math.sqrt(a);return (2*(1+t)+Math.sqrt(3*(1+4*t+t*t)))**2}
+function phase(a,b,c){return Math.atan2(Math.sqrt(3)*(b-a),2*c-a-b)}
+function locked(t){
+ let lo=.41,hi=1;
+ for(let i=0;i<60;i++){let r=(lo+hi)/2;if(r**4+4*r*r-1-4*r**3*Math.cos(3*t)>0)hi=r;else lo=r}
+ const r=(lo+hi)/2;
+ const [d,s,b]=[0,1,2].map(j=>1+2*r*Math.cos(t+2*Math.PI*j/3)).sort((a,b)=>a-b);
+ return [(b/s)**2,(s/d)**2,phase(1/b,1/s,1/d),(1+2*r*r)/3,627.7*((1-r*r)/4)**(2/3)]
+}
+let curve=[],ell=[];
+for(let i=0;i<=240;i++){
+ const a=43+i/20,t=i*Math.PI/120,u=Math.cos(t),v=Math.sin(t),r=.2814;
+ curve.push([x(a),y(required(a))]);
+ ell.push([x(53.941322+.110271*u),y(19.778606+.165824*(r*u+Math.sqrt(1-r*r)*v))])
+}
+draw("data","polyline",{points:curve.join(" "),stroke:teal,"stroke-width":3,fill:"none"});
+draw("data","polygon",{points:ell.join(" "),stroke:ink,fill:"#d8e1e7","fill-opacity":.65});
+const ex=x(53.941322),ey=y(19.778606);
+draw("data","path",{d:"M "+ex+" "+(ey-5)+" l 5 5 -5 5 -5 -5 Z",fill:ink});
+rows.forEach(([s,a,b],i)=>{
+ const point=draw("data","circle",{cx:x(a),cy:y(b),r:4,fill:blue});
+ const tip=document.createElementNS("http://www.w3.org/2000/svg","title");tip.textContent=s;point.appendChild(tip);
+ point.onclick=()=>{el("sm").selectedIndex=i;update(chosen)};
+ el("sm").add(new Option(s,i));
+});
+el("sm").selectedIndex=6;
+let chosen=1/9;
+function update(t){
+ chosen=t; el("angle").value=t;
+ const [a,b,p,k,f]=locked(t),[s,A,B]=rows[el("sm").selectedIndex];
+ const val=(id,z,n=5,suffix="")=>el(id).textContent=z.toFixed(n)+suffix;
+ val("alpha",t,8);val("bs",a);val("sd",b);val("beta",p,6," rad");val("direct",k,6);val("fp",f,3," MeV");
+ el("marker").replaceChildren();
+ draw("marker","circle",{cx:x(A),cy:y(B),r:8,stroke:blue,"stroke-width":2,fill:"none"});
+ line("marker",x(A),y(B),x(a),y(B),red,"5 4");line("marker",x(a),y(B),x(a),y(b),red,"5 4");
+ draw("marker","circle",{cx:x(a),cy:y(b),r:7,stroke:red,"stroke-width":3,fill:"white"});
+ draw("marker","circle",{cx:x(a),cy:y(b),r:2.5,fill:red});
+ const pct=t=>(t>=0?"+":"")+(100*t).toFixed(2)+"%";
+ el("compare").textContent="At "+s+" the two ratios are "+A.toFixed(4)+" and "+B.toFixed(4)+". Reaching the selected target changes them by "+pct(a/A-1)+" and "+pct(b/B-1)+", respectively."
+}
+el("angle").oninput=e=>update(Number(e.target.value));
+el("half").onclick=()=>update(1/9);
+el("sm").onchange=()=>update(chosen);
+el("pion").onclick=()=>{
+ const r=Math.sqrt(1-4*(130.56/627.7)**1.5);
+ update(Math.acos((r**4+4*r*r-1)/(4*r**3))/3)
+};
+el("row").onclick=()=>{
+ const a=rows[el("sm").selectedIndex][1];
+ update(phase(1/Math.sqrt(required(a)),1,Math.sqrt(a)))
+};
+update(chosen);
+</script></body></html>
