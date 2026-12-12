@@ -31,6 +31,7 @@ $$
 
 The right side of the first formula increases from $-1$ to $1$ on $[\sqrt2-1,1)$, with derivative $(r^2-1)(r^2-3)/(4r^4)$. Each $0<\alpha\le\pi/3$ thus gives one $r$. The real eigenvalues have positive elementary symmetric functions $3,3(1-r^2),\det X$, excluding negative and zero roots. This proves existence and uniqueness on the positive branch.
 
+
 <!-- page -->
 
 ## Two independent predictions
@@ -62,6 +63,7 @@ The [historical example](../dual_koide.md) uses $(4.67,93.4,4180)$ MeV and gives
 
 The [ten SMDR benchmarks](https://github.com/arivero/physres2/blob/737b31bf4327316b84a67f4351fa2c8db8ca06c6/calculations/inverse_koide_smdr.dat) have $B<B_*$ and $H>H_*$ for the $1/9$ target. A bottom-only threshold preserves $B$ and cannot reach this point at those rows. For $y_i^+=y_i^-/(1+\eta_i)$ with $\eta_d=0$, matching at 3 TeV requires $\eta_s=-0.0210651$ and $\eta_b=+0.1464453$. If the overall scale is free, the smallest maximum absolute **log** shift is half the range of $\{\log(B/B_*),0,\log(H_*/H)\}$. Subtracting the midrange attains it. At 3 TeV this cost is 0.07898. At 280 TeV it is 0.06650. This discrete comparison assumes diagonal matching.
 
+
 <!-- page -->
 
 ## What the pion normalization tests
@@ -90,3 +92,43 @@ Let the two Fourier coefficients $z_e,z_d$ transform by the same cube root of un
 A circulant representation exists for any three real roots. Its existence alone cannot fix their ratios or the relative left-handed basis of two Yukawa matrices. A dynamical proposal must select the cone, the phase and the matching prescription independently of these masses.
 
 [Calculation](inverse.py) · [PDF](porter-inverse.pdf) · [Original observation](https://www.physicsforums.com/threads/what-is-new-with-koide-sum-rules.551549/post-7309524). Run the script with Python, NumPy and SciPy. It uses the repository covariance and running data without refitting them.
+
+<!-- page -->
+
+## An earlier half-angle and a comparison of both mass ratios
+
+[Post 358](https://www.physicsforums.com/threads/what-is-new-with-koide-sum-rules.551549/post-7330364) asks for a comparison of two papers on the lepton angle. It also recovers a significant precedent for the **down** angle. Philippe Marcel Ndiaye's [version 3, posted 23 March 2026](https://ai.vixra.org/abs/2603.0020), [§12.6, Eq. 66 and Table 1](https://ai.vixra.org/pdf/2603.0020v3.pdf#page=32), already uses $\delta_d=1/9$. This predates the 8 May observation in #326. No dependence or first-discovery claim is implied. The early version preserved in the local archive would be insufficient to see this comparison.
+
+Ndiaye also sets $K_{\rm dir}=11/15$. This fixes $r=\sqrt{3/5}$. Using the printed input 4180 MeV reproduces $(m_d,m_s)=(4.29579,93.06431)$ MeV. The comparison in §12.3 groups light masses at 2 GeV with 4180 MeV for bottom, which the Table 1 caption specifies at the bottom scale. They cannot all be treated as a single running row without matching. The following ratios avoid assigning a new scale.
+
+| Exact inputs | $m_s/m_d$ | $m_b/m_s$ | Inverse $K$ |
+|---|---:|---:|---:|
+| Ndiaye, direct $11/15$, angle $1/9$ | 21.66407 | 44.91518 | 0.673531 |
+| Inverse cone, angle $1/9$ | 20.32172 | 44.23808 | 2/3 |
+| Inverse cone, direct $11/15$ | 20.22537 | 45.54466 | 2/3 |
+| Inverse cone, pion target | 19.75291 | 52.90391 | 2/3 |
+| Inverse cone, Brilliant light ratio | 19.79796 | 52.12576 | 2/3 |
+
+In row three the direct angle is 0.10929119. There is also an exact reason that all three constraints cannot hold. With algebraic nonzero $r$ the inverse cone makes $\cos 3\alpha$ algebraic. For nonzero algebraic $\alpha$ in radians, $e^{3i\alpha}$ is transcendental by [Hermite–Lindemann](https://encyclopediaofmath.org/wiki/Lindemann_theorem), whereas algebraic cosine would make it a root of a quadratic over algebraic numbers. This applies the transcendence observation in both papers to simultaneous direct and inverse conditions. It places no lower bound on an approximate fit.
+
+The final row takes only the seed of [Brilliant, Eqs. 12–13](https://arxiv.org/pdf/2610.36960#page=2) from [post 356](https://www.physicsforums.com/threads/what-is-new-with-koide-sum-rules.551549/post-7326934). Set $x=\sqrt B=2+\sqrt6$. Our extra inverse constraint implies $t=3/[2(1+x)+\sqrt{3(1+4x+x^2)}]$, hence $H=1/t^2$. The extra trace and product comparison gives 131.02020 MeV. This conditional combination requires common running and matching conventions. It claims no full CKM prediction.
+
+
+<!-- page -->
+
+## What would turn the label into a Yukawa angle?
+
+Both [Ndiaye v3, Remark 12.8](https://ai.vixra.org/pdf/2603.0020v3.pdf#page=32) and [Kibrom Kidane Kahsay, §XIII, Identification I](https://arxiv.org/pdf/2612.08221v1#page=14) state a physical identification. At level three the fundamental weight is $h_3=(4/3)/6=2/9$, its conjugate has the same weight and $h_6=(10/3)/6=5/9$. The two fusion exponents $h_R-2h_3$ are $-2/9$ and $1/9$. Kahsay uses a conformal embedding, a centre sector and a chosen amplitude normalization. Ndiaye assigns the antisymmetric and symmetric channels to different sectors. Both distinguish a number from the angle of the modular twist $e^{2\pi i h}$. Observing the same rational number is not two independent measurements.
+
+**A check on the proposed square root.** In [Ndiaye §12.7, Eq. 74](https://ai.vixra.org/pdf/2603.0020v3.pdf#page=34) the proposed transfer needs an entrywise scaling rule. Circulant closure alone does not give it. If $X$ is the positive Hermitian circulant on page one, then
+
+$$
+ (X^2)_{01}=2z+\bar z^2,\qquad
+ \arg (X^2)_{01}=\alpha+\arg(2+r e^{-3i\alpha})
+$$
+
+with $P_{01}=1$. At $r=1/\sqrt2$ and $\alpha=2/9$ all eigenvalues are positive. The square's entry angle is 0.052774 radians. Halving gives 0.026387, far from $2/9$. Square-rooting the **eigenvalues** works. An entrywise half-angle requires a further mechanism. If $Y Y^\dagger$ alone is supplied there is also a right-unitary freedom.
+
+**Two alternative routes.** [Post 327](https://www.physicsforums.com/threads/what-is-new-with-koide-sum-rules.551549/post-7309747) discusses [Shulga v1, Eqs. 15–19 and 55](https://arxiv.org/abs/2605.10245v1). Real sampling still needs the coherent rank-one condition. The Green sum is $(3/2)(1-1/9)\zeta(2)/\pi^2=2/9$. [Version 2, Eqs. 42–43](https://arxiv.org/abs/2605.10245v2) retains the free response coefficient $\lambda_B$, giving $2\lambda_B/9$. A UV calculation of that coefficient and the bare holonomy would test this route.
+
+[Post 347](https://www.physicsforums.com/threads/what-is-new-with-koide-sum-rules.551549/post-7319961) summarizes Rousselle. [Version 1, Eq. 2](https://arxiv.org/pdf/2608.19277v1#page=2) uses $S^\dagger S$. A literal transpose would pair the two nontrivial Fourier eigenvalues into a repeated product. [Version 3, Eqs. 4–13 and §3](https://arxiv.org/abs/2608.19277v3) uses a Hermitian square and extracts the angle from masses. Its potential depends on two radii. At their nonzero minimum the octet orientation spans a seven-sphere. Six tangent directions are the generic conjugation orbit. The seventh varies the spectrum at fixed radii. A determinant interaction can lift this flat direction, but its coefficient and the positive-root selection then matter. [Checks of the comparisons](comparisons.py).

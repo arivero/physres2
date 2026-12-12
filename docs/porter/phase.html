@@ -45,6 +45,11 @@ dd{margin:0;text-align:right;font-weight:650}footer{margin-top:1.2rem;border-top
 <p id="compare"></p>
 <small>Matching b/s moves the target onto the cone at the selected heavy ratio. It leaves s/d as a test. The decay constant assumes the extra trace and pion normalization with A = 313.850 MeV.</small>
 </aside></div>
+<section style="border-top:1px solid #becfcb;margin-top:1.2rem;padding-top:.45rem">
+<h2>The same angle can imply different masses</h2>
+<p><a href="https://ai.vixra.org/pdf/2603.0020v3.pdf#page=32">Ndiaye, March 2026</a> combines 1/9 with <em>direct</em> K = 11/15. That gives b/s = 44.91518 and s/d = 21.66407, above the plot. Its inverse K is 0.673531. Choosing the angle alone leaves a free amplitude.</p>
+<p>The <a href="https://arxiv.org/abs/2610.36960">Brilliant light-ratio proposal</a> fixes s/d = 10 + 4√6. Adding inverse Koide predicts b/s = 52.12576 at a common scale. <button id="seed">Show this combination</button></p>
+</section>
 <footer>Reading <a href="https://www.physicsforums.com/threads/what-is-new-with-koide-sum-rules.551549/post-7309524">Mitchell Porter, Koide #326</a> ·
 <a href="https://arxiv.org/abs/2606.10060">Inverse mass relation</a> ·
 <a href="https://github.com/arivero/physres2/blob/737b31bf4327316b84a67f4351fa2c8db8ca06c6/calculations/inverse_koide_smdr.dat">SMDR input</a> ·
@@ -121,6 +126,10 @@ el("sm").onchange=()=>update(chosen);
 el("pion").onclick=()=>{
  const r=Math.sqrt(1-4*(130.56/627.7)**1.5);
  update(Math.acos((r**4+4*r*r-1)/(4*r**3))/3)
+};
+el("seed").onclick=()=>{
+ const g=2+Math.sqrt(6),t=3/(2*(1+g)+Math.sqrt(3*(1+4*g+g*g)));
+ update(phase(1/g,1,1/t))
 };
 el("row").onclick=()=>{
  const a=rows[el("sm").selectedIndex][1];
