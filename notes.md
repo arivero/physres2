@@ -1,5 +1,16 @@
 # sBootstrap Program Notes
 
+## Can measured mesons cancel lepton loops?
+
+[One-loop construction](results/pole-loops/README.md) · [PDF](results/pole-loops/pole-loops.pdf) · [All mixing bounds and examples](results/pole-loops/response.py)
+
+For the measured pion, kaon, D and Ds masses, a collective response
+can cancel both divergent coefficients of the muon and tau sector.
+The least finite derivative is 0.4843 MeV squared. The usual coupling
+strengths require an off-diagonal vertex. Keeping the response diagonal
+instead requires an enhanced coupling. Either mechanism needs physical
+matching of the composite vertex.
+
 ## A chiral model for the matter multiplets
 
 [Composite quarks and leptons](results/chiral-pairs/README.md) · [PDF](results/chiral-pairs/chiral-pairs.pdf) · [Representations](results/chiral-pairs/representations.py) · [Electroweak and loop tests](results/chiral-pairs/vacuum.py)
