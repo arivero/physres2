@@ -2,6 +2,17 @@
 
 ## Which cancellations survive compositeness?
 
+[Which charged mesons can be sleptons?](results/cancellations/README.md) · [PDF](results/cancellations/cancellations.pdf) · [Shared pole inputs](results/cancellations/charged.tsv) · [Calculation](results/cancellations/spectrum.py)
+
+The joint review with [DualSM](https://github.com/arivero/dualsm) separates
+the tree trace, the response of the loop determinant, gauge vertices and
+infrared measurements. In a canonical two-family model, a common soft
+shift and arbitrary complex bilinear give a sharp muon weight of
+4.77–6.83 percent in the charged $D_s$. This can be tested by its width
+if the photon belongs to the same supersymmetry. Separating the two
+families requires different soft shifts. The six-pole version with a
+common shift fails even before imposing a gauge interaction.
+
 [Corrected charged and neutral spectrum](results/supertrace_by_charge.md) · [One-loop shell calculation](results/cw_offdiag_meson.md)
 
 The March canonical example gives a tree supertrace of $18f_\pi^2$ after
