@@ -29,7 +29,7 @@ article.result{border-left-color:var(--green)}article.amend{border-left-color:#b
 .columns{display:grid;grid-template-columns:1fr 1.08fr;gap:1.6rem}
 .columns section{min-width:0;overflow-wrap:anywhere}
 h3{font-size:.74rem;letter-spacing:.075em;text-transform:uppercase;margin-bottom:.25rem;color:#526371}
-section.analysis h3{color:var(--green)}article.amend h3:last-of-type{color:var(--red)}
+section.analysis h3{color:var(--green)}article.amend section.analysis h3{color:var(--red)}
 .links{display:flex;flex-wrap:wrap;gap:.52rem 1.15rem;margin-top:.85rem;font-size:.9rem;font-weight:580}
 details,.none{border-top:1px solid var(--rule);margin-top:.83rem;padding-top:.7rem;font-size:.885rem}
 .none{color:#586c67}summary{font-weight:610}summary:hover{color:var(--green)}
@@ -43,6 +43,7 @@ footer{padding:1.2rem 0 2.4rem;border-top:1px solid var(--rule);font-size:.88rem
 @media(max-width:540px){.filters{gap:.65rem}.filters label:first-child,.filters label:nth-child(2){grid-column:span 2}#tabs{gap:.3rem}#tabs button{font-size:.85rem;padding:.44rem .55rem}#reset{margin-left:0}article{padding:.95rem}nav{gap:1rem}.intro{font-size:1rem}}
 </style></head>
 <body><header><b>PHYSICS FORUMS &nbsp; / &nbsp; RESEARCH REVIEW</b><nav>
+<a href="../porter-review.pdf">PDF ↗</a>
 <a href="https://github.com/arivero/physres2/tree/main/results/porter-review">All files</a>
 <a href="https://github.com/arivero/physres2/blob/main/results/porter-review/method.md">Methods</a>
 <a href="https://github.com/arivero/physres2/tree/main/results/porter-review/data">Tables</a>

@@ -17,7 +17,7 @@ R015	direct	Sannino, Schechter · Toy model for breaking supergauge theories at 
 R016	direct	Kabat lecture notes on supersymmetry in four dimensions	http://www.phys.columbia.edu/~kabat/susy/3plus1susy.pdf		no hit		none		limited
 R017	direct	Kiyanov-Charsky · Spectrum of elementary particles in a model of hadron supersymmetry	https://arxiv.org/abs/hep-ph/9501412	https://inspirehep.net/literature/392488	index only		old index		metadata
 R018	direct	Nambu–Jona-Lasinio model, Wikipedia	http://en.wikipedia.org/wiki/Nambu%E2%80%93Jona-Lasinio_model		no hit		none		linked
-R019	direct	Hewett · Low-energy phenomenology of superstring-inspired E6 models	http://www.sciencedirect.com/science/article/pii/0370157389900719	https://doi.org/10.1016/0370-1573(89)90071-9	no hit		none		metadata
+R019	direct	Hewett, Rizzo · Low-energy phenomenology of superstring-inspired E6 models	http://www.sciencedirect.com/science/article/pii/0370157389900719	https://doi.org/10.1016/0370-1573(89)90071-9	no hit		none		metadata
 R020	direct	Antonyan et al. · NJL and QCD from string theory	https://arxiv.org/abs/hep-th/0604017	https://inspirehep.net/literature/713798	index only		old index		metadata
 R021	direct	He, Volkas, Wu · Radiative generation of quark and lepton mass hierarchies from a top-quark mass seed	http://prd.aps.org/abstract/PRD/v41/i5/p1630_1	https://doi.org/10.1103/PhysRevD.41.1630	no hit		none		metadata
 R022	direct	Graham, Rajendran · A Domino Theory of Flavor	https://arxiv.org/abs/0906.4657	https://doi.org/10.1103/PhysRevD.81.033002	index only		old index		metadata
@@ -116,7 +116,7 @@ R114	direct	Koide preprint KEK 198105037, companion to R113	http://ccdb5fs.kek.j
 R115	direct	Mohapatra, Okada, Yu · Diquark Higgs at LHC	https://arxiv.org/abs/0709.1486	https://doi.org/10.1103/PhysRevD.77.011701	index only		old index		metadata
 R116	direct	Moffat · Identification of the 125 GeV Resonance as a Pseudoscalar Quarkonium Meson	https://arxiv.org/abs/1207.6015	https://inspirehep.net/literature/1123817	index only		old index		metadata
 R117	direct	Chacko, Mohapatra · Supersymmetric SU(2)-L x SU(2)-R x SU(4)-c and observable neutron - anti-neutron oscillation	https://arxiv.org/abs/hep-ph/9802388	https://doi.org/10.1103/PhysRevD.59.055004	index only		old index		metadata
-R118	direct	Local B − L Symmetry of Electroweak Interactions, Majorana Neutrinos, and Neutron Oscillations	http://prl.aps.org/abstract/PRL/v44/i20/p1316_1	https://doi.org/10.1103/PhysRevLett.44.1316	no hit		none	The title is rendered as text from the Crossref mathematics.	metadata
+R118	direct	Mohapatra, Marshak · Local B − L Symmetry of Electroweak Interactions, Majorana Neutrinos, and Neutron Oscillations	http://prl.aps.org/abstract/PRL/v44/i20/p1316_1	https://doi.org/10.1103/PhysRevLett.44.1316	no hit		none	The title is rendered as text from the Crossref mathematics.	metadata
 R119	direct	Bellazzini et al. · A Higgslike Dilaton	https://arxiv.org/abs/1209.3299	https://doi.org/10.1140/epjc/s10052-013-2333-x	index only		old index		metadata
 R120	direct	Pérez, Ramond, Zhang · Mixing supersymmetry and family symmetry breakings	https://arxiv.org/abs/1209.6071	https://doi.org/10.1103/PhysRevD.87.035021	index only		old index		metadata
 R121	direct	Moffat · Quarkonium resonance identified with the 125 GeV boson	https://arxiv.org/abs/1211.2746	https://inspirehep.net/literature/1202309	no hit		none		metadata
@@ -266,7 +266,7 @@ R264	direct	Lee · Field space geometry and nonlinear supersymmetry	https://arxi
 R265	direct	Shifman · QCD chemistry: Remarks on diquarks	https://arxiv.org/abs/2412.05440	https://doi.org/10.1016/j.nuclphysbps.2024.10.007	index only		old index		selected PDF
 R266	direct	Georgi, Wise · Superflavor Symmetry for Heavy Particles	https://inspirehep.net/literature/295342	https://doi.org/10.1016/0370-2693(90)90851-V	index only		old index		metadata
 R267	direct	Jia et al. · Search for supersymmetric mesinos near production threshold in terms of superflavor symmetry	https://arxiv.org/abs/1401.6566	https://doi.org/10.1088/1674-1137/39/8/083102	index only		old index		metadata
-R268	direct	Dobrescu · Quark and Lepton Compositeness: A Renormalizable Model	https://arxiv.org/abs/2112.15132	https://doi.org/10.1103/PhysRevLett.128.241804	index only		old index		selected PDF
+R268	direct	Dobrescu · Quark and Lepton Compositeness: A Renormalizable Model	https://arxiv.org/abs/2112.15132	https://doi.org/10.1103/PhysRevLett.128.241804	index only		old index	The arXiv title page reads A model of quark and lepton compositeness. The record title differs.	selected PDF
 R269	direct	Binosi, Roberts, Yao · Hadron Structure: Perspective and Insights	https://arxiv.org/abs/2503.05984	https://doi.org/10.22323/1.483.0001	index only		old index		metadata
 R270	direct	Martin Schumacher, arXiv author page	https://arxiv.org/a/schumacher_m_1.html		no hit		none		linked
 R271	direct	AI conversation on matrix models linked at P344	https://chatgpt.com/share/67efb809-019c-8001-a9b6-9fd419b6405b		no hit		none	Shared AI discussion retained as provenance only. No physics claim depends on access to it.	linked
@@ -433,7 +433,7 @@ R431	additional	Seiberg · Electric - magnetic duality in supersymmetric nonAbel
 R432	additional	Marcus, Sagnotti · Group Theory from Quarks at the Ends of Strings	https://inspirehep.net/literature/233683	https://doi.org/10.1016/0370-2693(87)90705-2	public	physres2	none		metadata
 R433	additional	Polchinski · String theory. Vol. 2: Superstring theory and beyond	https://inspirehep.net/literature/487241	https://doi.org/10.1017/CBO9780511618123	public	physres5	private study		metadata
 R434	additional	Berkovits pure-spinor boundary application. No unique work specified			unspecified		none		unnamed
-R435	additional	Sundrum · SUSY Splits, But Then Returns	https://arxiv.org/abs/0909.5430	https://doi.org/10.1007/JHEP01(2011)062	index only		old index		metadata
+R435	additional	Sundrum · SUSY Splits, But Then Returns	https://arxiv.org/abs/0909.5430	https://doi.org/10.1007/JHEP01(2011)062	index only		old index	Context for P48 through the earlier post P42.	metadata
 R436	additional	Catto, Gursey · Algebraic Treatment of Effective Supersymmetry	https://inspirehep.net/literature/15471	https://doi.org/10.1007/BF02902548	public	chatpublic,dualsm,physres2,qcdstring	private study		metadata
 R437	additional	Catto, Gursey · New Realizations of Hadronic Supersymmetry	https://inspirehep.net/literature/22486	https://doi.org/10.1007/BF02730633	public	dualsm,qcdstring	private study		metadata
 R438	additional	Catto, later work on hadronic supersymmetry, unique record unspecified			unspecified		none		unnamed
@@ -517,7 +517,7 @@ R515	additional	Rivero, Zenodo record 12790998, linked in K277	https://zenodo.or
 R516	additional	Barr, Zee · A New Approach to the electron-Muon Mass Ratio	https://inspirehep.net/literature/4381	https://doi.org/10.1103/PhysRevD.15.2652	no hit		none		metadata
 R517	additional	Wilczek, Zee · Horizontal Interaction and Weak Mixing Angles	https://inspirehep.net/literature/7068	https://doi.org/10.1103/PhysRevLett.42.421	no hit		none		metadata
 R518	additional	Philippe M. Ndiaye, The Koide Angle as a Conformal Dimension	https://ai.vixra.org/abs/2603.0020	https://ai.vixra.org/pdf/2603.0020v3.pdf	local only		private study	Ndiaye v3 of 23 March 2026 already gives a down phase of 1/9. See Remark 12.8, Eq. 66 and Table 1.	selected PDF
-R519	additional	Kibrom Kidane Kahsay, The Koide Relation as an Exact Z3 Bogoliubov Identity	https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6708478	https://doi.org/10.2139/ssrn.6708478	no hit		none	Bibliographic lead only. The SSRN PDF could not be retrieved here.	limited
+R519	additional	Kibrom Kidane Kahsay, The Koide Relation as an Exact Z3 Bogoliubov Identity	https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6708478	https://doi.org/10.2139/ssrn.6708478	no hit		none	Abstract checked via SSRN. The full PDF was inaccessible. The two-band construction in this review is an independent example.	limited
 R520	additional	Hoyer · Perturbative QCD with quark and gluon condensates	https://arxiv.org/abs/hep-ph/0203236	https://doi.org/10.1016/S0920-5632(03)90570-6	no hit		none		metadata
 R521	additional	Hoyer · Perturbative QCD with quark and gluon condensates	https://arxiv.org/abs/hep-ph/0209318	https://inspirehep.net/literature/597043	no hit		none		metadata
 R522	additional	Quigg · The Future of Hadrons: The Nexus of Subatomic Physics	https://arxiv.org/abs/1109.5814	https://inspirehep.net/literature/929690	no hit		none		metadata

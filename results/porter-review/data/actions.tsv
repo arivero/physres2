@@ -65,3 +65,4 @@ Phase	Phases and the third invariant	checks/scales.md#phases-and-the-third-invar
 Scale	Running and matching	checks/scales.md#running-and-matching
 Portal	The coloured portal	checks/scales.md#the-coloured-portal
 Statistics	Weibull comparison	checks/scales.md#weibull-comparison
+gaps	Two-band residue test	../porter-gaps/README.md

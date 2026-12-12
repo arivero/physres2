@@ -5,7 +5,7 @@
 [The contribution-by-contribution review](results/porter-review/README.md)
 covers the 165 pairing posts and 97 Koide posts on twelve pages of each
 discussion. [Search by topic, reference or repository](https://arivero.github.io/physres2/porter/)
-or start with the [pre-review source register](results/porter-review/references/README.md).
+or read the [printable review](docs/porter-review.pdf) and the [pre-review source register](results/porter-review/references/README.md).
 
 The pairing questions lead to distinct predictions for weak-current
 strengths and for two strange transitions. The Koide questions admit

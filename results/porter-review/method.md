@@ -59,6 +59,12 @@ The secondary search examined 1,195 local study files, including untracked or ig
 
 ## Reading depth
 
-The two discussions were reviewed post by post. The cited works received different levels of examination. Records resolved from INSPIRE or Crossref alone are labelled as metadata. Selected PDFs were checked at the relevant equations, tables, abstracts or bibliographies. This label does not claim that every proof was checked. Web links are retained even where the hosting service denied access or the old URL failed. The older Bogoliubov lead R519 is bibliographic only. The two linked AI conversations are research leads and are not used to substantiate any result.
+The two discussions were reviewed post by post. The cited works received different levels of examination. Records resolved from INSPIRE or Crossref alone are labelled as metadata. Selected PDFs were checked at the relevant equations, tables, abstracts or bibliographies. This label does not claim that every proof was checked. Web links are retained even where the hosting service denied access or the old URL failed. For the earlier Bogoliubov lead R519 the public abstract was available, while the full text was inaccessible. The two-band Hamiltonian is an independent test. The two linked AI conversations are research leads and are not used to substantiate any result.
 
 The new papers state their own hypotheses, computations and limits. Benchmark masses illustrate particular conventions. They are neither a uniform data release nor a collection of independent predictions. A research ticket remains open whenever the physical match or an independent test is still needed.
+
+## Print and archive checks
+
+[The 107-page edition](../../docs/porter-review.pdf) includes the post assessments, clickable citations and evidence links. The longer derivations are in the individual linked notes. Rebuild with `python3 print_review.py` from this folder using XeLaTeX, TikZ, TeX Gyre Pagella, Lato and DejaVu Sans. No original forum material is needed for this step.
+
+With public HTML snapshots in a directory, `python3 verify.py --forum DIR` checks the visible post sequence and account matches using BeautifulSoup. The expected capture names are `485247-p1.html` through `485247-p12.html`, and the corresponding `551549` files. For repositories cloned under their public names with the pinned revisions available, `python3 verify.py --checkouts DIR` reads those objects and uses pdftotext for PDFs. Add `--issues` to check the four issue locations through the GitHub CLI. An evidence token locates the match. The classification of its context remains a human reading decision.
