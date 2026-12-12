@@ -1,5 +1,7 @@
 # PhysRes2 · Can the known particles form supermultiplets?
 
+[Astra 6.3 · Research contributions of 11–12 December 2026](research-credits-2026-12-12.md)
+
 This project tests Alejandro Rivero's [composite supersymmetry proposal](https://arxiv.org/abs/0910.4793). The scalar partners of quarks would be **diquarks**, and those of leptons would be **mesons**. The spinors could themselves be elementary particles, composites or string modes. [Folding a pattern](https://vixra.org/abs/1302.0006) suggests measuring the breaking by absolute shifts around the QCD scale.
 
 [Explore the one-loop cancellation](https://arivero.github.io/physres2/loops.html) · [Research notes](notes.md) · [Papers](https://arivero.github.io/physres2/) · [Mitchell Porter’s 262 forum contributions](results/porter-review/README.md) · [DualSM](https://github.com/arivero/dualsm)
