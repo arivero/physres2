@@ -1,5 +1,18 @@
 # sBootstrap Program Notes
 
+## The two Mitchell Porter discussions
+
+[The contribution-by-contribution review](results/porter-review/README.md)
+covers the 165 pairing posts and 97 Koide posts on twelve pages of each
+discussion. [Search by topic, reference or repository](https://arivero.github.io/physres2/porter/)
+or start with the [pre-review source register](results/porter-review/references/README.md).
+
+The pairing questions lead to distinct predictions for weak-current
+strengths and for two strange transitions. The Koide questions admit
+a global minimum calculation, a two-matrix potential and a common
+family frame with an up–charm coupling test. Each result is conditional
+on the spectrum and current assumptions stated in its note.
+
 ## Purpose
 Systematic reading of A. Rivero's papers since 2006 to extract the full sBootstrap program goals, open problems, and computational targets for agent swarm design.
 

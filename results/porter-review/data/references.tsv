@@ -1,0 +1,525 @@
+id	origin	citation	source	alternative	status	repositories	local	note	access
+R001	direct	Alexandre, Mavromatos, Sarkar · Induced N=2 composite supersymmetry in (2+1)-dimensions	https://arxiv.org/abs/hep-th/0207232	https://doi.org/10.1088/1367-2630/5/1/325	index only		old index		metadata
+R002	direct	Diquark, Wikipedia	http://en.wikipedia.org/wiki/Diquark		no hit		none		linked
+R003	direct	De Rújula, Georgi, Glashow · Hadron masses in a gauge theory	http://prd.aps.org/abstract/PRD/v12/i1/p147_1	https://doi.org/10.1103/PhysRevD.12.147	public	dualsm,physres5	none		metadata
+R004	direct	Catto · Effective hadronic Lagrangians based on QCD: Potential models and Skyrmions	https://arxiv.org/abs/hep-th/0302101	https://inspirehep.net/literature/613317	no hit		none		metadata
+R005	direct	Wilczek · Diquarks as inspiration and as objects	https://arxiv.org/abs/hep-ph/0409168	https://doi.org/10.1142/9789812775344_0007	local only		private study		metadata
+R006	direct	Armoni, Patella · Degeneracy Between the Regge Slope of Mesons and Baryons from Supersymmetry	https://arxiv.org/abs/0901.4508	https://doi.org/10.1088/1126-6708/2009/07/073	public	qcdstring	private study		metadata
+R007	direct	Forkel · Hadrons as holograms	https://arxiv.org/abs/0910.5955	https://doi.org/10.22323/1.087.0014	index only		old index		metadata
+R008	direct	Arkani-Hamed, Luty, Terning · Composite quarks and leptons from dynamical supersymmetry breaking without messengers	https://arxiv.org/abs/hep-ph/9712389	https://doi.org/10.1103/PhysRevD.58.015004	public	dualsm	private study		metadata
+R009	direct	Kachru lecture at the Clay LHC workshop	http://www.claymath.org/workshops/lhc/kachru.pdf		no hit		none	The old download did not resolve. R430 is a comparison for the programme.	limited
+R010	direct	IUTP 2009, Graz lecture listing	http://physik.uni-graz.at/itp/iutp/iutp_09/welcome.php?sf=13		no hit		none		limited
+R011	direct	Seiberg duality, Wikipedia	http://en.wikipedia.org/wiki/Seiberg_duality		no hit		none		linked
+R012	direct	Earlier Physics Forums discussion, thread 180275	https://www.physicsforums.com/showthread.php?t=180275		no hit		none		limited
+R013	direct	Space-filling D-branes in type I theory, Physics Stack Exchange	http://physics.stackexchange.com/questions/3342/space-time-filling-d-branes-in-type-i-superstring-theory		no hit		none	A question on the orientifold construction, separate from the dissertation.	limited
+R014	direct	Thesis record 3271005, §3.3 on Chan–Paton factors	http://gradworks.umi.com/32/71/3271005.html		no hit		none	Thesis record cited in the post. Author and full title unresolved.	linked
+R015	direct	Sannino, Schechter · Toy model for breaking supergauge theories at the effective Lagrangian level	https://arxiv.org/abs/hep-th/9708113	https://doi.org/10.1103/PhysRevD.57.170	public	dualsm	private study	A mesonic effective action is the source of the component test in P40–43.	metadata
+R016	direct	Kabat lecture notes on supersymmetry in four dimensions	http://www.phys.columbia.edu/~kabat/susy/3plus1susy.pdf		no hit		none		limited
+R017	direct	Kiyanov-Charsky · Spectrum of elementary particles in a model of hadron supersymmetry	https://arxiv.org/abs/hep-ph/9501412	https://inspirehep.net/literature/392488	index only		old index		metadata
+R018	direct	Nambu–Jona-Lasinio model, Wikipedia	http://en.wikipedia.org/wiki/Nambu%E2%80%93Jona-Lasinio_model		no hit		none		linked
+R019	direct	Hewett · Low-energy phenomenology of superstring-inspired E6 models	http://www.sciencedirect.com/science/article/pii/0370157389900719	https://doi.org/10.1016/0370-1573(89)90071-9	no hit		none		metadata
+R020	direct	Antonyan et al. · NJL and QCD from string theory	https://arxiv.org/abs/hep-th/0604017	https://inspirehep.net/literature/713798	index only		old index		metadata
+R021	direct	He, Volkas, Wu · Radiative generation of quark and lepton mass hierarchies from a top-quark mass seed	http://prd.aps.org/abstract/PRD/v41/i5/p1630_1	https://doi.org/10.1103/PhysRevD.41.1630	no hit		none		metadata
+R022	direct	Graham, Rajendran · A Domino Theory of Flavor	https://arxiv.org/abs/0906.4657	https://doi.org/10.1103/PhysRevD.81.033002	index only		old index		metadata
+R023	direct	Earlier Physics Forums comment 1451883	https://www.physicsforums.com/showthread.php?p=1451883#post1451883		no hit		none		limited
+R024	direct	Csaki, Shirman, Terning · A Seiberg Dual for the MSSM: Partially Composite W and Z	https://arxiv.org/abs/1106.3074	https://doi.org/10.1103/PhysRevD.84.095011	public	chatpublic,dualsm	private study		metadata
+R025	direct	Komargodski · Vector Mesons and an Interpretation of Seiberg Duality	https://arxiv.org/abs/1010.4105	https://doi.org/10.1007/JHEP02(2011)019	public	chatpublic,conneskk,dualsm	private study		metadata
+R026	direct	Shifman, Vainshtein · Comments on diquarks, strong binding and a large hidden QCD scale	https://arxiv.org/abs/hep-ph/0501200	https://doi.org/10.1103/PhysRevD.71.074010	public	physres2	private study		metadata
+R027	direct	Faessler et al. · Semileptonic decays of double heavy baryons	https://arxiv.org/abs/hep-ph/0107205	https://doi.org/10.1016/S0370-2693(01)01024-3	index only		old index		metadata
+R028	direct	Azatov, Galloway, Luty · Superconformal Technicolor: Models and Phenomenology	https://arxiv.org/abs/1106.4815	https://doi.org/10.1103/PhysRevD.85.015018	index only		old index		metadata
+R029	direct	Workshop programme, Pomarol talk	http://bajnok.web.elte.hu/JHW/programme.html#pomarol		no hit		none		linked
+R030	direct	Abel, Khoze · Direct Mediation, Duality and Unification	https://arxiv.org/abs/0809.5262	https://doi.org/10.1088/1126-6708/2008/11/024	index only		old index		metadata
+R031	direct	Distler blog entry 000681 on duality	http://golem.ph.utexas.edu/~distler/blog/archives/000681.html		no hit		none		limited
+R032	direct	Aitchison · Supersymmetry and the MSSM: An Elementary introduction	https://arxiv.org/abs/hep-ph/0505105	https://inspirehep.net/literature/682499	index only		old index		metadata
+R033	direct	Twelve-dimensional proposal, forum comment 3423211	https://www.physicsforums.com/showthread.php?p=3423211		no hit		none		limited
+R034	direct	Baez and Huerta, The Algebra of Grand Unified Theories	http://math.ucr.edu/~huerta/guts/guts.html	https://arxiv.org/abs/0904.1556	public	conneskk,physres5	private study	Coverage of the underlying work, also listed as R524.	indexed
+R035	direct	Lüst · Instantons, fermion mass generation and supercomplementarity	http://www.sciencedirect.com/science/article/pii/0550321384902608	https://doi.org/10.1016/0550-3213(84)90260-8	no hit		none	The original P65 also mentions a Weinberg idea without a unique title.	metadata
+R036	direct	Armoni, Oberwölz notes	http://pyweb.swan.ac.uk/~pyarmoni/oberwolz.pdf		no hit		none		linked
+R037	direct	Gorsky, Shifman, Yung · Confined Magnetic Monopoles in Dense QCD	https://arxiv.org/abs/1101.1120	https://doi.org/10.1103/PhysRevD.83.085027	index only		old index		metadata
+R038	direct	Yi · Holographic Baryons	https://arxiv.org/abs/0902.4515	https://doi.org/10.1142/9789814280709_0016	index only		old index		metadata
+R039	direct	Blumenhagen, Kors, Lust · Moduli stabilization for intersecting brane worlds in type 0-prime string theory	https://arxiv.org/abs/hep-th/0202024	https://doi.org/10.1016/S0370-2693(02)01504-6	index only		old index		metadata
+R040	direct	Composite top and Higgs comment on the viXra blog	http://blog.vixra.org/2011/08/13/has-the-lhc-seen-the-higgs-boson-at-144-gev/#comment-9775		no hit		none		limited
+R041	direct	SQCD gluino string, Physics Stack Exchange	http://physics.stackexchange.com/questions/13101/is-there-a-sqcd-gluino-string-similar-to-the-gluon-string		no hit		none		limited
+R042	direct	Hypercharge 5/3, Physics Stack Exchange	http://physics.stackexchange.com/questions/5232/what-restricts-the-value-of-weak-hypercharge-from-being-5-3		no hit		none		limited
+R043	direct	Strassler on supersymmetry searches at the LHC	http://profmattstrassler.com/articles-and-posts/particle-physics-basics/how-to-look-for-supersymmetry-at-the-lhc/		no hit		none		indexed
+R044	direct	Tait talk at BNL, 19 June 2009	http://www.phy.bnl.gov/~partsem/fy09/TTait_Talk_06_19_09.pdf		no hit		none		linked
+R045	direct	Earlier forum thread 457825, reply 114	https://www.physicsforums.com/showthread.php?t=457825&page=8#114		no hit		none		limited
+R046	direct	Three-family unification, Physics Stack Exchange	http://physics.stackexchange.com/questions/13629/gut-that-includes-all-3-particle-families-into-a-large-group		no hit		none		limited
+R047	direct	Physics Forums discussion 447612 linked with the Fano plane	https://www.physicsforums.com/showthread.php?t=447612		no hit		none		limited
+R048	direct	Motl on the CKM matrix from F-theory	http://motls.blogspot.com/2008/12/ckm-matrix-from-f-theory.html		no hit		none		limited
+R049	direct	PSL(2,7), Wikipedia	http://en.wikipedia.org/wiki/PSL%282,7%29		no hit		none		linked
+R050	direct	Andersson, Mohanty, Soderberg · Recent developments in the Lund model	https://arxiv.org/abs/hep-ph/0212122	https://inspirehep.net/literature/604220	index only		old index		metadata
+R051	direct	Grigoryan · Average formation lengths of baryons and antibaryons in string model	https://arxiv.org/abs/1007.4313	https://doi.org/10.1103/PhysRevC.83.014904	index only		old index		metadata
+R052	direct	Baez and Huerta, Electroweak Symmetry Breaking	http://math.ucr.edu/~huerta/guts/node11.html	https://arxiv.org/abs/0904.1556	public	conneskk,physres5	private study	Work-level match to the Baez–Huerta article, not proof this HTML subsection was used.	indexed
+R053	direct	Porter scan, hyperbootstrap.pdf	https://www.physicsforums.com/attachments/hyperbootstrap-pdf.38272/		no hit		none	Handwritten diagram inspected. Reconstruction in the weak-pair note.	scan
+R054	direct	Porter scan, combinations.pdf	https://www.physicsforums.com/attachments/combinations-pdf.38299/		no hit		none	Handwritten array inspected. Reconstruction in the weak-pair note.	scan
+R055	direct	Earlier forum thread 457825, reply 127	https://www.physicsforums.com/showthread.php?t=457825&page=8#127		no hit		none		limited
+R056	direct	The light sigma meson, Physics Stack Exchange	http://physics.stackexchange.com/questions/13458/what-the-heck-is-the-sigma-f0-600		no hit		none		limited
+R057	direct	Porter scan, comparison-states.pdf	https://www.physicsforums.com/attachments/comparison-states-pdf.38376/		no hit		none	Handwritten comparison inspected alongside R058.	scan
+R058	direct	Porter scan, comparison-multiplicities.pdf	https://www.physicsforums.com/attachments/comparison-multiplicities-pdf.38377/		no hit		none	Handwritten comparison inspected alongside R057.	scan
+R059	direct	Calmet · A Duality as a theory for the electroweak interactions	https://arxiv.org/abs/hep-ph/0206251	https://inspirehep.net/literature/589205	no hit		none		metadata
+R060	direct	Klebanov, Witten · Superconformal field theory on three-branes at a Calabi-Yau singularity	https://arxiv.org/abs/hep-th/9807080	https://doi.org/10.1016/S0550-3213(98)00654-3	public	conneskk,physres5	private study		metadata
+R061	direct	Earlier forum thread 457825, reply 132	https://www.physicsforums.com/showthread.php?t=457825&page=9#132		no hit		none		limited
+R062	direct	Rivero, Gsponer · The Strange formula of Dr. Koide	https://arxiv.org/abs/hep-ph/0505220	https://inspirehep.net/literature/683358	public	dualsm,particles,physres2,physres5	private study		metadata
+R063	direct	Yablon · Magnetic monopoles and duality symmetry breaking in Maxwell's electrodynamics	https://arxiv.org/abs/hep-ph/0508257	https://inspirehep.net/literature/690702	index only		old index		metadata
+R064	direct	Peskin · The Alignment of the Vacuum in Theories of Technicolor	https://inspirehep.net/literature/153619	https://doi.org/10.1016/0550-3213(80)90051-6	public	dualsm	private study		metadata
+R065	direct	Bedford, Papageorgakis, Zoubos · Twistor Strings with Flavour	https://arxiv.org/abs/0708.1248	https://doi.org/10.1088/1126-6708/2007/11/088	index only		old index		metadata
+R066	direct	Kitano · Hidden local symmetry and color confinement	https://arxiv.org/abs/1109.6158	https://doi.org/10.1007/JHEP11(2011)124	public	chatpublic	old index		metadata
+R067	direct	Volkas, Joshi · Supersymmetric composite models	http://www.sciencedirect.com/science/article/pii/0370157388901184	https://doi.org/10.1016/0370-1573(88)90118-4	local only		private study		metadata
+R068	direct	Anastasopoulos et al. · Orientifolds, hypercharge embeddings and the Standard Model	https://arxiv.org/abs/hep-th/0605226	https://doi.org/10.1016/j.nuclphysb.2006.10.013	index only		old index		metadata
+R069	direct	Rivero · Supersymmetry with composite bosons	https://arxiv.org/abs/hep-ph/0512065	https://inspirehep.net/literature/699614	public	chatpublic,conneskk,dualsm,physres2,physres5,piongap,qcdstring	private study	Distinguish the original pairing conjecture from its subsequent tests.	metadata
+R070	direct	Earlier trilepton discussion, forum comment 1499886	https://www.physicsforums.com/showthread.php?p=1499886#24		no hit		none		limited
+R071	direct	Cecotti, Cordova, Vafa · Braids, Walls, and Mirrors	https://arxiv.org/abs/1110.2115	https://inspirehep.net/literature/931284	no hit		none		metadata
+R072	direct	Csaki, Randall, Terning · Light Stops from Seiberg Duality	https://arxiv.org/abs/1201.1293	https://doi.org/10.1103/PhysRevD.86.075009	index only		old index		metadata
+R073	direct	Rivero · A Possible Origin of the q=4/3 Diquark	https://arxiv.org/abs/1111.7230	https://inspirehep.net/literature/1079439	public	chatpublic,dualsm,physres2	private study	The source index in physres2 also gives a work summary.	metadata
+R074	direct	Abel, Barnard · Seiberg duality versus hidden local symmetry	https://arxiv.org/abs/1202.2863	https://doi.org/10.1007/JHEP05(2012)044	public	chatpublic	private study		metadata
+R075	direct	Florian Hartmann, Siegen theory seminar on flavour symmetries	http://www.tp1.physik.uni-siegen.de/talks/files/Hartmann_Theorie_Semniar_Siegen_16-11-2011.pdf		no hit		none		limited
+R076	direct	Koide, Yamashita · Family Gauge Bosons with an Inverted Mass Hierarchy	https://arxiv.org/abs/1203.2028	https://doi.org/10.1016/j.physletb.2012.04.028	local only		private study		selected PDF
+R077	direct	Anguelova, Suranyi, Wijewardhana · Scalar Mesons in Holographic Walking Technicolor	https://arxiv.org/abs/1203.1968	https://doi.org/10.1016/j.nuclphysb.2012.05.005	no hit		none		metadata
+R078	direct	Strassler · The Duality cascade	https://arxiv.org/abs/hep-th/0505153	https://doi.org/10.1142/9789812775108_0005	public	dualsm	private study		metadata
+R079	direct	Peskin–Takeuchi parameters, Wikipedia	https://en.wikipedia.org/wiki/Peskin%E2%80%93Takeuchi_parameter		no hit		none		linked
+R080	direct	Why the top Yukawa is near unity, Physics Stack Exchange	http://physics.stackexchange.com/questions/14860/is-there-some-explanation-for-y-t-1		no hit		none		limited
+R081	direct	Heckman, Verlinde · Instantons, Twistors, and Emergent Gravity	https://arxiv.org/abs/1112.5210	https://inspirehep.net/literature/1082683	index only		old index		metadata
+R082	direct	Earlier forum discussion of N=8 cosmology	https://www.physicsforums.com/showthread.php?t=543813		no hit		none		limited
+R083	direct	INIS 21073817, alternate copy linked beside R021	http://www.iaea.org/inis/collection/NCLCollectionStore/_Public/21/073/21073817.pdf	https://doi.org/10.1103/PhysRevD.41.1630	no hit		none	Alternate file linked at P132. Check the citation under R021.	limited
+R084	direct	Motl on supersplit supersymmetry	http://motls.blogspot.com.au/2005/04/supersplit-supersymmetry.html		no hit		none		limited
+R085	direct	Hosteins et al. · Gauge-top unification	https://arxiv.org/abs/0905.3323	https://doi.org/10.1088/1126-6708/2009/07/029	index only		old index		metadata
+R086	direct	Dobrescu, Fox · Quark and Lepton Masses from Top Loops	https://arxiv.org/abs/0805.0822	https://doi.org/10.1088/1126-6708/2008/08/100	index only		old index		metadata
+R087	direct	Arkani-Hamed, Cheng, Hall · A Supersymmetric theory of flavor with radiative fermion masses	https://arxiv.org/abs/hep-ph/9601262	https://doi.org/10.1103/PhysRevD.54.2242	index only		old index		metadata
+R088	direct	Borzumati et al. · Soft Yukawa couplings in supersymmetric theories	https://arxiv.org/abs/hep-ph/9902443	https://doi.org/10.1016/S0550-3213(99)00328-4	index only		old index		metadata
+R089	direct	Dobado, Herrero, Temes · Effective Higgs quark quark couplings from a heavy SUSY spectrum	https://arxiv.org/abs/hep-ph/0107147	https://doi.org/10.1103/PhysRevD.65.075023	index only		old index		metadata
+R090	direct	Conlon, Pedro · Supersymmetric Radiative Flavour	https://arxiv.org/abs/1108.2424	https://doi.org/10.1007/JHEP02(2012)007	index only		old index		metadata
+R091	direct	Crivellin et al. · Phenomenological consequences of radiative flavor violation in the MSSM	https://arxiv.org/abs/1105.2818	https://doi.org/10.1103/PhysRevD.84.035030	index only		old index		metadata
+R092	direct	M5-brane, nLab	http://ncatlab.org/nlab/show/M5-brane		no hit		none		indexed
+R093	direct	Urs Schreiber, forum articles index	https://www.physicsforums.com/insights/author/urs-schreiber/		no hit		none		linked
+R094	direct	Berger, Hubisz, Perelstein · A Fermionic Top Partner: Naturalness and the LHC	https://arxiv.org/abs/1205.0013	https://doi.org/10.1007/JHEP07(2012)016	index only		old index		metadata
+R095	direct	Rivero, research diagram rplan.pdf	http://dftuz.unizar.es/~rivero/research/rplan.pdf		no hit		none	Retained as the diagram URL in P144. Do not equate it with a particular article.	limited
+R096	direct	Logarithmic particle chart, Wikimedia	https://en.wikipedia.org/wiki/File:Particle_chart_Log.svg		no hit		none		linked
+R097	direct	Dixon · Twistor string theory and QCD	https://arxiv.org/abs/hep-ph/0512111	https://doi.org/10.22323/1.021.0405	index only		old index		metadata
+R098	direct	Bonne, Moreau · Reproducing the Higgs boson data with vector-like quarks	https://arxiv.org/abs/1206.3360	https://doi.org/10.1016/j.physletb.2012.09.063	index only		old index		metadata
+R099	direct	Rodejohann, Zhang · Simple two Parameter Description of Lepton Mixing	https://arxiv.org/abs/1207.1225	https://doi.org/10.1103/PhysRevD.86.093008	index only		old index		metadata
+R100	direct	Pseudoscalar meson, Wikipedia	https://en.wikipedia.org/wiki/Pseudoscalar_meson		no hit		none		linked
+R101	direct	Koide · Tribimaximal Neutrino Mixing and a Relation Between Neutrino- and Charged Lepton-Mass Spectra	https://arxiv.org/abs/hep-ph/0605074	https://doi.org/10.1088/0954-3899/34/7/006	public	particles	private study		metadata
+R102	direct	Kitano, Luty, Nakai · Partially Composite Higgs in Supersymmetry	https://arxiv.org/abs/1206.4053	https://doi.org/10.1007/JHEP08(2012)111	index only		old index		metadata
+R103	direct	Machet · Unlocking the Standard Model. I. 1 generation of quarks. Symmetries	https://arxiv.org/abs/1206.2218	https://inspirehep.net/literature/1117868	index only		old index		metadata
+R104	direct	Machet · Unlocking the Standard Model. II. 1 generation of quarks. Masses and couplings	https://arxiv.org/abs/1207.3990	https://inspirehep.net/literature/1122859	index only		old index		metadata
+R105	direct	Earlier forum comment 3993726	https://www.physicsforums.com/showthread.php?p=3993726		no hit		none		limited
+R106	direct	Wetterich · Gluon meson duality	https://arxiv.org/abs/hep-th/9906062	https://doi.org/10.1016/S0370-2693(99)00876-X	index only		old index		metadata
+R107	direct	Grant, Kakushadze · Higgs as a slepton	https://arxiv.org/abs/hep-ph/9906556	https://doi.org/10.1016/S0370-2693(99)01060-6	local only		private study		metadata
+R108	direct	Quigg, Shrock · Gedanken Worlds without Higgs: QCD-Induced Electroweak Symmetry Breaking	https://arxiv.org/abs/0901.3958	https://doi.org/10.1103/PhysRevD.79.096002	public	chatpublic,conneskk,qcdstring	private study		metadata
+R109	direct	Higgsless physics, Physics Stack Exchange answer 31440	http://physics.stackexchange.com/a/31440/1486		no hit		none		limited
+R110	direct	Quigg, Gedanken Worlds talk at NIKHEF	http://lutece.fnal.gov/Talks/NIKHEFGedanken.pdf		no hit		none		limited
+R111	direct	NIKHEF Standard Model lecture on chiral symmetry	http://www.nikhef.nl/pub/theory/academiclectures/sm06_three.pdf		no hit		none		limited
+R112	direct	Wilczek · Origins of Mass	https://arxiv.org/abs/1206.7114	https://doi.org/10.2478/s11534-012-0121-0	index only		old index		metadata
+R113	direct	Koide · New Formula for the Cabibbo Angle and Composite Quarks and Leptons	http://prl.aps.org/abstract/PRL/v47/i18/p1241_1	https://doi.org/10.1103/PhysRevLett.47.1241	public	particles	private study		metadata
+R114	direct	Koide preprint KEK 198105037, companion to R113	http://ccdb5fs.kek.jp/cgi-bin/img/allpdf?198105037	https://doi.org/10.1103/PhysRevLett.47.1241	public	particles	private study	Work-level match through the journal article R113. The KEK file itself was inaccessible.	limited
+R115	direct	Mohapatra, Okada, Yu · Diquark Higgs at LHC	https://arxiv.org/abs/0709.1486	https://doi.org/10.1103/PhysRevD.77.011701	index only		old index		metadata
+R116	direct	Moffat · Identification of the 125 GeV Resonance as a Pseudoscalar Quarkonium Meson	https://arxiv.org/abs/1207.6015	https://inspirehep.net/literature/1123817	index only		old index		metadata
+R117	direct	Chacko, Mohapatra · Supersymmetric SU(2)-L x SU(2)-R x SU(4)-c and observable neutron - anti-neutron oscillation	https://arxiv.org/abs/hep-ph/9802388	https://doi.org/10.1103/PhysRevD.59.055004	index only		old index		metadata
+R118	direct	Local B − L Symmetry of Electroweak Interactions, Majorana Neutrinos, and Neutron Oscillations	http://prl.aps.org/abstract/PRL/v44/i20/p1316_1	https://doi.org/10.1103/PhysRevLett.44.1316	no hit		none	The title is rendered as text from the Crossref mathematics.	metadata
+R119	direct	Bellazzini et al. · A Higgslike Dilaton	https://arxiv.org/abs/1209.3299	https://doi.org/10.1140/epjc/s10052-013-2333-x	index only		old index		metadata
+R120	direct	Pérez, Ramond, Zhang · Mixing supersymmetry and family symmetry breakings	https://arxiv.org/abs/1209.6071	https://doi.org/10.1103/PhysRevD.87.035021	index only		old index		metadata
+R121	direct	Moffat · Quarkonium resonance identified with the 125 GeV boson	https://arxiv.org/abs/1211.2746	https://inspirehep.net/literature/1202309	no hit		none		metadata
+R122	direct	Hill · 'Super'-Dilatation Symmetry of the Top-Higgs System	https://arxiv.org/abs/1211.2773	https://doi.org/10.1103/PhysRevD.87.065002	index only		old index		metadata
+R123	direct	Sumino · Family Gauge Symmetry as an Origin of Koide's Mass Formula and Charged Lepton Spectrum	https://arxiv.org/abs/0812.2103	https://doi.org/10.1088/1126-6708/2009/05/075	public	chatpublic,dualsm,physres2,physres5	private study		selected PDF
+R124	direct	Machet · Unlocking the Standard Model. III. 2 Generations of quarks : calculating the Cabibbo angle	https://arxiv.org/abs/1212.0627	https://inspirehep.net/literature/1205311	index only		old index		metadata
+R125	direct	Kitano, Nakai · Emergent Higgs from hidden dimensions	https://arxiv.org/abs/1212.2726	https://doi.org/10.1007/JHEP04(2013)106	index only		old index		metadata
+R126	direct	Koide discussion, legacy page 6 URL	https://www.physicsforums.com/showthread.php?t=551549&page=6		no hit		none	This link uses legacy pagination. This workbook renumbers no posts.	limited
+R127	direct	Kleppe · Flavour Symmetric Mass Matrices	https://arxiv.org/abs/1301.3812	https://inspirehep.net/literature/1211205	index only		old index		metadata
+R128	direct	Kaplan · Strongly coupled supersymmetry as the possible origin of flavor	https://arxiv.org/abs/hep-ph/9706254	https://inspirehep.net/literature/443977	index only		old index		metadata
+R129	direct	Kiritsis · Dissecting the string theory dual of QCD	https://arxiv.org/abs/0901.1772	https://doi.org/10.1002/prop.200900011	index only		old index		metadata
+R130	direct	Feng · Naturalness and the Status of Supersymmetry	https://arxiv.org/abs/1302.6587	https://doi.org/10.1146/annurev-nucl-102010-130447	no hit		none		metadata
+R131	direct	Earlier forum discussion 560031, reply 98	https://www.physicsforums.com/showthread.php?t=560031&page=7#98		no hit		none		limited
+R132	direct	Rodejohann, Zhang · Impact of massive neutrinos on the Higgs self-coupling and electroweak vacuum stability	https://arxiv.org/abs/1203.3825	https://doi.org/10.1007/JHEP06(2012)022	local only		private study		metadata
+R133	direct	Motl on UV and IR	https://motls.blogspot.com/2013/02/uv-ir-connection-link-between-god-and.html		no hit		none		limited
+R134	direct	Hill · “Super”—Dilatation Symmetry of the Top-Higgs System	https://arxiv.org/abs/1302.1487	https://doi.org/10.1142/9789814566254_0023	index only		old index		metadata
+R135	direct	Berenstein, Pinansky · The Minimal Quiver Standard Model	https://arxiv.org/abs/hep-th/0610104	https://doi.org/10.1103/PhysRevD.75.095009	index only		old index		metadata
+R136	direct	Krolikowski · Quarks and leptons which might be composite	https://arxiv.org/abs/1305.6772	https://inspirehep.net/literature/1236041	index only		old index		metadata
+R137	direct	Machet · Unlocking the Standard Model; N=1 and 2 generations of quarks : spectrum, mixing and symmetries	https://arxiv.org/abs/1306.4113	https://inspirehep.net/literature/1238954	index only		old index		metadata
+R138	direct	Fileviez Perez, Wise · Low Scale Quark-Lepton Unification	https://arxiv.org/abs/1307.6213	https://doi.org/10.1103/PhysRevD.88.057703	index only		old index		metadata
+R139	direct	Fritzsch · Composite Weak Bosons at the Large Hadron Collider	https://arxiv.org/abs/1307.6400	https://inspirehep.net/literature/1244330	index only		old index		metadata
+R140	direct	Bonetti, Grimm, Pugh · Non-Supersymmetric F-Theory Compactifications on Spin(7) Manifolds	https://arxiv.org/abs/1307.5858	https://doi.org/10.1007/JHEP01(2014)112	index only		old index		metadata
+R141	direct	Motl on F-theory and Spin(7)	https://motls.blogspot.com/2013/07/f-theory-on-spin7-manifolds-icezones-to.html		no hit		none		limited
+R142	direct	Witten · Is supersymmetry really broken?	https://arxiv.org/abs/hep-th/9409111	https://doi.org/10.1142/S0217751X95000590	index only		old index		metadata
+R143	direct	Witten · Strong coupling and the cosmological constant	https://arxiv.org/abs/hep-th/9506101	https://doi.org/10.1142/S0217732395002301	public	dualsm	old index		metadata
+R144	direct	Cabo · Quark masses from quark gluon condensates in a modified perturbative QCD	https://arxiv.org/abs/hep-ph/0209215	https://doi.org/10.1088/1126-6708/2003/04/044	index only		old index		metadata
+R145	direct	String theory without supersymmetry, Physics Stack Exchange answer 64747	http://physics.stackexchange.com/a/64747/1486		no hit		none		limited
+R146	direct	Montes de Oca · Exploring effects of strong interactions in enhancing masses of dynamical origin	https://arxiv.org/abs/1006.3966	https://doi.org/10.1140/epjc/s10052-011-1620-7	index only		old index	Check both editions. The two Higgs estimates differ. See P201.	selected PDF
+R147	direct	Particle Data Group 2007, listing S055	http://pdg.lbl.gov/2007/listings/s055.pdf		no hit		none		linked
+R148	direct	Kitano, Yokoi · Quark confinement via magnetic color-flavor locking	https://arxiv.org/abs/1308.0093	https://doi.org/10.1007/JHEP11(2013)129	index only		old index		metadata
+R149	direct	Colour–flavour locking, Wikipedia	https://en.wikipedia.org/wiki/Color%E2%80%93flavor_locking		no hit		none		linked
+R150	direct	Rho meson, Wikipedia	https://en.wikipedia.org/wiki/Rho_meson		no hit		none		linked
+R151	direct	Maruyoshi et al. · Dynamical supersymmetry breaking in theories without Lagrangians	https://arxiv.org/abs/1308.0064	https://doi.org/10.1103/PhysRevD.88.085037	index only		old index		metadata
+R152	direct	Babichenko, Gepner · Nonstandard Parafermions and String Compactification	https://arxiv.org/abs/1107.0663	https://doi.org/10.1016/j.nuclphysb.2011.08.027	index only		old index	The calculation at the end of §5 in the later preprint differs from an earlier abstract.	selected PDF
+R153	direct	Witten · On background independent open string field theory	https://arxiv.org/abs/hep-th/9208027	https://doi.org/10.1103/PhysRevD.46.5467	no hit		none		metadata
+R154	direct	Freed · Pions and Generalized Cohomology	https://arxiv.org/abs/hep-th/0607134	https://inspirehep.net/literature/722052	index only		old index		metadata
+R155	direct	Atiyah, Manton, Schroers · Geometric Models of Matter	https://arxiv.org/abs/1108.5151	https://doi.org/10.1098/rspa.2011.0616	public	physres5	old index		metadata
+R156	direct	Kudryavtsev · Conformal covariant description of mesons and baryons in composite superconformal string model	https://arxiv.org/abs/1308.3774	https://inspirehep.net/literature/1249623	index only		old index		metadata
+R157	direct	Dosch, de Teramond, Brodsky · Superconformal Baryon-Meson Symmetry and Light-Front Holographic QCD	https://arxiv.org/abs/1501.00959	https://doi.org/10.1103/PhysRevD.91.085016	public	chatpublic,dualsm,qcdstring	private study		metadata
+R158	direct	Deur, Brodsky, de Teramond · On the Interface between Perturbative and Nonperturbative QCD	https://arxiv.org/abs/1601.06568	https://doi.org/10.1016/j.physletb.2016.03.077	index only		old index		selected PDF
+R159	direct	Brodsky · Light-Front Holography, Color Confinement, and Supersymmetric Features of QCD	https://arxiv.org/abs/1601.06328	https://doi.org/10.1007/s00601-016-1070-8	index only		old index		selected PDF
+R160	direct	Melnitchouk talk linked in the endpoint discussion	http://www.jlab.org/div_dept/theory/talks/melnitchouk14_tag.pdf		no hit		none		limited
+R161	direct	Sonnenschein, Weissman · A tetraquark or not a tetraquark? A holography inspired stringy hadron (HISH) perspective	https://arxiv.org/abs/1606.02732	https://doi.org/10.1016/j.nuclphysb.2017.04.016	index only		old index		metadata
+R162	direct	Pisarski, Skokov · How tetraquarks can generate a second chiral phase transition	https://arxiv.org/abs/1606.04111	https://doi.org/10.1103/PhysRevD.94.054008	no hit		none		metadata
+R163	direct	Fariborz, Jora, Nasri · Mass Ansatze for the standard model fermions from a composite perspective	https://arxiv.org/abs/1608.07414	https://inspirehep.net/literature/1484170	index only		old index		metadata
+R164	direct	Hu, Mehen · Chiral Lagrangian with heavy quark-diquark symmetry	https://arxiv.org/abs/hep-ph/0511321	https://doi.org/10.1103/PhysRevD.73.054003	index only		old index		metadata
+R165	direct	Savage, Wise · Spectrum of baryons with two heavy quarks	https://inspirehep.net/literature/28210	https://doi.org/10.1016/0370-2693(90)90035-5	index only		old index		metadata
+R166	direct	Barnes, Ross, Simmons · A Supersymmetric effective chiral Lagrangian	https://arxiv.org/abs/hep-ph/9403202	https://doi.org/10.1016/0370-2693(94)90800-1	index only		old index		metadata
+R167	direct	Savage and Wise, Spectrum of baryons with two heavy quarks	http://www.researchgate.net/publication/222490324_Spectrum_of_baryons_with_two_heavy_quarks	https://doi.org/10.1016/0370-2693(90)90035-5	no hit		none	Mirror of the Savage–Wise work listed as R165.	limited
+R168	direct	Mandal et al. · Testing the Nambu-Goldstone Hypothesis for Quarks and Leptons at the LHC	https://arxiv.org/abs/1004.4164	https://doi.org/10.1007/JHEP01(2011)131	index only		old index		metadata
+R169	direct	Masiero, Veneziano · Split light composite supermultiplets	https://inspirehep.net/literature/204412	https://doi.org/10.1016/0550-3213(85)90023-9	public	dualsm	private study	Original checked locally at printed pp. 601–602, 606. The public pre-review hit is a discussion.	selected PDF
+R170	direct	Seiberg, Witten · Monopoles, duality and chiral symmetry breaking in N=2 supersymmetric QCD	https://arxiv.org/abs/hep-th/9408099	https://doi.org/10.1016/0550-3213(94)90214-3	public	chatpublic,dualsm,physres5	private study		metadata
+R171	direct	R parity and dark matter, Wikipedia	https://en.wikipedia.org/wiki/R-parity#Dark_matter_candidate		no hit		none		linked
+R172	direct	Bellazzini et al. · The other effective fermion compositeness	https://arxiv.org/abs/1706.03070	https://doi.org/10.1007/JHEP11(2017)020	index only		old index		metadata
+R173	direct	INSPIRE citations to 1204476	http://inspirehep.net/record/1204476/citations		no hit		none		indexed
+R174	direct	Liu, Vachaspati · SU(5) monopoles and the dual standard model	https://arxiv.org/abs/hep-th/9604138	https://doi.org/10.1103/PhysRevD.56.1300	index only		old index		metadata
+R175	direct	Burgess et al. · Continuous Global Symmetries and Hyperweak Interactions in String Compactifications	https://arxiv.org/abs/0805.4037	https://doi.org/10.1088/1126-6708/2008/07/073	index only		old index		metadata
+R176	direct	Armoni · Nonsupersymmetric brane configurations, Seiberg duality, and dynamical symmetry breaking	https://arxiv.org/abs/1310.2027	https://doi.org/10.1103/PhysRevD.89.125025	public	dualsm	old index		metadata
+R177	direct	Armoni · A Note on Seiberg Duality and Chiral Symmetry Breaking	https://arxiv.org/abs/1310.3653	https://doi.org/10.1016/j.physletb.2013.12.047	public	dualsm	old index		metadata
+R178	direct	Chang, Lin · Carving Out the End of the World or (Superconformal Bootstrap in Six Dimensions)	https://arxiv.org/abs/1705.05392	https://doi.org/10.1007/JHEP08(2017)128	index only		old index		metadata
+R179	direct	Mizoguchi, Yata · Family Unification via Quasi-Nambu-Goldstone Fermions in String Theory	https://arxiv.org/abs/1211.6135	https://doi.org/10.1093/ptep/ptt019	public	chatpublic	old index		metadata
+R180	direct	Coset description of Goldstone bosons, Physics Stack Exchange	http://physics.stackexchange.com/questions/108722/in-what-sense-do-goldstone-bosons-live-in-the-coset		no hit		none		limited
+R181	direct	E8 left and right unification, Physics Stack Exchange	http://physics.stackexchange.com/questions/348213/which-are-the-obstructions-for-e-8l-times-e-8r-unification		no hit		none		limited
+R182	direct	Buchmuller, Peccei, Yanagida · Quasi Nambu-Goldstone Fermions	https://inspirehep.net/literature/189937	https://doi.org/10.1016/0550-3213(83)90572-2	public	chatpublic	private study		metadata
+R183	direct	Gudnason, Nitta, Sasaki · BPS pion domain walls in the supersymmetric chiral Lagrangian	https://arxiv.org/abs/1602.02520	https://doi.org/10.1103/PhysRevD.94.025003	index only		old index		metadata
+R184	direct	The Building Blocks of Creation, Google Books p. 95	https://books.google.com/books?id=Pwu3CgAAQBAJ&pg=PA95		no hit		none		indexed
+R185	direct	Aleks Popovich, thesis on twistors and quark–diquark systems, INIS 14781753	http://inis.iaea.org/search/search.aspx?orig_q=RN:14781753		no hit		none	The identifier and attribution come from P259. An accessible thesis copy was not recovered.	limited
+R186	direct	Abe et al. · Realistic three-generation models from SO(32) heterotic string theory	https://arxiv.org/abs/1503.06770	https://doi.org/10.1007/JHEP09(2015)056	local only		private study		metadata
+R187	direct	Strassler on Polchinski and branes	http://profmattstrassler.com/2018/02/05/a-brilliant-light-disappears-over-the-horizon-in-memory-of-joe-polchinski/		no hit		none		indexed
+R188	direct	Polchinski, Strassler · The String dual of a confining four-dimensional gauge theory	https://arxiv.org/abs/hep-th/0003136	https://inspirehep.net/literature/524994	public	physres5	private study		metadata
+R189	direct	Gerchkovitz, Karasik · Vortex-strings in $ \mathcal{N}=2 $ SQCD and bulk-string decoupling	https://arxiv.org/abs/1710.02203	https://doi.org/10.1007/JHEP02(2018)091	no hit		none		selected PDF
+R190	direct	Gerchkovitz, Karasik · New Vortex-String Worldsheet Theories from Supersymmetric Localization	https://arxiv.org/abs/1711.03561	https://doi.org/10.1007/JHEP03(2019)090	no hit		none		selected PDF
+R191	direct	Shifman, Yung · Hadrons of $\mathcal N=2$ Supersymmetric QCD in Four Dimensions from Little String Theory	https://arxiv.org/abs/1805.10989	https://doi.org/10.1103/PhysRevD.98.085013	index only		old index		metadata
+R192	direct	Fraiman, Graña, Núñez · A new twist on heterotic string compactifications	https://arxiv.org/abs/1805.11128	https://doi.org/10.1007/JHEP09(2018)078	index only		old index		metadata
+R193	direct	Nielsen et al. · Supersymmetry in the Double-Heavy Hadronic Spectrum	https://arxiv.org/abs/1805.11567	https://doi.org/10.1103/PhysRevD.98.034002	index only		old index		metadata
+R194	direct	An, Wise · The Direct Coupling of Light Quarks to Heavy Di-quarks	https://arxiv.org/abs/1809.02139	https://doi.org/10.1016/j.physletb.2018.11.004	index only		old index		metadata
+R195	direct	Ievlev, Yung · What Become of Semilocal non-Abelian strings in ${\mathcal N}=1$ SQCD	https://arxiv.org/abs/1810.07149	https://doi.org/10.1103/PhysRevD.98.094033	index only		old index		metadata
+R196	direct	Weak isospin of hadrons, Physics Stack Exchange	http://physics.stackexchange.com/questions/306103/what-is-the-weak-isospin-of-hadrons		no hit		none		limited
+R197	direct	Gluons and pions, Physics Stack Exchange	http://physics.stackexchange.com/questions/434304/what-is-direct-interaction-if-exist-between-gluons-and-pions		no hit		none		limited
+R198	direct	Yamagishi · On hadronic supersymmetry schemes	https://inspirehep.net/literature/17810	https://doi.org/10.1103/PhysRevD.34.269	no hit		none		metadata
+R199	direct	Ma, Rho · Pseudoconformal structure in dense baryonic matter	https://arxiv.org/abs/1810.06062	https://doi.org/10.1103/PhysRevD.99.014034	index only		old index		metadata
+R200	direct	Aharony, Hanany, Kol · Webs of (p,q) five-branes, five-dimensional field theories and grid diagrams	https://arxiv.org/abs/hep-th/9710116	https://doi.org/10.1088/1126-6708/1998/01/002	index only		old index		metadata
+R201	direct	Hung, Seco · Pure phase mass matrices from six-dimensions	https://arxiv.org/abs/hep-ph/0111013	https://doi.org/10.1016/S0550-3213(03)00007-5	index only		old index		metadata
+R202	direct	Hung, Seco, Soddu · Phenomenology of a quark mass matrix from six-dimensions and its implication for the strong CP problem	https://arxiv.org/abs/hep-ph/0311198	https://doi.org/10.1016/j.nuclphysb.2004.05.007	index only		old index		metadata
+R203	direct	Novozhilov, Pronko, Vassilevich · Extended chiral transformations including diquark fields as parameters	https://arxiv.org/abs/hep-ph/9411421	https://doi.org/10.1016/0370-2693(94)01451-H	index only		old index		metadata
+R204	direct	Novozhilov, Pronko, Vassilevich · Quark path integral with diquark currents and its anomalies	https://inspirehep.net/literature/376247	https://doi.org/10.1016/0370-2693(94)90270-4	no hit		none		metadata
+R205	direct	Nitta, Sasaki · Higher Derivative Corrections to Manifestly Supersymmetric Nonlinear Realizations	https://arxiv.org/abs/1408.4210	https://doi.org/10.1103/PhysRevD.90.105002	index only		old index		metadata
+R206	direct	Woit · Supersymmetric quantum mechanics, spinors and the standard model	https://inspirehep.net/literature/22485	https://doi.org/10.1016/0550-3213(88)90185-X	index only		old index		metadata
+R207	direct	Supersplit supersymmetry, Wikipedia	https://en.wikipedia.org/wiki/Supersplit_supersymmetry		no hit		none		linked
+R208	direct	Martin · A Supersymmetry primer	https://arxiv.org/abs/hep-ph/9709356	https://doi.org/10.1142/9789812839657_0001	public	chatpublic,dualsm,physres2,physres5,piongap	private study		metadata
+R209	direct	Yin et al. · Masses of ground-state mesons and baryons, including those with heavy quarks	https://arxiv.org/abs/1903.00160	https://doi.org/10.1103/PhysRevD.100.034008	local only		private study	Table III supplies model diquark masses for the comparison with R230.	selected PDF
+R210	direct	Fayet · Brout-Englert-Higgs boson as spin-0 partner of the Z in the supersymmetric standard model	https://arxiv.org/abs/1406.0093	https://doi.org/10.1103/PhysRevD.90.015033	index only		old index		metadata
+R211	direct	Forum discussion of Komargodski on one-flavour baryons	https://www.physicsforums.com/threads/new-model-of-high-spin-baryons.963140/		no hit		none		limited
+R212	direct	Shifman, Yung · Quantizing a solitonic string	https://arxiv.org/abs/1905.06890	https://doi.org/10.1007/JHEP12(2019)050	index only		old index		metadata
+R213	direct	Neitzke, Vafa · Topological strings and their physical applications	https://arxiv.org/abs/hep-th/0410178	https://inspirehep.net/literature/662137	index only		old index		metadata
+R214	direct	Sonnenschein, Weissman, Yankielowicz · The scattering amplitude of stringy hadrons: strings with opposite charges on their endpoints	https://arxiv.org/abs/1906.00976	https://doi.org/10.1007/JHEP07(2020)156	index only		old index		metadata
+R215	direct	Abt et al. · Light composite fermions from holography	https://arxiv.org/abs/1907.09489	https://doi.org/10.1007/JHEP11(2019)160	index only		old index		metadata
+R216	direct	Kaidi, Parra-Martinez, Tachikawa · Classification of String Theories via Topological Phases	https://arxiv.org/abs/1908.04805	https://doi.org/10.1103/PhysRevLett.124.121601	index only		old index		metadata
+R217	direct	Omer · Embedding LFHQCD in Worldsheet String Theory	https://arxiv.org/abs/1909.12866	https://inspirehep.net/literature/1756760	index only		old index		metadata
+R218	direct	Roberts · Resonance Electroproduction and the Origin of Mass	https://arxiv.org/abs/1909.11102	https://doi.org/10.1051/epjconf/202024102008	index only		old index		metadata
+R219	direct	Chapman · A Twist on Broken U(3)xU(3) Supersymmetry	https://arxiv.org/abs/1911.04593	https://inspirehep.net/literature/1764347	index only		old index		metadata
+R220	direct	Brink · Hadronic strings—a revisit in the shade of moonshine	https://arxiv.org/abs/1911.06026	https://doi.org/10.1088/1751-8121/ab6b93	index only		old index	Inspect relation (16) and the weights before using a positive spectral interpretation.	selected PDF
+R221	direct	Martin · Mixed gluinos and sgluons from a new $SU(3)$ gauge group	https://arxiv.org/abs/1912.01213	https://doi.org/10.1103/PhysRevD.101.035019	index only		old index		metadata
+R222	direct	Brodsky · Color Confinement and Supersymmetric Properties of Hadron Physics from Light-Front Holography	https://arxiv.org/abs/1912.12578	https://doi.org/10.22323/1.374.0030	index only		old index		metadata
+R223	direct	Kondo, Takahashi · Supersymmetric nonlinear sigma models as anomalous gauge theories	https://arxiv.org/abs/1912.12034	https://doi.org/10.1103/PhysRevD.102.025014	index only		old index		metadata
+R224	direct	Karasik · Skyrmions, Quantum Hall Droplets, and one current to rule them all	https://arxiv.org/abs/2003.07893	https://doi.org/10.21468/SciPostPhys.9.1.008	public	dualsm	private study		metadata
+R225	direct	Urs Schreiber, Physics Forums profile attached to a scientific mention	https://www.physicsforums.com/members/urs-schreiber.567385/		no hit		none		linked
+R226	direct	Schreiber on hadronic supersymmetry	https://twitter.com/SchreiberUrs/status/1249854990312771586		no hit		none		linked
+R227	direct	The chiral Wess–Zumino–Witten term for hadron supersymmetry, Physics Stack Exchange	https://physics.stackexchange.com/questions/545243/chiral-wzw-term-for-hadron-supersymmetry		no hit		none		limited
+R228	direct	Figueroa-O'Farrill, Stanciu · N=1 and N=2 cosets from gauged supersymmetric WZW models	https://arxiv.org/abs/hep-th/9511229	https://inspirehep.net/literature/402932	no hit		none		metadata
+R229	direct	Rho · Fractionalized Quasiparticles in Dense Baryonic Matter	https://arxiv.org/abs/2004.09082	https://inspirehep.net/literature/1791800	index only		old index		metadata
+R230	direct	Nielsen, Brodsky · Hadronic superpartners from a superconformal and supersymmetric algebra	https://arxiv.org/abs/1802.09652	https://doi.org/10.1103/PhysRevD.97.114001	public	chatpublic	private study	The assignments in Table 4 include two strange endpoints. One is tentative.	selected PDF
+R231	direct	Glozman · Fluctuations of conserved charges, chiral-spin symmetry, and deconfinement in an $SU(2)_{color}$ subgroup of $SU(3)_{color}$ above $T_c$	https://arxiv.org/abs/2005.10538	https://doi.org/10.1103/PhysRevD.102.014509	index only		old index		metadata
+R232	direct	Nakas, Rigatos · Fermions and baryons as open-string states from brane junctions	https://arxiv.org/abs/2010.00025	https://doi.org/10.1007/JHEP12(2020)157	index only		old index		metadata
+R233	direct	Shifman · Perturbative proximity between supersymmetric and nonsupersymmetric theories	https://arxiv.org/abs/2009.12654	https://doi.org/10.1103/PhysRevD.102.125011	index only		old index		metadata
+R234	direct	Ma, Rho · Dichotomy of Baryons as Quantum Hall Droplets and Skyrmions: Topological Structure of Dense Matter	https://arxiv.org/abs/2009.09219	https://doi.org/10.3390/sym13101888	index only		old index		metadata
+R235	direct	Merlo · The Data Driven Flavour Model	https://arxiv.org/abs/2009.10040	https://doi.org/10.22323/1.390.0401	index only		old index		metadata
+R236	direct	Amano, Jido · Dynamical supersymmetry for the strange quark and $ud$ antidiquark in the hadron mass spectrum	https://arxiv.org/abs/1904.03882	https://doi.org/10.1093/ptep/ptz090	index only		old index		metadata
+R237	direct	Miyazawa · Baryon Number Changing Currents	https://inspirehep.net/literature/1235194	https://doi.org/10.1143/PTP.36.1266	public	chatpublic,dualsm,physres2,qcdstring	private study		metadata
+R238	direct	Witten · Current algebra, baryons, and quark confinement	https://www.sciencedirect.com/science/article/abs/pii/0550321383900640	https://doi.org/10.1016/0550-3213(83)90064-0	public	conneskk,physres5	private study		metadata
+R239	direct	Armoni, Shifman, Veneziano · From superYang-Mills theory to QCD: Planar equivalence and its implications	https://arxiv.org/abs/hep-th/0403071	https://doi.org/10.1142/9789812775344_0013	local only		private study		metadata
+R240	direct	Bolognesi · Skyrmions in Orientifold and Adjoint QCD	https://arxiv.org/abs/0901.3796	https://inspirehep.net/literature/811750	local only		private study		metadata
+R241	direct	Fiorenza, Sati, Schreiber · Super-exceptional embedding construction of the heterotic M5: Emergence of SU(2)-flavor sector	https://arxiv.org/abs/2006.00012	https://doi.org/10.1016/j.geomphys.2021.104349	index only		old index		metadata
+R242	direct	Koide · Composite Model of Quarks and Leptons	https://arxiv.org/abs/2106.02464	https://inspirehep.net/literature/1867229	local only		private study		metadata
+R243	direct	Palcu · $SU(5)_{L} \times U(1)_{Y}$ electroweak unification	https://arxiv.org/abs/2105.07759	https://doi.org/10.1093/ptep/ptab119	index only		old index		metadata
+R244	direct	Murayama · Some Exact Results in QCD-like Theories	https://arxiv.org/abs/2104.01179	https://doi.org/10.1103/PhysRevLett.126.251601	public	dualsm	old index		metadata
+R245	direct	Video accompanying the discussion of R244	https://www.youtube.com/watch?v=i0QcBmn8UFI		no hit		none		linked
+R246	direct	Córdova, Dumitrescu · Candidate phases for SU(2) adjoint QCD$_4$ with two flavors from $\mathcal{N}=2$ supersymmetric Yang-Mills theory	https://arxiv.org/abs/1806.09592	https://doi.org/10.21468/SciPostPhys.16.5.139	index only		old index		metadata
+R247	direct	Witten lecture on confinement, around 29 minutes 50 seconds	https://www.youtube.com/watch?v=TvIz-6YOdKs		no hit		none		linked
+R248	direct	Pierre Fayet, Wikipedia	https://en.wikipedia.org/wiki/Pierre_Fayet		no hit		none		linked
+R249	direct	Fayet · Spontaneously Broken Supersymmetric {GUTs} With Gauge Boson / Higgs Boson Unification	https://inspirehep.net/literature/203046	https://doi.org/10.1016/0370-2693(84)91195-X	index only		old index		metadata
+R250	direct	Fayet · $N=2$ Extended Supersymmetric {GUTs}: Gauge Boson / Higgs Boson Unification, Mass Spectrum and Central Charges	https://inspirehep.net/literature/204479	https://doi.org/10.1016/0550-3213(84)90116-0	index only		old index		metadata
+R251	direct	Fayet · The Supersymmetric Standard Model	https://arxiv.org/abs/1506.08277	https://doi.org/10.1142/9789814733519_0020	index only		old index	A generic phrase about the supersymmetric standard model was excluded as ambiguous.	metadata
+R252	direct	Omer · Light-Front Holographic QCD from a Coherent State in String Theory	https://arxiv.org/abs/2309.03953	https://inspirehep.net/literature/2695479	index only		old index		metadata
+R253	direct	Mirfendereski, Raeymaekers, Van Den Bleeken · Superconformal mechanics of AdS$_{2}$ D-brane boundstates	https://arxiv.org/abs/2009.07107	https://doi.org/10.1007/JHEP12(2020)176	index only		old index		metadata
+R254	direct	Okazaki · Superconformal Quantum Mechanics from M2-branes	https://arxiv.org/abs/1503.03906	https://inspirehep.net/literature/1352145	index only		old index		metadata
+R255	direct	Coherent states in string theory, Physics Stack Exchange	https://physics.stackexchange.com/questions/76698/curved-spacetime-as-a-coherent-state-in-string-theory		no hit		none		limited
+R256	direct	Hwa, Lam · Supersymmetry of Hadron Multiplets	https://inspirehep.net/literature/98932	https://doi.org/10.1103/PhysRevD.12.3730	index only		old index		metadata
+R257	direct	Hwa, Lam · Relativistic Supersymmetric Hadron Multiplets	https://inspirehep.net/literature/99977	https://doi.org/10.1103/PhysRevD.13.2096	index only		old index		metadata
+R258	direct	Hill · Nambu and Compositeness	https://arxiv.org/abs/2401.08716	https://inspirehep.net/literature/2747733	index only		old index		metadata
+R259	direct	Muta, Yamawaki · Dynamical symmetry breaking. Proceedings, Workshop, Nagoya, Japan, December 21-23, 1989	https://inspirehep.net/literature/308662		index only		old index		metadata
+R260	direct	Nambu · Model building based on bootstrap symmetry breaking	https://inspirehep.net/literature/291279		index only		old index		metadata
+R261	direct	Forum discussion of the Kahana–Kahana NJL model	https://www.physicsforums.com/threads/kahana-and-kahana-predicted-higgs-mass-top-mass-in-1993.883582/		no hit		none		limited
+R262	direct	Sannino · Two-index SU(N) theories: QCD, Orientifolds, Super Yang-Mills, Lattice and Steven Weinberg's $\pi \pi$ scattering legacy	https://arxiv.org/abs/2402.05850	https://inspirehep.net/literature/2756696	local only		private study		metadata
+R263	direct	Cacciapaglia, Sannino · Charting standard model duality and its signatures	https://arxiv.org/abs/2407.17281	https://doi.org/10.1103/PhysRevD.111.035013	public	dualsm	private study		metadata
+R264	direct	Lee · Field space geometry and nonlinear supersymmetry	https://arxiv.org/abs/2410.21395	https://doi.org/10.1103/PhysRevD.111.105004	index only		old index		metadata
+R265	direct	Shifman · QCD chemistry: Remarks on diquarks	https://arxiv.org/abs/2412.05440	https://doi.org/10.1016/j.nuclphysbps.2024.10.007	index only		old index		selected PDF
+R266	direct	Georgi, Wise · Superflavor Symmetry for Heavy Particles	https://inspirehep.net/literature/295342	https://doi.org/10.1016/0370-2693(90)90851-V	index only		old index		metadata
+R267	direct	Jia et al. · Search for supersymmetric mesinos near production threshold in terms of superflavor symmetry	https://arxiv.org/abs/1401.6566	https://doi.org/10.1088/1674-1137/39/8/083102	index only		old index		metadata
+R268	direct	Dobrescu · Quark and Lepton Compositeness: A Renormalizable Model	https://arxiv.org/abs/2112.15132	https://doi.org/10.1103/PhysRevLett.128.241804	index only		old index		selected PDF
+R269	direct	Binosi, Roberts, Yao · Hadron Structure: Perspective and Insights	https://arxiv.org/abs/2503.05984	https://doi.org/10.22323/1.483.0001	index only		old index		metadata
+R270	direct	Martin Schumacher, arXiv author page	https://arxiv.org/a/schumacher_m_1.html		no hit		none		linked
+R271	direct	AI conversation on matrix models linked at P344	https://chatgpt.com/share/67efb809-019c-8001-a9b6-9fd419b6405b		no hit		none	Shared AI discussion retained as provenance only. No physics claim depends on access to it.	linked
+R272	direct	Bena, de Haro, Roiban · Generalized Yukawa couplings and matrix models	https://arxiv.org/abs/hep-th/0212083	https://doi.org/10.1016/S0550-3213(03)00434-6	index only		old index		metadata
+R273	direct	Physics Stack Exchange answer 840186	https://physics.stackexchange.com/a/840186/1486		no hit		none		limited
+R274	direct	Dorigo on the CMS top threshold	https://www.science20.com/tommaso_dorigo/toponium_found_by_cms-257373		no hit		none		indexed
+R275	direct	Hayrapetyan et al. · Observation of a pseudoscalar excess at the top quark pair production threshold	https://arxiv.org/abs/2503.22382	https://doi.org/10.1088/1361-6633/adf7d3	index only		old index		metadata
+R276	direct	CMS · Search for heavy pseudoscalar and scalar bosons decaying to top quark pairs in proton-proton collisions at 13 TeV	https://inspirehep.net/literature/2842409		index only		old index	Energy restored from the CMS abstract. This record and the later article have distinct links.	metadata
+R277	direct	Higgs and top-force discussion, Physics Forums	https://www.physicsforums.com/threads/higgs-bosons-and-750-gev-resonance-top-force-calculation.856586/		no hit		none		limited
+R278	direct	750 GeV diphoton excess, Wikipedia	https://en.wikipedia.org/wiki/750_GeV_diphoton_excess		no hit		none		linked
+R279	direct	Garzelli et al. · Updated predictions for toponium production at the LHC	https://arxiv.org/abs/2412.16685	https://doi.org/10.1016/j.physletb.2025.139532	index only		old index		metadata
+R280	direct	Wang, Zhang, Sun · Color gauge invariant theory of diquark interactions	https://arxiv.org/abs/2509.17540	https://doi.org/10.1103/mw52-xl56	index only		old index		metadata
+R281	direct	Amariti et al. · A - BCD dualities	https://arxiv.org/abs/2510.19966	https://doi.org/10.1007/JHEP09(2026)254	index only		old index		metadata
+R282	direct	Chiral colour, Physics Stack Exchange	https://physics.stackexchange.com/questions/414852/qcd-from-chirally-segregated-gauged-su3-l-times-su3-r		no hit		none		limited
+R283	direct	Gutiérrez-Guerrero et al. · Unified analysis of screening masses for vector and axial-vector mesons and their diquark partners in the contact interaction model	https://arxiv.org/abs/2601.04332	https://doi.org/10.1103/7y5n-mtwh	index only		old index		selected PDF
+R284	direct	Gamboa, Tapia Arellano · A geometric interpretation of heavy-quark transitions and the emergent SU(2) structure	https://arxiv.org/abs/2601.01600	https://doi.org/10.1142/s0217751x26501563	index only		old index		selected PDF
+R285	direct	Fujimoto · Description of the baryon mass spectrum by open strings and diquarks	https://arxiv.org/abs/2512.24882	https://doi.org/10.1103/n6b5-f2t3	index only		old index		metadata
+R286	direct	Yang, Wu · Finite-Size Heavy-Diquarks and State-Dependent Corrections to Heavy Antiquark-Diquark Symmetry	https://arxiv.org/abs/2610.39494	https://inspirehep.net/literature/3220426	no hit		none	Later theory paper. See P354 for the proposed state-by-state test.	selected PDF
+R287	direct	Baer, Barger · Top-Quark Physics after Evidence for Toponium	https://arxiv.org/abs/2611.22421	https://inspirehep.net/literature/3230319	no hit		none		selected PDF
+R288	direct	Koide · SU(5) Compatible Yukawaon Model With Two Family Symmetries U(3)$\times$O(3)	https://arxiv.org/abs/1110.5413	https://inspirehep.net/literature/942772	no hit		none		metadata
+R289	direct	Dispatches from Turtle Island on an early empirical mass relation	https://dispatchesfromturtleisland.blogspot.com/2011/10/old-but-accurate-top-quark-mass.html		no hit		none		indexed
+R290	direct	Krolikowski · Overall empirical formula for mass spectra of leptons and quarks	https://arxiv.org/abs/1201.1251	https://inspirehep.net/literature/1083394	no hit		none		selected PDF
+R291	direct	Berthold Stech, arXiv author search	http://arxiv.org/find/hep-ph/1/au:+Stech_B/0/1/0/all/0/1		no hit		none		linked
+R292	direct	Sumino · Family Gauge Symmetry and Koide's Mass Formula	https://arxiv.org/abs/0812.2090	https://doi.org/10.1016/j.physletb.2008.12.060	public	physres5	private study		metadata
+R293	direct	Dimensional deconstruction, Wikipedia	https://en.wikipedia.org/wiki/Dimensional_deconstruction		no hit		none		linked
+R294	direct	Bora · Updated values of running quark and lepton masses at GUT scale in SM, 2HDM and MSSM	https://arxiv.org/abs/1206.5909	https://inspirehep.net/literature/1120019	no hit		none		metadata
+R295	direct	BenTov, Zee · Private Higgs at the LHC	https://arxiv.org/abs/1207.0467	https://doi.org/10.1142/S0217751X13501492	no hit		none		metadata
+R296	direct	Porto, Zee · The Private Higgs	https://arxiv.org/abs/0712.0448	https://doi.org/10.1016/j.physletb.2008.08.001	no hit		none		metadata
+R297	direct	BenTov, Zee · Lepton Private Higgs and the discrete group \Sigma(81)	https://arxiv.org/abs/1202.4234	https://doi.org/10.1016/j.nuclphysb.2013.03.002	no hit		none		metadata
+R298	direct	Ma · Lepton Family Symmetry and Possible Application to the Koide Mass Formula	https://arxiv.org/abs/hep-ph/0612022	https://doi.org/10.1016/j.physletb.2007.04.020	public	dualsm,physres2,physres5	private study		metadata
+R299	direct	Close, Isgur · The Origins of quark hadron duality: How does the square of the sum become the sum of the squares?	https://arxiv.org/abs/hep-ph/0102067	https://doi.org/10.1016/S0370-2693(01)00548-2	no hit		none		selected PDF
+R300	direct	Supersymmetric nonrenormalization, Physics Stack Exchange	http://physics.stackexchange.com/questions/26948/supersymmetric-nonrenormalization-theorems		no hit		none		limited
+R301	direct	Kolodrubetz, Marcolli · Boundary conditions of the RGE flow in the noncommutative geometry approach to particle physics and cosmology	https://arxiv.org/abs/1006.4000	https://doi.org/10.1016/j.physletb.2010.08.018	no hit		none		selected PDF
+R302	direct	Marcolli lecture slides, VdL3, slide 10	http://www.its.caltech.edu/~matilde/VdL3.pdf		no hit		none		linked
+R303	direct	Zenczykowski · Remark on Koide's Z3-symmetric parametrization of quark masses	https://arxiv.org/abs/1210.4125	https://doi.org/10.1103/PhysRevD.86.117303	public	dualsm	private study		selected PDF
+R304	direct	Sheppeard, Theory Update 11	http://pseudomonad.blogspot.com.au/2010/10/theory-update-11.html		no hit		none		indexed
+R305	direct	Sheppeard, M Theory Lesson 342	http://pseudomonad.blogspot.com.au/2010/07/m-theory-lesson-342.html		no hit		none		indexed
+R306	direct	Adler · Model for particle masses, flavor mixing, and CP violation, based on spontaneously broken discrete chiral symmetry as the origin of families	https://arxiv.org/abs/hep-ph/9806518	https://doi.org/10.1103/PhysRevD.59.099902	public	physres2	none		metadata
+R307	direct	Leibniz series for π, Wikipedia	https://en.wikipedia.org/wiki/Leibniz_formula_for_%CF%80		no hit		none		linked
+R308	direct	Rivero · A New Koide Tuple: Strange-Charm-Bottom	https://arxiv.org/abs/1111.7232	https://inspirehep.net/literature/1079440	public	chatpublic,dualsm,particles,physres2,physres5	private study	Compare the original tuple with the later sign choices in Folding a pattern.	selected PDF
+R309	direct	Dine talk on axions, 2009	http://scipp.ucsc.edu/Symposium/Dine_banks_fischler_axions.pdf		no hit		none		limited
+R310	direct	Dine · Topics in string phenomenology	https://arxiv.org/abs/hep-ph/9309319	https://inspirehep.net/literature/358451	no hit		none		metadata
+R311	direct	Leurer, Nir, Seiberg · Mass matrix models	https://arxiv.org/abs/hep-ph/9212278	https://doi.org/10.1016/0550-3213(93)90112-3	local only		private study		metadata
+R312	direct	Leurer, Nir, Seiberg · Mass matrix models: The Sequel	https://arxiv.org/abs/hep-ph/9310320	https://doi.org/10.1016/0550-3213(94)90074-4	local only		private study		metadata
+R313	direct	Banks, Nir, Seiberg · Missing (up) mass, accidental anomalous symmetries, and the strong CP problem	https://arxiv.org/abs/hep-ph/9403203	https://inspirehep.net/literature/371885	no hit		none		metadata
+R314	direct	Creutz · Confinement, chiral symmetry, and the lattice	https://arxiv.org/abs/1103.3304	https://doi.org/10.2478/v10155-011-0001-y	no hit		none		metadata
+R315	direct	King, Luhn · Neutrino Mass and Mixing with Discrete Symmetry	https://arxiv.org/abs/1301.1340	https://doi.org/10.1088/0034-4885/76/5/056201	no hit		none		metadata
+R316	direct	Smetana · Top-quark and neutrino composite Higgs bosons	https://arxiv.org/abs/1301.1554	https://doi.org/10.1140/epjc/s10052-013-2513-8	no hit		none		metadata
+R317	direct	Gerard, Goffinet, Herquet · A New look at an old mass relation	https://arxiv.org/abs/hep-ph/0510289	https://doi.org/10.1016/j.physletb.2005.12.054	no hit		none		selected PDF
+R318	direct	François Goffinet, A bottom-up approach to fermion masses, thesis (2008)	http://cp3.irmp.ucl.ac.be/upload/theses/phd/goffinet.pdf	https://inspirehep.net/files/f1b7ce78d9a0a597c693491d9282ae9c#page=82	public	particles	private study	The original university path failed. The thesis was recovered from INSPIRE, R490. See printed pp. 70–73.	alternate
+R319	direct	Koide · S(4) flavor symmetry embedded into SU(3) and lepton masses and mixing	https://arxiv.org/abs/0705.2275	https://doi.org/10.1088/1126-6708/2007/08/086	public	conneskk,dualsm,physres2,physres5	private study		metadata
+R320	direct	Żenczykowski · Koide’s $Z_3$-symmetric parametrization, quark masses, and mixings	https://arxiv.org/abs/1301.4143	https://doi.org/10.1103/PhysRevD.87.077302	public	dualsm	private study	Equation 14 uses a coherent sum in a specified basis.	selected PDF
+R321	direct	Gaiotto · Domain Walls for Two-Dimensional Renormalization Group Flows	https://arxiv.org/abs/1201.0767	https://doi.org/10.1007/JHEP12(2012)103	no hit		none		metadata
+R322	direct	Quigg · Beyond Confinement	https://arxiv.org/abs/1301.4905	https://doi.org/10.22323/1.171.0031	no hit		none		metadata
+R323	direct	Particle Data Group 2012, CKM review	http://pdg.lbl.gov/2012/reviews/rpp2012-rev-ckm-matrix.pdf		no hit		none		linked
+R324	direct	Ishida, Koide · Effective Valence Quark Model and a Possible Dip in $d Br(B \to K \ell \bar{\ell})/dq^2$	https://arxiv.org/abs/1305.7342	https://doi.org/10.1142/S0217751X14500407	no hit		none		selected PDF
+R325	direct	Koide, Nishiura · Yukawaon Model with Anomaly Free Set of Quarks and Leptons in a U(3) Family Symmetry	https://arxiv.org/abs/1308.2129	https://doi.org/10.1103/PhysRevD.88.116004	local only		private study		metadata
+R326	direct	Aulakh, Khosa · SO(10) grand unified theories with dynamical Yukawa couplings	https://arxiv.org/abs/1308.5665	https://doi.org/10.1103/PhysRevD.90.045008	no hit		none		metadata
+R327	direct	Koide · Charged lepton mass sum rule from U(3) family Higgs potential model	https://inspirehep.net/literature/285940	https://doi.org/10.1142/S0217732390002663	public	physres2,physres5	private study		metadata
+R328	direct	Koide, Wakayama talk, 2011	http://koide-phys.com/us-hep/talk/talk11/Wakayama1111.pdf		no hit		none		limited
+R329	direct	Kruglov · Model for inner structure and mass spectrum of charged leptons	https://arxiv.org/abs/1312.4204	https://inspirehep.net/literature/1269474	no hit		none	The last part of §IV leaves the excitation energies to be calculated.	selected PDF
+R330	direct	Gerald Rosen publications, historical page	http://home.comcast.net/~gerald-rosen/publications.htm		no hit		none		linked
+R331	direct	Dvali, Folkerts, Franca · How neutrino protects the axion	https://arxiv.org/abs/1312.7273	https://doi.org/10.1103/PhysRevD.89.105025	no hit		none		metadata
+R332	direct	Dvali · Three-form gauging of axion symmetries and gravity	https://arxiv.org/abs/hep-th/0507215	https://inspirehep.net/literature/687972	public	conneskk	none		metadata
+R333	direct	Hellerman, Kehayias, Yanagida · Charge Quantization and the Standard Model from the $\mathbb{CP}^2$ and $\mathbb{CP}^3$ Nonlinear $\sigma$-Models	https://arxiv.org/abs/1312.6889	https://doi.org/10.1016/j.physletb.2014.02.034	no hit		none		metadata
+R334	direct	Hellerman, Kehayias, Yanagida · Charge quantization in the $\mathbb{CP}(1)$ nonlinear $\sigma$-model	https://arxiv.org/abs/1309.0692	https://doi.org/10.1016/j.physletb.2013.11.063	no hit		none		metadata
+R335	direct	Koide, Nishiura · Origin of Hierarchical Structures of Quark and Lepton Mass Matrices	https://arxiv.org/abs/1503.04900	https://doi.org/10.1103/PhysRevD.91.116002	no hit		none	The scope is clarified in the closing paragraph of Appendix B.	selected PDF
+R336	direct	Feruglio · Pieces of the Flavour Puzzle	https://arxiv.org/abs/1503.04071	https://doi.org/10.1140/epjc/s10052-015-3576-5	no hit		none	Equation 62 is compared in the setting of Table 6.	selected PDF
+R337	direct	Résonaances on leptoquarks	https://resonaances.blogspot.com/2015/11/leptoquarks-strike-back.html		no hit		none		indexed
+R338	direct	Schumacher · Nambu's Nobel Prize, the $\sigma$ meson and the mass of visible matter	https://arxiv.org/abs/1403.7804	https://doi.org/10.1002/andp.201400077	public	conneskk,dualsm	none	Equation 5 is a sigma–quark coupling in the chiral limit.	selected PDF
+R339	direct	Gabrielli et al. · A SUSY Inspired Simplified Model for the 750 GeV Diphoton Excess	https://arxiv.org/abs/1512.05961	https://doi.org/10.1016/j.physletb.2016.02.069	no hit		none		metadata
+R340	direct	Knapen et al. · Rays of light from the LHC	https://arxiv.org/abs/1512.04928	https://doi.org/10.1103/PhysRevD.93.075020	no hit		none		metadata
+R341	direct	Olbrich et al. · Three-flavor chiral effective model with four baryonic multiplets within the mirror assignment	https://arxiv.org/abs/1511.05035	https://doi.org/10.1103/PhysRevD.93.034021	no hit		none		metadata
+R342	direct	Gorsky, Kopnin, Krikun · Baryon as dyonic instanton-II. Baryon mass versus chiral condensate	https://arxiv.org/abs/1309.3362	https://doi.org/10.1103/PhysRevD.89.026012	no hit		none		metadata
+R343	direct	Koide, Nishiura · Flavon VEV Scales in U(3)$\times$U(3)$'$ Model	https://arxiv.org/abs/1701.06287	https://doi.org/10.1142/S0217751X17500853	no hit		none	Compare Eqs. 2.25 and 4.8. The inverse is singular at the nearby integer.	selected PDF
+R344	direct	Afonin · A novel multiquark approach to hadron resonances	https://arxiv.org/abs/1705.01899	https://inspirehep.net/literature/1598137	no hit		none		metadata
+R345	direct	Delbourgo, Scadron · Dynamical generation of the SU(2) linear sigma model	https://arxiv.org/abs/hep-ph/9910242	https://doi.org/10.1142/S0217732395000284	public	conneskk,dualsm	none		metadata
+R346	direct	Cárcamo Hernández, Kovalenko, Schmidt · Radiatively generated hierarchy of lepton and quark masses	https://arxiv.org/abs/1611.09797	https://doi.org/10.1007/JHEP02(2017)125	no hit		none		metadata
+R347	direct	Isidori, Straub · Minimal Flavour Violation and Beyond	https://arxiv.org/abs/1202.0464	https://doi.org/10.1140/epjc/s10052-012-2103-1	no hit		none		metadata
+R348	direct	Durand, Riesselmann · The Goldstone boson equivalence theorem with fermions	https://arxiv.org/abs/hep-ph/9512224	https://inspirehep.net/literature/403101	no hit		none		metadata
+R349	direct	Foot · A Note on Koide's lepton mass relation	https://arxiv.org/abs/hep-ph/9402242	https://inspirehep.net/literature/371545	public	dualsm,particles,physres2,physres5	private study		metadata
+R350	direct	Uekusa · Simple mass relations for bulk fermions	https://arxiv.org/abs/0908.0372	https://doi.org/10.1140/epjc/s10052-011-1664-8	no hit		none		metadata
+R351	direct	Kocik · The Koide Lepton Mass Formula and Geometry of Circles	https://arxiv.org/abs/1201.2067	https://inspirehep.net/literature/1084419	local only		private study		metadata
+R352	direct	Forum comment on the top–Higgs relation and conformal symmetry	https://www.physicsforums.com/threads/top-higgs-higgs-vev-relation-from-conformal-symmetry.768598/#post-5769254		no hit		none		limited
+R353	direct	Cabo Montes de Oca · A QCD Lagrangian including renormalizable NJL terms	https://arxiv.org/abs/1705.07503	https://inspirehep.net/literature/1600824	no hit		none		metadata
+R354	direct	Zubkov · Strong dynamics behind the formation of the 125 GeV Higgs boson	https://arxiv.org/abs/1401.3311	https://doi.org/10.1103/PhysRevD.89.075012	no hit		none		metadata
+R355	direct	Harrison, Krishnan, Scott · The SU(3) Algebra in a Cyclic Basis	https://arxiv.org/abs/1407.8360	https://doi.org/10.1103/PhysRevD.90.017502	no hit		none		metadata
+R356	direct	Kleiv et al. · Heavy-light diquark masses from QCD sum rules and constituent diquark models of tetraquarks	https://arxiv.org/abs/1304.7816	https://doi.org/10.1103/PhysRevD.87.125018	no hit		none		metadata
+R357	direct	Zachariasen · Self-Consistent Calculation of the Mass and Width of the J=1, T=1, pipi Resonance	https://inspirehep.net/literature/46889	https://doi.org/10.1103/PhysRevLett.7.112	no hit		none		metadata
+R358	direct	Beyond the Nanoworld, Google Books p. 106	https://books.google.com/books?id=HuLqBgAAQBAJ&pg=PA106		no hit		none		indexed
+R359	direct	Glashow–Iliopoulos–Maiani mechanism, Scholarpedia	http://www.scholarpedia.org/article/Glashow-Iliopoulos-Maiani_mechanism		no hit		none		limited
+R360	direct	Koide · Sumino Model and My Personal View	https://arxiv.org/abs/1701.01921	https://inspirehep.net/literature/1508190	public	dualsm	private study		selected PDF
+R361	direct	Koide · Can massless and light Yukawaons be harmless?	https://arxiv.org/abs/0902.4501	https://doi.org/10.1142/S0217751X10048068	no hit		none		metadata
+R362	direct	Arkani-Hamed, Huang, Huang · Scattering amplitudes for all masses and spins	https://arxiv.org/abs/1709.04891	https://doi.org/10.1007/JHEP11(2021)070	no hit		none		metadata
+R363	direct	Koide · Charged Lepton Mass Formula: Development and Prospect	https://arxiv.org/abs/0706.2534	https://doi.org/10.1142/S0218301307006770	public	physres5	private study		metadata
+R364	direct	Cremades, Ibanez, Marchesano · Yukawa couplings in intersecting D-brane models	https://arxiv.org/abs/hep-th/0302105	https://doi.org/10.1088/1126-6708/2003/07/038	public	chatpublic	none		metadata
+R365	direct	Koide, 2018 talk listings	http://www.koide-phys.com/us-hep/talk/talk18.html		no hit		none		limited
+R366	direct	Koide, Osaka seminar, 26 June 2018	http://www.koide-phys.com/us-hep/talk/talk18/180626_KunoLab.PDF		no hit		none		limited
+R367	direct	Yu, Ma · Origin of fermion generations from extended noncommutative geometry	https://arxiv.org/abs/1810.10189	https://doi.org/10.1142/S0217751X18501683	no hit		none	Compare Eqs. 87–89 with 100–101. These steps use different premises.	selected PDF
+R368	direct	Andriolo, Li, Tye · String Landscape and Fermion Masses	https://arxiv.org/abs/1902.06608	https://doi.org/10.1103/PhysRevD.101.066005	no hit		none	Compare v1 Eq. 3.6 with v5 Eq. 3.7. The later text states the shared shape was chosen.	selected PDF
+R369	direct	Weibull distribution, Wikipedia	https://en.wikipedia.org/wiki/Weibull_distribution		no hit		none		linked
+R370	direct	Weibull distribution, related distributions section	https://en.wikipedia.org/wiki/Weibull_distribution#Related_distributions		no hit		none		linked
+R371	direct	Goldman, Stephenson · From the Standard Model towards a Theory of Matter: Quarks	https://arxiv.org/abs/1904.02221	https://inspirehep.net/literature/1728104	no hit		none		selected PDF
+R372	direct	Tribimaximal mixing, Wikipedia	https://en.wikipedia.org/wiki/Tribimaximal_mixing		no hit		none		linked
+R373	direct	Koide · A Fermion - Boson Composite Model of Quarks and Leptons	https://inspirehep.net/literature/178597	https://doi.org/10.1016/0370-2693(83)90644-5	public	chatpublic,dualsm,physres2,physres5	private study		metadata
+R374	direct	Koide · Charged Lepton Mass Matrix With Democratic Family Mixing	https://inspirehep.net/literature/279152	https://doi.org/10.1007/BF01556669	public	physres5	none		metadata
+R375	direct	Koide, Nishiura · Quark and Lepton Mass Matrices Described by Charged Lepton Masses	https://arxiv.org/abs/1512.08386	https://doi.org/10.1142/S021773231650125X	no hit		none		metadata
+R376	direct	Raitio · Supersymmetric Preons and the Standard Model	https://arxiv.org/abs/1805.03013	https://doi.org/10.1016/j.nuclphysb.2018.04.021	no hit		none		metadata
+R377	direct	Yoshio Koide, personal research site	http://www.koide-phys.com/		no hit		none		limited
+R378	direct	Koide, Nishiura · Neutrino Mass Matrix Model with Only Three Adjustable Parameters	https://arxiv.org/abs/1911.03411	https://inspirehep.net/literature/1763833	no hit		none		metadata
+R379	direct	Koide · What Physics Does The Charged Lepton Mass Relation Tell Us? (v1) and Are the Charged Leptons in the Simultaneous Eigenstates of Mass and Family? (v2)	https://arxiv.org/abs/1809.00425v2	https://arxiv.org/abs/1809.00425v1	public	physres5	private study	Porter links both versions in K219. The article and title changed. Repository evidence is work-level.	selected PDF
+R380	direct	Ceccucci, Ligeti and Sakai, CKM Quark-Mixing Matrix, PDG 2018	http://pdg.lbl.gov/2019/reviews/rpp2018-rev-ckm-matrix.pdf		no hit		none		selected PDF
+R381	direct	François Goffinet, 2008 thesis, alternate link as given at K219	https://pdfs.semanticscholar.org/720c/b44fc9892b4a7270856f2cd60c2175826212.pdf	https://inspirehep.net/files/f1b7ce78d9a0a597c693491d9282ae9c#page=82	public	particles	private study	The named thesis is recoverable via R490. The Semantic Scholar file was not independently verified.	alternate
+R382	direct	Xing · A translational flavor symmetry in the mass terms of Dirac and Majorana fermions	https://arxiv.org/abs/2102.03050	https://doi.org/10.1088/1361-6471/ac421e	no hit		none		selected PDF
+R383	direct	Koide · Rare kaon decay $K^+ \rightarrow \pi^- \mu^+ \mu^+$ as the key event for the right-handed weak interaction effects	https://arxiv.org/abs/2012.08179	https://inspirehep.net/literature/1836680	no hit		none		metadata
+R384	direct	Friedberg, Lee · A Possible Relation between the Neutrino Mass Matrix and the Neutrino Mapping Matrix	https://arxiv.org/abs/hep-ph/0606071	https://inspirehep.net/literature/718726	no hit		none		metadata
+R385	direct	Jarlskog · A Model for Neutrino Masses	https://arxiv.org/abs/0806.2206	https://inspirehep.net/literature/788200	no hit		none		metadata
+R386	direct	Xing · Flavor structures of charged fermions and massive neutrinos	https://arxiv.org/abs/1909.09610	https://doi.org/10.1016/j.physrep.2020.02.001	no hit		none		metadata
+R387	direct	Cornella et al. · Reading the footprints of the B-meson flavor anomalies	https://arxiv.org/abs/2103.16558	https://doi.org/10.1007/JHEP08(2021)050	no hit		none		metadata
+R388	direct	Koide · Family Gauge Boson Mass Estimated from $K^+ \rightarrow \pi^+ \nu \bar{\nu}$	https://arxiv.org/abs/1507.07639	https://doi.org/10.1103/PhysRevD.92.036009	no hit		none	Equation 1.6 contains separate neutral currents in the two quark sectors.	selected PDF
+R389	direct	Zenczykowski · Modified Newtonian dynamics and hadronic scales	https://arxiv.org/abs/2112.07357	https://doi.org/10.1142/S0217732321502527	no hit		none		metadata
+R390	direct	Zenczykowski · Modified Newtonian dynamics and excited hadrons	https://arxiv.org/abs/2202.03154	https://inspirehep.net/literature/2029509	no hit		none		metadata
+R391	direct	Zenczykowski · Quarks, Hadrons, and Emergent Spacetime	https://arxiv.org/abs/1809.05402	https://doi.org/10.1007/s10699-018-9562-2	no hit		none		metadata
+R392	direct	Lucha, Moser · Clifford algebras in finite quantum field theories. 1. Irreducible Yukawa finiteness condition	https://arxiv.org/abs/hep-th/9702137	https://doi.org/10.1142/S0217751X98000901	no hit		none		metadata
+R393	direct	Córdova, Hong, Koren · Noninvertible Peccei-Quinn Symmetry and the Massless Quark Solution to the Strong CP Problem	https://arxiv.org/abs/2402.12453	https://doi.org/10.1103/PhysRevX.15.031011	no hit		none	In v1, refs. 86–87 are the Agrawal–Howe papers. The neutrino paper is ref. 3.	selected PDF
+R394	direct	Carl A. Brannen, The Lepton Masses (2006)	https://brannenworks.com/MASSES2.pdf		public	dualsm	private study	May 2006. Equation 14 uses a root scale. The positive public evidence includes an explicit URL.	selected PDF
+R395	direct	Denton et al. · Eigenvectors from Eigenvalues: a survey of a basic identity in linear algebra	https://arxiv.org/abs/1908.03795	https://doi.org/10.1090/bull/1722	no hit		none		metadata
+R396	direct	Eigenvectors of a circulant matrix, Mathematics Stack Exchange	https://math.stackexchange.com/questions/297615/eigenvectors-of-a-circulant-matrix		no hit		none		limited
+R397	direct	Harrison, Scott · Generation permutation symmetry and the quark mixing matrix	https://arxiv.org/abs/hep-ph/9406351	https://doi.org/10.1016/0370-2693(94)90170-8	no hit		none		metadata
+R398	direct	An article on prompts for the o1 model	https://www.latent.space/p/o1-skill-issue		no hit		none		linked
+R399	direct	AI discussion of flavour symmetries linked at K293	https://chatgpt.com/share/6784fcdc-fc18-8001-9d63-f5c80e69c82a		no hit		none	Shared AI discussion, preserved as a research lead only.	linked
+R400	direct	Brannen · Spin path integrals and generations	https://arxiv.org/abs/1006.3114	https://doi.org/10.1007/s10701-010-9465-8	public	particles	private study		metadata
+R401	direct	Blog exchange on three states of a qubit	https://scottaaronson.blog/?p=8593#comment-2000884		no hit		none		indexed
+R402	direct	Quinta · Spacetime Grand Unified Theory	https://arxiv.org/abs/2507.11564	https://inspirehep.net/literature/2947424	no hit		none	The evaluation uses v4, Eqs. 103–109.	selected PDF
+R403	direct	Forum discussion on generations and octonions	https://www.physicsforums.com/threads/three-generations-of-fermions-from-octonions-clifford-alegbras.1013986/#post-6643054		no hit		none		limited
+R404	direct	Hu et al. · Further study on lepton mass spectra and flavor mixing with S $_{3L}$ × S $_{3R}$ flavor symmetry*	https://arxiv.org/abs/2512.08539	https://doi.org/10.1088/1674-1137/ae2b5b	no hit		none		selected PDF
+R405	direct	Kerner · A Z3-symmetric Quantum Chromodynamics	https://arxiv.org/abs/2601.06694	https://inspirehep.net/literature/3103147	no hit		none	In v2 the shift, its adjoint and the clock are displayed in Eqs. 12–15.	selected PDF
+R406	direct	Arkani-Hamed et al. · Generating the fermion mass hierarchy at the TeV scale	https://arxiv.org/abs/2602.17754	https://inspirehep.net/literature/3122070	no hit		none		selected PDF
+R407	direct	Koide · Universal seesaw mass matrix model with an S(3) symmetry	https://arxiv.org/abs/hep-ph/9905416	https://doi.org/10.1103/PhysRevD.60.077301	public	physres2	private study		selected PDF
+R408	direct	Hübner · A minimization theorem for the Koide ratio and its Standard Model calibration	https://arxiv.org/abs/2605.09651	https://inspirehep.net/literature/3154239	no hit		none	The numerical charm example depends on the mass definition. See Table II in v2.	selected PDF
+R409	direct	Shulga · Charged-lepton Koide geometry from a Green-dressed compact family cycle	https://arxiv.org/abs/2605.10245	https://doi.org/10.1088/1361-6471/aea4ce	no hit		none	Compare v1 Eqs. 15–19 and 55 with v2 Eqs. 42–43 on the free coefficient.	selected PDF
+R410	direct	ORCID record linked for K. Hübner	https://orcid.org/0009-0001-6425-9527		no hit		none		linked
+R411	direct	Centelles Chuliá et al. · Fermion mass relations in one-parameter modular models	https://arxiv.org/abs/2606.25027	https://doi.org/10.1007/JHEP11(2026)132	no hit		none	See the leading H2 hierarchy. K341 quotes the earlier pagination.	selected PDF
+R412	direct	Earlier forum discussion of the muon-to-electron ratio	https://www.physicsforums.com/threads/is-the-near-integer-muon-to-electron-mass-ratio-a-coincidence-or-significant.1058414/#post-6979218		no hit		none		limited
+R413	direct	Ardakanian · The exact column texture: tree-level Yukawa universality in heterotic $Z_3 \times Z_3$ orbifolds	https://arxiv.org/abs/2604.22403	https://inspirehep.net/literature/3149006	no hit		none	Checks concern the algebra of Eqs. 13–15 and §8.3, not the full string scan.	selected PDF
+R414	direct	Arkani-Hamed et al. · The Very Nearly Right Theory of Flavor	https://arxiv.org/abs/2607.27315	https://inspirehep.net/literature/3184702	no hit		none	Graph 24 is in Fig. S6 on printed supplement p. 18, PDF p. 27. The inputs come from Table S2.	selected PDF
+R415	direct	Rousselle · Effective flavor interaction for the charged-lepton mass hierarchy and the Koide relation	https://arxiv.org/abs/2608.19277	https://inspirehep.net/literature/3193587	no hit		none	On the Flavor Yukawa coupling for the Lepton Mass Hierarchy and the Koide Relation is the v1 title. The evaluation also uses v3.	selected PDF
+R416	direct	Di Vecchia et al. · Revisiting the $U(1)$-$CP$ tension in QCD from a 1PI-action perspective	https://arxiv.org/abs/2608.28253	https://inspirehep.net/literature/3197427	no hit		none	An effective QCD action does not by itself give six Yukawa responses.	selected PDF
+R417	direct	Strumia · A texture of leptons for the Koide and Alikhanov relations	https://arxiv.org/abs/2610.10696	https://doi.org/10.1007/JHEP11(2026)253	no hit		none	Compare K1 in Eq. 12, K2 and Ref. 7.	selected PDF
+R418	direct	Published electroweak coincidences, Physics Forums	https://www.physicsforums.com/threads/published-electroweak-coincidences.1085257/		no hit		none		limited
+R419	direct	Saad · A Catalog of Lepton Mass Textures from Koide and Alikhanov Relations	https://arxiv.org/abs/2610.28143	https://inspirehep.net/literature/3216923	no hit		none	The classification by invariant directions is in Table 2.	selected PDF
+R420	direct	Brilliant · Descartes Curvature Geometry, Compact-Cycle Amplitudes, and the GST Cabibbo Seed	https://arxiv.org/abs/2610.36960	https://doi.org/10.1142/S021773232650272X	no hit		none	The proposed light seed is distinct from adding the inverse relation as a second condition.	selected PDF
+R421	direct	Brilliant · Stratification Criteria for Machine Learning Pattern Discovery in Particle Physics: Preparing for the AlphaFold Moment	https://arxiv.org/abs/2609.06015	https://doi.org/10.69710/ljp.v3i1.17825	no hit		none		selected PDF
+R422	direct	K. K. Kahsay · The Octavian Coherence Gate. The Four Irreducible Integers of the E8(1) ⊃ G2(1) × F4(1) Conformal Embedding	https://arxiv.org/abs/2612.08221	https://doi.org/10.5281/zenodo.20493955	no hit		none	§XIII, Identification I, states the physical assignment. See R518 for the other route.	selected PDF
+R423	additional	Dolen, Horn, Schmid · Finite energy sum rules and their application to pi N charge exchange	https://inspirehep.net/literature/51288	https://doi.org/10.1103/PhysRev.166.1768	public	qcdstring	none		metadata
+R424	additional	Polchinski · String theory. Vol. 1: An introduction to the bosonic string	https://inspirehep.net/literature/487240	https://doi.org/10.1017/CBO9780511816079	public	conneskk	private study		metadata
+R425	additional	Schwarz · Dual quark-gluon model of hadrons	https://inspirehep.net/literature/75918	https://doi.org/10.1016/0370-2693(71)90028-1	public	chatpublic,particles,qcdstring	private study		metadata
+R426	additional	Rivero · Third Spectroscopy with a hint of superstrings	https://arxiv.org/abs/0710.1526	https://inspirehep.net/literature/776524	public	chatpublic,dualsm,physres2,physres5	private study		metadata
+R427	additional	Rivero · Unbroken supersymmetry without new particles	https://arxiv.org/abs/0910.4793	https://inspirehep.net/literature/835121	public	chatpublic,dualsm,physres2	private study		metadata
+R428	additional	A. Rivero, No Elementary Scalars in Experimental Supersymmetry (2011)	https://vixra.org/abs/1102.0034		public	physres2	private study		linked
+R429	additional	Lichtenberg, quark–diquark programme. No specific paper identified in this passage			unspecified		none		unnamed
+R430	additional	Franco, Kachru · Single-Sector Supersymmetry Breaking in Supersymmetric QCD	https://arxiv.org/abs/0907.2689	https://doi.org/10.1103/PhysRevD.81.095020	public	chatpublic	none		metadata
+R431	additional	Seiberg · Electric - magnetic duality in supersymmetric nonAbelian gauge theories	https://arxiv.org/abs/hep-th/9411149	https://doi.org/10.1016/0550-3213(94)00023-8	public	chatpublic,conneskk,dualsm,physres2,piongap	private study		metadata
+R432	additional	Marcus, Sagnotti · Group Theory from Quarks at the Ends of Strings	https://inspirehep.net/literature/233683	https://doi.org/10.1016/0370-2693(87)90705-2	public	physres2	none		metadata
+R433	additional	Polchinski · String theory. Vol. 2: Superstring theory and beyond	https://inspirehep.net/literature/487241	https://doi.org/10.1017/CBO9780511618123	public	physres5	private study		metadata
+R434	additional	Berkovits pure-spinor boundary application. No unique work specified			unspecified		none		unnamed
+R435	additional	Sundrum · SUSY Splits, But Then Returns	https://arxiv.org/abs/0909.5430	https://doi.org/10.1007/JHEP01(2011)062	index only		old index		metadata
+R436	additional	Catto, Gursey · Algebraic Treatment of Effective Supersymmetry	https://inspirehep.net/literature/15471	https://doi.org/10.1007/BF02902548	public	chatpublic,dualsm,physres2,qcdstring	private study		metadata
+R437	additional	Catto, Gursey · New Realizations of Hadronic Supersymmetry	https://inspirehep.net/literature/22486	https://doi.org/10.1007/BF02730633	public	dualsm,qcdstring	private study		metadata
+R438	additional	Catto, later work on hadronic supersymmetry, unique record unspecified			unspecified		none		unnamed
+R439	additional	B. Q. Ma, spectator quark–diquark model, unspecified paper			unspecified		none		unnamed
+R440	additional	Wilczek, QCD Lite (two massless flavours), no unique work specified			unspecified		none		unnamed
+R441	additional	Volkas reviews of supersymmetric preons, titles unspecified			unspecified		none		unnamed
+R442	additional	Weinberg, instanton origin of fermion masses, precise item unclear			unspecified		none		unnamed
+R443	additional	Zwiebach · A first course in string theory	https://inspirehep.net/literature/660149		public	physres5	private study		metadata
+R444	additional	Sagnotti · Some properties of open string theories	https://arxiv.org/abs/hep-th/9509080	https://inspirehep.net/literature/399466	local only		private study		metadata
+R445	additional	Fronsdal · The Dirac Supermultiplet	https://inspirehep.net/literature/164314	https://doi.org/10.1103/PhysRevD.26.1988	local only		private study		metadata
+R446	additional	Duff · Supermembranes: The First Fifteen Weeks	https://inspirehep.net/literature/248034	https://doi.org/10.1088/0264-9381/5/1/023	public	physres5	none		metadata
+R447	additional	’t Hooft on light composite fermions and anomaly matching, no specific item given			unspecified		none		unnamed
+R448	additional	Arkani-Hamed et al. · The String landscape, black holes and gravity as the weakest force	https://arxiv.org/abs/hep-th/0601001	https://doi.org/10.1088/1126-6708/2007/06/060	public	physres5	none		metadata
+R449	additional	Fox et al. · Supersplit supersymmetry	https://arxiv.org/abs/hep-th/0503249	https://inspirehep.net/literature/679450	no hit		none		metadata
+R450	additional	Acharya et al. · The G(2)-MSSM: An M Theory motivated model of Particle Physics	https://arxiv.org/abs/0801.0478	https://doi.org/10.1103/PhysRevD.78.065038	no hit		none		metadata
+R451	additional	Witten · Perturbative gauge theory as a string theory in twistor space	https://arxiv.org/abs/hep-th/0312171	https://doi.org/10.1007/s00220-004-1187-3	no hit		none		metadata
+R452	additional	Aharony et al. · N=6 superconformal Chern-Simons-matter theories, M2-branes and their gravity duals	https://arxiv.org/abs/0806.1218	https://doi.org/10.1088/1126-6708/2008/10/091	public	physres5	none		metadata
+R453	additional	Ramond · Dual Theory for Free Fermions	https://inspirehep.net/literature/67201	https://doi.org/10.1103/PhysRevD.3.2415	public	chatpublic,particles,qcdstring	private study		metadata
+R454	additional	Scherk, Schwarz · Dual Models for Nonhadrons	https://inspirehep.net/literature/89538	https://doi.org/10.1016/0550-3213(74)90010-8	public	navstokgap,qcdstring	none		metadata
+R455	additional	Shaposhnikov, Wetterich · Asymptotic safety of gravity and the Higgs boson mass	https://arxiv.org/abs/0912.0208	https://doi.org/10.1016/j.physletb.2009.12.022	public	chatpublic	none		metadata
+R456	additional	Meissner, Nicolai · Conformal Symmetry and the Standard Model	https://arxiv.org/abs/hep-th/0612165	https://doi.org/10.1016/j.physletb.2007.03.023	no hit		none		metadata
+R457	additional	Jay R. Yablon, viXra author bibliography	http://vixra.org/author/jay_r_yablon		no hit		none		linked
+R458	additional	Arkani-Hamed on fine tuning. Specific intervention unspecified			unspecified		none		unnamed
+R459	additional	Bhattacharyya · A Critical String Theory in (3+1)+4 Dimensions for the Standard Model with Three Generations of Fermions and Ultra-Heavy Sterile Right-Handed Neutrinos	https://arxiv.org/abs/1308.0402	https://inspirehep.net/literature/1246173	no hit		none		metadata
+R460	additional	Myers, Periwal · Conformally invariant off-shell string physics	https://arxiv.org/abs/hep-th/9211016	https://doi.org/10.1103/PhysRevLett.70.2841	no hit		none		metadata
+R461	additional	Myers, Periwal · Conformally invariant off-shell strings	https://arxiv.org/abs/hep-th/9311083	https://inspirehep.net/literature/360175	no hit		none		metadata
+R462	additional	Kugo, Yanagida · Unification of Families Based on a Coset Space E7 / SU(5) X SU(3) X U(1)	https://inspirehep.net/literature/193649	https://doi.org/10.1016/0370-2693(84)90007-8	no hit		none		metadata
+R463	additional	Gell-Mann, Ramond and Slansky, Color embeddings, charge assignments, and proton stability in unified gauge theories	https://doi.org/10.1103/RevModPhys.50.721	https://doi.org/10.1103/RevModPhys.50.721	public	particles,physres2	private study		linked
+R464	additional	Sakai, Sugimoto · Low energy hadron physics in holographic QCD	https://arxiv.org/abs/hep-th/0412141	https://doi.org/10.1143/PTP.113.843	public	dualsm,qcdstring	private study		metadata
+R465	additional	Yasue, Terazawa · Flavor dependence of quasi nambu-goldstone fermion masses	https://inspirehep.net/literature/246890	https://doi.org/10.1016/0370-2693(87)90361-3	no hit		none		metadata
+R466	additional	Terazawa, Yasue · Quark and Lepton Mass Formula From Partially Conserved Induced Supercurrent Hypothesis	https://inspirehep.net/literature/251608	https://doi.org/10.1016/0370-2693(88)90716-2	no hit		none		metadata
+R467	additional	Bender, Roberts, Von Smekal · Goldstone theorem and diquark confinement beyond rainbow ladder approximation	https://arxiv.org/abs/nucl-th/9602012	https://doi.org/10.1016/0370-2693(96)00372-3	no hit		none		metadata
+R468	additional	Dashen · Some features of chiral symmetry breaking	https://inspirehep.net/literature/61166	https://doi.org/10.1103/PhysRevD.3.1879	public	conneskk,physres5	private study		metadata
+R469	additional	Rivero · An interpretation of scalars in SO(32)	https://arxiv.org/abs/2407.05397	https://doi.org/10.1140/epjc/s10052-024-13368-3	public	chatpublic,conneskk,dualsm,physres2,physres5,piongap,qcdstring	private study		metadata
+R470	additional	Maldacena · The Large $N$ limit of superconformal field theories and supergravity	https://arxiv.org/abs/hep-th/9711200	https://doi.org/10.4310/ATMP.1998.v2.n2.a1	public	navstokgap,physres5,qcdstring	private study		metadata
+R471	additional	Seiberg, Witten · Electric - magnetic duality, monopole condensation, and confinement in N=2 supersymmetric Yang-Mills theory	https://arxiv.org/abs/hep-th/9407087	https://doi.org/10.1016/0550-3213(94)90124-4	public	chatpublic,dualsm,navstokgap,physres5,qcdstring	private study		metadata
+R472	additional	Hill et al. · Scalar Democracy	https://arxiv.org/abs/1902.07214	https://doi.org/10.1103/PhysRevD.100.015015	public	chatpublic,dualsm	private study		metadata
+R473	additional	Leigh, Strassler · Exactly marginal operators and duality in four-dimensional N=1 supersymmetric gauge theory	https://arxiv.org/abs/hep-th/9503121	https://doi.org/10.1016/0550-3213(95)00261-P	public	dualsm	private study		metadata
+R474	additional	Komargodski · Baryons as Quantum Hall Droplets	https://arxiv.org/abs/1812.09253	https://inspirehep.net/literature/1711146	public	chatpublic	private study		metadata
+R475	additional	Nardoni work described as forthcoming, unique publication unspecified			unspecified		none		unnamed
+R476	additional	Witten · Baryons in the 1/n Expansion	https://inspirehep.net/literature/140391	https://doi.org/10.1016/0550-3213(79)90232-3	public	dualsm,navstokgap,physres5,piongap,qcdstring	private study		metadata
+R477	additional	Jaffe · Exotica	https://arxiv.org/abs/hep-ph/0409065	https://doi.org/10.1016/j.physrep.2004.11.005	public	chatpublic	private study		metadata
+R478	additional	Kahana, Kahana · Top and Higgs masses in dynamical symmetry breaking	https://arxiv.org/abs/hep-ph/9312316	https://doi.org/10.1103/PhysRevD.52.3065	no hit		none		metadata
+R479	additional	Dijkgraaf, Vafa · Matrix models, topological strings, and supersymmetric gauge theories	https://arxiv.org/abs/hep-th/0206255	https://doi.org/10.1016/S0550-3213(02)00766-6	local only		private study		metadata
+R480	additional	Ishibashi et al. · A Large N reduced model as superstring	https://arxiv.org/abs/hep-th/9612115	https://doi.org/10.1016/S0550-3213(97)00290-3	public	conneskk	private study		metadata
+R481	additional	Kartavtsev · A Remark on the Koide relation for quarks	https://arxiv.org/abs/1111.0480	https://inspirehep.net/literature/944171	public	particles,physres5	private study		selected PDF
+R482	additional	Rodejohann, Zhang · Extension of an empirical charged lepton mass relation to the neutrino sector	https://arxiv.org/abs/1101.5525	https://doi.org/10.1016/j.physletb.2011.03.007	public	dualsm,particles,physres5	private study		metadata
+R483	additional	Georgi, Jarlskog · A New Lepton - Quark Mass Relation in a Unified Theory	https://inspirehep.net/literature/140938	https://doi.org/10.1016/0370-2693(79)90842-6	public	dualsm	private study		metadata
+R484	additional	Carl Brannen, Koide Mass Formula for Neutrinos	https://vixra.org/abs/0702.0052		local only		private study	Recovered as viXra 0702.0052.	linked
+R485	additional	Stech · Flavor Symmetry and Grand Unification	https://arxiv.org/abs/1012.6028	https://inspirehep.net/literature/882934	no hit		none		selected PDF
+R486	additional	Li, Lin, He · Comment on Reparametrization Invariance of Quark-Lepton Complementarity	https://arxiv.org/abs/1112.2371	https://doi.org/10.1016/j.physletb.2012.03.074	no hit		none		metadata
+R487	additional	Estrada, Marcolli · Asymptotic safety, hypergeometric functions, and the Higgs mass in spectral action models	https://arxiv.org/abs/1208.5023	https://doi.org/10.1142/S0219887813500369	no hit		none		selected PDF
+R488	additional	Chamseddine, Connes · Resilience of the Spectral Standard Model	https://arxiv.org/abs/1208.1030	https://doi.org/10.1007/JHEP09(2012)104	public	conneskk,physres5	private study		metadata
+R489	additional	Harari, Haut, Weyers · Quark Masses and Cabibbo Angles	https://inspirehep.net/literature/130343	https://doi.org/10.1016/0370-2693(78)90485-9	public	OpenAI-YM-20261028,chatpublic,dualsm,pdghist,physres2	private study		metadata
+R490	additional	Goffinet · A bottom-up approach to fermion masses	https://inspirehep.net/literature/1327002	https://inspirehep.net/files/f1b7ce78d9a0a597c693491d9282ae9c#page=82	public	particles	private study	Alternative authoritative route for R318 and the named work in R381.	selected PDF
+R491	additional	Robert Foot, Shadowlands. Quest for Mirror Matter in the Universe (2002)	https://www.universal-publishers.com/book.php?book=158112645X&method=ISBN		no hit		none		linked
+R492	additional	Polonsky, Su · Low-energy limits of theories with two supersymmetries	https://arxiv.org/abs/hep-ph/0006174	https://doi.org/10.1103/PhysRevD.63.035007	no hit		none		metadata
+R493	additional	Marni Sheppeard, A Ribbon Dark Sector and Koide Triplets	https://vixra.org/abs/1201.0097		no hit		none		linked
+R494	additional	Rosen · Heuristic development of a Dirac-Goldhaber model for lepton and quark structure	https://inspirehep.net/literature/747315	https://doi.org/10.1142/S0217732307022621	local only		private study		metadata
+R495	additional	Gerald Rosen, publications. Entry 265 on finite-size leptons and quarks	https://geraldrosenphd.weebly.com/publications.html	https://doi.org/10.1209/epl/i2003-00153-2	no hit		none		linked
+R496	additional	Rosen · Semi-empirical operator for the self-interaction masses of finite-size leptons and quarks	https://inspirehep.net/literature/620525	https://doi.org/10.1209/epl/i2003-00153-2	no hit		none		metadata
+R497	additional	Koide · Another Formula for the Charged Lepton Masses	https://arxiv.org/abs/1711.03221	https://doi.org/10.1016/j.physletb.2017.12.004	local only		private study		selected PDF
+R498	additional	Rivero · New sum rules of the Koide type	https://arxiv.org/abs/2606.10060	https://doi.org/10.1016/j.physletb.2026.140510	public	conneskk,dualsm,pdghist,physres2	none		metadata
+R499	additional	Alikhanov · Another relation among the neutrino mass-squared differences?	https://arxiv.org/abs/2601.18781	https://doi.org/10.1007/JHEP11(2026)162	no hit		none		metadata
+R500	additional	Gell-Mann, Levy · The axial vector current in beta decay	https://inspirehep.net/literature/2230	https://doi.org/10.1007/BF02859738	public	dualsm,physres5	none		metadata
+R501	additional	Pairing discussion, also known as The Wrong Turn of String Theory	https://www.physicsforums.com/threads/pairing-mechanism-for-low-energy-supersymmetry-in-string-theory.485247/		public	conneskk,dualsm,physres5,piongap,qcdstring	private study	The historical name and current title refer to thread 485247.	linked
+R502	additional	Bhatt et al. · Majorana neutrinos, exceptional Jordan algebra, and mass ratios for charged fermions	https://arxiv.org/abs/2108.05787	https://doi.org/10.1088/1361-6471/ac4c91	no hit		none		selected PDF
+R503	additional	Singh · Exceptional Jordan spectra and fermion finite selectors and joint quark tests	https://arxiv.org/abs/2508.10131	https://inspirehep.net/literature/2960515	no hit		none		metadata
+R504	additional	Singh · Why Do Elementary Particles Have Such Strange Mass Ratios?—The Importance of Quantum Gravity at Low Energies †	https://arxiv.org/abs/2209.03205	https://doi.org/10.3390/physics4030063	no hit		none		metadata
+R505	additional	CarlB, K255 on interaction operators, the question behind K257	https://www.physicsforums.com/threads/what-is-new-with-koide-sum-rules.551549/post-6593047		no hit		none		linked
+R506	additional	Friedmann · No Radial Excitations in Low Energy QCD. I. Diquarks and Classification of Mesons	https://arxiv.org/abs/0910.2229	https://doi.org/10.1140/epjc/s10052-013-2298-9	no hit		none		metadata
+R507	additional	Friedmann · No Radial Excitations in Low Energy QCD. II. The Shrinking Radius of Hadrons	https://arxiv.org/abs/0910.2231	https://doi.org/10.1140/epjc/s10052-013-2299-8	no hit		none		metadata
+R508	additional	Koide · Quark and lepton mass matrices with a cyclic permutation invariant form	https://arxiv.org/abs/hep-ph/0005137	https://inspirehep.net/literature/527350	public	physres2	old index		metadata
+R509	additional	Agrawal, Howe · A Flavorful Factoring of the Strong CP Problem	https://arxiv.org/abs/1712.05803	https://doi.org/10.1007/JHEP12(2018)035	no hit		none		metadata
+R510	additional	Agrawal, Howe · Factoring the Strong CP Problem	https://arxiv.org/abs/1710.04213	https://doi.org/10.1007/JHEP12(2018)029	no hit		none		metadata
+R511	additional	Cordova et al. · Neutrino Masses from Generalized Symmetry Breaking	https://arxiv.org/abs/2211.07639	https://doi.org/10.1103/PhysRevX.14.031033	no hit		none		metadata
+R512	additional	Schwinger measurement algebra. No particular book or paper specified			unspecified		none		unnamed
+R513	additional	Weinberg · Quantum Mechanics Without State Vectors	https://arxiv.org/abs/1405.3483	https://doi.org/10.1103/PhysRevA.90.042102	no hit		none		metadata
+R514	additional	Luboš Motl, tripled Pauli statistics, source not specified			unspecified		none		unnamed
+R515	additional	Rivero, Zenodo record 12790998, linked in K277	https://zenodo.org/records/12790998		no hit		none		linked
+R516	additional	Barr, Zee · A New Approach to the electron-Muon Mass Ratio	https://inspirehep.net/literature/4381	https://doi.org/10.1103/PhysRevD.15.2652	no hit		none		metadata
+R517	additional	Wilczek, Zee · Horizontal Interaction and Weak Mixing Angles	https://inspirehep.net/literature/7068	https://doi.org/10.1103/PhysRevLett.42.421	no hit		none		metadata
+R518	additional	Philippe M. Ndiaye, The Koide Angle as a Conformal Dimension	https://ai.vixra.org/abs/2603.0020	https://ai.vixra.org/pdf/2603.0020v3.pdf	local only		private study	Ndiaye v3 of 23 March 2026 already gives a down phase of 1/9. See Remark 12.8, Eq. 66 and Table 1.	selected PDF
+R519	additional	Kibrom Kidane Kahsay, The Koide Relation as an Exact Z3 Bogoliubov Identity	https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6708478	https://doi.org/10.2139/ssrn.6708478	no hit		none	Bibliographic lead only. The SSRN PDF could not be retrieved here.	limited
+R520	additional	Hoyer · Perturbative QCD with quark and gluon condensates	https://arxiv.org/abs/hep-ph/0203236	https://doi.org/10.1016/S0920-5632(03)90570-6	no hit		none		metadata
+R521	additional	Hoyer · Perturbative QCD with quark and gluon condensates	https://arxiv.org/abs/hep-ph/0209318	https://inspirehep.net/literature/597043	no hit		none		metadata
+R522	additional	Quigg · The Future of Hadrons: The Nexus of Subatomic Physics	https://arxiv.org/abs/1109.5814	https://inspirehep.net/literature/929690	no hit		none		metadata
+R523	additional	Chew · Nuclear democracy and bootstrap dynamics	https://inspirehep.net/literature/1102734		public	particles	private study		metadata
+R524	additional	Baez, Huerta · The Algebra of Grand Unified Theories	https://arxiv.org/abs/0904.1556	https://doi.org/10.1090/S0273-0979-10-01294-2	public	conneskk,physres5	private study		metadata

@@ -1,0 +1,67 @@
+key	label	target
+weak	Weak-pair reconstruction	https://github.com/arivero/dualsm/blob/09e0e56d83f844498b4aa4ae2702ee3cbbf7ac2f/papers/PORTER-WEAK-PAIRS.md
+colour	Colour and spinor	../porter-colour/README.md
+meson	Meson families	../porter-meson/README.md
+pre	Preon reconstruction	../porter-prebaryons/README.md
+opt	Certified minimum	../porter-potential/README.md
+inverse	Inverse-phase calculation	../porter-inverse/README.md
+view	Interactive mass ratios	https://arivero.github.io/physres2/porter/phase.html
+matrix	Two-matrix solution	../porter-matrices/README.md
+phase24	Graph 24	../porter-matrices/texture.py
+frame	Family currents	../porter-currents/README.md
+tangent	Tangent crossings	https://github.com/arivero/piongap/blob/788fd51fc42e3b179553777aac4a3f6b1f8d1c21/lattice/staggered-hadrons/tangent-crossing.md
+strange	Two strange partners	../porter-strange/README.md
+sign	Trace and hypercharge probes	../porter-sign/README.md
+pi4	Inverse test on issue 4	https://github.com/arivero/physres2/issues/4#issuecomment-7652734782
+ferm	Pole question on issue 8	https://github.com/arivero/physres2/issues/8#issuecomment-7651746286
+closed	Resolution of issue 7	https://github.com/arivero/physres2/issues/7#issuecomment-7653436302
+weakgh	DualSM #13	https://github.com/arivero/dualsm/issues/13
+mesongh	PhysRes2 #9	https://github.com/arivero/physres2/issues/9
+spec	ConnesKK #37	https://github.com/arivero/conneskk/issues/37
+vtx	QCDString #12	https://github.com/arivero/qcdstring/issues/12
+end	QCDString #13	https://github.com/arivero/qcdstring/issues/13
+mild	Earlier splitting classification	../mild-susy/README.md
+widths	Earlier width calculation	../goldstino-pairs/README.md
+algebra	Finite algebra checks	checks/controls.py
+shapes	Numerical checks	checks/shapes.py
+green	Phase comparison	../porter-inverse/comparisons.py
+colourmatch	Earlier flavour matching	../flavour_colour_matching.md
+portal	Earlier chiral portal	https://github.com/arivero/conneskk/blob/6e803ee903d58313269270814c5c51436adc9da9/results/issues/30.md
+softissue	DualSM #8	https://github.com/arivero/dualsm/issues/8
+dipole	DualSM #12	https://github.com/arivero/dualsm/issues/12
+lfs	Earlier 313 MeV study	https://github.com/arivero/dualsm/blob/9543548db3ee01c8923d498f6a528551c00a1210/papers/313-MEV-SCALE.md
+Channels	One state or two	checks/pairing.md#one-state-or-two
+Dictionary	One state or two	checks/pairing.md#one-state-or-two
+Auxiliary	Which component carries the pion	checks/pairing.md#which-component-carries-the-pion
+Magnetic	The magnetic branch	checks/pairing.md#the-magnetic-branch
+Weak	Weak weights before electric projection	checks/pairing.md#weak-weights-before-electric-projection
+Colour	Colour and statistics	checks/pairing.md#colour-and-statistics
+Prebaryons	Colour and statistics	checks/pairing.md#colour-and-statistics
+Ultracolour	Colour and statistics	checks/pairing.md#colour-and-statistics
+Meson	Which component carries the pion	checks/pairing.md#which-component-carries-the-pion
+Widths	Breaking and chirality	checks/pairing.md#breaking-and-chirality
+AMSB	Breaking and chirality	checks/pairing.md#breaking-and-chirality
+Soft	Breaking and chirality	checks/pairing.md#breaking-and-chirality
+Strings	What is transported	checks/strings.md#what-is-transported
+Strange	The strange comparison	checks/strings.md#the-strange-comparison
+Geometry	Brane distances	checks/strings.md#brane-distances
+Anomaly	Four-dimensional anomaly or worldsheet term	checks/strings.md#four-dimensional-anomaly-or-worldsheet-term
+Top	Top and hadronic scales	checks/strings.md#top-and-hadronic-scales
+Vortex	Charged vortices	checks/strings.md#charged-vortices
+Modular	A modular moment	checks/strings.md#a-modular-moment
+Mixing	Spectral data and currents	checks/flavour.md#spectral-data-and-currents
+Spectral	Spectral data and currents	checks/flavour.md#spectral-data-and-currents
+Quantum	A qubit and three directions	checks/flavour.md#a-qubit-and-three-directions
+Matrices	Circulants and charge	checks/flavour.md#circulants-and-charge
+Blocks	Circulants and charge	checks/flavour.md#circulants-and-charge
+Family	A residual family symmetry	checks/flavour.md#a-residual-family-symmetry
+ColourSum	Colour and interference	checks/flavour.md#colour-and-interference
+Cascade	A chain and a cube	checks/flavour.md#a-chain-and-a-cube
+Cube	A chain and a cube	checks/flavour.md#a-chain-and-a-cube
+Potential	A chain and a cube	checks/flavour.md#a-chain-and-a-cube
+Chiral	Chiral zero	checks/scales.md#chiral-zero
+Inverse	Phases and the third invariant	checks/scales.md#phases-and-the-third-invariant
+Phase	Phases and the third invariant	checks/scales.md#phases-and-the-third-invariant
+Scale	Running and matching	checks/scales.md#running-and-matching
+Portal	The coloured portal	checks/scales.md#the-coloured-portal
+Statistics	Weibull comparison	checks/scales.md#weibull-comparison

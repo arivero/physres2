@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mitchell Porter · Pairing and Koide</title>
+<style>
+*{box-sizing:border-box}body{--ink:#172f42;--paper:#f8f7f3;--green:#006756;--rule:#d6dbd5;--red:#984024;color:var(--ink);background:var(--paper);font:16px/1.53 system-ui,sans-serif;margin:0}
+main,header,footer{max-width:1180px;width:92%;margin:auto}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.2em}a:hover{color:var(--red)}
+header{display:flex;justify-content:space-between;border-top:5px solid var(--ink);padding:.9rem 0 1.8rem;gap:.8rem;flex-wrap:wrap;font-size:.86rem}nav{display:flex;gap:1.2rem;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1{font:clamp(2.5rem,5vw,4.6rem)/1 Georgia,serif;letter-spacing:-.04em}
+.hero{display:grid;grid-template-columns:1.9fr 1fr;gap:2.4rem;align-items:center;margin-bottom:1.45rem}
+.intro{font-size:1.08rem;max-width:64ch;margin:.72rem 0 0}.quick{border-left:2px solid #c6d1c7;padding-left:1.5rem}
+.quick a{display:block;margin:.36rem 0;font-size:.94rem}.kicker{color:#516457;font-size:.74rem;letter-spacing:.1em;font-weight:720}
+input,select,button{font:inherit;color:inherit;background:#fff;border:1px solid #adbcb4;padding:.52rem .68rem;border-radius:.28rem;min-width:0}
+input,select{width:100%;margin-top:.21rem;height:2.85rem;font-size:.96rem;font-weight:400}
+button,summary,select{cursor:pointer}button{font-size:.92rem}button:hover,select:hover{border-color:var(--green);color:var(--green)}:focus-visible{outline:3px solid #de884c;outline-offset:3px}
+#tabs{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}#tabs button{padding:.52rem .85rem}
+button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+#reset{margin-left:auto;background:transparent;border-color:transparent;text-decoration:underline}
+.filters{display:grid;grid-template-columns:1.9fr 1.2fr 1fr 1fr;gap:.76rem;margin-top:.85rem}
+label{font-weight:620;font-size:.83rem;color:#374958}#pgs{display:flex;flex-wrap:wrap;align-items:center;gap:.39rem;margin-top:.8rem}
+#pgs button{min-width:2.35em;padding:.35rem .5rem}#pgs a{margin-left:.5rem}
+#count{font-weight:650}#counts{padding:1.15rem 0 .65rem;display:flex;justify-content:space-between;align-items:baseline;gap:1em;font-size:.93rem}
+#sourceinfo{font-size:.82rem}article{background:white;border:1px solid var(--rule);border-left:4px solid #728982;margin:0 0 .85rem;border-radius:.28rem;padding:1.1rem 1.3rem}
+article.result{border-left-color:var(--green)}article.amend{border-left-color:#bf6b42}
+.tags{font-size:.86rem;display:flex;align-items:center;flex-wrap:wrap;gap:.4rem 1rem;margin-bottom:.6rem;font-variant-numeric:tabular-nums}
+.tags a:first-child{font-weight:740;font-size:1.04rem}.date{color:#526371}.tag{border-radius:1em;padding:.1em .72em;background:#ecf0ea;color:#45574a}
+.tags .postlink{margin-left:auto}h2{display:flex;gap:.9rem;align-items:center;font:1.62rem/1.16 Georgia,serif;margin:1.25rem 0 .8rem}
+.pgtitle{font:650 .78rem/1.3 system-ui,sans-serif;color:var(--green);letter-spacing:.04em}
+.lead{padding:0 0 .75rem;max-width:86ch}
+.columns{display:grid;grid-template-columns:1fr 1.08fr;gap:1.6rem}
+.columns section{min-width:0;overflow-wrap:anywhere}
+h3{font-size:.74rem;letter-spacing:.075em;text-transform:uppercase;margin-bottom:.25rem;color:#526371}
+section.analysis h3{color:var(--green)}article.amend h3:last-of-type{color:var(--red)}
+.links{display:flex;flex-wrap:wrap;gap:.52rem 1.15rem;margin-top:.85rem;font-size:.9rem;font-weight:580}
+details,.none{border-top:1px solid var(--rule);margin-top:.83rem;padding-top:.7rem;font-size:.885rem}
+.none{color:#586c67}summary{font-weight:610}summary:hover{color:var(--green)}
+.entry{padding:.9rem .3rem .6rem;border-bottom:1px dotted var(--rule);overflow-wrap:anywhere}
+.entry a{color:var(--ink)}.entry b{color:#355840}.entry p{margin-top:.3rem}
+.entry small{display:block;margin:.36rem 0;color:#685131;font-size:.83rem}
+.entry .hit{display:block;color:var(--green);font-size:.85rem;margin:.25rem 0}
+#more{margin:.5rem auto 1.5rem;display:block}button[hidden],#more[hidden],#pgs[hidden]{display:none}
+footer{padding:1.2rem 0 2.4rem;border-top:1px solid var(--rule);font-size:.88rem;margin-top:1rem}
+@media(max-width:850px){.hero,.columns{grid-template-columns:1fr;gap:1rem}.quick{display:flex;flex-wrap:wrap;gap:.25rem 1rem;border:0;padding:0}.quick .kicker{width:100%}.filters{grid-template-columns:1fr 1fr}.quick a{margin:0}header{padding-bottom:1.1rem}#sourceinfo{display:none}.tags .postlink{margin-left:0}article{padding:1rem}h2{flex-wrap:wrap;gap:.3rem}.pgtitle{width:100%}}
+@media(max-width:540px){.filters{gap:.65rem}.filters label:first-child,.filters label:nth-child(2){grid-column:span 2}#tabs{gap:.3rem}#tabs button{font-size:.85rem;padding:.44rem .55rem}#reset{margin-left:0}article{padding:.95rem}nav{gap:1rem}.intro{font-size:1rem}}
+</style></head>
+<body><header><b>PHYSICS FORUMS &nbsp; / &nbsp; RESEARCH REVIEW</b><nav>
+<a href="https://github.com/arivero/physres2/tree/main/results/porter-review">All files</a>
+<a href="https://github.com/arivero/physres2/blob/main/results/porter-review/method.md">Methods</a>
+<a href="https://github.com/arivero/physres2/tree/main/results/porter-review/data">Tables</a>
+<a href="phase.html">Phase plot ↗</a></nav></header>
+<main><div class="hero"><div><h1>Pairing and Koide</h1>
+<p class="intro">A review of all 262 contributions by <strong>Mitchell Porter</strong> in two discussions, from 2011 to December 2026. Each entry separates the proposal, our assessment and what was already in the repositories.</p></div>
+<div class="quick"><div class="kicker">THREE PLACES TO START</div>
+<a href="?post=P94">P94 · Recount the handwritten weak weights</a>
+<a href="?post=P298">P298 · Test the two strange assignments</a>
+<a href="?post=K40">K40 · Find the global Koide minimum</a></div></div>
+<div id="tabs"><button data-thread="">Both · 262</button><button data-thread="P">Pairing · 165</button><button data-thread="K">Koide · 97</button><button id="reset">Reset</button></div>
+<div id="pgs" aria-label="Forum pages"></div>
+<div class="filters">
+<label>Find a post or reference<input id="search" type="search" placeholder="P298, mesino, 1809.00425…" autocomplete="off"></label>
+<label>Subject<select id="topic"><option value="">All subjects</option></select></label>
+<label>Assessment<select id="decision"><option value="">All decisions</option></select></label>
+<label>Earlier coverage<select id="repo"><option value="">Every status</option><option value="+">Public match</option><option value="-">No public match</option><option value="local">Local only</option><option value="index">Index only</option><option value="none">No distinct source</option></select></label>
+</div>
+<div id="counts"><span id="count" aria-live="polite"></span><a id="sourceinfo" href="https://github.com/arivero/physres2/blob/main/results/porter-review/references/README.md">524 source records · 12 repository snapshots</a></div>
+<div id="list"></div><button id="more" hidden>Show more posts</button>
+<noscript><a href="https://github.com/arivero/physres2/tree/main/results/porter-review">Read the complete review in Markdown.</a></noscript>
+</main>
+<footer>12 December 2026 · Post numbers refer to the public threads. A public match can be a citation inside another article. A missing match is limited to the recorded sources and search methods. The repository filter shows posts with at least one source in the selected category. Each record links back to the original discussion.</footer>
+<script id="review-data" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const d=JSON.parse(document.getElementById("review-data").textContent);
+const get=id=>document.getElementById(id);
+const base="https://github.com/arivero/physres2/blob/main/results/porter-review/";
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function anchor(text,url,cls=""){return '<a class="'+cls+'" href="'+esc(url)+'">'+esc(text)+'</a>'}
+const name=t=>t==="P"?"Pairing":"Koide";
+const clean=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const fields=["search","topic","decision","repo"];
+function options(id,values){for(let v of [...new Set(values)].sort())if(v)get(id).add(new Option(v,v))}
+options("topic",d.posts.map(p=>p[4]));options("decision",d.posts.map(p=>p[5]));
+options("repo",Object.values(d.refs).flatMap(r=>r[3].split(",")));
+const fromURL=new URLSearchParams(location.search);
+let thread=["P","K"].includes(fromURL.get("thread"))?fromURL.get("thread"):"";
+let page=thread?Number(fromURL.get("page")):0;
+if(!Number.isInteger(page)||page<0||page>12)page=0;
+for(let id of fields)get(id).value=fromURL.get(id)||"";
+if(fromURL.has("post"))get("search").value=fromURL.get("post");
+let limit=24;
+const searchable=p=>clean([...p.slice(0,8),...p[9].map(([n])=>n+" "+d.refs[n].slice(0,6).join(" "))].join(" "));
+const index=new Map(d.posts.map(p=>[p[0],searchable(p)]));
+function source([n,kind]){
+ const [title,url,status,repos,note,other,access,hits]=d.refs[n];
+ const link=url?anchor(title,url):esc(title);
+ let out='<div class="entry"><b>'+n+' · '+esc(kind)+'</b> &nbsp; '+link;
+ if(other&&other!==url)out+=' · '+anchor("Other access",other);
+ out+="<small>"+esc(status)+" · "+esc(access)+"</small>";
+ if(note)out+="<p>"+esc(note)+"</p>";
+ for(let [repo,what,path,how,file] of hits)out+=anchor(repo+" · "+what+" · "+how+" · "+file,path,"hit");
+ return out+"</div>"
+}
+function card(p){
+ const [id,date,num,link,topic,verdict,proposal,result,actions,refs]=p,t=id[0];
+ const url="?thread="+t+"&page="+num;
+ const style=verdict==="Result"?"result":["Correction","Revise"].includes(verdict)?"amend":"";
+ const found=refs.filter(([id])=>d.refs[id][3]).length;
+ const direct=refs.filter(([,kind])=>kind==="direct").length;
+ let out='<article class="'+style+'" id="'+id+'"><div class="tags">'+anchor(id+" ↗",link)+
+  '<span class="date">'+date+'</span><span class="tag">'+esc(topic)+'</span>'+anchor(name(t)+" · page "+num,url,"postlink")+'</div>';
+ out+='<div class="columns"><section><h3>Contribution</h3>'+esc(proposal)+'</section><section class="analysis"><h3>'+
+ esc(verdict)+'</h3>'+esc(result)+'</section></div><div class="links">';
+ for(let k of actions){const [label,target]=d.work[k];out+=anchor(label,new URL(target,base).href)}
+ out+="</div>";
+ if(refs.length){
+   const parts=[];
+   if(direct)parts.push(direct+" direct");
+   if(refs.length>direct)parts.push((refs.length-direct)+" contextual");
+   out+='<details><summary>Sources · '+parts.join(" · ")+" · "+found+" with public evidence</summary>"+refs.map(source).join("")+"</details>"
+ }else out+='<div class="none">No distinct source identified in this reply.</div>';
+ return out+"</article>"
+}
+function show(grow=false){
+ if(!grow)limit=24;
+ let query=clean(get("search").value.trim()),subject=get("topic").value,
+ decision=get("decision").value,repo=get("repo").value;
+ function status(p){
+  if(!repo)return true;
+  if(repo==="none")return !p[9].length;
+  return p[9].some(([n])=>{
+   const r=d.refs[n];if(repo==="+")return !!r[3];if(repo==="-")return !r[3];
+   if(repo==="local")return r[2]==="Local study only";
+   if(repo==="index")return r[2]==="Earlier index only";
+   return r[3].split(",").includes(repo)
+  })
+ }
+ function match(p){
+  if(!query)return true;
+  if(/^[pk]\d+$/.test(query))return query.toUpperCase()===p[0];
+  if(/^#\d+$/.test(query))return query.slice(1)===p[0].slice(1);
+  if(/^r\d{3}$/.test(query))return p[9].some(([n])=>n===query.toUpperCase());
+  return query.split(/\s+/).every(word=>index.get(p[0]).includes(word))
+ }
+ const found=d.posts.filter(p=>(!thread||p[0][0]===thread)&&(!page||page===p[2])&&
+   (!subject||subject===p[4])&&(!decision||decision===p[5])&&status(p)&&match(p));
+ for(let b of document.querySelectorAll("button[data-thread]"))b.setAttribute("aria-pressed",b.dataset.thread===thread);
+ get("pgs").hidden=!thread;
+ get("pgs").replaceChildren();
+ if(thread){
+   for(let i=0;i<=12;i++){
+    const b=document.createElement("button");b.type="button";b.textContent=i||"All pages";
+    b.setAttribute("aria-pressed",page===i);b.setAttribute("aria-label",i?"Page "+i:"All pages");
+    b.onclick=()=>{page=i;show()};get("pgs").append(b)
+   }
+ }
+ const shown=Math.min(found.length,limit);
+ get("count").textContent=found.length?(shown===found.length?shown:shown+" of "+found.length)+" matching post"+(found.length===1?"":"s"):"No matching posts. Reset the filters to search both discussions.";
+ const results=found.slice(0,shown);
+ let out="",key="";
+ for(const p of results){
+   const k=p[0][0]+p[2];
+   if(k!==key){
+    key=k;const [title,lead,url,first,last]=d.pages[k];
+    out+='<h2><span class="pgtitle">'+anchor(name(k[0]).toUpperCase()+" · "+p[2],url)+'</span>'+esc(title)+'</h2>';
+    if(page)out+='<p class="lead">'+esc(lead)+'</p>'
+   }
+   out+=card(p)
+ }
+ const prev=[...document.querySelectorAll("details[open]")].map(x=>x.closest("article").id);
+ get("list").innerHTML=out;
+ if(grow)for(let id of prev){const el=get(id);if(el)el.querySelector("details").open=true}
+ if(results.length===1||/^r\d{3}$/.test(query))for(let el of get("list").querySelectorAll("details"))el.open=true;
+ get("more").hidden=shown===found.length;
+ if(location.protocol.startsWith("http")){
+  const q=new URLSearchParams();
+  if(thread)q.set("thread",thread);if(page)q.set("page",page);
+  for(let id of fields)if(get(id).value)q.set(id,get(id).value);
+  history.replaceState(null,"",location.pathname+(q.size?"?"+q:""))
+ }
+}
+for(let b of document.querySelectorAll("button[data-thread]"))b.onclick=()=>{thread=b.dataset.thread;page=0;show()};
+get("reset").onclick=()=>{for(const id of fields)get(id).value="";thread="";page=0;show()};
+get("more").onclick=()=>{limit+=24;show(true)};
+for(const id of fields)get(id).addEventListener("input",()=>show());
+show();
+</script></body></html>
