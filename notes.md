@@ -23,6 +23,13 @@ a charge-$4/3$ spinor source in the symmetric flavour channel, with
 companion sextets and octets. Its light pole and any supersymmetric
 transition remain open.
 
+[Three lepton families in a meson matrix](results/porter-meson/README.md)
+extends the example in pairing posts 222–223. A five-row model gives
+three families, both Higgs doublets and a nonet. Fixing the original
+constituent hypercharges instead needs nine rows in this ansatz.
+The determinant gives a test of inverse Yukawa ratios, with a specific
+kinetic and coordinate ambiguity. [PDF](results/porter-meson/porter-meson.pdf)
+
 **Start with the origin of the flavour relation.** The [fixed-meson calculation](results/fixed-meson/README.md) can transmit an input $K(d)=2/3$ to a charged triplet. What selects $d$ and the same normalization for its singlet and octet parts? The earlier [classification](results/mild-susy/README.md) also distinguishes an exact relation throughout a deformation from one holding only at its endpoints.
 
 1. **Derive the two nonet couplings and their mass operator** ([dualsm #8](https://github.com/arivero/dualsm/issues/8)). An untested candidate uses two exchanged triangles of bifundamentals sharing one flavour node. A length-two loop can supply a mass term and a length-three loop a cubic. Test whether singlet and traceless multiplier equations actually leave $Y_\pm=sI\pm H$, $\operatorname{tr}H=0$, with common trace coefficients. Enumerate all permitted contractions and solve for the eliminated fields. The decisive step is to couple a charged pair to one square without spoiling the exchange protection. Equal access to both squares would cancel the term linear in $H$. No brane realization or complete microscopic symmetry has been established.
