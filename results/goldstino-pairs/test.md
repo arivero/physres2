@@ -1,0 +1,11 @@
+# Fixed comparison for a two-sector charged spectrum
+
+**12 December 2026.** The pion normalization and the single-sector pion to $D_s$ comparison were already known. The assignments and lepton and meson masses have been discussed before. This fixes a new three-family decay test before the numerical scan. It has no fresh holdout sample.
+
+Use one massless true Goldstino and an orthogonal massless fermion, both distinct from neutrinos. Work in a local canonical model in which the two sectors have equal breaking scales. Their diagonal soft entries coincide and their off-diagonal entries are opposite. Their sum gives no scalar mixing. Let the orthogonal coupling be $g_i=g_\mu(m_i/m_\mu)^2$ from one translation of inverse masses. Set all on-shell form factors to one for this test.
+
+- Keep $\pi^-$ in the left chiral field of the muon pair. Normalize $f_+$ and $f_-$ to the observed pion muonic width. Use the positive-helicity channel from the orthogonal fermion and the negative-helicity channel from the true Goldstino.
+- Complete the assignment using $K,D,D_s,B,B_c$ once each. Test all $5\binom42=30$ choices of the other muon state and the two tau states, without regard to the orientation of the remaining two pairs. Report the historical assignment, all six completions with $D_s$ in the muon pair, and the weakest bound over all 30. A state lighter than its assigned lepton uses the crossed decay with spin averaging.
+- Predict the inclusive rate in each assigned channel from the two pion rates. Use measured total widths as conservative budgets, without subtracting Standard Model contributions. Quote both intercepts, and explicitly realize a predominantly positive-helicity example. Use the central 2026 PDG inputs in one convention. This is a feasibility calculation, not a confidence limit.
+- Test separately how measured leptonic or missing-energy branching fractions would strengthen the comparison under the additional assumption of equal acceptance. Flag unavailable channels, helicity-dependent efficiencies, neutrino interference and different on-shell residues. Do not equate bounds with observations of a new mode.
+- Give the prediction for a common flavour-independent orthogonal coupling as a control. Report assumptions needed to distinguish the two source laws. No fit of six independent overlaps is allowed in either comparison.
