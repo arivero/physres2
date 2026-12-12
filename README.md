@@ -1,0 +1,29 @@
+# PhysRes2 · Can the known particles form supermultiplets?
+
+This project tests Alejandro Rivero's [composite supersymmetry proposal](https://arxiv.org/abs/0910.4793). The scalar partners of quarks would be **diquarks**, and those of leptons would be **mesons**. The spinors could themselves be elementary particles, composites or string modes. [Folding a pattern](https://vixra.org/abs/1302.0006) suggests measuring the breaking by absolute shifts around the QCD scale.
+
+[Explore the one-loop cancellation](https://arivero.github.io/physres2/loops.html) · [Research notes](notes.md) · [Papers](https://arivero.github.io/physres2/) · [Mitchell Porter’s 262 forum contributions](results/porter-review/README.md) · [DualSM](https://github.com/arivero/dualsm)
+
+## Which cancellations survive?
+
+A one-loop cancellation survives in explicit composite models. Demonstrating it for the observed hadrons requires their **couplings**. Equal counts of bosons and fermions settle only the leading vacuum term.
+
+| What is tested | What the calculation finds |
+|---|---|
+| [A common soft mass](results/cancellations/README.md) | The [corrected meson Hessian](results/supertrace_by_charge.md) gives a constant supertrace of squared masses. The field-dependent quadratic term cancels. A [logarithm survives](results/cw_offdiag_meson.md). |
+| [Measured mesons and leptons](results/pole-loops/README.md) | With chosen Higgs couplings the charged π, K, D and Dₛ can cancel both growing terms of the muon and tau loop. A finite remainder survives. The solution uses a flavour-changing vertex. |
+| [The QCD source](results/charm-response/README.md) | The soft pion and kaon responses fall short in the four-pole model. Additional modes and nonlinear couplings can close the sums. The charm mass derivatives test this possibility. [Open calculation](https://github.com/arivero/physres2/issues/10) |
+| [Diquarks and the top](https://github.com/arivero/dualsm/blob/571d060278c4d91875c9f0635ff5ef0b5a019e0a/papers/TOP-RESPONSE.md) | Six independent pointlike light triplets with the required total coupling would give an excessive Higgs width. A confined diquark needs a colour-singlet current calculation. |
+| [An explicit supersymmetric parent](results/chiral-pairs/README.md) | One confining theory supplies three families of paired spinors and scalars. The observed Yukawa matrices are inputs. Its pointlike weak current predicts over 1.1 GeV of extra Z width and fails. |
+
+## Can strings bind the pairs?
+
+[The original QCD string proposal](https://vixra.org/abs/1102.0034) motivates a [normalized endpoint transition](https://github.com/arivero/qcdstring/blob/65f11a66b44a4324643f060c8b4e41d4efa8c772/outputs/2025-where-the-flux-lives/endpoint-partner-test.md). For symmetric diquarks the [soft-pion calculation](results/odd-diquark/README.md) predicts a two-to-one charged to neutral pion weight in the mixed up–charm channel. Subtracting that cut leaves a direct [search for the fermion pole](https://github.com/arivero/physres2/issues/8).
+
+A [fundamental open-string model](results/string-endpoints/README.md) pairs scalar and spinor modes. A particular soft deformation keeps the massive determinant independent of the displacement at every momentum. The [colour and chirality problem](https://github.com/arivero/physres2/issues/11) remains. A separate [shifted tower](https://github.com/arivero/dualsm/blob/f23624702f2a5c268c44d8b94e9ff5ef990bf395/papers/STRING-THRESHOLDS.md) cancels the local term, but a common half-period shift fails on the charged masses.
+
+## What remains to establish supersymmetry?
+
+The [mild breaking classification](results/mild-susy/README.md) tests the mass shifts and the Koide relation. A single physical model still needs a normalized fermionic generator, the measured weak and electromagnetic currents, and a consistent transition from the hadronic regime to resolved constituents. The [vacuum and axial residues](results/axial-vacuum/README.md), [photino constraint](https://github.com/arivero/dualsm/blob/fa82db7410380d40f8a8030ed9496b2e9973aa4c/papers/COMPOSITE-PHOTINO.md) and [weak sign test](https://github.com/arivero/dualsm/blob/330a2c1d97944ef9a5643f7d7627ed54d79aef73/papers/WEAK-T-POSITIVITY.md) distinguish these requirements.
+
+Each linked calculation states its assumptions, inputs and remaining questions. The contents include AI-assisted research. Original sources and independent calculations are distinguished in the individual notes.

@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How much of a lepton loop cancels? · PhysRes2 and DualSM</title>
+<meta name="description" content="Compare exact partners, a soft mass and the measured meson poles in a one-loop Higgs background.">
+<style>
+:root{color-scheme:light;--text:#142f45;--teal:#02665f;--red:#98411c;--rule:#c9d6d4;--muted:#465e6c;--pale:#eaf3f0}
+*{box-sizing:border-box}
+body{margin:0;background:#f9f9f6;color:var(--text);font:16px/1.53 system-ui,sans-serif}
+main{width:min(1120px,93%);margin:1.55rem auto 3rem}
+a{color:var(--teal);text-underline-offset:.18em}
+header,footer,.row{display:flex;align-items:baseline;justify-content:space-between;gap:.45rem 1rem;flex-wrap:wrap}
+header{border-top:4px solid var(--text);padding:.7rem 0 .45rem;font-size:.86rem}
+header b, .kicker{font-size:.77rem;letter-spacing:.1em;text-transform:uppercase}
+h1,h2{font-family:Georgia,serif;letter-spacing:-.03em;font-weight:400;line-height:1.07}
+h1{font-size:clamp(2rem,4.35vw,3.55rem);margin:.42em 0 .26em}
+h2{font-size:1.85rem;margin:.5rem 0 .8rem}
+p{margin:.46em 0 .78em}
+.lead{max-width:84ch;color:#29495b;font-size:1.07rem;margin-bottom:1.35rem}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+legend{font-weight:650;font-size:.9rem;margin-bottom:.6em}
+#choices{display:flex;gap:.44rem;flex-wrap:wrap;margin-bottom:1rem}
+button{color:var(--text);border:1px solid #aebfbc;background:white;border-radius:.32rem;font:600 .88rem/1.3 system-ui,sans-serif;padding:.63rem .86rem;cursor:pointer}
+button[aria-pressed=true]{color:white;background:var(--teal);border-color:var(--teal)}
+button:hover{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal)}
+:focus-visible{outline:3px solid #81509e;outline-offset:3px}
+.workspace{display:grid;grid-template-columns: minmax(0,1.9fr) minmax(298px,1fr);gap:1rem;align-items:stretch}
+figure{margin:0;background:white;border:1px solid #d5dfdc;padding:.85rem 1.15rem;min-width:0}
+svg{display:block;width:100%;height:auto;color:#385463;font:14px system-ui,sans-serif}
+svg text{fill:currentColor}svg .value{font-weight:700;fill:var(--text)}
+figcaption{padding-top:.48rem}figcaption,small,.explain,footer{font-size:.88rem;color:var(--muted)}
+aside{background:var(--pale);padding:1.14rem 1.18rem;min-width:0}
+#judgment{font:1.54rem/1.14 Georgia,serif;margin:.5rem 0;color:var(--teal)}
+#why{font-size:.94rem;min-height:4.7em}
+.meter{font-size:.85rem;display:grid;grid-template-columns:1fr auto;gap:.15rem .65rem;margin:.43rem 0 .55rem;align-items:baseline}
+.meter b{text-align:right;font-size:1.05rem}
+dd,output,.meter,.number{font-variant-numeric:tabular-nums}
+dl{display:grid;grid-template-columns:1fr auto;gap:.25rem .4rem;padding:.7rem 0;margin:.7rem 0;border-block:1px solid #adccc7;font-size:.9rem}
+dd{margin:0;font-weight:650;text-align:right}
+dd[data-good=yes]{color:var(--teal)}dd[data-good=no]{color:var(--red)}
+label{font-weight:650;font-size:.93rem}
+input{display:block;width:100%;accent-color:var(--teal);height:1.5rem;margin:.25rem 0 .42rem}
+output{color:var(--teal);font-weight:650}
+#presets{display:flex;gap:.3rem;flex-wrap:wrap;margin:.1rem 0 .45rem}
+#presets button{font-weight:500;min-width:3.75rem;font-size:.8rem;padding:.36rem .46rem}
+#guide{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:1.7rem;border-top:1px solid var(--rule);padding-top:1rem}
+details{margin:.9rem 0 .3rem;padding:.72rem .95rem;border:1px solid var(--rule);background:white}
+summary{font-weight:620;cursor:pointer}
+.formula{text-align:center;background:var(--pale);padding:.52rem .6rem;font:1.05rem/1.45 Georgia,serif;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;font-size:.89rem}th,td{border-bottom:1px solid #d3dedc;text-align:right;padding:.33rem .24rem}
+th:first-child,td:first-child{text-align:left}
+footer{padding:1rem 0 0;margin-top:1rem;border-top:1px solid var(--rule)}
+@media(max-width:805px){
+ main{margin-top:.65rem}.workspace,#guide{grid-template-columns:1fr}#guide{gap:.65rem}
+ figure,aside{padding:.86rem}#why{min-height:0}button{padding:.56rem .64rem}header b{font-size:.7rem}
+ #choices{display:grid;grid-template-columns:1fr 1fr}svg{font-size:16px}
+}
+@media(max-width:510px){.lead{font-size:1rem}figure{padding:.65rem}.meter b{font-size:.96rem}header a{font-size:.82rem}
+ #choices button:last-child{grid-column:span 2}#presets button{min-width:0;padding:.32rem .28rem;font-size:.73rem}#choices button{padding:.54rem .22rem;font-size:.83rem}dl{font-size:.85rem}aside{padding:.82rem}}
+@media print{body{background:white}main{width:100%}#presets,input{display:none}.workspace{grid-template-columns:1.7fr 1fr}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <b>PhysRes2 &nbsp; / &nbsp; DualSM</b>
+  <a href="https://github.com/arivero/physres2/blob/bdad0c613f6b4ebe5b8c8a706e07ec6fdd261854/results/pole-loops/README.md">Read the derivation ↗</a>
+</header>
+<h1>How much of a lepton loop cancels?</h1>
+<p class="lead">Compare exact partners of the muon and tau with four charged mesons. Change the Higgs couplings of π, K, D and D<sub>s</sub> while keeping the measured masses fixed.</p>
+<noscript><p>This plot needs JavaScript. <a href="https://github.com/arivero/physres2/blob/d1b3313c47977fe1bbdd28b107f621f2d4fc7fef/results/charm-response/README.md">Read the static results and bounds.</a></p></noscript>
+<section aria-label="Loop calculator">
+<fieldset><legend>Choose a spectrum and coupling</legend>
+<div id="choices">
+<button type="button" data-set="bare">Leptons alone</button>
+<button type="button" data-set="exact">Exact partners</button>
+<button type="button" data-set="soft">Soft shift</button>
+<button type="button" data-set="unmixed">Mesons, unmixed</button>
+<button type="button" data-set="matched" aria-pressed="true">Mesons, matched</button>
+</div></fieldset>
+<div class="workspace">
+<figure>
+<div class="row"><label for="momentum">Upper loop momentum Λ</label><output id="scale" for="momentum"></output></div>
+<input type="range" min="0" max="1000" step="1" value="500" id="momentum" aria-label="Upper Euclidean loop momentum in GeV, logarithmic scale">
+<div id="presets">
+<button type="button" data-mu="0.14">140 MeV</button>
+<button type="button" data-mu="0.3">300 MeV</button>
+<button type="button" data-mu="2">2 GeV</button>
+<button type="button" data-mu="10">10 GeV</button>
+<button type="button" data-mu="100">100 GeV</button>
+</div>
+<svg id="chart" role="img" aria-labelledby="name description" viewBox="0 0 640 306">
+<title id="name">Integrated derivative of the one-loop potential in MeV squared</title>
+<desc id="description">The selected contribution as the upper Euclidean loop momentum increases.</desc>
+<g id="axes"></g>
+<path id="line" stroke="#02665f" fill="none" stroke-width="3.1" stroke-linejoin="round"></path>
+<g id="pointer"></g>
+</svg>
+<figcaption>The curve accumulates the derivative of the one-loop potential with respect to H†H. The horizontal axis is logarithmic. The vertical scale adjusts to the chosen model. This contribution alone cannot give a physical Higgs mass.</figcaption>
+</figure>
+<aside>
+<div class="kicker">What survives</div>
+<div aria-live="polite">
+<h2 id="judgment"></h2>
+<p id="why"></p>
+<div class="meter">
+<span>Scalar term</span><b id="boson"></b>
+<span>Muon and tau</span><b id="fermion"></b>
+<span>Net at Λ</span><b id="net"></b>
+</div>
+<dl>
+<dt>Λ² coefficient</dt><dd id="quad"></dd>
+<dt>log Λ² coefficient</dt><dd id="log"></dd>
+<dt>Limit as Λ grows</dt><dd id="limit"></dd>
+</dl>
+</div>
+<div id="rotation">
+<div class="row"><label for="mix">K and D<sub>s</sub> mixing, sin² θ</label><output for="mix" id="angle"></output></div>
+<input id="mix" type="range" min="0" max="1" step="0.00001" value="0">
+<div class="explain">The matched preset solves for the exact angle. Moving the slider changes a hypothetical Higgs coupling. Ordinary QCD conserves the two quark flavours.</div>
+</div>
+<div id="control" class="explain"></div>
+</aside>
+</div>
+</section>
+<section id="guide">
+<div>
+<h2>How to read the plot</h2>
+<p>Start with the exact partners. Each scalar contribution cancels a fermion contribution at the same momentum. The soft shift changes each scalar squared mass by (200 MeV)². It preserves cancellation of the quadratic term and leaves a logarithm.</p>
+<p>The measured mesons have different masses. The matched coupling removes both growing terms, leaving a finite contribution. Try 300 MeV and then 2 GeV to see how much comes from low momentum.</p>
+</div>
+<div>
+<h2>Could QCD do this?</h2>
+<p>In a local model with positive slopes and only these four poles, the pion and kaon need at least <strong>0.637 GeV²</strong> of combined Higgs response. The central QCD estimate is <strong>0.193 GeV²</strong>. Extra response below the D mass or a change to the interaction is needed.</p>
+<p><a href="https://github.com/arivero/physres2/blob/d1b3313c47977fe1bbdd28b107f621f2d4fc7fef/results/charm-response/README.md">Charm derivatives and the infrared test</a> · <a href="https://github.com/arivero/physres2/issues/10">Open calculation</a></p>
+</div>
+</section>
+<details>
+<summary>Calculate the two coefficients and the finite curve</summary>
+<p>Take u = 2H†H/v² with v = 246.220 GeV. A charged scalar with squared mass x has slope w = ∂x/∂u at the vacuum. Each lepton of squared mass d enters twice with the opposite sign. The curve sums the following term for each scalar, then subtracts the same expression with w = x = d for each lepton entry.</p>
+<p class="formula">w [Λ² − x log(1 + Λ²/x)] / (8π²v²)</p>
+<p>The displayed coefficients omit the common factor 1/(8π²v²). They are Σw − Σd and Σd² − Σxw. A zero in both places permits a finite remainder. The loop integral uses a common sharp Euclidean cutoff and local vertices up to that cutoff, even where physical hadrons would be resolved.</p>
+<p>For the meson presets the coupling matrix is a rotation of diag(a,a,b,b), with a = m<sub>μ</sub>² and b = m<sub>τ</sub>². Its K and D<sub>s</sub> diagonal entries change by opposite amounts (b − a) sin² θ. The diagonal entries suffice for this derivative. The rotation also creates an off-diagonal vertex. The matched curve uses sin² θ = 0.2918645069 before rounding.</p>
+<table class="number"><thead><tr><th>Selected scalar</th><th>Mass (GeV)</th><th>Slope (GeV²)</th></tr></thead><tbody id="weights"></tbody></table>
+<p class="explain"><a href="https://github.com/arivero/physres2/blob/bdad0c613f6b4ebe5b8c8a706e07ec6fdd261854/results/cancellations/charged.tsv">Charged mass inputs</a> · <a href="https://github.com/arivero/physres2/blob/bdad0c613f6b4ebe5b8c8a706e07ec6fdd261854/results/pole-loops/response.py">Independent Python calculation</a></p>
+</details>
+<footer>
+<a href="./">PhysRes2 papers</a>
+<a href="https://github.com/arivero/physres2">Research guide</a>
+<a href="https://github.com/arivero/dualsm/blob/f23624702f2a5c268c44d8b94e9ff5ef990bf395/papers/STRING-THRESHOLDS.md">String towers</a>
+<a href="https://github.com/arivero/dualsm/blob/571d060278c4d91875c9f0635ff5ef0b5a019e0a/papers/TOP-RESPONSE.md">Diquarks and the top</a>
+</footer>
+</main>
+<script>
+"use strict";
+const byId=id=>document.getElementById(id);
+const show=(id,value)=>{byId(id).textContent=value};
+const sum=arr=>arr.reduce((s,x)=>s+x,0);
+const dot=(x,y)=>sum(x.map((v,i)=>v*y[i]));
+const a=0.1056583755**2,b=1.77693**2,d=[a,a,b,b];
+const meson=[0.13957039,0.493677,1.86966,1.96835].map(m=>m*m);
+const conversion=1e6/(8*Math.PI**2*246.21967190389205**2);
+const match=(dot(meson,d)-dot(d,d))/((b-a)*(meson[3]-meson[1]));
+let mode="matched", angle=match, cutoff=2;
+function pointModel(state,t) {
+  let x=meson.slice(), w=d.slice(), names=["π","K","D","Dₛ"];
+  if(state==="bare"){x=[];w=[];names=[]}
+  else if(state==="exact" || state==="soft"){
+    x=d.map(v=>v+(state==="soft" ? .04 : 0));
+    names=["μ₁","μ₂","τ₁","τ₂"];
+  } else {
+    w[1]+=(b-a)*t; w[3]-=(b-a)*t;
+  }
+  const quad=sum(w)-sum(d), log=dot(d,d)-dot(w,x);
+  return {x,w,names,quad,log,finite:Math.abs(quad)<1e-12 && Math.abs(log)<1e-12};
+}
+function at(model,momentum){
+  const l=momentum**2;
+  const f=x=>x*Math.log1p(l/x);
+  const boson=conversion*(sum(model.w)*l-dot(model.w,model.x.map(f)));
+  const fermion=-conversion*(sum(d)*l-dot(d,d.map(f)));
+  // Cancel the identical leading sums before evaluating the residual.
+  const net=conversion*((Math.abs(model.quad)<1e-12?0:model.quad)*l+
+                        (dot(d,d.map(f))-dot(model.w,model.x.map(f))));
+  return {boson,fermion,net};
+}
+function infinity(model){
+  const f=x=>x*Math.log(x);
+  return conversion*(dot(model.w,model.x.map(f))-dot(d,d.map(f)));
+}
+function fmt(v,n=5){
+  if(Math.abs(v)<1e-12)return "0";
+  const z=Math.abs(v);
+  return (v<0?"−":"")+(z<.0001||z>99999?z.toExponential(n-1):String(Number(z.toPrecision(n))));
+}
+const scaleText=mu=>mu<1?fmt(1000*mu,4)+" MeV":fmt(mu,4)+" GeV";
+const position=mu=>Math.log(mu/.05)/Math.log(2000);
+function chart(model,result) {
+  const H=300,W=byId("chart").clientWidth<450?410:640;
+  byId("chart").setAttribute("viewBox","0 0 "+W+" "+H);
+  const p=80,m=19,q=H-47,r=W-m;
+  const data=Array.from({length:301},(_,i)=>at(model,.05*2000**(i/300)).net);
+  let min=Math.min(...data,0), max=Math.max(...data,0);
+  if(max-min<1e-12){max=.55;min=-.55}
+  const tick=Math.pow(10,Math.floor(Math.log10((max-min)/4)));
+  const step=[1,2,2.5,5,10].map(i=>tick*i).find(i=>i>=(max-min)/5);
+  const lo=Math.floor(min/step), hi=Math.ceil(max/step);
+  const X=t=>p+t*(r-p);
+  const Y=v=>q-12-(v/step-lo)/(hi-lo)*(q-46);
+  const line=(x,y,x2,y2,stroke,dash="")=>'<line x1="'+x+'" y1="'+y+'" x2="'+x2+'" y2="'+y2+'" stroke="'+stroke+'" stroke-dasharray="'+dash+'"/>';
+  const text=(x,y,t,alignment="middle",kind="")=>'<text x="'+x+'" y="'+y+'" class="'+kind+'" text-anchor="'+alignment+'">'+t+'</text>';
+  let grid=text(p,17,"Accumulated response (MeV²)","start","value");
+  for(let i=lo;i<=hi;i++) {
+    grid+=line(p,Y(i*step),r,Y(i*step),i===0?"#859c9a":"#dce4e2");
+    grid+=text(p-11,Y(i*step)+5,fmt(i*step,4),"end");
+  }
+  for(const ms of (W>450?[.05,.1,.3,1,3,10,30,100]:[.05,.3,1,10,100])){
+    const x=X(position(ms));
+    grid+=line(x,q-6,x,q-2,"#8aa29f")+text(x,q+16,ms);
+  }
+  byId("axes").innerHTML=grid+text((r+p)/2,H-4,"Upper loop momentum (GeV)");
+  byId("line").setAttribute("d",data.map((y,i)=>(i===0?"M":"L")+X(i/300)+" "+Y(y)).join(" "));
+  const x=X(position(cutoff));
+  byId("pointer").innerHTML=line(x,28,x,q-6,"#98411c","5,4")+
+      '<circle r="5.6" cx="'+x+'" cy="'+Y(result.net)+'" stroke="#fff" stroke-width="1.8" fill="#98411c"/>';
+  show("description",byId("judgment").textContent+". At "+scaleText(cutoff)+
+       " the integrated contribution is "+fmt(result.net)+" MeV squared. The horizontal axis is logarithmic.");
+}
+function update() {
+  const model=pointModel(mode,angle), result=at(model,cutoff);
+  let title, reason, comment="";
+  if(mode==="bare"){
+    title="Quadratic growth";
+    reason="The muon and tau have no compensating scalar terms here. Doubling a large cutoff gives about four times the contribution.";
+    comment="Both chiralities of each Dirac lepton enter the determinant.";
+  }else if(mode==="exact"){
+    title="Every momentum cancels";
+    reason="The scalar masses and their couplings coincide with the two repeated lepton entries. The cancellation holds for every cutoff.";
+    comment="This comparison uses degenerate hypothetical partners.";
+  }else if(mode==="soft"){
+    title="A logarithm survives";
+    reason="A common positive squared-mass shift leaves the couplings unchanged. The leading growth cancels. The remaining logarithm is negative.";
+    comment="The shift adds 0.04 GeV² to each scalar squared mass.";
+  }else if(model.finite){
+    title="A finite term survives";
+    reason="Both growing terms cancel across the four mesons together. Their masses still differ from the fermion masses, so a finite remainder accumulates.";
+  }else{
+    title="A logarithm survives";
+    reason="The total coupling still matches. Its mass-weighted sum leaves a "+(model.log<0?"negative":"positive")+" logarithmic term. Select the matched preset to remove it.";
+  }
+  show("judgment",title);show("why",reason);show("control",comment);
+  for(const id of ["quad","log"]){
+    const zero=Math.abs(model[id])<1e-12;
+    byId(id).dataset.good=zero?"yes":"no";
+    show(id,zero?"0":fmt(model[id])+(id==="quad"?" GeV²":" GeV⁴"));
+  }
+  for(const id of ["boson","fermion","net"])show(id,fmt(result[id],6)+" MeV²");
+  show("limit",model.finite?fmt(infinity(model),6)+" MeV²":
+         ((model.quad<0 || model.log<0)?"−∞":"+∞"));
+  show("angle",fmt(angle,8));
+  show("scale",scaleText(cutoff));
+  byId("rotation").hidden=!!comment;
+  byId("mix").value=angle;
+  byId("mix").setAttribute("aria-valuetext",fmt(angle,8));
+  byId("momentum").value=1000*position(cutoff);
+  byId("momentum").setAttribute("aria-valuetext",scaleText(cutoff));
+  document.querySelectorAll("[data-set]").forEach(bn=>bn.setAttribute("aria-pressed",bn.dataset.set===mode));
+  document.querySelectorAll("[data-mu]").forEach(bn=>bn.setAttribute("aria-pressed",+bn.dataset.mu===cutoff));
+  byId("weights").innerHTML=model.x.length?model.x.map((x,i)=>"<tr><td>"+model.names[i]+
+    "</td><td>"+fmt(Math.sqrt(x),8)+"</td><td>"+fmt(model.w[i],8)+"</td></tr>").join(""):
+    '<tr><td colspan="3">No scalar contributions</td></tr>';
+  chart(model,result);
+}
+document.querySelectorAll("[data-set]").forEach(bn=>{
+  bn.onclick=()=>{mode=bn.dataset.set;angle=mode==="matched"?match:0;update()};
+});
+document.querySelectorAll("[data-mu]").forEach(bn=>{
+  bn.onclick=()=>{cutoff=Number(bn.dataset.mu);update()};
+});
+byId("mix").oninput=event=>{
+  angle=Number(event.target.value);
+  mode=angle===0?"unmixed":"custom";
+  update();
+};
+byId("momentum").oninput=event=>{
+  cutoff=.05*2000**(Number(event.target.value)/1000);
+  update();
+};
+window.addEventListener("resize",update);
+update();
+</script>
+</body>
+</html>
