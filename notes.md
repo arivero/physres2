@@ -1,5 +1,17 @@
 # sBootstrap Program Notes
 
+## Which cancellations survive compositeness?
+
+[Corrected charged and neutral spectrum](results/supertrace_by_charge.md) · [One-loop shell calculation](results/cw_offdiag_meson.md)
+
+The March canonical example gives a tree supertrace of $18f_\pi^2$ after
+adding the same soft term to nine complex meson entries. This identity
+does not determine any one scalar pole. Opposite charges must be
+diagonalized together. At the old background the tadpole is nonzero.
+The 12 December editions of [the experimental paper](docs/paper_experimental.pdf),
+[the Lagrangian paper](docs/paper_lagrangian.pdf) and
+[the combined draft](docs/sbootstrap_v4d.pdf) record the correction.
+
 ## The two Mitchell Porter discussions
 
 [The contribution-by-contribution review](results/porter-review/README.md)

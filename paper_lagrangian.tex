@@ -24,8 +24,20 @@ Manuscript prepared with AI assistance (Claude/Anthropic).
 Continues the program of \cite{Rivero2005}.}}
 \date{March 2026}
 
+\setlength{\emergencystretch}{2em}
 \begin{document}
 \maketitle
+\smallskip
+\begin{quote}\small
+\textbf{Correction of 12 December 2026.}
+This edition revises the mass, supertrace and cancellation discussion.
+The identification of measured particles and the assumed SUSY-breaking
+scale remain hypotheses. Distinguish the canonical sixteen-field example
+from the constrained meson theory. The
+\href{https://github.com/arivero/physres2/blob/main/results/supertrace_by_charge.md}{charge-block calculation}
+gives the normalization and stationarity checks.
+Other parts retain the scope of the \href{https://github.com/arivero/physres2/blob/fc9478b4f33bb9645a0a4d063774193e1ca91b53/docs/paper_lagrangian.pdf}{March draft}.
+\end{quote}
 
 \begin{abstract}
 We construct an $\mathcal{N}=1$ supersymmetric theory with gauge group
@@ -859,13 +871,15 @@ minimum.
 \subsection{The O'Raifeartaigh structure in SQCD}
 
 \paragraph{The quantum constraint.}
-In Seiberg's SQCD with $N_f = N_c = 3$, the confined degrees of freedom
-are the meson matrix $M^i{}_j = Q^i\bar Q_j/\Lambda$, the baryons
-$B = \epsilon_{ijk}Q^iQ^jQ^k/\Lambda^3$ and
-$\bar B = \epsilon^{ijk}\bar Q_i\bar Q_j\bar Q_k/\Lambda^3$,
-subject to the quantum-modified constraint
-$\det M - B\bar B = \Lambda^6$.
-A Lagrange multiplier $X$ enforces this:
+In the $N_f=N_c=3$ theory use holomorphic coordinates
+$M=Q\bar Q$, $B=Q^3$, $\bar B=\bar Q^3$ with the usual
+antisymmetric contractions, of dimensions two and three respectively.
+They obey $\det M-B\bar B=\Lambda^6$.
+This subsection uses a multiplier $X$ of dimension $-3$.
+For canonical examples one must specify the conversion factors, e.g.
+$M=Z\Phi$, $B=Z^2 b$, $X=X_{\rm can}/Z^4$, and the analogous
+antibaryon relation. A propagating multiplier adds a degree of freedom.
+In the holomorphic notation the constraint can be imposed by
 \begin{equation}
   W = X\bigl(\det M - B\bar B - \Lambda^6\bigr) + \sum_j m_j\, M^j{}_j\,.
 \end{equation}
@@ -882,21 +896,20 @@ The constraint $\det M = \Lambda^6$ fixes
 $C = \Lambda^2(m_1 m_2 m_3)^{1/3}$. Heavy quarks produce light
 mesons: this is the Seiberg seesaw.
 
-\paragraph{F-term SUSY breaking.}
-Adding an O'Raifeartaigh deformation $\Delta W = f\,X + g\,X\,\phi^2/2$
-(where $\phi$ is an off-diagonal meson fluctuation), the F-term
-for $X$ becomes
-\begin{equation}
-  F_X^* = \bigl(\det M - B\bar B - \Lambda^6\bigr) + f
-  + \tfrac{1}{2}g\,\phi^2\,.
-\end{equation}
-At the meta-stable vacuum where $\det M \approx \Lambda^6$ and
-$\phi = 0$, the constraint term vanishes but $F_X^* = f \neq 0$.
-Setting all F-terms to zero simultaneously would require
-$\det M - \Lambda^6 = -f$, contradicting the remaining F-term
-equations which drive $\phi \to 0$ and $\det M \to \Lambda^6$.
-Supersymmetry is therefore spontaneously broken with vacuum
-energy $V_0 = |f|^2$.
+\paragraph{Testing F-term SUSY breaking.}
+Adding $fX+gX\phi^2/2$ in these holomorphic coordinates changes the
+constraint. Take a neutral off-diagonal direction $\phi$ or an
+invariant quadratic contraction, and give $f$ dimension six. At
+$\phi=B=\bar B=0$ the diagonal equations admit
+\[
+  \det M=\Lambda^6-f,\qquad
+  M_i=C/m_i,\qquad C^3=(\Lambda^6-f)\prod_i m_i,\qquad
+  X=-C/(\Lambda^6-f)
+\]
+for nonzero quark masses and $\Lambda^6\ne f$.
+Thus this term alone does not force supersymmetry breaking. A separate
+O'Raifeartaigh sector requires a dynamical chiral field and its own
+F-term equations. An ISS rank condition concerns a different branch.
 
 \paragraph{ISS parameter map.}
 In the ISS magnetic dual with gauge group $SU(N_f - N_c)$,
@@ -999,14 +1012,15 @@ $\langle F_S\rangle = \fpi^2$:
   \quad
   \tilde m^2 \sim \fpi^2\,.
 \end{equation}
-The soft scalar mass $\tilde m^2 \sim \fpi^2 \approx (92\MeV)^2$
-generates the universal meson--lepton splitting
-$m^2_{\text{meson}} - m^2_{\text{lepton}} = \fpi^2$.
+In canonical coordinates an isolated scalar soft term contributes
+$\tilde m^2$ to each real scalar squared mass. A universal physical
+meson--lepton splitting requires a pole identification, absence of
+additional splittings and a common kinetic normalization.
 
 \subsection{Scope of the Lagrangian}
 
-This Lagrangian produces: (i)~the O'Raifeartaigh seed condition ($gv/m = \sqrt{3}$);
-(ii)~the meson--lepton mass splitting ($\fpi^2$);
+The proposal uses (i)~the O'Raifeartaigh seed condition ($gv/m = \sqrt{3}$),
+(ii)~a trial meson--lepton splitting ($\fpi^2$),
 (iii)~the $v_0$-doubling condition via the bion K\"ahler
 correction $K_{\text{bion}}$, whose minimum enforces
 $\sqrt{m_b} = 3\sqrt{m_s} + \sqrt{m_c}$;
@@ -1748,23 +1762,25 @@ $\pm 2y$ cancel between sectors.
 
 \subsection{Scalar meson masses}
 
-At the Seiberg vacuum with soft breaking $\tilde{m}^2 \sim \fpi^2$:
-\begin{itemize}
-\item 12 off-diagonal real scalar modes: all degenerate at
-$m = \sqrt{2}\,\fpi \approx 130\MeV$.
-\item 6 diagonal real scalar modes: all at
-$m = \fpi = 92\MeV$.
-\end{itemize}
-All scalar meson masses are positive. The
-Yukawa-induced $F$-terms are nonzero at the seesaw vacuum but do not
-couple to the off-diagonal meson directions: the off-diagonal
-cofactors vanish at a diagonal matrix. A fundamental block-diagonal
-obstruction prevents cross-flavour meson mixing.
+The nine complex meson entries give twelve real off-diagonal and
+six real diagonal coordinates before resolving the constraint. For
+canonical $\phi=(R+iI)/\sqrt2$ the term $\tilde m^2|\phi|^2$
+shifts both real squared masses by $\tilde m^2$.
+A Hessian with respect to $\operatorname{Re}\phi$ must be divided
+by its kinetic coefficient two. In particular no factor $\sqrt2$
+in a physical mass follows from that Hessian. A nonzero diagonal
+F term can contribute to the off-diagonal pair through
+$\sum_i W_i^* W_{ijk}$ even when the first off-diagonal derivative
+of a cofactor vanishes. The physical spectrum calls for a stationary
+vacuum, the induced metric and the appropriate set of tangent modes.
 
 \subsection{Mesino fermion masses}
 
-The off-diagonal mesinos form three Dirac pairs with masses set by
-the inverted seesaw hierarchy $|X_0|\langle M_k\rangle \propto 1/m_k$:
+A separate canonical example with the convention $Z=1\MeV$
+and a propagating $X_{\rm can}$ gives the following off-diagonal
+Dirac parameters at the diagonal background. They scale inversely
+with the spectator mass. These are illustrative entries before
+establishing stationarity and matching to physical states.
 
 \begin{center}
 \begin{tabular}{lcc}
@@ -1778,10 +1794,9 @@ $\psi(M^d_s, M^s_d)$ & $u$ & $4.9 \times 10^{-4}\MeV$ \\
 \end{tabular}
 \end{center}
 
-The mass hierarchy is inverted relative to quark masses: off-diagonal
-mesinos involving the lightest quarks are heaviest. The ISS
-Coleman--Weinberg potential from these loops transmits the quark mass
-ratios through the confined spectrum.
+The $ud$ entry has the heaviest spectator and is the smallest of
+the three. Establishing a radiative mass shift would require the
+full background-dependent spectrum in the same normalization.
 
 \subsection{Baryons}
 
@@ -1812,12 +1827,14 @@ depend on soft parameters not specified by the confined sector.
 
 \subsection{Supertrace}
 
-$\text{STr}[M^2] = 2\operatorname{Tr}(M^2_{\text{soft}})
-= 18\,\fpi^2 = 152{,}352\MeV^2$:
-the $W_{IJ}^2$ piece cancels between scalar and fermion sectors,
-and the holomorphic third-derivative piece cancels between real
-and imaginary scalar components, leaving only the nine
-soft meson masses.
+With all sixteen chiral fields canonical and dynamical in the
+auxiliary calculation, and with no gauge multiplets, the tree
+identity is $\text{STr}[M^2]=2\operatorname{Tr}S=18\fpi^2$
+for a Hermitian soft block $S$ supported equally on nine mesons.
+The holomorphic scalar terms cancel in the full trace. The
+constrained theory with a nondynamical $X$ instead requires the
+tangent Hessian and induced kinetic metric. An individual physical
+pion--lepton splitting does not follow from the full trace.
 
 \subsection{Spectrum flow}
 
@@ -1839,32 +1856,31 @@ Stage & Fermions & Scalars & $\mathrm{STr}$ \\
   & $0$ \\[4pt]
 \textbf{1.}~$F$-breaking ($f\neq 0$)
   & unchanged
-  & $B$-term splits: $\pi_k^2 < m_k^2 < \sigma_k^2$; splittings $\propto y$
+  & $B$-term splits $\pi_k^2 < m_k^2 < \sigma_k^2$ at $y>0$
   & $0$ \\[4pt]
 \textbf{2.}~CW stabilization
   & unchanged
   & $\sigma_0 \to m_{\text{CW}} \approx 13\MeV$; $\pi_0$ remains light
-  & $0$ \\[4pt]
+& untested \\[4pt]
 \textbf{3.}~Bion $K$
   & $v_0$-doubling: $(m_s,m_c) \to (m_s,m_c,m_b)$
   & scalars track fermion masses
-  & $0$ \\[4pt]
+& untested \\[4pt]
 \textbf{4.}~3-instanton
   & $\delta$ selected; bloom angle fixed
   & angular potential adds $\delta$-dependent shift
-  & $0$ \\[4pt]
+& untested \\[4pt]
 \textbf{5.}~Soft ($\tilde m^2 = \fpi^2$)
   & unchanged
-  & all scalars $\to m^2 + \fpi^2$; mesons at $\sqrt{2}\,\fpi$
+& meson-coordinate shift $+\fpi^2$
   & $18\,\fpi^2$ \\
 \bottomrule
 \end{tabular}
-\caption{Spectrum flow from SUSY to the physical vacuum.
+\caption{Proposed contributions to the spectrum. Stages 0 and 1 are the canonical tree example. Stage 5 lists a separate explicit soft contribution.
 $m_\pm = (2 \pm \sqrt{3})\,m$, so
 $m_-^2 = (7{-}4\sqrt{3})\,m^2 \approx 0.072\,m^2$,
 $m_+^2 = (7{+}4\sqrt{3})\,m^2 \approx 13.93\,m^2$.
-The supertrace vanishes at every stage except the last, where
-only the nine soft meson masses contribute.}
+The radiative and noncanonical stages require a separate calculation.}
 \label{tab:flow}
 \end{table}
 
@@ -1874,31 +1890,27 @@ pairs with a complex scalar (one $\sigma$ and one $\pi$ component)
 of mass-squared~$m_k^2$. At Stage~1, the $B$-term
 $B_{11} = 2gf$ splits each pair into a heavier $\sigma$ and a lighter
 $\pi$ partner while preserving the supertrace. The ordering
-$\pi_k^2 < m_k^2 < \sigma_k^2$ holds at all~$y < 1/2$
-and $t = \sqrt{3}$, with splittings proportional to~$y$.
-The CW potential (Stage~2) lifts only the goldstino multiplet's
-flat directions; Stages~3--4 constrain the mass ratios
-(bion: radial; instanton: angular) without altering the
-multiplet structure. Only at Stage~5 does the supertrace become
-nonzero: $\mathrm{STr}[M^2] = 18\,\fpi^2$, because the soft
-scalar masses $\tilde m^2 = \fpi^2$ break the
-boson--fermion mass balance.
+$\pi_k^2 < m_k^2 < \sigma_k^2$ holds at~$0<y<1/2$
+and $t = \sqrt{3}$, with splittings linear to first order in~$y$.
+A loop correction to the flat directions need not preserve the
+tree supertrace. The proposed radial and angular terms likewise
+require the kinetic normalization and complete second derivatives.
+The last entry counts just the explicit soft trace.
 
 \subsection{Supermultiplet identification}
-
-The sBootstrap identification maps the fermion component of each
-meson superfield $M^i{}_j$ to a lepton, and the scalar component
-to the physical meson. In the SUSY limit ($y \to 0$,
-$\tilde m^2 \to 0$), each lepton is exactly degenerate with its
-meson partner:
+The table is a proposed hierarchy of scales. Exact charged
+multiplets must have equal electric charges and a charged Dirac
+fermion requires two complex scalar fields. Use a charged pion for
+the charged example. The exact supersymmetric limit has degenerate
+components and no Goldstino from an unbroken charge.
 
 \begin{center}
 \begin{tabular}{lccc}
 \toprule
 Multiplet & Fermion (lepton) & Scalar (meson) & SUSY-limit mass \\
 \midrule
-$\Phi_0$ (goldstino) & $e$ ($0.511\MeV$)
-  & $\pi$ ($135\MeV$) & $\to 0$ (seed) \\
+$\Phi_0$ (light seed) & $e$ ($0.511\MeV$)
+  & $\pi^\pm$ ($139.6\MeV$) & $\to 0$ (seed) \\
 $\Phi_1$ (light) & $\mu$ ($105.7\MeV$)
   & $K$ ($494\MeV$) & $m_- = (2{-}\sqrt{3})\,m$ \\
 $\Phi_2$ (heavy) & $\tau$ ($1{,}777\MeV$)
@@ -1908,15 +1920,11 @@ $\Phi_2$ (heavy) & $\tau$ ($1{,}777\MeV$)
 \end{center}
 
 \noindent
-In the physical spectrum, the soft mass $\tilde m^2 = \fpi^2$
-dominates the lightest multiplet---lifting $\pi$ far above~$e$
-($m_\pi/m_e \approx 264$)---is comparable to the intermediate
-one ($m_K/m_\mu \approx 4.7$), and negligible for the heaviest
-($m_{D_s}/m_\tau \approx 1.11$).
-This pattern---large fractional splitting for the lightest
-generation, approximate degeneracy for the heaviest---is
-characteristic of a universal soft mass $\tilde m^2 = \fpi^2$
-applied to a hierarchical spectrum.
+The displayed squared-mass gaps differ substantially. A constant
+$\fpi^2$ applied to these three fermions cannot produce all three
+listed scalar masses. Completing the second scalar in each family,
+specifying the charge projections and determining any extra
+binding contributions are separate physical requirements.
 
 \subsection{Parameter budget}
 
@@ -2869,17 +2877,15 @@ it is an approximate symmetry broken at scale~$\Lambda_{\text{QCD}}$.
 
 \subsection{Vacuum stability and FCNC}
 
-The seesaw vacuum is cosmologically stable:
-Coleman--de~Luccia bounce-action estimates give
-$S_4 \sim 2 \times 10^7$, far above the threshold
-$S_4 > 400$ for a lifetime exceeding the age of the universe.
-All off-diagonal meson masses are positive
-($m^2 \approx 2\fpi^2$), and a block-diagonal obstruction
-prevents cross-flavour condensation. The flavour-universal
-Yukawa identity $y_j\langle M_j\rangle = \sqrt{2}\,C/v_{\text{EW}}$
-(derived in Section~\ref{sec:lagrangian})
-automatically satisfies the Glashow--Weinberg condition for the
-absence of tree-level Higgs-mediated FCNCs.
+A lifetime calculation requires a local minimum of the full
+potential. The diagonal point obtained from the holomorphic
+constraint alone is displaced by the soft terms. A bounce estimate
+on a chosen trajectory cannot establish stability of the full
+configuration. Diagonal spurions can preserve separate vector flavour
+numbers at a diagonal stationary point. The relation
+$y_j\langle M_j\rangle=\sqrt2\,C/v_{\rm EW}$ concerns diagonal products.
+Absence of tree-level neutral flavour change requires alignment of
+all relevant Yukawa matrices after canonical normalization.
 
 \subsection{Generation uniqueness}
 The Diophantine system uniquely selects $N = 3$ generations,
@@ -3016,14 +3022,14 @@ only at $\tan\beta = 1$. The NMSSM singlet coupling
 $\lambda_S = 0.72$ then gives $m_h = 125.35\GeV$ at tree level
 ($0.6\sigma$ from PDG).
 
-\paragraph{6.\ Seven parameters eliminated.}
+\paragraph{6.\ Conditional mass relations.}
 The isospin seed ($m_s$ from $m_u + m_d$), the O'Raifeartaigh
 mass ratio ($m_c$ from $m_s$), the bion mass relation ($m_b$
 from $m_s, m_c$), the Yukawa eigenvalue constraint ($m_t$ from
 $m_c, m_b$), the dual mass-charge identity ($m_d$ from $m_s, m_b$),
 the lepton mass-charge identity ($m_\tau$ from $m_e, m_\mu$),
 and the GST relation ($\theta_{12}$ from $m_d, m_s$)
-together determine seven of the Standard Model's thirteen
+together constrain seven of the Standard Model's thirteen
 charged-fermion parameters. The remaining six are $m_u$, $m_e$,
 $m_\mu$, $\theta_{23}$, $\theta_{13}$, and $\delta_{\rm CP}$.
 The entire quark mass spectrum ($m_d$ through $m_t$) descends
@@ -3033,9 +3039,9 @@ of the coupled system ($\chi^2/\text{dof} = 0.12$,
 $p = 0.97$ against PDG values).
 
 \paragraph{7.\ The diquark obstruction and the hadronic superstring.}
-The symmetric $\mathbf{15}$ required by the counting cannot be
-realized as a $qq$ composite (by a kinematic theorem independent of
-dynamics). The $SO(32)$ adjoint of Type~I string theory provides a
+The symmetric $\mathbf{15}$ requires another exchange label in
+a local spin-zero colour-antitriplet pair. An antisymmetric hypercolour
+index is one possibility. The $SO(32)$ adjoint of Type~I string theory provides a
 natural UV completion containing both the $\mathbf{24}$ and
 $\mathbf{15} \oplus \overline{\mathbf{15}}$; the alternative
 $E_8 \times E_8$ is algebraically blocked. A $\mathbb{Z}_3$ orbifold

@@ -1,225 +1,60 @@
-# Supertrace Decomposed by EM Charge Sector
+# Charge-resolved supertrace in the 16-field example
 
-## Setup
+**Corrected 12 December 2026.** The charged fermion entries of the March calculation were obtained by projecting the mass matrix onto equal charges. This erased every allowed charged Dirac mass. The quadratic supertrace survived the mistake. The claimed charged masslessness, absence of holomorphic mixing and identity for all higher moments do not survive. The old calculation is preserved at [fc9478b](https://github.com/arivero/physres2/blob/fc9478b4f33bb9645a0a4d063774193e1ca91b53/results/supertrace_by_charge.md).
 
-**16 chiral superfields** with NMSSM coupling $\lambda X H_u \cdot H_d$ ($\lambda = 0.72$).
-
-**Superpotential:**
-$$W = \sum_i m_i M^i_i + X(\det M - B\tilde{B} - \Lambda^6) + y_c H_u^0 M^d_d + y_b H_d^0 M^s_s + \lambda X (H_u^0 H_d^0 - H_u^+ H_d^-)$$
+## Scope and normalization
 
-**Soft SUSY breaking:** $V_{\text{soft}} = f_\pi^2 \text{Tr}(M^\dagger M)$, applied to the 9 meson fields only.
+This is a numerical check of the specified canonical polynomial, with the electroweak and strong vector multiplets omitted. It retains unbroken electric charge. Electroweak completion and the kinetic metric of the confined variables are additional inputs. The diagonal background is **not stationary** for the potential being differentiated. The eigenvalues below are curvatures there, not a physical spectrum.
 
-**EM charges:** $Q(u)=2/3$, $Q(d)=Q(s)=-1/3$. Mesons: $Q(M^i_j) = Q_i - Q_j$. Baryons: $Q(B)=Q(\tilde{B})=0$.
+Use dimension-one chiral coordinates $\Phi,X,B,\tilde B,H_u,H_d$. In terms of the holomorphic meson, baryons and constraint multiplier the convention is $M_{\rm hol}=Z\Phi$, $B_{\rm hol}=Z^2 B$, $\tilde B_{\rm hol}=Z^2\tilde B$, $X_{\rm hol}=X/Z^4$. At $Z=1$ MeV this reproduces the old numerical coefficients with explicit units. The same choice for all conversion scales and a propagating canonical $X$ are assumptions. A Lagrange multiplier without a kinetic term is a different calculation.
 
----
-
-## Charge Sector Decomposition
-
-| Sector | Fields | $n_{\text{fields}}$ | $n_{\text{meson}}$ (soft) |
-|--------|--------|----------|-------------------|
-| $Q = -1$ | Mdu, Msu, Hd- | 3 | 2 |
-| $Q = +0$ | Muu, Mdd, Mds, Msd, Mss, X, B, Bt, Hu0, Hd0 | 10 | 5 |
-| $Q = +1$ | Mud, Mus, Hu+ | 3 | 2 |
+$$
+ W= Z\left(\sum_i m_i\Phi_{ii}+y_c H_u^0\Phi_{dd}+y_b H_d^0\Phi_{ss}\right)
+ +X\left(\frac{\det\Phi}{Z}-B\tilde B-\frac{\Lambda^6}{Z^4}
+          +\lambda(H_u^0H_d^0-H_u^+H_d^-)\right).
+$$
 
----
+Use $\Lambda=300$ MeV, $v=246220$ MeV, $m_i=(2.16,4.67,93.4)$ MeV, $y_c=2540\,{\rm MeV}/v$, $y_b=8360\,{\rm MeV}/v$, $\lambda=0.72$ and $H_u^0=H_d^0=h=v/\sqrt2$. Write $D=\Lambda^6-\lambda h^2 Z^4$ and $c=(D\prod m_i)^{1/3}$. Evaluate at $\Phi_{ii}=c/(m_i Z)$, $X=-Z^4 c/D$, all other entries zero. The only explicit soft term is $f^2\operatorname{tr}\Phi^\dagger\Phi$, $f=92$ MeV.
 
-## Fermion Spectra by Charge Sector
+For real data write $W_2=(W_{ij})$, $S$ for the added Hermitian soft block, $L_{jk}=\sum_i W_i^* W_{ijk}$ and $H=W_2^\dagger W_2+S$. The tadpole norm $\|W_2^\dagger W'+S\phi\|$ is **4.631164372883e+14 MeV³**. A vanishing constraint $W_X$ does not imply a stationary point. Gauge D terms, if present, must also be differentiated.
 
-### $Q = -1$ sector
+## Opposite charges belong together
 
-Fields: Mdu, Msu, Hd-
+The chiral lists are $+=(\Phi_{ud},\Phi_{us},H_u^+)$ and $-=(\Phi_{du},\Phi_{su},H_d^-)$. Their fermionic matrix has off-diagonal block $C=(W_2)_{+-}$, with entries $-X\Phi_{ss}/Z,-X\Phi_{dd}/Z,-\lambda X$. The masses are singular values of $C$. The scalar matrix in the basis $(\phi_+,\phi_-^*)$ has diagonal blocks $H_{++},H_{--}^T$ and off-diagonal block $L_{+-}^*$. For example $L_{ud,du}=-X W_{ss}^*/Z$ when $W_X=0$, where $W_{ss}$ here denotes the first derivative with respect to $\Phi_{ss}$. The neutral real scalar matrices are $H_0\pm L_0$.
 
-**Fermion eigenvalues:**
+| Sector | Curvatures or singular values in increasing order |
+|---|---|
+| Three charged Dirac masses, MeV | 8.714222573778209e-10, 1.143299342283871e-5, 2.286598684567741e-4 |
+| Six charged complex curvatures, MeV² | 7.593767506534571e-19, 7.593767506534571e-19, 8463.999992845497, 8463.999997878509, 8464.000002226062, 8464.000007154765 |
+| Ten neutral Weyl masses, MeV | 1.210308690802529e-9, 1.210308690802529e-9, 4.943711044875626e-4, 4.943711044875626e-4, 7.694726113081007e-4, 7.79643776989668e-4, 0.01041758006474272, 0.01046715527813236, 7.72874059242228e+10, 7.728740592422286e+10 |
+| Twenty neutral real curvatures, MeV² | 1.464847127032132e-18, 1.464847127032132e-18, 1.464847127032132e-18, 1.464847127032132e-18, 6.290041217887418e-7, 6.293812821658482e-7, 1.090572526791839e-4, 1.090575579918482e-4, 8463.998905876159, 8463.998967901451, 8464.000000244403, 8464.000000244403, 8464.000000244403, 8464.000000244403, 8464.000014920825, 8464.000026691975, 5.97334311449471e+21, 5.973343114494719e+21, 5.973343114496469e+21, 5.973343114496478e+21 |
 
-| # | Eigenvalue (MeV) |
-|---|------------------|
-| 1 | +0.0000000000e+00 |
-| 2 | +0.0000000000e+00 |
-| 3 | +0.0000000000e+00 |
+The two meson holomorphic cross terms are 7.154634154498e-6, 2.173776405793e-6 MeV². The calculation retains the sign of each curvature.
 
-**Scalar mass-squared eigenvalues:**
+## Quadratic and quartic moments
 
-| # | $m^2$ (MeV$^2$) | Status |
-|---|------------------|--------|
-| 1 | +0.0000000000e+00 | OK |
-| 2 | +0.0000000000e+00 | OK |
-| 3 | +8.4640000000e+03 | OK |
-| 4 | +8.4640000000e+03 | OK |
-| 5 | +8.4640000000e+03 | OK |
-| 6 | +8.4640000000e+03 | OK |
+Count real scalars with weight one and Weyl fermions with weight minus two. Each charged complex scalar counts twice, each charged Dirac fermion with weight minus four. The conjugate charged matrix is not a second list of complex oscillators.
 
-### $Q = +0$ sector
+$$
+ \operatorname{Str} M^2=2\operatorname{tr} S,\qquad
+ \operatorname{Str} M^4=4\operatorname{tr}(W_2^\dagger W_2 S)
+       +2\operatorname{tr} S^2+2\operatorname{tr} L^\dagger L.
+$$
 
-Fields: Muu, Mdd, Mds, Msd, Mss, X, B, Bt, Hu0, Hd0
+| Sector | Str M², MeV² | Str M⁴, MeV⁴ |
+|---|---:|---:|
+| Neutral | 84640.0 | 2.022335350995604607318e+26 |
+| Both charged signs | 67712.0 | 5.731143680035491957187e+8 |
+| Total | 1.52352e+5 | 2.022335350995604613049e+26 |
 
-**Fermion eigenvalues:**
+Charged fourth moment minus the soft-only value $8 f^4$ is 0.003549195718734 MeV⁴.
 
-| # | Eigenvalue (MeV) |
-|---|------------------|
-| 1 | -7.7287405924e+10 |
-| 2 | -1.0417580065e-02 |
-| 3 | -7.6947261131e-04 |
-| 4 | -4.9437110449e-04 |
-| 5 | -1.2103086908e-09 |
-| 6 | +1.2103086908e-09 |
-| 7 | +4.9437110449e-04 |
-| 8 | +7.7964377699e-04 |
-| 9 | +1.0467155278e-02 |
-| 10 | +7.7287405924e+10 |
+## A current insertion differs from a charge-squared weight
 
-**Scalar mass-squared eigenvalues:**
+The neutral and charged parts are $10 f^2$ and $8 f^2$. The full $18 f^2$ depends on assigning the same mass squared to all nine complex meson entries. This counts nine matrix entries, three on the diagonal. It gives no individual pion–muon splitting.
 
-| # | $m^2$ (MeV$^2$) | Status |
-|---|------------------|--------|
-| 1 | -3.1536890747e-07 | OK |
-| 2 | +1.4648471270e-18 | OK |
-| 3 | +1.4648471270e-18 | OK |
-| 4 | +1.4648471270e-18 | OK |
-| 5 | +1.4648471270e-18 | OK |
-| 6 | +1.4490912609e-06 | OK |
-| 7 | +1.0823747261e-04 | OK |
-| 8 | +1.1000200264e-04 | OK |
-| 9 | +8.4624418225e+03 | OK |
-| 10 | +8.4624418225e+03 | OK |
-| 11 | +8.4638338065e+03 | OK |
-| 12 | +8.4639764515e+03 | OK |
-| 13 | +8.4640234947e+03 | OK |
-| 14 | +8.4641641627e+03 | OK |
-| 15 | +8.4655581780e+03 | OK |
-| 16 | +8.4655581780e+03 | OK |
-| 17 | +5.9733431145e+21 | OK |
-| 18 | +5.9733431145e+21 | OK |
-| 19 | +5.9733431145e+21 | OK |
-| 20 | +5.9733431145e+21 | OK |
+At zero Fayet–Iliopoulos source the chiral traces $\operatorname{tr}Q$ and $\operatorname{tr}(QS)$ vanish. Those are the relevant linear charge weights in an Abelian D tadpole. The charged $Q^2$-weighted supertrace $8 f^2$ can be nonzero without an FI term. Generic soft scalar masses can do this in other supersymmetric models too.
 
-### $Q = +1$ sector
+For the formal replacement $S\mapsto S+\xi Q$ the two **chiral-coordinate** contributions to $2\operatorname{tr}S$ are $4 f^2\pm6\xi$. Their signed difference is an insertion in the original basis. Physical charged particles and their antiparticles have equal mass spectra. The physical block contains both signs of the shift. This is a formal insertion with no stability assumption. Its trace stays fixed, and the change in its fourth moment is $12\xi^2$ here.
 
-Fields: Mud, Mus, Hu+
-
-**Fermion eigenvalues:**
-
-| # | Eigenvalue (MeV) |
-|---|------------------|
-| 1 | +0.0000000000e+00 |
-| 2 | +0.0000000000e+00 |
-| 3 | +0.0000000000e+00 |
-
-**Scalar mass-squared eigenvalues:**
-
-| # | $m^2$ (MeV$^2$) | Status |
-|---|------------------|--------|
-| 1 | +0.0000000000e+00 | OK |
-| 2 | +0.0000000000e+00 | OK |
-| 3 | +8.4640000000e+03 | OK |
-| 4 | +8.4640000000e+03 | OK |
-| 5 | +8.4640000000e+03 | OK |
-| 6 | +8.4640000000e+03 | OK |
-
----
-
-## Quadratic Supertrace per Charge Sector
-
-**Analytic result (exact):**
-
-$$\text{STr}_Q[M^2] = 2 \, \text{Tr}(M^2_{\text{soft}}|_Q) = 2 \, n_{\text{meson}}(Q) \, f_\pi^2$$
-
-This is exact because in $\text{STr} = \text{Tr}(m^2_R + m^2_I) - 2\text{Tr}(m^2_f)$,
-the $W^2$ contributions cancel between scalars and fermions, and the holomorphic
-contribution $M^2_{\text{hol}}$ cancels between R and I scalar components.
-The soft mass is the only surviving term.
-
-| $Q_{\text{em}}$ | $n_{\text{meson}}$ | $\text{STr}_Q / f_\pi^2$ | Value (MeV$^2$) |
-|---------|-----------|--------------------------|-----------------|
-| $-1$ | 2 | 4 | 33856.0 |
-| $+0$ | 5 | 10 | 84640.0 |
-| $+1$ | 2 | 4 | 33856.0 |
-| **Total** | **9** | **18** | **152352.0** |
-
----
-
-## EM-Weighted Supertraces
-
-$$\sum_Q Q_{\text{em}} \cdot \text{STr}_Q[M^2] = (+1)(4) + (-1)(4) + (0)(10) = 0$$
-
-$$\sum_Q Q_{\text{em}}^2 \cdot \text{STr}_Q[M^2] = (1)(4) + (1)(4) + (0)(10) = 8 f_\pi^2$$
-
-Numerically: $\sum Q^2 \cdot \text{STr}_Q = 67712.0$ MeV$^2 = 8 f_\pi^2$.
-
-The first sum vanishes by charge conjugation symmetry of the soft sector
-(equal number of $Q=+1$ and $Q=-1$ mesons with equal soft masses).
-
-The second sum gives $8 f_\pi^2$ --- a nonzero electromagnetic supertrace.
-In the MSSM, $\sum Q^2 \cdot \text{STr}[M^2] = 0$ when there is no EM D-term.
-Here the nonzero value reflects the fact that soft breaking is applied
-only to mesons (which carry EM charge), not to the Higgs fields or X, B, $\tilde{B}$.
-
----
-
-## Quartic Supertrace $\text{STr}[M^4]$
-
-$$\text{STr}[M^4] = 4 \text{Tr}(W^2 M_{\text{soft}}) + 2 \text{Tr}(M_{\text{hol}}^2) + 2 \text{Tr}(M_{\text{soft}}^2)$$
-
-| Term | Value (MeV$^4$) |
-|------|-----------------|
-| $4\text{Tr}(W^2 M_{\text{soft}})$ | +2.022335e+26 |
-| $2\text{Tr}(M_{\text{hol}}^2)$ | +3.061626e+19 |
-| $2\text{Tr}(M_{\text{soft}}^2)$ | +1.289507e+09 |
-| **Total** | **+2.022335e+26** |
-
-Per-sector:
-
-| $Q_{\text{em}}$ | $\text{STr}_Q[M^4]$ (MeV$^4$) | $\text{STr}_Q[M^4] / f_\pi^4$ |
-|---------|-------------------------------|--------------------------------|
-| $-1$ | +2.865572e+08 | +4.000000 |
-| $+0$ | +2.022335e+26 | +2822941407737450496.000000 |
-| $+1$ | +2.865572e+08 | +4.000000 |
-
-**Total:** $\text{STr}[M^4] = +2.022335e+26$ MeV$^4$
-
-Unlike $\text{STr}[M^2]$, the quartic supertrace does **not** reduce to a pure soft-mass expression
-in general. It receives contributions from $W^2 M_{\text{soft}}$ (fermion masses crossed with soft breaking)
-and $M_{\text{hol}}^2$ (Yukawa-induced F-term splittings).
-
-**Charged sectors are special:** For $Q = \pm 1$, all fermion eigenvalues vanish
-and all holomorphic splittings vanish (because the off-diagonal meson pairs $M^a_c, M^c_a$
-carry opposite charges and are split across different sectors). The only nonzero scalar
-masses are exactly $m^2 = f_\pi^2$. Consequently, for the charged sectors:
-$$\text{STr}_{Q=\pm 1}[M^{2n}] = 4 f_\pi^{2n} \quad \text{for all } n \geq 1$$
-
-The quartic supertrace is dominated by the $Q=0$ sector, where the $4\text{Tr}(W^2 M_{\text{soft}})$
-term is enormous ($\sim 2 \times 10^{26}$ MeV$^4$) due to the ultra-heavy X--meson modes
-at $\sim 7.7 \times 10^{10}$ MeV.
-
----
-
-## Fayet-Iliopoulos D-term
-
-Adding an EM FI term $\xi$, each scalar gets $m^2 \to m^2 + Q_{\text{em}} \xi$.
-
-Per-sector shift:
-$$\text{STr}_Q(\xi) = \text{STr}_Q(0) + 2 n_Q \cdot Q \cdot \xi$$
-
-where $n_Q$ is the number of complex fields with charge $Q$.
-
-| $Q$ | $n_Q$ | $2 n_Q Q$ | Effect |
-|-----|-------|-----------|--------|
-| $-1$ | 3 | -6 | $+(-6)\xi$ |
-| $+0$ | 10 | +0 | unchanged |
-| $+1$ | 3 | +6 | $+(+6)\xi$ |
-
-**Total:** $\sum_Q n_Q Q = +0$ --- the total supertrace is **independent of $\xi$**,
-because the total EM charge of all chiral fields vanishes.
-
-Per-sector, the FI term breaks the degeneracy between $Q=+1$ and $Q=-1$ sectors:
-
-$$\text{STr}_{+1}(\xi) = 4 f_\pi^2 + 6\xi, \qquad \text{STr}_{-1}(\xi) = 4 f_\pi^2 - 6\xi$$
-
-The EM-weighted sums:
-$$\sum_Q Q \cdot \text{STr}_Q(\xi) = 12\xi$$
-$$\sum_Q Q^2 \cdot \text{STr}_Q(\xi) = 8 f_\pi^2$$
-
-The $Q^2$-weighted sum is independent of $\xi$ because $\sum Q^3 n_Q = 0$.
-
----
-
-*Generated by supertrace_by_charge.py*
+[Reproducer](../calculations/supertrace_by_charge.py). With Python 3.10+, SymPy and mpmath run the script from any directory. It computes the derivatives from the polynomial, compares all charged and neutral levels with both full real Hessians, and checks traces at 85 digits. Use --write to regenerate this note.

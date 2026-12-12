@@ -1,3 +1,5 @@
+> **Charge-block correction, 12 December 2026.** This is a historical calculation. For the canonical normalization, treatment of opposite charges and the distinction between curvatures and poles see [the corrected trace](supertrace_by_charge.md) and [the finite one-loop calculation](cw_offdiag_meson.md). The common soft mass alone shifts each canonical real curvature by one copy of the soft squared mass.
+
 # SQCD Seiberg Effective Theory: Mass Spectrum
 
 ## Setup

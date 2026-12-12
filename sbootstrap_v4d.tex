@@ -23,8 +23,20 @@ and SUSY Breaking in the sBootstrap}
 Continues the program of \cite{Rivero2005,Rivero2012}.}}
 \date{March 2026}
 
+\setlength{\emergencystretch}{2em}
 \begin{document}
 \maketitle
+\smallskip
+\begin{quote}\small
+\textbf{Correction of 12 December 2026.}
+This edition revises the mass, supertrace and cancellation discussion.
+The identification of measured particles and the assumed SUSY-breaking
+scale remain hypotheses. Distinguish the canonical sixteen-field example
+from the constrained meson theory. The
+\href{https://github.com/arivero/physres2/blob/main/results/supertrace_by_charge.md}{charge-block calculation}
+gives the normalization and stationarity checks.
+Other parts retain the scope of the \href{https://github.com/arivero/physres2/blob/fc9478b4f33bb9645a0a4d063774193e1ca91b53/docs/sbootstrap_v4d.pdf}{March draft}.
+\end{quote}
 
 \begin{abstract}
 We reformulate the sBootstrap in terms of signed mass charges 
@@ -3174,14 +3186,15 @@ $\langle F_S\rangle = \fpi^2$:
   \tilde m^2 \sim \fpi^2\,.
 \end{equation*}
 %
-The soft scalar mass $\tilde m^2 \sim \fpi^2 \approx (92\MeV)^2$
-generates the universal meson--lepton splitting
-$m^2_{\text{meson}} - m^2_{\text{lepton}} = \fpi^2$.
+The proposed $92\MeV$ soft scale contributes $\tilde m^2$
+to the canonical scalar squared masses. The stronger equation
+$m^2_{\rm meson}-m^2_{\rm lepton}=\fpi^2$ assumes isolated partners
+and negligible additional shifts.
 
 \paragraph{Scope of the Lagrangian.}
-This Lagrangian produces: (i)~the seed Koide condition ($gv/m = \sqrt{3}$
-in the O'Raifeartaigh limit); (ii)~the meson--lepton mass splitting
-($\fpi^2$); (iii)~the $v_0$-doubling condition via the bion K\"ahler
+The proposed inputs include (i)~the seed Koide condition
+$gv/m=\sqrt3$ in the O'Raifeartaigh limit, (ii)~a trial
+meson--lepton splitting $\fpi^2$, (iii)~the $v_0$-doubling condition via the bion K\"ahler
 correction $K_{\text{bion}}$, whose minimum enforces
 $\sqrt{m_b} = 3\sqrt{m_s} + \sqrt{m_c}$; (iv)~the Yukawa couplings for
 the heavy sector; (v)~the $\cos(9\delta)$ potential that selects
@@ -3235,40 +3248,28 @@ texture rather than in confined-phase meson dynamics
 (\S\ref{subsec:ckm_open}).
 
 \paragraph{Particle spectrum and supertrace.}
-The Lagrangian defines a $16\times 16$ fermion mass matrix and a
-$32\times 32$ scalar mass-squared matrix at the Seiberg vacuum.
-The fermion spectrum spans twenty orders of magnitude, from the
-ultra-heavy $X$--$M^s{}_s$ pair at $\sim\Lambda^6/(M_u M_d)
-\sim 8\times 10^{10}\MeV$ down to baryonic fermions at
-$\sim|X_0| \sim 10^{-9}\MeV$.  The off-diagonal meson fermion
-masses follow the inverted seesaw hierarchy $|X_0|\langle M_k\rangle
-\propto 1/m_k$, transmitting the quark mass ratios to the
-confined spectrum.  The supertrace is
-$\text{STr}[M^2] = 2\operatorname{Tr}(M^2_{\text{soft}})
-= 18\,\fpi^2 = 152{,}352\MeV^2$:
-the $W_{IJ}^2$ piece cancels between scalar and fermion sectors,
-and the holomorphic third-derivative piece cancels between real
-and imaginary scalar components, leaving only the nine
-soft meson masses.
-Decomposed by electromagnetic charge, the supertrace
-becomes $\text{STr}_Q[M^2] = 2\,n_Q\,\fpi^2$ where $n_Q$
-counts meson fields with charge~$Q$: $n_0 = 5$, $n_{\pm 1} = 2$.
-The EM-weighted sum $\sum Q_{\text{em}}^2\,\text{STr}_Q = 8\,\fpi^2$
-is nonzero because only mesons carry soft mass; this is the
-electromagnetic trace that connects to the FI
-parameter~(\S\ref{subsec:dterm}).
-The Yukawa-induced $F$-terms ($F_{M^d{}_d} = y_c v/\sqrt{2}$,
-$F_{M^s{}_s} = y_b v/\sqrt{2}$) are nonzero at the seesaw
-vacuum but do not couple to the off-diagonal meson directions:
-$\partial F_{M^d{}_d}/\partial M^u{}_s\big|_{\text{diag}} = 0$
-because the off-diagonal cofactors vanish at a diagonal matrix.
-All six off-diagonal meson masses are positive
-($m^2 \approx 2\fpi^2 = 16{,}928\;\MeV^2$),
-and one-loop Coleman--Weinberg corrections are stabilising
-($\delta m^2_{\text{CW}} \sim 10^{-9}\,m^2_{\text{tree}}$).
+For comparison, take a canonical polynomial with a propagating
+constraint field, sixteen chiral fields in total, and a Hermitian
+soft block $S$ acting equally on the nine meson entries. This
+auxiliary model differs from the constrained theory with a
+nondynamical multiplier and an independent NMSSM singlet.
+With only the indicated soft terms the full tree result is
+\[
+ \operatorname{STr}M^2=2\operatorname{tr}S=18\fpi^2
+       =152{,}352\MeV^2 \qquad(\fpi=92\MeV).
+\]
+The neutral part contributes $10\fpi^2$ and the combined charged
+part $8\fpi^2$. The latter also equals the $Q^2$-weighted moment.
+A Fayet--Iliopoulos tadpole instead has a single charge insertion.
+Oppositely charged chiral entries give Dirac masses. Their
+holomorphic scalar mixing can include a term $W_i^* W_{ijk}$
+even where a first cofactor derivative vanishes. The diagonal
+ansatz used for the numerical example has a nonzero tadpole.
+Its Hessian is an algebra check. The physical spectrum and the
+loop correction require a new stationary-point calculation.
 
 \paragraph{Mass spectrum from the Lagrangian.}
-The mass of each particle is determined by a specific term:
+The table collects the proposed assignments and additional assumptions.
 \begin{center}
 \small
 \begin{tabular}{lll}
@@ -3276,7 +3277,7 @@ The mass of each particle is determined by a specific term:
 Mass & Origin & Equation \\
 \midrule
 $m_{\text{meson}}^2 - m_{\text{lepton}}^2 = \fpi^2$
-  & $\mathcal{L}_{\text{soft}}$: $\tilde m^2 \sim \fpi^2$ & Universal splitting \\
+& $\mathcal{L}_{\text{soft}}$: $\tilde m^2 \sim \fpi^2$ & Trial splitting \\
 $m_c/m_s = (2+\sqrt{3})^2$
   & $W$: O'Raifeartaigh at $gv/m = \sqrt{3}$ & Seed Koide \\
 $\sqrt{m_b} = 3\sqrt{m_s} + \sqrt{m_c}$
@@ -3293,9 +3294,8 @@ $\delta_\ell \bmod 2\pi/3 = 2/9$
 \end{center}
 The first four rows account for six quark masses ($m_u$ and $m_d$ free,
 $m_s$ sets the scale, $m_c$ from seed, $m_b$ from K\"ahler, $m_t$
-external). The meson--lepton splitting is universal across the
-multiplet, and the $D$-term provides the subdominant electromagnetic
-correction.
+external). A common coordinate soft mass can coexist with different
+physical splittings when states mix or their kinetic factors differ.
 
 The parameters of this construction separate into those fixed by
 structure and those that remain free.
@@ -3321,15 +3321,12 @@ K\"ahler potential, nonperturbative effects, or emergent dynamics---it
 is not a tree-level superpotential term.
 
 \paragraph{Fixed by SUSY breaking.}
-The supertrace relation $m^2_\pi - m^2_\mu = \fpi^2$ fixes the
-splitting scale. At the Seiberg vacuum, $F_X = 0$ (SUSY is
-unbroken in the confined sector), but the Yukawa couplings
-produce $F_{H_u} = y_c M^c{}_c$ and $F_{H_d} = y_b M^b{}_b$.
-By the seesaw $y_j M_j = (m_j/v)(C/m_j) = C/v$, these
-F-terms are flavour-universal:
-$F_{H_u} = F_{H_d} = C/v_{\text{EW}} = 290\MeV$.
-The identification $\langle F\rangle \sim \fpi^2$
-links $\Lambda_{\text{QCD}}$ to $m_s$ via the GOR relation.
+The proposed $m^2_\pi-m^2_\mu=\fpi^2$ is a channel assumption.
+The constraint equation alone cannot establish unbroken SUSY.
+Diagonal seesaw products $y_j M_j$ can be equal for
+$y_j\propto m_j$ and $M_j\propto 1/m_j$. Interpreting them as
+physical auxiliary fields of dimension two requires the specified
+matching coefficients and a stationary point.
 
 \paragraph{$D$-term effects on the Koide condition.}
 In $\mathcal{N}=1$ SUSY, $D$-terms shift scalar masses but leave
@@ -3624,7 +3621,7 @@ metric near the origin; obtaining a vacuum also requires the full potential
 and a regular positive metric at its stationary point.
 
 The bion-induced coefficient
-$c_{\text{bion}} = -3\pi^2\,e^{-4\pi/(N_c^2\alpha_s)}\,M^2/\alpha_s^2$
+\[c_{\text{bion}} = -3\pi^2\,e^{-4\pi/(N_c^2\alpha_s)}\,M^2/\alpha_s^2\]
 (where $M^2 = [\prod_f(m_f/\Lambda)]^2$ is the zero-mode mass factor)
 equals $-1/12$ at $\alpha_s = 0.143$ ($S_{\text{bion}} = 9.76$)
 in the ISS model with heavy magnetic quarks ($M^2 = 1$).
@@ -3868,34 +3865,24 @@ Three independent arguments establish this:
 (iii)~the quantum moduli space $\det M - B\tilde B = \Lambda^6$
     is smooth and requires no additional dynamical field.
 
-Because~$X$ is non-dynamical, $F_X = 0$ at the constrained vacuum:
-the equation $\partial W/\partial X = 0$ is a constraint, not an
-$F$-term energy contribution.  The diagonal seesaw vacuum
-$M^i{}_i = C/m_i$ satisfies the constraint exactly, and all
-off-diagonal meson masses are positive:
-\[
-  m^2(M^a{}_b) = 2\fpi^2 + 2\,|X_0|^2 |M_c|^2
-  \approx 2\fpi^2 = 16{,}928\;\MeV^2\,,
-\]
-where the $F$-term contribution $|X_0|^2|M_c|^2$ is at most
-$5\times 10^{-7}\;\MeV^2$ ($10^{-11}$ of the soft term).
-\emph{There are no tachyonic modes in the off-diagonal meson sector.}
+For a nondynamical $X$, its equation imposes the holomorphic
+constraint. At a diagonal point $M_i=C/m_i$ this equation
+alone leaves derivatives of the soft potential along the surface
+untested. Restrict the full Hessian to the tangent space at a
+stationary point, including the second derivative of the constraint
+and the induced metric. In a separate canonical unconstrained
+calculation a term $\fpi^2|\phi|^2$ contributes $\fpi^2$, rather
+than $2\fpi^2$, to each real squared mass. The earlier estimate
+of the Coleman--Weinberg correction from the doubled curvature
+does not establish the sign or the size of the physical shift.
 
-One-loop Coleman--Weinberg corrections are positive
-(stabilising) and suppressed by a factor~$10^{-9}$ relative to
-the tree-level mass.  Moreover, a \emph{fundamental block-diagonal
-obstruction} prevents cross-flavour meson mixing: the $6\times 6$
-off-diagonal mass matrix decomposes into three independent
-$2\times 2$ blocks for conjugate pairs $(M^a{}_b,\,M^b{}_a)$,
-and this structure is preserved by all single-trace polynomial
-K\"ahler invariants.  The physical reason is index contraction:
-at a diagonal vacuum, each $M^a{}_b$ can only contract with its
-conjugate $M^b{}_a$, never with a field from a different
-flavour pair.  Cross-pair mixing would require non-perturbative
-(instanton-generated) K\"ahler corrections or physics beyond the
-confined-meson effective theory.
+With exact vector flavour charges and a diagonal stationary
+background, distinct charged flavour pairs cannot mix at quadratic
+order. Breaking these charges, either explicitly or spontaneously,
+changes the argument. Absence of mixing at one point does not
+establish local or global stability.
 
-Although the off-diagonal meson vacuum is exactly diagonal, the
+At a diagonal background the
 seesaw structure $M_i = C/m_i$ naturally embeds the
 Gatto--Sartori--Tonin relation.  If a perturbation (from any source)
 were to generate off-diagonal condensates $\epsilon_{ab}$, the
@@ -3994,7 +3981,7 @@ The frozen bion thus provides a restoring force that opposes the bloom.
 
 \paragraph{Three-instanton driving force.}
 The three-instanton operator
-$\delta W_{3\text{-inst}} = c_3(\det M)^3/\Lambda^{18}$
+\[\delta W_{3\text{-inst}} = c_3(\det M)^3/\Lambda^{18}\]
 arises from the $\mathbb{Z}_{18}$ center symmetry of $SU(3)$ SQCD
 with $N_f = N_c = 3$ (the anomaly coefficient $6N_c = 18$
 breaks $U(1)_{R+2A} \to \mathbb{Z}_{18}$; see the preceding subsection).
@@ -4061,8 +4048,9 @@ algebra or field theory; ``observed'' means an empirical pattern;
 ``assumed'' means an input without derivation.
 
 \begin{center}
-\small
-\begin{tabular}{lll}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{0.46\linewidth}p{0.14\linewidth}p{0.36\linewidth}@{}}
 \toprule
 Claim & Status & Comment \\
 \midrule
@@ -4076,7 +4064,7 @@ Diophantine: $(N,r,s) = (3,3,2)$ unique & Derived & Number theory \\
 Cyclic echo ($t \to c \to s \to \text{stall} \to c$) & Derived & Algebraic necessity \\
 Seed self-dual: $Q(a,b) = Q(1/a,1/b)$ & Derived & Identity for two masses \\
 Cartan angle $\theta = \pi/6 - \delta$ & Derived & Exact trigonometric identity \\
-F-terms flavour-universal: $F = C/v_{\text{EW}}$ & Derived & Seesaw cancellation \\
+Equal products $y_j M_j$ & Conditional & Aligned seesaw inputs \\
 \midrule
 Lepton Koide $Q = 2/3$ to $0.001\%$ & Observed & $2.8\sigma$ after LEE \\
 Meson triple $(-\pi,D_s,B)$ to $0.10\%$ & Observed & $1.1\sigma$ after LEE \\
@@ -4085,7 +4073,7 @@ $\delta_\ell \bmod 2\pi/3 = 2/9$ to 33~ppm & Observed & $3.1\sigma$ after LEE \\
 Casimir $R = 0.22310$ vs $\sin^2\theta_W$ & Observed & Scheme-dependent \\
 Dual Koide $Q(1/m_d,1/m_s,1/m_b) = 0.665$ & Observed & $0.2\%$ from $2/3$; not predictive \\
 GST: $|V_{us}| = \sqrt{m_d/m_s} = 0.224$ & Derived & Tachyon ratio; $0.9\%$ from PDG~\cite{GST1968} \\
-$M_0 \approx \fpi^2/27$ & Observed & $0.04\%$; connects lepton scale to $\fpi$ \\
+$M_0 \approx \fpi^2/27$ & Observed & Numerical only, needs units \\
 $\tan\beta = 1$ & Derived & Mixed triples + $SU(5)_f$ \\
 \midrule
 $m_\pi^2 - m_\mu^2 = f_\pi^2$ (VA relation) & Assumed & 2.2\% match \\
@@ -4096,12 +4084,12 @@ $N_f = 4$ unique in ISS window & Derived & Only integer in $(3, 4.5)$ \\
 ISS vacuum cosmologically stable & Derived & $S_{\text{bounce}} \gg 1$ for $h \sim O(1)$ \\
 ISS CW does not transmit Koide & Derived & $Q_{\text{CW}} \to 1/3$ (affine map) \\
 $c = -1/12$ from bion K\"ahler & Conditional & Coefficient estimate at $\alpha_s = 0.143$ (ISS) \\
-$\text{STr}[M^2] = 18\,\fpi^2$ & Derived & Soft mass only (canonical K\"ahler) \\
+$\text{STr}[M^2] = 18\,\fpi^2$ & Derived & Canonical auxiliary model \\
 $m_h = \lambda_S v/\sqrt{2} = 125\GeV$ & Input & NMSSM singlet $S \neq X$; $\lambda_S = 0.72$ \\
 $\cos(9\delta)$ from $(\det M)^3/\Lambda^{18}$ & Derived & $\mathbb{Z}_{18}$ charge counting \\
 $\mathcal{Q}_{[ij]} \in \overline{\mathbf{10}}$ of $SU(5)_f$ & Derived & Miyazawa algebra \\
 Casimir structural constraints & Assumed & Reverse-engineered \\
-No tachyons: $F_X = 0$ (Lagrange multiplier) & Derived & Block-diagonal obstruction \\
+No tachyons on the constrained branch & Open & Need projected Hessian \\
 GST relation $\sin\theta_C = \sqrt{m_d/m_s}$ & Structural & Seesaw encodes Oakes; not derived \\
 $\mu = \lambda_S\langle S\rangle \sim O(v)$ & Free & Standard NMSSM ($S \neq X$) \\
 K\"ahler cannot generate $Q_\ell = 2/3$ & Derived & Rank invariance of $W_{IJ}$ \\
@@ -4109,9 +4097,9 @@ FCNC: mesons = SM kaons, not extra d.o.f.\ & Noted & Extra SUSY FCNC TBD \\
 $X \neq S$: $\hat\lambda_{\text{Higgs}}/\hat\lambda_{\text{max}} \sim 10^5$ & Derived & Dimensional analysis \\
 O'R--Koide universal (gauge-independent) & Derived & $SU(2)$, $Sp(2)$, $SU(3)$ all give $Q = 2/3$ \\
 $SU(2)$ lepton sector: metastable O'R + Pfaffian & Derived & s-confining, $N_f = 3$ \\
-Seesaw vacuum cosmologically stable & Derived & $S_4 \sim 2 \times 10^7 \gg 400$ \\
+Seesaw lifetime & Open & Require stationary vacuum \\
 $m_B\,B\tilde B$ lifts baryon vacuum, no meson changes & Derived & $m_B \gtrsim 1\;\MeV$ suffices \\
-Adiabatic bion flat on Koide manifold & Derived & $\sum s_k|z_k| = 3v_0$ (identity) \\
+Adiabatic bion flat on Koide manifold & Derived & $\sum s_k|z_k| = 3v_0$ \\
 Bloom driven by $\cos(9\delta)$, stabilised by bion & Derived & Physical $\delta$ within $2.8^\circ$ of $\cos(9\delta)$ min \\
 \bottomrule
 \end{tabular}
@@ -4191,8 +4179,9 @@ elementary singlet, distinct from the Lagrange multiplier~$X$),
 standard $SU(2)_L \times U(1)_Y$ $D$-terms
 (vanishing at $\tan\beta = 1$),
 and soft breaking $V_{\text{soft}} = \fpi^2\,\text{Tr}(M^\dagger M)$.
-The supertrace $\text{STr}[M^2] = 18\,\fpi^2$
-receives contributions only from the nine soft meson masses.
+The term $18\fpi^2$ is the trace contribution of nine
+unconstrained canonical soft meson entries. It must be recomputed
+after projecting onto the physical constrained space.
 The mixed up/down-type Koide triples require $\tan\beta = 1$
 for the mass-level condition to equal a Yukawa-level
 condition---a prediction independently motivated by $SU(5)_f$.
@@ -4204,12 +4193,11 @@ exactly one mass combination.  The self-consistent chain from $m_s$ alone predic
 $m_c = 1{,}301\MeV$, $m_b = 4{,}177\MeV$, and---if
 $Q(c,b,t) = 2/3$ is imposed---$m_t = 171.3 \pm 1.5\GeV$
 (Table~\ref{tab:predictions}).
-The lepton Koide scale satisfies $M_0 \approx \fpi^2/27$
-to $0.04\%$, tying lepton masses to the pion decay constant.
-The Seiberg Lagrange multiplier~$X$ has no kinetic term
-($F_X = 0$), and all off-diagonal meson masses are positive;
-a block-diagonal obstruction in the K\"ahler sector prevents
-cross-flavour condensation at any perturbative order.
+The comparison of the lepton Koide scale with $\fpi^2/27$
+also requires a mass unit to be dimensionally meaningful.
+A nondynamical Seiberg multiplier imposes a constraint. Stability
+and flavour mixing require the projected Hessian and the surviving
+flavour symmetries.
 The seesaw structure nevertheless embeds the Gatto--Sartori--Tonin
 relation $\sin\theta_C = \sqrt{m_d/m_s}$ algebraically,
 so the Cabibbo angle is naturally encoded in the mass hierarchy

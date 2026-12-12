@@ -25,8 +25,20 @@ Manuscript prepared with AI assistance (Claude/Anthropic).
 Continues the program of \cite{Rivero2005}.}}
 \date{March 2026}
 
+\setlength{\emergencystretch}{2em}
 \begin{document}
 \maketitle
+\smallskip
+\begin{quote}\small
+\textbf{Correction of 12 December 2026.}
+This edition revises the mass, supertrace and cancellation discussion.
+The identification of measured particles and the assumed SUSY-breaking
+scale remain hypotheses. Distinguish the canonical sixteen-field example
+from the constrained meson theory. The
+\href{https://github.com/arivero/physres2/blob/main/results/supertrace_by_charge.md}{charge-block calculation}
+gives the normalization and stationarity checks.
+Other parts retain the scope of the \href{https://github.com/arivero/physres2/blob/fc9478b4f33bb9645a0a4d063774193e1ca91b53/docs/paper_experimental.pdf}{March draft}.
+\end{quote}
 
 \begin{abstract}
 The sBootstrap $\mathcal{N}=1$ Lagrangian~\cite{paperIII}, constructed from
@@ -40,21 +52,18 @@ SUSY-effective pion decay constant $\fpi^{\text{SUSY}} = 91.19\MeV$,
 $1.0\%$ below the PDG value.  Using this value in the
 Goldberger--Treiman relation reduces the discrepancy from
 $1.3\%$ to $0.35\%$---a factor 3.8 improvement---and predicts
-$g_{\pi NN} = 13.12$ ($0.3\%$ from experiment).  The quark condensate
-derived from the SUSY Gell-Mann--Oakes--Renner relation gives
+$g_{\pi NN} = 13.12$ ($0.3\%$ from experiment).  The trial pion mass in the
+Gell-Mann--Oakes--Renner relation gives
 $|\qqbar|^{1/3} = 276\MeV$ ($6\%$ from the standard lattice value).
 
-The meson spectrum has off-diagonal scalars at $\sqrt{2}\,\fpi \approx
-130\MeV$ (pions) and diagonal scalars at $\fpi \approx 92\MeV$.
-The diagonal mode, lighter than the pion, is identified with the
-scalar-isoscalar channel and provides a longer-range nuclear attraction
-($2.2\,\text{fm}$) than pion exchange ($1.4\,\text{fm}$), with
-direct implications for the nuclear force at medium range.
-Three mesino Dirac pairs at 11, 230, and 490$\eV$ predict a new
-Yukawa force at $0.4$--$18\,\text{mm}$ range.  The muon mass is
-derived as $m_\mu = \sqrt{m_\pi^2 - \fpi^2} = 104.9\MeV$ ($0.7\%$
-from experiment), making it a prediction rather than a free parameter.
-The Seiberg-dual sector predicts $m_d = 4.60\MeV$ ($0.1\sigma$)
+For the purpose of comparing scales we consider a trial pion mass
+$\sqrt2\,\fpi$ and a putative diagonal scalar at $\fpi$. The canonical
+soft term alone gives the same squared-mass shift to each real scalar.
+A corrected trace analysis therefore treats the two masses as separate
+inputs. The illustrative mesino parameters give nanometre Compton
+lengths. A static nuclear force does not follow from these numbers.
+The conditional relation $m_\mu=\sqrt{m_\pi^2-\fpi^2}$ gives
+$104.9\MeV$ for the quoted input. The Seiberg-dual sector predicts $m_d = 4.60\MeV$ ($0.1\sigma$)
 and $m_s = 95.0\MeV$ ($1.9\sigma$).
 \end{abstract}
 
@@ -105,10 +114,11 @@ experimental programme.
 \label{sec:scale}
 %======================================================================
 
-In the sBootstrap, the pion and the muon belong to the same SUSY
-multiplet: the pion is a scalar meson $M^u_d$ and the muon is its
-fermionic partner (a mesino in the $\mathrm{SU}(2)$ confining
-sector). SUSY-breaking splits the masses:
+As a trial identification take the charged pion to be a component
+of a meson supermultiplet with a muon spinor. A full charged Dirac
+pair needs two complex scalar degrees of freedom. Neglect mixing
+and every shift except an additive scalar mass squared $\fpi^2$
+in the selected channel. This assumption gives
 \begin{equation}
   m_\pi^2 - m_\mu^2 = \fpi^2\,.
   \label{eq:pimu}
@@ -151,39 +161,25 @@ higher-loop CW contributions to the pseudo-modulus.
 
 \subsection{Meson mass matrix}
 
-At the Seiberg vacuum, the meson matrix $M$ acquires a diagonal VEV
-$\langle M^i_j \rangle = v_i\delta^i_j$ with $v_i \propto 1/m_i$
-(the seesaw).  The scalar meson fluctuations split into:
+The three-by-three meson matrix contains six off-diagonal and
+three diagonal complex entries. With canonical kinetic energy write
+$\phi=(R+iI)/\sqrt2$. Then $\fpi^2|\phi|^2=\fpi^2(R^2+I^2)/2$.
+The shift in \emph{each} real squared mass is $\fpi^2$.
+A scalar mass $\sqrt2\,\fpi$ would require another contribution,
+such as a fermion mass $\fpi$ in the same diagonal block or a
+holomorphic splitting. The latter also changes the companion mass.
 
-\begin{center}
-\begin{tabular}{lccl}
-\toprule
-Sector & Count & Mass & QCD identification \\
-\midrule
-Off-diagonal $M^i_j$ & 12 real & $\sqrt{2}\,\fpi \approx 130\MeV$
-  & $\pi^\pm$, $K^\pm$, $K^0$, $\bar K^0$ \\
-Diagonal $\delta M^i_i$ & 6 real & $\fpi \approx 92\MeV$
-  & $\pi^0$, $\eta$, $\eta'$, $\sigma$ \\
-\bottomrule
-\end{tabular}
-\end{center}
-
-The factor $\sqrt{2}$ between off-diagonal and diagonal masses
-is the same ratio appearing in the O'Raifeartaigh $\sigma$--$\pi$
-splitting at $t = \sqrt{3}$.
-
-The pion mass prediction $m_\pi^{\text{pred}} = \sqrt{2}\,\fpi
-= 130\MeV$ agrees with $m_{\pi^0} = 135\MeV$ to $3.7\%$
-and with $m_{\pi^\pm} = 139.6\MeV$ to $6.9\%$.
-The kaon masses ($494$--$498\MeV$) are off by a factor of $\sim 3.8$;
-this reflects that the leading-order soft mass is flavor-universal
-while the physical kaon mass is driven by the large $m_s/m_{u,d}$
-ratio through the flavor-dependent Kähler potential.
+For a separate phenomenological comparison, a trial
+$m_\pi^{\rm trial}=\sqrt2\,\fpi\simeq130\MeV$ is close to
+$135$--$140\MeV$ and well below $494$--$498\MeV$ for the kaons.
+An actual prediction requires canonical normalization and a stationary
+vacuum in the broken theory. The following nuclear estimates are
+conditional on their assumed scalar spectrum.
 
 \subsection{The diagonal mode as the scalar channel}
 
-The six diagonal real modes at $\fpi \approx 92\MeV$ include the
-scalar-isoscalar combination $(M^u_u + M^d_d)/\sqrt{2}$, which carries
+The six real diagonal coordinates include the
+scalar-isoscalar combination $(M^u_u+M^d_d)/\sqrt2$, which carries
 the quantum numbers of the $\sigma$ meson ($f_0$, $I=0$, $J^P=0^+$).
 At $92\MeV$, this mode is lighter than the pion:
 \begin{equation}
@@ -191,14 +187,14 @@ At $92\MeV$, this mode is lighter than the pion:
   \qquad \text{vs.}\qquad
   m_\sigma^{\text{QCD}} = f_0(500)\text{: pole at }400\text{--}550\MeV\,.
 \end{equation}
-The sBootstrap sigma is lighter than the pion and much lighter than
-the broad $f_0(500)$ resonance. Two interpretations are possible:
+This illustrative mass is lower than the physical pion and the
+broad $f_0(500)$ resonance. Two possibilities deserve testing:
 \begin{enumerate}
 \item \textbf{Artifact}: the leading-order soft mass does not capture
 the full dynamics of the scalar-isoscalar channel, which receives large
 corrections from quark loops, $\eta$--$\eta'$ mixing, and the axial
-anomaly.  In this case, $92\MeV$ is a tree-level
-approximation that moves to $\sim 500\MeV$ after quantum corrections.
+anomaly. In this interpretation even the assumed initial value
+$92\MeV$ needs an independent derivation.
 \item \textbf{Prediction}: there exists a narrow scalar state near
 $92\MeV$ that has escaped detection because its width is suppressed
 by SUSY relations.  This would be a dramatic experimental prediction.
@@ -216,13 +212,12 @@ The Gell-Mann--Oakes--Renner relation~\cite{GOR1968}
   m_\pi^2 \fpi^2 = -(m_u + m_d)\,\qqbar
 \end{equation}
 connects the pion mass to the quark condensate.
-In the sBootstrap, the off-diagonal meson mass-squared is $2\fpi^2$
-(the soft mass). Substituting:
+Inserting the separate benchmark $m_\pi^2=2\fpi^2$ gives
 \begin{equation}
-  -(m_u + m_d)\,\qqbar = 2\fpi^4\,,
+  -(m_u+m_d)\,\qqbar=2\fpi^4\,,
   \label{eq:qqbar_susy}
 \end{equation}
-which gives a parameter-free prediction for the chiral condensate:
+so the corresponding conditional condensate estimate is
 \begin{equation}
   |\qqbar|^{1/3}
   = \left(\frac{2\fpi^4}{m_u + m_d}\right)^{1/3}
@@ -234,9 +229,8 @@ The standard lattice value is $|\qqbar|^{1/3} \approx 260\MeV$
 This is consistent given the leading-order approximation: the
 $\sqrt{2}$ factor in $m_\pi^{\text{sB}} = \sqrt{2}\fpi$ versus the
 physical $m_\pi = 135\MeV$ propagates into the condensate estimate.
-With the physical pion mass, GOR gives
-$|\qqbar|^{1/3} = (m_\pi^2 \fpi^2 / (m_u+m_d))^{1/3} = 261\MeV$,
-recovering the standard value.
+Using instead $m_\pi=135\MeV$ with the same quoted denominator
+gives $|\qqbar|^{1/3}\simeq283\MeV$ at this order.
 
 %======================================================================
 \section{The nuclear force: GT, $g_{\pi NN}$, and the NN potential}
@@ -819,36 +813,29 @@ pion--muon superpartnership.
 \label{sec:supertrace}
 %======================================================================
 
-The supertrace of the squared mass matrix at the Seiberg vacuum
-receives contributions only from the soft SUSY-breaking masses
-(the $W_{IJ}^2$ piece cancels between scalar and fermion sectors):
+In a canonical chiral theory let $W_2$ denote the fermion
+matrix, $S$ the explicit Hermitian soft block and $L$ the
+holomorphic scalar block. With real coefficients the two real
+scalar matrices are $W_2^T W_2+S\pm L$. Counting two spin
+states per Weyl fermion gives
 \begin{equation}
-  \boxed{
-    \text{STr}[M^2] = 18\,\fpi^2 = 152{,}352\MeV^2\,.
-  }
+ \operatorname{STr}M^2=2\operatorname{tr}S=18\fpi^2
+       =152{,}352\MeV^2\qquad(\fpi=92\MeV).
 \end{equation}
-The factor $18 = 2 \times 9$: two real components per complex meson,
-nine diagonal entries of the $3 \times 3$ meson matrix.  This is an
-exact, parameter-free prediction.
+This trace needs nine complex meson entries with the common soft
+mass, canonical kinetic terms, and no other contributions in the
+chosen field space. A nonpropagating constraint field must first
+be eliminated. The result is a tree identity under these assumptions.
+An ultraviolet test of a scalar mass would differentiate the
+background-dependent supertrace and include matching to modes outside
+the effective theory.
 
-In terms of hadronic spectroscopy:
-\begin{equation}
-  \sum_{\text{scalar mesons}} m_S^2
-  - 2\sum_{\text{mesinos}} m_F^2
-  = 18\,\fpi^2\,.
-\end{equation}
-With 12 off-diagonal scalars at $2\fpi^2$ each and 6 diagonal scalars
-at $\fpi^2$ each:
-$\sum m_S^2 = 12 \times 2\fpi^2 + 6 \times \fpi^2 = 30\,\fpi^2$.
-The mesino contribution (Section~\ref{sec:mesinos}) is
-$\sum m_F^2 \approx 0.3\MeV^2$, negligible.  So
-$30\fpi^2 - 12\fpi^2 = 18\fpi^2$ after subtracting the fermion
-mass contribution from the supertrace.
-
-Testing this requires measuring the complete low-lying meson scalar
-spectrum and comparing with $18\fpi^2$.  The pion--muon relation
-already tests the off-diagonal piece; the diagonal piece at
-$\fpi \approx 92\MeV$ is the new content.
+The earlier assignment of twelve real scalars at $2\fpi^2$ and six
+at $\fpi^2$ sums to $30\fpi^2$. Subtracting $12\fpi^2$ would require
+$\sum_{\rm Weyl}m_F^2=6\fpi^2$ in a closed block. The eV entries below
+cannot supply that sum. The two estimates cannot be combined into
+a spectroscopic proof of the identity. Neither the individual
+pion--muon difference nor a diagonal pole follows from the trace.
 
 %======================================================================
 \section{The mesino spectrum}
@@ -857,8 +844,10 @@ $\fpi \approx 92\MeV$ is the new content.
 
 \subsection{Masses and hierarchy}
 
-The fermionic superpartners of the off-diagonal mesons form three
-Dirac pairs with masses set by the inverted seesaw:
+As numerical entries in the diagonal-background example with the
+conversion scale $Z=1\MeV$, the three off-diagonal pairs give
+the following approximate singular values. The charged pairs
+connect opposite-charge chiral coordinates.
 
 \begin{center}
 \begin{tabular}{lccc}
@@ -874,35 +863,20 @@ $\psi(M^d_s, M^s_d)$ & $u$ & $2.16\MeV$ & $490\eV$ \\
 
 The hierarchy is inverted relative to quark masses: the mesino pair
 involving the lightest quarks ($u$, $d$) has the \emph{lowest} mass
-(spectator = $s$, the heaviest).  The absolute scale is
-$m_\psi \sim \mu \Lambda^2 / (m_i m_j) \sim 10\eV$.
+(spectator $s$, the heaviest). These entries are sensitive to the
+kinetic matching. Assigning the charged states to the observed
+leptons requires a different spectrum or a mixing mechanism.
 
-\subsection{Long-range force from mesino exchange}
+\subsection{Compton lengths and the exchange channel}
 
-The mesino Compton wavelengths define Yukawa force ranges:
-\begin{center}
-\begin{tabular}{lccc}
-\toprule
-Mesino & Mass & $\hbar c / m_\psi$ & Range \\
-\midrule
-$\psi(ud)$ & $11\eV$ & $1.8 \times 10^7\,\text{fm}$ & $1.8\,\text{cm}$ \\
-$\psi(us)$ & $230\eV$ & $8.6 \times 10^5\,\text{fm}$ & $0.86\,\text{mm}$ \\
-$\psi(ds)$ & $490\eV$ & $4.0 \times 10^5\,\text{fm}$ & $0.40\,\text{mm}$ \\
-\bottomrule
-\end{tabular}
-\end{center}
-
-These ranges (sub-mm to cm) are in the regime probed by torsion-balance
-fifth-force experiments.  The E\"ot-Wash experiment~\cite{Kapner2007}
-bounds new Yukawa forces at $\lambda = 1\,\text{mm}$ to coupling
-$|\alpha| \lesssim 3 \times 10^{-4}$ relative to gravity.
-
-The mesino--nucleon coupling is suppressed by the ISS seesaw
-($\sim m_\psi / \Lambda$), but whether the resulting effective
-coupling exceeds the E\"ot-Wash bound requires a detailed calculation
-of the mesino--nucleon vertex through the confined phase---a task
-analogous to computing the pion--nucleon form factor from QCD.
-
+With $\hbar c=197.327\,\text{eV}\,\text{nm}$, the reduced
+Compton lengths for $11,230,490\eV$ are about
+$17.94,0.858,0.403\,\text{nm}$, respectively. A femtometre
+is $10^{-6}$ nanometres. Moreover, a single fermion cannot couple
+at a fermion-parity preserving vertex to two external nucleons by
+itself. A static potential requires specifying admissible intermediate
+states and their couplings. A torsion-balance prediction at millimetre
+distances does not follow from this table.
 %======================================================================
 \section{The Seiberg-dual sector: down-type quark masses}
 \label{sec:dualkoide}
@@ -935,7 +909,7 @@ organize as a near-Koide triple in the meson-condensate variables
 $1/\sqrt{m_j}$.
 
 %======================================================================
-\section{Summary of predictions and experimental programme}
+\section{Conditional tests}
 \label{sec:summary}
 %======================================================================
 
@@ -948,7 +922,7 @@ Quantity & sBootstrap & Experiment & Discrepancy & Section \\
 \midrule
 $\fpi^{\text{SUSY}}$ & $91.19\MeV$ & $92.07 \pm 0.57\MeV$ & $1.0\%$
   & \ref{sec:scale} \\
-$m_\pi$ (off-diag.) & $\sqrt{2}\,\fpi = 130\MeV$ & $135$--$140\MeV$ & $4$--$7\%$
+$m_\pi$ (trial) & $\sqrt2\,\fpi = 130\MeV$ & $135$--$140\MeV$ & $4$--$7\%$
   & \ref{sec:mesons} \\
 $|\qqbar|^{1/3}$ & $276\MeV$ & $\sim 260\MeV$ & $6\%$
   & \ref{sec:mesons} \\
@@ -960,7 +934,7 @@ $m_\mu$ & $104.9\MeV$ & $105.66\MeV$ & $0.7\%$
   & \ref{sec:muon} \\
 $m_\sigma^{\text{sB}}$ & $92\MeV$ & $f_0(500) \sim 450\MeV$ & open
   & \ref{sec:mesons} \\
-$\text{STr}[M^2]$ & $18\,\fpi^2$ & not yet measured & prediction
+$\text{STr}[M^2]$ & $18\,\fpi^2$ & canonical block & identity
   & \ref{sec:supertrace} \\
 $m_d$ (dual Koide) & $4.60\MeV$ & $4.67 \pm 0.48\MeV$ & $0.1\sigma$
   & \ref{sec:dualkoide} \\
@@ -968,11 +942,11 @@ $m_s$ (dual Koide) & $95.0\MeV$ & $93.4 \pm 0.8\MeV$ & $1.9\sigma$
   & \ref{sec:dualkoide} \\
 \bottomrule
 \end{tabular}
-\caption{Summary of nuclear and hadronic predictions.}
+\caption{Nuclear and hadronic comparisons with the indicated inputs.}
 \end{table}
 
-The sBootstrap Lagrangian produces a coherent set of predictions at
-the nuclear scale:
+The following comparisons depend on the indicated identifications
+and the additional scalar inputs:
 \begin{enumerate}
 \item The Goldberger--Treiman relation, with $\fpi^{\text{SUSY}}$
   instead of $\fpi^{\text{PDG}}$, is $3.8\times$ more accurate.
@@ -982,19 +956,17 @@ the nuclear scale:
   output of the GT relation combined with the SUSY identification
   $\fpi^2 = m_\pi^2 - m_\mu^2$.  It matches experiment to $0.3\%$.
 
-\item The chiral condensate $|\qqbar|^{1/3} = 276\MeV$ is a direct
-  consequence of the GOR relation with SUSY inputs.
+\item The condensate estimate $|\qqbar|^{1/3}=276\MeV$
+  uses the trial pion mass $\sqrt{2}\,\fpi$ in the GOR relation.
 
 \item The muon mass is not free: $m_\mu = \sqrt{m_\pi^2 - \fpi^2}
   = 104.9\MeV$ ($0.7\%$ accuracy), connecting leptonic and hadronic
   scales through SUSY breaking.
 
-\item The diagonal scalar mode at $92\MeV$ provides a medium-range
-  nuclear attraction at $2.2\,\text{fm}$---a testable prediction for
-  the $NN$ potential.
-
-\item The mesino spectrum ($11$--$490\eV$) predicts a new Yukawa force
-  at sub-mm to cm range, accessible to fifth-force experiments.
+\item A diagonal scalar at $92\MeV$ would have a reduced Compton
+  wavelength of $2.14\,\text{fm}$. Its strength requires a vertex.
+\item The illustrative eV fermion masses imply nanometre lengths.
+  No nucleon Yukawa potential is established by these entries.
 
 \item The pion decay phase space is $\propto \fpi^4$ in the SUSY limit:
   the pion lifetime is controlled by the fourth power of the
@@ -1017,16 +989,12 @@ the nuclear scale:
   and is expected to be softer than standard Skyrme parameterizations.
 \end{enumerate}
 
-The most urgent experimental tests are: (a)~measuring or bounding
-a scalar-isoscalar state below $100\MeV$; (b)~improving fifth-force
-limits at $0.1$--$10\,\text{mm}$ range; (c)~lattice QCD computation
-of MSbar quark masses to $1\%$ to test the dual Koide; (d)~a
-precision comparison of $g_{\pi NN}$ and $g_A$ to test whether the
-``correct'' $\fpi$ for the GT relation is $\sqrt{m_\pi^2 - m_\mu^2}$;
-(e)~an R-matrix calculation of $S(E)$ for $d(t,n)\alpha$ with the
-sBootstrap potential to test the low-energy extrapolation;
-(f)~an $\alpha$-cluster model calculation of the Hoyle state energy
-with the $92\MeV$ sigma exchange.
+The next tests are a common-scale lattice mass comparison and
+a calculation of the scalar and fermion residues at a stationary
+vacuum. A nuclear test of a proposed scalar-isoscalar pole also
+requires its coupling to nucleons. The measured pion and muon
+masses provide a trial splitting scale and cannot independently
+test a relation used to define that same scale.
 
 %======================================================================
 \section{Historical note: why not in the 1970s?}
