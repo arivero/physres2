@@ -2,6 +2,21 @@
 
 ## Which cancellations survive compositeness?
 
+[Stationary vacuum and pion logarithms](results/axial-vacuum/README.md) · [PDF](results/axial-vacuum/axial-vacuum.pdf) · [Full Hessian](results/axial-vacuum/stationary.py) · [Constrained branch](results/axial-vacuum/constraint.py)
+
+A smooth supersymmetric quark source with finite axial residue gives only
+a quadratic pion squared mass at an unbroken vacuum. The observed linear
+term needs a different mechanism. A cofactor soft source gives a stationary
+solution, but opens rapid meson decays. A constrained alternative supplies
+a relation between the two axial slopes and tests whether pion logarithms
+and a large scalar splitting can coexist with narrow poles. Its fermions
+remain unidentified.
+
+[DualSM’s electromagnetic test](https://github.com/arivero/dualsm/blob/fa82db7410380d40f8a8030ed9496b2e9973aa4c/papers/COMPOSITE-PHOTINO.md)
+uses the same charged inputs. Arbitrary mixing preserves a subtraction
+in the radiative mass, while the finite mass, Pauli form factor and
+on-shell lifetime impose separate bounds.
+
 [Which charged mesons can be sleptons?](results/cancellations/README.md) · [PDF](results/cancellations/cancellations.pdf) · [Shared pole inputs](results/cancellations/charged.tsv) · [Calculation](results/cancellations/spectrum.py)
 
 The joint review with [DualSM](https://github.com/arivero/dualsm) separates
