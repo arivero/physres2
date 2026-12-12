@@ -52,6 +52,13 @@ two-matrix problem. For six nonrepeating roots the two traces leave at
 most two chains. The exact loop phase for graph 24 in post 346 is
 independent of the up-quark masses. [PDF](results/porter-matrices/porter-matrices.pdf)
 
+[Which relations can family currents test?](results/porter-currents/README.md)
+follows Koide post 219. The coherent pseudomasses need a right-handed
+source. An inclusive alternative forces lepton alignment at equality
+and allows both proposed quark angles with one common family frame.
+A resolved projector then has a minimum up–charm coupling at the
+specified inputs. [PDF](results/porter-currents/porter-currents.pdf)
+
 **Start with the origin of the flavour relation.** The [fixed-meson calculation](results/fixed-meson/README.md) can transmit an input $K(d)=2/3$ to a charged triplet. What selects $d$ and the same normalization for its singlet and octet parts? The earlier [classification](results/mild-susy/README.md) also distinguishes an exact relation throughout a deformation from one holding only at its endpoints.
 
 1. **Derive the two nonet couplings and their mass operator** ([dualsm #8](https://github.com/arivero/dualsm/issues/8)). An untested candidate uses two exchanged triangles of bifundamentals sharing one flavour node. A length-two loop can supply a mass term and a length-three loop a cubic. Test whether singlet and traceless multiplier equations actually leave $Y_\pm=sI\pm H$, $\operatorname{tr}H=0$, with common trace coefficients. Enumerate all permitted contractions and solve for the eliminated fields. The decisive step is to couple a charged pair to one square without spoiling the exchange protection. Equal access to both squares would cancel the term linear in $H$. No brane realization or complete microscopic symmetry has been established.
