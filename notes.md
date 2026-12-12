@@ -1,5 +1,16 @@
 # sBootstrap Program Notes
 
+## Can two down endpoints receive the top coupling?
+
+[The shared charge test and a family selector](results/top-source/README.md) · [PDF](results/top-source/top-source.pdf) · [Calculation](results/top-source/endpoint.py)
+
+The charge-square law of the SO(32) article implies a three-sector
+trace relation if extended to the Higgs response. Matching the lepton
+and down sectors then leaves almost all the top response unexplained.
+The paired point still selects two slots. In the chiral parent a
+family charge allows a unique up Yukawa coupling to these slots.
+The coefficient and the other fermion masses require further dynamics.
+
 ## Can the measured mesons supply the loop cancellation?
 
 [Charm derivatives and the infrared remainder](results/charm-response/README.md) · [PDF](results/charm-response/charm-response.pdf) · [Charm calculation](results/charm-response/charm.py) · [Infrared calculation](results/charm-response/infrared.py)
