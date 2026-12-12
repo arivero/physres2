@@ -84,6 +84,12 @@ The mixed pole residues have opposite signs and the charged fermion
 mass is the mean of the neutral masses in the stated tree theory.
 [PDF](results/porter-sign/porter-sign.pdf) · [Check](results/porter-sign/sign.py)
 
+[When does a squared gap give a Koide spectrum?](results/porter-gaps/README.md)
+follows the older Bogoliubov lead in Koide post 358. Two bands give
+an exact residue correction and a distinction between equal upper
+levels and equal splittings. Fixing the phase at $2/9$ gives a sensitive
+conditional lepton comparison. [PDF](results/porter-gaps/porter-gaps.pdf)
+
 **Start with the origin of the flavour relation.** The [fixed-meson calculation](results/fixed-meson/README.md) can transmit an input $K(d)=2/3$ to a charged triplet. What selects $d$ and the same normalization for its singlet and octet parts? The earlier [classification](results/mild-susy/README.md) also distinguishes an exact relation throughout a deformation from one holding only at its endpoints.
 
 1. **Derive the two nonet couplings and their mass operator** ([dualsm #8](https://github.com/arivero/dualsm/issues/8)). An untested candidate uses two exchanged triangles of bifundamentals sharing one flavour node. A length-two loop can supply a mass term and a length-three loop a cubic. Test whether singlet and traceless multiplier equations actually leave $Y_\pm=sI\pm H$, $\operatorname{tr}H=0$, with common trace coefficients. Enumerate all permitted contractions and solve for the eliminated fields. The decisive step is to couple a charged pair to one square without spoiling the exchange protection. Equal access to both squares would cancel the term linear in $H$. No brane realization or complete microscopic symmetry has been established.
