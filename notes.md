@@ -1,5 +1,17 @@
 # sBootstrap Program Notes
 
+## A chiral model for the matter multiplets
+
+[Composite quarks and leptons](results/chiral-pairs/README.md) · [PDF](results/chiral-pairs/chiral-pairs.pdf) · [Representations](results/chiral-pairs/representations.py) · [Electroweak and loop tests](results/chiral-pairs/vacuum.py)
+
+One chiral hypercolour theory supplies the three ordinary families
+and the additional charge-$4/3$ sector. Each scalar and spinor pair
+comes from one superfield. The weak current and matter loop can both
+be computed. The elementary weak-scale limit fails the measured $Z$
+width and the ultraviolet colour coefficient is problematic. The model
+uses a different 32-dimensional representation from the real SO(32)
+assignment.
+
 ## Odd-parity diquarks and pion thresholds
 
 [Static-source and soft-pion test](results/odd-diquark/README.md) · [PDF](results/odd-diquark/odd-diquark.pdf) · [Spin, flavour and volume checks](results/odd-diquark/soft.py)
