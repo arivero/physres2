@@ -9,6 +9,8 @@ The [pion-to-Ds width test](results/goldstino_width_transfer.md) gives the helic
 
 The [rank-two baryonic vacuum](results/nonet_baryon_branch.md) retains a zero flavour eigenvalue at a shifted soft scale. In the stated local metric a quadratic determinant stabilizes it for small breaking, while a pure cubic gives a saddle. [PDF](results/nonet_baryon_branch.pdf) · [Symbolic check](calculations/nonet_baryon_branch.py)
 
+The [charged-meson construction](results/charged-mesons/README.md) keeps one up flavour and three down flavours. In the specified vacuum the charged cofactor gives a squared mass operator and predicts reciprocal neutral baryon coefficients. A source on the charged fields gives a Koide test for the scalar squared-mass gap divided by twice the fermion mass. The historical assignment and all 89 reassignments fail at equal diagonals. The unequal-diagonal alternative requires an independent mixing measurement. [PDF](results/charged-mesons/charged-mesons.pdf) · [Vacuum and splitting checks](results/charged-mesons/vacuum.py) · [Comparison](results/charged-mesons/gaps.py)
+
 ## Papers to read (chronological since 2006)
 
 ### arXiv
