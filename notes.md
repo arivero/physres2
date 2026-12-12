@@ -1,5 +1,17 @@
 # sBootstrap Program Notes
 
+## When does the string spectrum cancel?
+
+[Open strings, colour and soft breaking](results/string-endpoints/README.md) · [PDF](results/string-endpoints/string-endpoints.pdf) · [Projection](calculations/orientifold_15vs10.py) · [Component calculation](results/string-endpoints/branch.py) · [One-loop test](results/string-endpoints/determinant.py)
+
+On an open-string displacement branch the massive vector and transverse
+chiral sectors have identical nonzero levels. A gaugino mass, one matched
+scalar mass and a trilinear can preserve the entire field-dependent
+one-loop cancellation there. Other choices leave a finite potential.
+An anomalous vector can change the result. The embedding has actual
+quark and lepton candidate strings, mirror states and independent colour
+groups that must still be reduced.
+
 ## Can measured mesons cancel lepton loops?
 
 [One-loop construction](results/pole-loops/README.md) · [PDF](results/pole-loops/pole-loops.pdf) · [All mixing bounds and examples](results/pole-loops/response.py)
