@@ -208,19 +208,19 @@ The tensor product is the mechanism. The group is the container.
 
 ## 5. Clean Projection: Can (15, 3-bar) Appear Without (10-bar, 6)? (Task 5)
 
-### Answer: NO.
+### Scope of the test
 
-This is impossible within any simple Lie group of rank at most 16.
+The following argument is specific to the indicated tensor-product embeddings. It does not exhaust embeddings of rank at most 16.
 
 ### Argument
 
-**Step 1: Source analysis.** The (15, 3-bar) representation can only arise through the identity
+**Step 1: Source analysis.** For the given orthogonal vector the source of the (15, 3-bar) is the identity
 
     wedge^2(V tensor W) = [Sym^2(V) tensor wedge^2(W)] + [wedge^2(V) tensor Sym^2(W)]
 
 applied with V = 5 of SU(5) and W = 3 of SU(3). Both terms are nonzero whenever dim(V) >= 2 and dim(W) >= 2. This identity is an exact decomposition; the two pieces span all of wedge^2(V tensor W). Therefore **(15, 3-bar) and (10-bar, 6) always appear together** from this source.
 
-**Step 2: Uniqueness of source.** The 15 = Sym^2(5) of SU(5) has Dynkin label (2,0,0,0). It arises ONLY from the symmetric square of the fundamental representation. Checked explicitly:
+**Step 2. Selected products.** The 15 = Sym^2(5) of SU(5) has Dynkin label (2,0,0,0). The symmetric square of the fundamental supplies it. Here are several low-dimensional products.
 
 | Product | Result | Contains 15? |
 |---------|--------|-------------|
@@ -232,15 +232,15 @@ applied with V = 5 of SU(5) and W = 3 of SU(3). Both terms are nonzero whenever 
 | 10 tensor 10 | 50 + 45 + 5-bar | No |
 | 24 tensor 24 | 200 + 126 + 126-bar + 75 + 24 + 24 + 1 | No |
 
-No SU(5) tensor product other than Sym^2(5) produces the 15.
+The table is illustrative. For example $15 \otimes 24$ also contains a 15 by the nonzero Lie action.
 
-**Step 3: Exhaustion of simple Lie groups.**
+**Step 3. Examples of simple Lie groups.**
 
 *Exceptional groups:*
 - G2 (rank 2), F4 (rank 4): Cannot contain SU(5) x SU(3) (rank 7). Not relevant.
 - E6 (rank 6, adj = 78): Under SU(5), the adjoint decomposes into {1, 5, 5-bar, 10, 10-bar, 24} only. No 15.
 - E7 (rank 7, adj = 133): Same restriction via E7 -> E6 -> SO(10) -> SU(5). No 15.
-- E8 (rank 8, adj = 248): Simply-laced; only exterior powers of SU(n) appear. No 15.
+- E8 (rank 8, adj = 248) has no joint target in the adjoint. The [30380 supplies one](exceptional_lift.md).
 
 *SU(n):*
 - adj(SU(n)) = n tensor n-bar - 1. Under the tensor product embedding SU(15) -> SU(5) x SU(3):
@@ -275,7 +275,7 @@ The orientifold projection in Type I string theory selects SO(32), not Sp(32), a
 
 ### Conclusion
 
-No simple Lie group of any rank produces (15, 3-bar) in its adjoint without simultaneously producing (10-bar, 6). The two representations are born together from the wedge^2(V tensor W) identity and cannot be separated by any group-theoretic branching rule. Their separation requires a projection mechanism external to the Lie algebra structure (orientifold, orbifold, or other stringy mechanism).
+Within the specified exterior square the two sectors occur together. A universal statement for all ranks would be false. The SU(18) defining representation restricted to (15,1) + (1,3) gives the desired off-diagonal block in its adjoint with no colour sextet. It takes the 15 as input.
 
 ---
 

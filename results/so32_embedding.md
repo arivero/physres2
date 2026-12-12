@@ -32,12 +32,11 @@ sBootstrap core: 24 + 45 + 45̄ + 8 = 122 states ⊂ 496
 = mesons + diquarks + anti-diquarks + gluons
 = composites of the 5 quarks
 
-The quarks determine SO(32), and SO(32) contains exactly their composites.
+The coloured labels suffice for SO(30). The extra singlet has to be justified separately. One possibility uses the [rank-sixteen heterotic lattice condition](exceptional_lift.md).
 
-## Single E₈ Does Not Work
-E₈ has adj = 248. The (24,8) alone needs 192 dimensions.
-Adding diquarks (45+45) = 90 gives 282 > 248.
-→ A single E₈ CANNOT accommodate SU(5)×SU(3). Not Lisi.
+## A single exceptional factor
+
+The (24,8) and the two 45-dimensional sectors together need 282 dimensions, exceeding 248. This is a restriction on that combination of states. A commuting flavour and colour subgroup does exist, for example through SU(9). [The corrected test](exceptional_lift.md) locates the target in higher representations.
 
 ## E₈×E₈ (still investigating)
 2×248 = 496 = dim(adj(SO(32)))

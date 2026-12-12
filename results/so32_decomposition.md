@@ -416,41 +416,13 @@ The answer to the posed question — **does the SO(32) adjoint contain exactly t
 
 ---
 
-## 9. Why E₈ × E₈ Cannot Work
+## 9. The exceptional adjoint and the higher-level construction
 
-### 9.1 The representation theory obstruction
+In the standard $SU(5) \times SU(5)$ branching the adjoint of $E_8$ gives
 
-E₈ has only the adjoint representation (248-dimensional) as its smallest nontrivial representation. Under the standard embedding chain:
+    248 = (24,1) + (1,24) + (10,5-bar) + (10-bar,5) + (5,10) + (5-bar,10-bar).
 
-    E₈ → SU(5) × SU(5)':
-    248 = (24,1) + (1,24) + (10,5-bar) + (10-bar,5) + (5,10) + (5-bar,10-bar)
-
-The SU(5) representations that appear are: **1, 5, 5-bar, 10, 10-bar, 24**. The **15** (symmetric tensor) **never appears** in any E₈ decomposition, regardless of the embedding chain.
-
-This is a theorem: E₈ is simply-laced (all roots have the same length), and its representations decompose into antisymmetric tensors of SU(n) subgroups. The symmetric tensor 15 = S²(5) is not an exterior power and cannot appear.
-
-More precisely: under E₈ → SU(5), only representations corresponding to ∧^k(5) appear: 1, 5, 10, 10-bar, 5-bar, 1 (and the adjoint 24 = 5 ⊗ 5-bar - 1). The symmetric representations S^k(5) are absent.
-
-### 9.2 The standard E₈ → E₆ → SO(10) → SU(5) chain
-
-    E₈ → E₆ × SU(3):    248 = (78,1) + (1,8) + (27,3) + (27-bar,3-bar)
-    E₆ → SO(10) × U(1):  27 = 16 + 10 + 1
-    SO(10) → SU(5):       16 = 10 + 5-bar + 1
-                           10 = 5 + 5-bar
-
-At every level, only antisymmetric tensors of SU(5) appear: 1, 5, 5-bar, 10, 10-bar. The 15 is structurally excluded.
-
-### 9.3 Physical consequence
-
-The diquark spectrum requires 15 = S²(5) for the symmetric flavor pairing (which includes same-flavor diquarks: uu, dd, ss, cc, bb). The E₈ × E₈ heterotic string, despite giving beautiful three-generation models, produces only 10-bar = ∧²(5) for diquarks — the antisymmetric flavor channel that excludes same-flavor pairs.
-
-This is the definitive obstruction: **E₈ × E₈ heterotic gives ∧², while the composite spectrum needs S².**
-
-SO(32) / Type I resolves this because the adjoint ∧²(32) applied to the tensor product 5 ⊗ 3 produces both S²(5) ⊗ ∧²(3) and ∧²(5) ⊗ S²(3) — the symmetric flavor representation paired with antisymmetric color is automatically generated.
-
-### 9.4 Caveat: dualities
-
-Type I SO(32) is S-dual to heterotic SO(32), which is T-dual to heterotic E₈ × E₈ on a non-simply-connected torus. In principle, the same physics could be described in any duality frame. The statement "E₈ × E₈ cannot work" means specifically that the **standard perturbative E₈ × E₈ description** does not produce the 15. A nonperturbative or non-standard embedding might, through duality, reproduce the same spectrum — but then one is effectively working in the SO(32) frame.
+Neither factor contains a 15 here. The earlier inference from this example to every representation was incorrect. The [level-one bound and explicit higher representations](exceptional_lift.md) separate the statements. With commuting flavour and colour the joint target is absent in the two uncompactified adjoints. The 30380 of one factor and the first massive product (248,248) under a diagonal subgroup both contain it. Compactification also admits an explicit winding realization of the enhanced orthogonal currents.
 
 ---
 
@@ -533,4 +505,4 @@ The total target spectrum accounts for 122 of the 496 states. The remaining 374 
 
 The color-sextet pieces (10-bar, 6) and (10, 6-bar) are the natural candidates for orientifold projection: Type I string theory's Ω-projection acts on color indices and can select 3-bar over 6 (or vice versa), keeping precisely (15, 3-bar) while removing (10-bar, 6) from the ∧² sector.
 
-The E₈ × E₈ heterotic string is excluded because E₈ decompositions under SU(5) produce only antisymmetric tensors (1, 5, 10, 10-bar, 5-bar, 24), never the symmetric 15. This is the central representation-theoretic obstruction.
+The discriminant here is the uncompactified adjoint at the massless gauge level. See [the exceptional lift](exceptional_lift.md) for what changes at higher levels and on a circle.

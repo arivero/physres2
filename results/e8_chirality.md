@@ -10,17 +10,9 @@ E₈ → E₆×SU(3): 248 = (78,1) + (1,8) + (27,3) + (27̄,3̄)
 16 of SO(10) → SU(5): 16 = 10 + 5̄ + 1
 Generations from |χ(CY)|/2 = 3 (requires χ = -6)
 
-## THE KEY CONFLICT: 15 vs 10
-**E₈ decomposes into antisymmetric 10 of SU(5), NEVER symmetric 15.**
+## The scope of the adjoint calculation
 
-The sBootstrap requires 15 for diquarks (symmetric flavor — same-flavor
-pairs like uu, dd, ss, cc, bb must exist as scalar composites). The 15
-does NOT appear in any E₈ decomposition chain. This is a genuine,
-irreducible obstruction.
-
-SO(32) resolves this: orientifold projections in Type I strings naturally
-produce symmetric representations. The adjoint 496 contains (15,3̄) + (15̄,3)
-cleanly.
+For the unbroken ten-dimensional gauge currents the joint diquark target is missing from the exceptional adjoints. The previous all-representation exclusion overstated the calculation. The [exceptional lift](exceptional_lift.md) gives two representations containing the target and a separate circle construction. The scores below reflect the original comparison of the direct assignments only.
 
 ## Naturalness Scores
 
@@ -48,12 +40,5 @@ Physical reason: Regge = rotational excitations at fixed flavor;
 Koide = mass hierarchy across generations at fixed spin.
 
 ## Conclusion
-The sBootstrap selects Type I / open string corners of the landscape.
-The 15 vs 10 issue is the central discriminant: E₈ gives antisymmetric,
-sBootstrap needs symmetric. If sBootstrap is correct, it's a non-trivial
-landscape navigation criterion.
 
-However: E₈×E₈ may still be relevant via duality. Type I SO(32) is
-S-dual to Het SO(32), which is T-dual to Het E₈×E₈ on the non-simply-
-connected torus. The sBootstrap content might arise in E₈×E₈ through
-a non-standard embedding (not the standard one).
+The orthogonal construction realizes the scalar labels directly in its adjoint. The exceptional construction can use a diagonal subgroup of a massive product or an enhanced circle spectrum with nonzero winding. Selecting the four-dimensional states and their chirality remains open in each case.

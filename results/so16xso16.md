@@ -132,7 +132,7 @@ This is a trivial consequence of the product structure: adj(G1 x G2) = adj(G1) +
 |-------|:-----:|-----------|-----------------|
 | **SO(32)** | **YES** | 32 = (5,3) + (5bar,3bar) + 2 singlets. wedge^2(5 tensor 3) = (15, 3bar) + (10bar, 6) | None. The identity wedge^2(V tensor W) = Sym^2(V) tensor wedge^2(W) + ... generates 15 from 5 tensor 3. |
 | **SO(16) x SO(16)** | **NO** | 5 and 3 live in separate factors (or separate summands within one factor). No single vector space has 5 tensor 3 structure. | **Dimensional**: (5,3) + (5bar,3bar) needs 30 real dimensions; the vector 16 has only 16. **Structural**: adjoint of product group is sum of adjoints, never mixed. |
-| **E8 x E8** | **NO** | E8 reps decompose into only antisymmetric tensors of SU(5): 1, 5, 10, 10bar, 5bar, 24. Simply-laced roots exclude symmetric tensors. | **Algebraic**: E8 is simply-laced; all reps are exterior powers of fundamental representations of SU(n) subgroups. Sym^2(5) = 15 is structurally excluded. |
+| **E8 x E8** | **NO** | The two adjoints act separately. | [Level-one bound for the joint target](exceptional_lift.md) |
 
 ### The gradient from SO(32) to E8 x E8
 
@@ -140,7 +140,7 @@ The three cases form a hierarchy of obstructions:
 
 1. **SO(32)**: flavor and color are **entangled** in the vector (5 tensor 3 = 15 states per slot). The exterior square identity does the rest.
 2. **SO(16) x SO(16)**: flavor and color are **separated** (either in different factors, or in different summands of one factor). The tensor product structure 5 tensor 3 never appears in any vector representation, so the exterior square identity never fires.
-3. **E8 x E8**: even if one could somehow embed SU(5) x SU(3), the representation theory of E8 forbids symmetric tensors entirely. This is a deeper algebraic obstruction beyond the dimensional one.
+3. **E8 x E8**. The joint target is absent in the uncompactified gauge adjoints. A higher representation or an enhanced circle changes this answer. [Proof and construction](exceptional_lift.md)
 
 ---
 
@@ -290,12 +290,12 @@ For the tensor product embedding (5,3) + (5bar,3bar) + singlets to fit in the ve
 |---|:---:|:---:|:---:|:---:|
 | **Vector contains (5,3)?** | YES: 32 = (5,3)+... | NO: 16 too small | N/A | N/A |
 | **(15,3bar) in adjoint?** | YES | NO | NO | NO |
-| **(15,3bar) in spinors?** | N/A | NO | NO | NO |
-| **(15,1) in Sym^2?** | N/A | YES (135) | YES (135) | NO |
-| **(15,3bar) in any irrep?** | YES (adjoint 120) | YES (1344) | YES (factored: 135 x R2) | NO (never) |
-| **Smallest rep with (15,3bar)** | 120 (adjoint) | 1344 (hook tableau) | (135, 120) = dim 16200 | Does not exist |
-| **Obstruction level** | None | Dimensional (30 > 16) | Structural (product) + Dimensional | Algebraic (simply-laced) |
-| **Physical relevance** | Massless gauge bosons | Massive strings only | Massive strings only | Excluded entirely |
+| **(15,3bar) in spinors?** | N/A | NO | NO | N/A |
+| **(15,1) in Sym^2?** | N/A | YES (135) | YES (135) | Depends on the embedding |
+| **(15,3bar) in any irrep?** | YES (adjoint 496) | YES (1344) | YES (factored: 135 x R2) | YES (30380) |
+| **Example with (15,3bar)** | 496 (adjoint) | 1344 (hook tableau) | (135, 120) = dim 16200 | 30380 |
+| **Obstruction level** | None | Dimensional (30 > 16) | Structural (product) + Dimensional | Uncompactified adjoints |
+| **Physical relevance** | Massless gauge bosons | Massive strings only | Massive strings only | Massive product or circle enhancement |
 
 ### The hierarchy of obstructions
 
@@ -306,13 +306,13 @@ For the tensor product embedding (5,3) + (5bar,3bar) + singlets to fit in the ve
    - **Same-factor embedding** (SU(5) x SU(3) both in one SO(16)): the 135 gives only (15, 1). Getting (15, 3bar) requires the 1344 (hook-tableau irrep), far larger.
    - In neither case does (15, 3bar) appear in the massless string spectrum. It requires massive string states at the string scale.
 
-3. **E8 x E8**: The (15, 3bar) is **algebraically forbidden**. E8 is simply-laced: all representations decompose into only antisymmetric tensors of SU(n) subgroups. Sym^2(5) = 15 never appears in any E8 representation, at any mass level, in any embedding.
+3. **E8 x E8**. The joint target is absent in the uncompactified gauge adjoints. A higher representation or an enhanced circle changes this answer. [Proof and construction](exceptional_lift.md)
 
 ### The discriminant
 
-The appearance of (15, 3bar) in the **massless** spectrum is unique to SO(32). This provides a sharp representation-theoretic criterion:
+For the displayed uncompactified gauge adjoints the result is as follows.
 
-> The symmetric flavor representation 15 = Sym^2(5) of SU(5), paired with the antisymmetric color representation 3bar = wedge^2(3) of SU(3), appears in the massless gauge boson spectrum **only** for the Type I / SO(32) string. Neither SO(16) x SO(16) nor E8 x E8 can produce it at the massless level.
+The joint representation occurs in the SO(32) adjoint. In the exceptional circle description some of these same gauge states carry winding.
 
 ---
 
