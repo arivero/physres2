@@ -59,6 +59,12 @@ and allows both proposed quark angles with one common family frame.
 A resolved projector then has a minimum up–charm coupling at the
 specified inputs. [PDF](results/porter-currents/porter-currents.pdf)
 
+[One flavour current for two strange partners](results/porter-strange/README.md)
+follows pairing post 298. A normalized decuplet current and two nonet
+parent directions can put at most two thirds of the mean strength on
+the two proposed assignments. A coherent four-channel combination
+tests first-order flavour breaking. [PDF](results/porter-strange/porter-strange.pdf)
+
 **Start with the origin of the flavour relation.** The [fixed-meson calculation](results/fixed-meson/README.md) can transmit an input $K(d)=2/3$ to a charged triplet. What selects $d$ and the same normalization for its singlet and octet parts? The earlier [classification](results/mild-susy/README.md) also distinguishes an exact relation throughout a deformation from one holding only at its endpoints.
 
 1. **Derive the two nonet couplings and their mass operator** ([dualsm #8](https://github.com/arivero/dualsm/issues/8)). An untested candidate uses two exchanged triangles of bifundamentals sharing one flavour node. A length-two loop can supply a mass term and a length-three loop a cubic. Test whether singlet and traceless multiplier equations actually leave $Y_\pm=sI\pm H$, $\operatorname{tr}H=0$, with common trace coefficients. Enumerate all permitted contractions and solve for the eliminated fields. The decisive step is to couple a charged pair to one square without spoiling the exchange protection. Equal access to both squares would cancel the term linear in $H$. No brane realization or complete microscopic symmetry has been established.
