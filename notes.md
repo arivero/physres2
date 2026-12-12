@@ -1,5 +1,16 @@
 # sBootstrap Program Notes
 
+## Can the measured mesons supply the loop cancellation?
+
+[Charm derivatives and the infrared remainder](results/charm-response/README.md) · [PDF](results/charm-response/charm-response.pdf) · [Charm calculation](results/charm-response/charm.py) · [Infrared calculation](results/charm-response/infrared.py)
+
+The pion and kaon Higgs form factors demand more positive response
+below the charged D mass if the muon and tau loop moments are matched.
+The charm derivatives give a separate test for any number of extra modes.
+A nonlinear example preserves quark flavour and removes the two
+field-dependent divergences. A finite contribution remains even at
+low momentum. The source and its curvature still need to be derived.
+
 ## When does the string spectrum cancel?
 
 [Open strings, colour and soft breaking](results/string-endpoints/README.md) · [PDF](results/string-endpoints/string-endpoints.pdf) · [Projection](calculations/orientifold_15vs10.py) · [Component calculation](results/string-endpoints/branch.py) · [One-loop test](results/string-endpoints/determinant.py)
