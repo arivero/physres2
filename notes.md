@@ -11,6 +11,8 @@ The [rank-two baryonic vacuum](results/nonet_baryon_branch.md) retains a zero fl
 
 The [charged-meson construction](results/charged-mesons/README.md) keeps one up flavour and three down flavours. In the specified vacuum the charged cofactor gives a squared mass operator and predicts reciprocal neutral baryon coefficients. A source on the charged fields gives a Koide test for the scalar squared-mass gap divided by twice the fermion mass. The historical assignment and all 89 reassignments fail at equal diagonals. The unequal-diagonal alternative requires an independent mixing measurement. [PDF](results/charged-mesons/charged-mesons.pdf) · [Vacuum and splitting checks](results/charged-mesons/vacuum.py) · [Comparison](results/charged-mesons/gaps.py)
 
+The [fixed-meson continuation](results/fixed-meson/README.md) separates three charged mesons from the two-colour sector. A common shift of inverse masses now predicts the lightest neutral baryon gap. A charge-selecting interaction gives the same leading charged fractions and zero neutral response. The canonical finite-source model has a neutral stability threshold near the flavour zero. All 15 observed pseudoscalar partitions fail its equal-diagonal scalar gap test. [PDF](results/fixed-meson/fixed-meson.pdf) · [Stationary branch](results/fixed-meson/stationary.png) · [Calculation](results/fixed-meson/finite_source.py)
+
 ## Papers to read (chronological since 2006)
 
 ### arXiv
