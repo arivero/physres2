@@ -20,7 +20,7 @@
 $\mathcal{N}=1$ $\mathrm{SU}(3)\times\mathrm{SU}(2)$ theory}
 \author{A.~Rivero}
 \institute{Universidad de Zaragoza}
-\date{2026}
+\date{2026 \quad / \quad String and spectrum correction, 12 December}
 
 \begin{document}
 
@@ -94,8 +94,7 @@ Three colours, three generations, five light quarks
 $\to$ $\mathrm{SU}(5)$ flavour symmetry.
 
 \medskip
-Right-handed neutrinos are \emph{required}. Top quark is
-automatically excluded.
+The count assumes right-handed neutrinos. We choose the top as the omitted constituent.
 
 \end{frame}
 
@@ -117,11 +116,10 @@ diquarks ($qq$, colour triplet)
 \bigskip
 \textbf{Anomaly-free} ($A(\mathbf{24})+A(\mathbf{15})+A(\overline{\mathbf{15}})=0$)
 
-\textbf{Asymptotically free} ($b_0 = 31/3$)
+The running depends on all fields charged under the gauge group.
 
 \bigskip
-The symmetric $\mathbf{15}$ (not the antisymmetric
-$\overline{\mathbf{10}}$) is forced by the counting.
+The count calls for $\mathrm{Sym}^2(\mathbf5)=\mathbf{15}$.
 
 \end{frame}
 
@@ -160,7 +158,7 @@ $F_{\Phi_0} = f \neq 0$ \quad$\Longrightarrow$\quad
 SUSY \textbf{necessarily broken}
 
 \bigskip
-Fermion spectrum at vacuum $gv/m = \sqrt{3}$:
+Fermion spectrum at the assumed point $gv/m = \sqrt{3}$
 \begin{equation*}
 \bigl(0,\;\; (2{-}\sqrt{3})\,m,\;\; (2{+}\sqrt{3})\,m\bigr)
 \end{equation*}
@@ -172,7 +170,7 @@ R_{\mathrm{OR}} = \frac{m_+}{m_-}
 = (2+\sqrt{3})^2 = 7 + 4\sqrt{3} \approx 13.93
 \end{equation*}
 
-No free parameters.
+The ratio follows once the background is chosen.
 
 \end{frame}
 
@@ -183,7 +181,7 @@ Write each mass as $m_k = \zch_k^2$ with
 $\zch_k = z_0 + z_k$, $\sum z_k = 0$.
 
 \bigskip
-At $gv/m = \sqrt{3}$, the O'Raifeartaigh vacuum satisfies:
+At the input $gv/m=\sqrt3$, the positive-root seed satisfies
 \begin{equation*}
 \boxed{\langle z_k^2\rangle = z_0^2}
 \qquad\Longleftrightarrow\qquad
@@ -191,13 +189,9 @@ At $gv/m = \sqrt{3}$, the O'Raifeartaigh vacuum satisfies:
 \end{equation*}
 
 \bigskip
-This is a \textbf{theorem} about the superpotential ---
-not an empirical fit.
-
-\medskip
-\textbf{Not an RG attractor:} one-loop RG drives
-$\langle z_k^2\rangle/z_0^2 \to 0$.
-It is a \emph{boundary condition}.
+The identity is algebraic on this branch. The displayed potential
+does not select the input $gv/m=\sqrt3$. A regular vacuum still
+needs to be derived.
 
 \end{frame}
 
@@ -518,8 +512,8 @@ The symmetric $\mathbf{15}$ appears naturally from
 $S^2(\mathbf{5}) \otimes \wedge^2(\mathbf{3})$.
 
 \medskip
-$E_8 \times E_8$ is \textbf{blocked}: only exterior powers
-of $\mathbf{5}$, never $S^2(\mathbf{5})$.
+The joint $(15,\bar3)$ is absent from the ten-dimensional
+$E_8$ currents. Other string sectors remain open.
 
 \end{frame}
 
@@ -527,10 +521,9 @@ of $\mathbf{5}$, never $S^2(\mathbf{5})$.
 \begin{frame}{Open problems}
 
 \begin{enumerate}
-\item \textbf{Diquark obstruction:} Pauli theorem forces
-antisymmetric $\overline{\mathbf{10}}$ for $qq$ composites,
-but the counting requires symmetric $\mathbf{15}$.
-The diquark must be non-composite.
+\item Ordinary two-spinor wave functions give an antisymmetric
+flavour tensor. A static line admits a symmetric negative-parity
+light cloud. Its pole and the odd transition remain open.
 
 \bigskip
 \item \textbf{Bloom mechanism:} The seed $gv/m = \sqrt{3}$ is
@@ -575,8 +568,9 @@ contribution.
   ($\chi^2/\text{dof} = 0.12$, $p = 0.97$)
 
 \bigskip
-\item The theory lives naturally in $\mathrm{SO}(32)$
-  (Type~I string), not $E_8 \times E_8$
+\item The $SO(32)$ branching supplies the labels. The projected
+spectrum still contains mirrors and extra colour directions.
+
 \end{itemize}
 
 \end{frame}
@@ -722,196 +716,134 @@ seven parameters eliminated
 \end{frame}
 
 %-------------------------------------------------------------
-\begin{frame}{Backup: why $\mathrm{SO}(32)$ and not $E_8 \times E_8$?}
+\begin{frame}{Which representations are present?}
+The real 32 has the complex polarization
+\[
+ 16=(5,3)+(1,1).
+\]
+Already the $SO(30)$ sector contains
+\[
+ \wedge^2(5,3)=(15,\bar3)+(10,6).
+\]
+The two terms share a phase when a Wilson line commutes with the
+entire flavour and colour action.
 
-The symmetric $\mathbf{15} = S^2(\mathbf{5})$ is the key test.
+\medskip
+In one $E_8$ current algebra the two induced levels satisfy
+\[
+ 24k/(k+5)+8l/(l+3)\le8 .
+\]
+This forces $k=1$ and excludes the joint $(15,\bar3)$ from the
+adjoint. Higher states and circle enhancements are separate tests.
+\end{frame}
 
-\bigskip
-\textbf{$\mathrm{SO}(32)$:} $\;\mathbf{16} = (\mathbf{5},\mathbf{3})
-\oplus (\mathbf{1},\mathbf{1})$ \quad ($5\times 3 + 1 = 16$)
+\begin{frame}{Type I on a threefold orbifold}
+On all 32 D9 labels, with $\omega=e^{2\pi i/3}$,
+\[
+ \gamma_\theta={\rm diag}(I_8,\omega I_{12},\omega^2 I_{12}),
+ \qquad {\rm Tr}\,\gamma_\theta=-4 .
+\]
+The open algebra is that of $SO(8)\times U(12)$. Three internal
+oscillators give three copies of
+\[
+ \psi=(8,\overline{12}),\qquad \chi=(1,66).
+\]
+\begin{itemize}
+\item $\psi$ contains candidates for a full family, plus mirrors
+and additional colour channels.
+\item The disk cubic $\epsilon_{ijk}\psi_i\psi_j\chi_k$
+gives a zero and two equal singular values for one Higgs direction.
+\item A photon-preserving link between both endpoint colour groups
+still needs dynamics.
+\end{itemize}
+\small\href{https://arxiv.org/abs/hep-th/0006049}{Cveti\v c and Langacker, Eqs.~(5)--(12)}
+\end{frame}
 
-$\wedge^2[(\mathbf{5},\mathbf{3})]
-= \underbrace{(S^2\mathbf{5},\wedge^2\mathbf{3})}_{(\mathbf{15},\bar{\mathbf{3}})}
-\oplus (\wedge^2\mathbf{5}, S^2\mathbf{3})$
+\begin{frame}{Which soft breaking still cancels?}
+For a nonzero common squared level $a$ on a flat displacement,
+let $s=p_E^2$. The open-sector determinant ratio is
+\[
+ \frac{(s+a+p)(s+a+q)-|A|^2a}{(s+a)^2+M^2s}.
+\]
+\begin{itemize}
+\item $M$ is the gaugino mass, $p,q$ transverse soft squared
+masses and $A$ the trilinear coefficient.
+\item The field-dependent logarithm cancels if
+$p+q+|A|^2=2M^2$.
+\item At $p=0$, $q=|A|^2=M^2$ the ratio is one at every momentum.
+A mass for the anomalous vector can leave a finite threshold.
+\end{itemize}
+\medskip
+\href{https://github.com/arivero/physres2/blob/0152f651636e43c49c7916fd9791ad55171d6844/results/string-endpoints/README.md}{Full spectrum and displacement test}
+\end{frame}
 
-The $\mathbf{15}$ appears naturally: overall antisymmetry of
-the composite index forces symmetric flavour $\times$
-antisymmetric colour.
+\begin{frame}{Neutrino mixing as an open question}
+\small
 
-\bigskip
-\textbf{$E_8 \times E_8$:} Every $E_8$ decomposition under
-$\mathrm{SU}(5)$ yields only exterior powers
-($\mathbf{5}$, $\overline{\mathbf{10}}$, $\mathbf{24}$, \ldots).
+The proposed $s$-confining sector supplies three composite labels.
+A symmetric interaction alone does not determine the mixing angles.
 
-$S^2(\mathbf{5}) = \mathbf{15}$ is \textbf{algebraically forbidden}.
+\medskip
+\begin{itemize}
+\item The cubic product $L_1 L_2 L_3$ treats the three labels
+symmetrically.
+\item The measured mixing matrix depends on charged and neutral
+fermion eigenvectors in the same weak basis.
+\item The Goldstino direction and the kinetic normalization must
+be determined at a stationary point.
+\end{itemize}
 
-\bigskip
-$\Longrightarrow$ If the sBootstrap is correct,
-string theory must be Type~I / heterotic $\mathrm{SO}(32)$.
+\medskip
+The \href{https://github.com/arivero/physres2/blob/1116208b43b3d7bd4e57ff7b412dfa7eaa4de03c/results/chiral-pairs/README.md}{chiral pair example}
+uses oscillation data as inputs. Deriving these angles is open.
 
 \end{frame}
 
 %-------------------------------------------------------------
-\begin{frame}{Backup: a Type~I construction}
+\begin{frame}{A possible top--neutrino duality}
+\small
 
-Type~IIB on $T^6/\mathbb{Z}_3$ with orientifold~$\Omega$.
-
-\medskip
-Chan-Paton embedding on 16 D9-brane pairs:
-\begin{equation*}
-\gamma_\theta = \mathrm{diag}(\omega\cdot\mathbb{1}_5,\;
-  \omega^2\cdot\mathbb{1}_5,\; \mathbb{1}_3,\; \mathbb{1}_3)
-\qquad (\omega = e^{2\pi i/3})
-\end{equation*}
-
-Twisted tadpole: $\mathrm{Tr}(\gamma_\theta)
-= 5\omega + 5\omega^2 + 6 = 1$ \quad\checkmark
-
-\bigskip
-\begin{columns}[T]
-\column{0.5\textwidth}
-\textbf{What works:}
-\begin{itemize}
-\item Gauge group $\mathrm{SU}(5)_f \times \mathrm{SU}(3)_c$
-\item Three chiral generations from $\mathbb{Z}_3$
-\item $5\times 3 + 1 = 16$ is self-referential
-\item $\mathrm{SU}(3)$ root lattice: minimal triangle
-  area $\sqrt{3}/4$ \\ (candidate for $gv/m = \sqrt{3}$)
-\end{itemize}
-
-\column{0.5\textwidth}
-\textbf{Open:}
-\begin{itemize}
-\item Chiral spectrum gives antisymmetric $\mathbf{10}$,
-  not symmetric $\mathbf{15}$
-\item String scale $M_s \sim 1\GeV$ requires
-  $\geq 3$ large extra dimensions ($R \sim 0.2\,\mu$m)
-\item Full tadpole cancellation not verified
-\item Orientifold sign for Sp-type projection
-\end{itemize}
-\end{columns}
-
-\end{frame}
-
-%-------------------------------------------------------------
-\begin{frame}{Backup: PMNS and neutrino mixing}
-
-The theory provides \textbf{one} neutrino mass mechanism:
+A speculative electric and magnetic assignment exchanges which
+fermion acquires a mass.
 
 \medskip
-\begin{itemize}
-\item $\mathrm{SU}(2)$ sector has 4 fermions:
-$\psi_{X_L}$ (goldstino), $\psi_{L_2}$ (pseudo-modulus),
-$\psi_{L_1,L_3}$ ($\to \mu, \tau$)
-\item $\psi_{L_2}$ gets CW mass $\sim 50\,\text{meV}$
-from $W_{\rm dyn} = L_1 L_2 L_3/\Lambda_L^3$
-\end{itemize}
-
-\bigskip
-\textbf{Why large PMNS angles are natural here:}
-
-\medskip
-The $s$-confining superpotential $L_1 L_2 L_3/\Lambda_L^3$
-is \textbf{$S_3$-symmetric} --- it treats all three composites
-democratically.
-
-\medskip
-Contrast with quarks: the Seiberg seesaw $\langle M_j\rangle = C/m_j$
-creates a \emph{hierarchical} texture $\to$ small CKM angles.
-
-\medskip
-\textbf{Same Lagrangian} explains both:
-\begin{center}
-\begin{tabular}{lll}
-\toprule
-Sector & Confinement & Mixing \\
-\midrule
-Quarks ($\mathrm{SU}(3)$) & Seiberg seesaw (hierarchical)
-  & small CKM \\
-Leptons ($\mathrm{SU}(2)$) & $s$-confinement (democratic)
-  & large PMNS \\
-\bottomrule
-\end{tabular}
-\end{center}
-
-\end{frame}
-
-%-------------------------------------------------------------
-\begin{frame}{Backup: top--neutrino duality}
-
-\textbf{Conjecture}: the top and neutrino are ``dual'' particles ---
-one gets mass in each frame of the electric-magnetic duality.
-
-\bigskip
 \begin{center}
 \begin{tabular}{lll}
 \toprule
 Frame & Top & Neutrino \\
 \midrule
-Electric & Dirac mass ($y_t \sim 1$) & massless \\
-Magnetic & massless & Majorana ($\sim (m/\Lambda_L)^6$) \\
+Electric & Dirac mass & massless \\
+Magnetic & massless & Majorana mass \\
 \bottomrule
 \end{tabular}
 \end{center}
 
-\bigskip
-Both sit \textbf{outside} the main composite spectrum:
-\begin{itemize}
-\item Top = Chan-Paton singlet (the ``$1$'' in $5\times 3 + 1 = 16$)
-\item Neutrino = pseudo-modulus of SU(2) $s$-confinement
-\end{itemize}
+The top is outside the chosen constituent list but still carries colour.
+An electrically neutral Chan--Paton singlet cannot represent it.
 
 \medskip
-$D{=}11$ SUGRA: $128 = 44 + 84$, graviton $44 = 32 + 12$.
-
-The ``$12$'' = top (electric) or neutrino (magnetic).
-
-\medskip
-The product $m_t \times m_\nu$ should be set by the duality
-scale --- determined by M-theory geometry.
+The counting identity $44=32+12$ gives no mass formula. A duality
+would have to reproduce the physical gauge charges and the fermion
+mass operators.
 
 \end{frame}
 
 %-------------------------------------------------------------
-\begin{frame}{Backup: is this gravity?}
-
-A string at $M_s \sim 1\GeV$ is also a theory of gravity.
-Closed strings $\to$ gravitons.
-
-\bigskip
-\textbf{The puzzle is inverted:} not ``why is gravity so weak?''
-but ``why is $M_{\rm Pl}$ so large compared to the hadronic scale?''
-
-\medskip
-Answer (ADD): extra dimensions.
-$M_{\rm Pl}^2 \sim M_s^{n+2} R^n / g_s^2$
-
-\medskip
-\begin{center}
-\begin{tabular}{ccl}
-\toprule
-Large dims $n$ & $R$ & Status \\
-\midrule
-4 & $\sim 1\;\mu$m & marginally safe \\
-5 & $\sim 12$~nm & safe \\
-6 & $\sim 0.6$~nm & safe \\
-\bottomrule
-\end{tabular}
-\end{center}
+\begin{frame}{Can the string scale be hadronic?}
+On a D9 stack all six compact dimensions enter both actions.
+In the conventions of
+\href{https://arxiv.org/abs/hep-th/0502005}{Blumenhagen et al., Eq.~(3)},
+\[
+ g_4^{-2}=\frac{M_s^6 V_6}{(2\pi)^7g_s},\qquad
+ M_P^2=\frac{M_s^8 V_6}{(2\pi)^7g_s^2}.
+\]
+Eliminating $V_6$ gives $M_P^2=M_s^2/(g_4^2g_s)$.
+At fixed couplings a volume change cannot account for the hierarchy.
 
 \bigskip
-\textbf{What changes:}
-\begin{itemize}
-\item Gravity becomes strong at $\sim 1\GeV$, not $10^{19}\GeV$
-\item KK graviton tower starts at $1/R \sim$~keV--MeV
-\item Moduli stabilisation of the orbifold $\to$ \emph{could} fix
-  the pseudo-modulus at $\sqrt{3}$
-\end{itemize}
-
-\medskip
-We do not claim this is gravity. But if $SO(32)$ is literal,
-it comes with gravity for free.
-
+A QCD flux tube can have a hadronic tension. Connecting its
+excitations to chiral matter still requires the four-dimensional
+charges and transition amplitudes.
 \end{frame}
 
 \setcounter{framenumber}{\value{finalframe}}

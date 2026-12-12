@@ -1,29 +1,10 @@
-# Wilson Line Breaking SU(5)_f → SU(3)'×SU(2)×U(1)_Y
+# Where to look for weak and colour charges
 
-## Result: Quantum number mismatch
+**Correction of 12 December 2026.** [Original working note](https://github.com/arivero/physres2/blob/bdad0c613f6b4ebe5b8c8a706e07ec6fdd261854/results/wilson_line_spectrum.md) · [Projection and loop calculation](string-endpoints/README.md) · [Code](../calculations/orientifold_15vs10.py)
 
-Breaking SU(5)_f by Wilson line produces states with correct SU(2)×U(1)_Y quantum numbers
-BUT wrong SU(3)_c assignments. Only e_R^c matches (it's singlet under both).
-
-## The problem
-SM requires correlated color-electroweak quantum numbers (Q_L is simultaneously 3_c AND 2_L).
-In SU(5)_f × SU(3)_c, states with right (SU(2),Y) are color singlets (from 10,1),
-while color-charged states (from 5̄,3) have wrong Y values.
-
-## Key table
-| SM field | Needed (3_c, 2, Y) | Found? | Problem |
-|----------|-------------------|--------|---------|
-| Q_L | (3, 2, 1/6) | NO | State B is (1_c, 2, 1/6) — right EW, wrong color |
-| u_R^c | (3̄, 1, -2/3) | NO | State A is (1_c, 1, -2/3) — color singlet |
-| d_R^c | (3̄, 1, 1/3) | NO | State D is (3_c, 1, 1/3) — color triplet not antitriplet |
-| L | (1, 2, -1/2) | NO | State E is (3_c, 2, -1/2) — has color |
-| e_R^c | (1, 1, 1) | YES | State C matches exactly |
-
-## Resolution needed
-Wilson line must act on full SO(32), not just SU(5) factor.
-SU(5)_f is gauged in string construction (Chan-Paton), not global.
-The SM embedding requires understanding the full SO(32) breaking chain.
-
-## Note
-This does NOT invalidate the sBootstrap — it means the SM spectrum identification
-requires the full string-theoretic breaking, not a naive factored Wilson line.
+The former Wilson-line table restricted representations of a trial $U(5)\times U(3)$ model that does not follow from the D9 tadpoles. That calculation cannot decide the Standard Model assignment. The corrected [zero-line embedding](string-endpoints/README.md) starts from
+$$
+ 12=(3,2)_{1/6}+(\bar3,1)_{-2/3}+(\bar3,1)_{1/3},
+ \qquad 8=(3,1)_{-1/3}+(\bar3,1)_{1/3}+2(1,1)_0 .
+$$
+It contains a quark doublet in a pair of anticolour ends. Removing its companion and obtaining just one unbroken colour group are separate requirements. The [complete character](string-endpoints/spectrum.tsv) includes the mirror states.

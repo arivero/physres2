@@ -1,30 +1,11 @@
-# CP Embeddings for T⁶/Z₃ Type I — Complete Classification
+# Chan–Paton labels and a commuting Wilson line
 
-## Unique solution: n₁ = n₂ = 5
+**Correction of 12 December 2026.** [Original working note](https://github.com/arivero/physres2/blob/bdad0c613f6b4ebe5b8c8a706e07ec6fdd261854/results/cp_embeddings_z3.md) · [Projection and loop calculation](string-endpoints/README.md) · [Code](../calculations/orientifold_15vs10.py)
 
-The constraints n₁ = n₂ = n (orientifold), Tr = -n + N₀ = 1, 2n + N₀ = 16
-give n = 5, N₀ = 6 as the UNIQUE solution. No other n works.
+The zero-line solution has multiplicities $(8,12,12)$. Relabelling the invariant subspace as two blocks of three in the discarded 16-entry ansatz did not define a Wilson line. An additional holonomy must act on the string states.
 
-## 23 embeddings for N₀ = 6 charge-0 branes
-
-The 6 charge-0 branes can be subdivided in 11 partitions, with multiple
-Ω-action choices per partition. Among all 23 embeddings:
-
-### THE UNIQUE SU(3) EMBEDDING (Case 7):
-γ_θ = diag(ω·1₅, ω²·1₅, 1₃, 1₃)
-- Charge-0 partition: [3, 3]
-- Ω-action: SWAPS the two 3-blocks (Type P)
-- Gauge group: **U(5) × U(3) = SU(5)_f × SU(3)_c × U(1)²**
-- SU(3) is a DIRECT gauge factor
-- This is the sBootstrap gauge group
-
-### Key alternatives:
-- [6]: U(5) × SO(6) ≅ U(5) × SU(4) — SU(3) only as subgroup
-- [5,1]: U(5) × SO(5) — no SU(3) [original proposal]
-- [3,3] self-paired: U(5) × SO(3)² ≅ U(5) × SU(2)² — no SU(3)
-
-### Matter content for Case 7:
-- From charge-1 ↔ charge-2 Ω-swapped pair: SU(5) two-index representation
-  The sign of the orientifold determines symmetric (15) vs antisymmetric (10̄)
-- From charge-0 Ω-swapped pair: U(3) gauge multiplet (9-9 within each)
-  + bifundamentals (5, 3̄) from charge-1/2 ↔ charge-0 strings
+For the standard order-three line, [Cvetič and Langacker, Eqs. (14)–(20)](https://arxiv.org/pdf/hep-th/0006049#page=5) give
+$$
+ U(12-2n)\times SO(8-2n)\times U(n)^3,\qquad n=0,1,2,3,4 ,
+$$
+omitting empty factors and displaying the algebra before the abelian masses. The $n=3$ branch has a triangle of cyclic bifundamentals. The number of complete five-flavour endpoint assignments is a different question. See [the explicit enumeration](string-endpoints/README.md#11--three-oscillator-copies-or-three-endpoint-labels).

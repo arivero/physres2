@@ -35,6 +35,11 @@ scale remain hypotheses. Distinguish the canonical sixteen-field example
 from the constrained meson theory. The
 \href{https://github.com/arivero/physres2/blob/main/results/supertrace_by_charge.md}{charge-block calculation}
 gives the normalization and stationarity checks.
+This revision also corrects the string projection. See the
+\href{https://github.com/arivero/physres2/blob/0152f651636e43c49c7916fd9791ad55171d6844/results/string-endpoints/README.md}{open-string calculation}
+for the full spectrum and the surviving soft loop cancellation.
+The assumed mass-charge seed is a boundary condition. Its vacuum selection
+and the identification of observed particles still require dynamics.
 Other parts retain the scope of the \href{https://github.com/arivero/physres2/blob/fc9478b4f33bb9645a0a4d063774193e1ca91b53/docs/sbootstrap_v4d.pdf}{March draft}.
 \end{quote}
 
@@ -106,11 +111,11 @@ via the same universal mechanism.
 After these constraints, only two to three
 free parameters remain ($m_u$, $m_d$, $m_s$), with $m_u$ and
 $m_d$ connected to the Cabibbo angle via the GST relation.
-The $SO(32)$ adjoint accommodates the sBootstrap representations;
-$E_8 \times E_8$ is blocked because $E_8$ decompositions produce
-only antisymmetric $\mathbf{10}$, never the symmetric $\mathbf{15}$
-required for diquarks. A Diophantine system on
-the scalar content uniquely selects $N=3$ generations.
+The $SO(32)$ adjoint accommodates the desired pair representations.
+The two $E_8$ adjoints lack the same joint flavour and colour
+component. Other string sectors remain possible. A Diophantine
+system conditional on the scalar assignments selects $N=3$.
+
 \end{abstract}
 
 \tableofcontents
@@ -147,14 +152,10 @@ and the breaking structure must generate all three: a light sector
 $(0,s,c) \to (-s,c,b)$ seen in both quarks and mesons, a lepton 
 sector $(e\!\approx\!0, \mu, \tau)$, and a heavy sector $(c,b,t)$ 
 that decouples from meson physics because the top quark does not 
-hadronize. The diquark partners of quarks, needed to complete the 
-SUSY multiplets, fill the symmetric $\mathbf{15} + \overline{\mathbf{15}}$ 
-of $SU(5)$ flavor---the representation produced naturally by the 
-SUSY generator and by the $SO(32)$ decomposition. A kinematic 
-theorem shows that no $J=0$, color-$\bar{3}$ diquark can have 
-symmetric flavor---regardless of orbital angular momentum---so the 
-sBootstrap diquark cannot be a $qq$ composite but must be an
-algebraically or string-theoretically generated object.
+hadronize. The proposed symmetric flavour tensor needs additional
+structure beyond a pair of spin-half constituents with ordinary
+orbital motion. The static-line, hypercolour and string realizations
+test different mechanisms.
 
 Third, \textbf{the Koide condition constrains the superpotential}.
 The O'Raifeartaigh model---the simplest realization of $F$-term
@@ -1100,7 +1101,7 @@ antidiquarks.
 \noindent\textbf{Proposition 1} (Symmetric product is forced).
 \textit{The counting equation \eqref{eq:rr} selects the
 symmetric product $\mathbf{15}$, not the antisymmetric
-$\overline{\mathbf{10}}$.}
+$\mathbf{10}$.}
 
 \medskip
 \noindent\textit{Proof.}
@@ -1235,7 +1236,7 @@ The logical chain is:
 yields three Diophantine equations in $(N, r, s)$.
 \item The unique positive-integer solution is $(3, 3, 2)$:
 three generations, with the symmetric $\mathbf{15}$ forced over
-the antisymmetric $\overline{\mathbf{10}}$.
+the antisymmetric $\mathbf{10}$.
 \item The solution organizes into $SU(5)$ representations
 $\mathbf{24} \oplus \mathbf{15} \oplus \overline{\mathbf{15}}$,
 which are anomaly-free and asymptotically free.
@@ -1259,119 +1260,52 @@ diquarks ($qq$). For five active flavors, the meson matrix gives
 $5 \times 5 = 25$ scalars. The diquarks $[q_i q_j]$ form a 
 representation of $SU(5)_f$:
 \begin{equation}
-\mathbf{5} \otimes \mathbf{5} = \overline{\mathbf{10}}_A 
+\mathbf{5} \otimes \mathbf{5} = \mathbf{10}_A
 \oplus \mathbf{15}_S\,.
 \end{equation}
 
 The symmetric $\mathbf{15}_S$ gives 15 diquarks including 
 same-flavor states $[uu]$, $[dd]$, \ldots, while the antisymmetric 
-$\overline{\mathbf{10}}_A$ gives 10 diquarks with $i \neq j$ only.
+$\mathbf{10}_A$ gives 10 diquarks with $i \neq j$ only.
 
 \subsection{The symmetric representation}
 \label{subsec:sym15}
 
-The sBootstrap SUSY generator acts asymmetrically on the two
-fermion sectors. When it acts on a \emph{lepton}, it produces a
-meson: $\mathcal{Q} \cdot \ell \sim q\bar{q}$. Since the quark and antiquark 
-are distinguishable, the meson lies in the full 
-$\mathbf{5} \otimes \bar{\mathbf{5}} = \mathbf{24} + \mathbf{1}$. 
-There is no Pauli constraint, and the meson spectrum is perfectly 
-reproduced.
+The proposed odd generator would connect a lepton to a meson
+and a quark to the charge-compatible diquark or conjugate.
+An end paired with a conjugate has the content
+$\mathbf5\otimes\bar{\mathbf5}=\mathbf{24}+\mathbf1$.
+Two like ends can supply $\mathrm{Sym}^2\mathbf5=\mathbf{15}$
+or $\wedge^2\mathbf5=\mathbf{10}$. The first possibility includes
+$uu,uc,cc$ at charge $+4/3$. The choice of representation requires
+a physical exchange structure. A supercharge is fermionic, and
+its spin alone does not choose the flavour symmetry.
+The string branching in \cite{Rivero2005} motivates a test of the
+symmetric option.
 
-When it acts on a \emph{quark}, it produces a diquark:
-$\mathcal{Q} \cdot q_i \sim q_i q_j$. The bosonic SUSY generator applied to 
-a single flavor index $i$ naturally produces the \textbf{symmetric} 
-product---the $\mathbf{15}_S$ representation, not the antisymmetric 
-$\overline{\mathbf{10}}$. This is the representation identified 
-in the $SO(32)$ decomposition \cite{Rivero2005}: the adjoint of 
-$SO(32)$ under $SU(5)_f$ decomposes to include the 
-$\mathbf{15} + \overline{\mathbf{15}}$ (diquarks) alongside the 
-$\mathbf{1} + \mathbf{24}$ (mesons).
-
-The 15 includes 5 same-flavor states ($[uu]$, $[dd]$, $[ss]$, 
-$[cc]$, $[bb]$) absent from the $\overline{\mathbf{10}}$. Among 
-these are exotic $+4/3$-charged diquarks such as $[uu]$. The cost: 
-an additional chiral $+4/3$ quark per generation, as identified 
-in \cite{Rivero2005}. Whether these exotic states appear in nature 
-as resonances, or whether they decouple at some high scale, is an 
-open question.
-
-\subsection{The Pauli theorem for scalar diquarks}
+\subsection{The spin-orbital restriction for two quarks}
 \label{subsec:pauli}
+Take just two spin-half constituents with colour, flavour and
+relative orbital motion. A scalar requires $L=S$. Its spin-orbital
+exchange parity is $(-1)^{L+S+1}=-1$ in the two allowed cases
+$(L,S)=(0,0),(1,1)$. The colour antitriplet contributes another
+minus sign. Fermi exchange then requires the antisymmetric flavour
+tensor, $\wedge^2\mathbf5=\mathbf{10}$ for fundamental labels.
 
-The requirement of the symmetric $\mathbf{15}$ conflicts with 
-Fermi statistics---not merely for $L=0$ diquarks, but for 
-\emph{all} scalar diquarks in the color $\bar{3}$ channel, 
-regardless of internal orbital structure.
-
-\medskip
-\noindent\textbf{Theorem.}
-\textit{For a spin-0 ($J=0$) diquark in the color $\bar{3}$ 
-(antisymmetric) representation, the flavor wave function is 
-antisymmetric for \textbf{all} values of the orbital angular 
-momentum $L$ and spin $S$.}
-
-\medskip
-\noindent\textit{Proof.}
-$J = 0$ requires $L = S$ (since $|L - S| \leq J \leq L + S$). 
-The exchange symmetry of the spin-orbital wave function is 
-$(-1)^{L+S+1} = (-1)^{2L+1} = -1$ for all $L$. Combined with 
-the color $\bar{3}$ factor $(-1)$, the non-flavor product is 
-$(-1)(-1) = +1$ (symmetric). Total antisymmetry then requires 
-flavor to be antisymmetric: $\overline{\mathbf{10}}$. \hfill$\square$
-
-\medskip
-This result is purely kinematic---independent of dynamics, 
-binding mechanisms, or spatial extent. No wave function, however 
-extended, can produce a symmetric-flavor scalar diquark in color 
-$\bar{3}$ while respecting Fermi statistics. The key cases:
-
-\begin{center}
-\begin{tabular}{ccccc}
-\toprule
-$L$ & $S$ & Spin-orbital $(-1)^{2L+1}$ & $\times$ Color & Flavor \\
-\midrule
-0 & 0 & $-1$ & $\times\,(-1) = +1$ & must be A \\
-1 & 1 & $-1$ & $\times\,(-1) = +1$ & must be A \\
-2 & 2 & $-1$ & $\times\,(-1) = +1$ & must be A \\
-\bottomrule
-\end{tabular}
-\end{center}
-
-The $L=1$, $S=1$ row closes the ``P-wave diquark'' escape route 
-that might otherwise seem available.
-
-The theorem has a sharp consequence: \textbf{the sBootstrap 
-diquark in the $\mathbf{15}$ cannot be a $qq$ composite.} It 
-must be either:
-\begin{enumerate}
-\item An algebraically generated object---the image of the 
-Miyazawa supercharge \cite{Miyazawa, CattoGursey} acting on 
-an antiquark, whose symmetry is determined by the superalgebra 
-rather than by the statistics of constituent quarks; or
-\item A fundamental string-theoretic object, as in the $SO(32)$ 
-decomposition \cite{Rivero2005}, where the $\mathbf{15}$ 
-arises from the adjoint representation of the gauge group and 
-the open-string diquark is not built from point-like quarks.
-\end{enumerate}
-
-The contrast with the meson sector is instructive. When the 
-SUSY generator acts on a lepton, it produces a meson 
-($q\bar{q}$): the quark and antiquark are distinguishable, 
-no Pauli constraint applies, and the meson spectrum is 
-reproduced without tension. When it acts on a quark, it 
-produces a diquark in the ``wrong'' representation---and the 
-theorem shows this cannot be fixed by any internal structure 
-of a $qq$ pair. The asymmetry between the two SUSY directions 
-is absolute: mesons work as composites; diquarks do not. 
-This is an unresolved obstruction: the sBootstrap requires
-the symmetric $\mathbf{15}$, but QCD composite diquarks cannot
-fill it. The proposed resolutions---Miyazawa supercharges and
-SO(32) string embeddings---are directions for future work, not
-established mechanisms. The diquark sector remains the weakest
-point of the program.
+This conclusion assumes that there is no further exchange index.
+It does not cover every relativistic light cloud in a baryon.
+With a static colour line, $q^T C\gamma_0 q$ has a symmetric
+flavour projection in the colour antitriplet and is a negative-parity
+rotation scalar in that frame. Its leading one-pion component must
+be separated from an isolated pole. See the
+\href{https://github.com/arivero/physres2/blob/bf177a47c7328468d89f7a1b4581d1e49c8b2b47/results/odd-diquark/README.md}{static-line calculation}.
+An additional antisymmetric hypercolour index or the two ends of
+an open string provide other possible realizations.
+For either a diquark or a meson, the transition to the proposed
+fermion still requires a normalized current.
 
 %======================================================================
+
 \section{Two Algebraic Structures}
 \label{sec:two_structures}
 %======================================================================
@@ -1397,12 +1331,11 @@ admits the maximal-subgroup chain
 SO(32) \;\supset\; SU(16) \times U(1)_A
   \;\supset\; SU(5) \times SU(3) \times U(1)_A \times U(1)_B \,.
 \end{equation}
-The first step is the standard embedding $SO(2n) \supset SU(n)
-\times U(1)$; the second decomposes $SU(16)$ under the regular
-subalgebra $SU(5) \times SU(3) \times U(1)_B$.
-Here $SU(5)$ is the Georgi--Glashow unification group and $SU(3)$
-is a \emph{horizontal} (flavor) symmetry acting on the three
-light generations---it is \textbf{not} $SU(3)_c$.
+Here the second inclusion uses a tensor product and a singlet.
+The same representation identity has different possible physical
+uses. In the diquark interpretation $SU(5)$ labels flavour and
+$SU(3)$ labels colour. Assigning the latter to horizontal symmetry
+instead would change the particle identification.
 
 The fundamental $\mathbf{32}$ of $SO(32)$ decomposes as
 \begin{equation}
@@ -1454,7 +1387,7 @@ $(\mathbf{1},\,\mathbf{1})$  & 1   & $0$ & $0$
   & $R_3 \otimes R_4$ \\
 \midrule
 \multicolumn{5}{l}{\textit{Matter sector
-  ($Q_A,\,Q_B \neq 0$, 270 states):}} \\[3pt]
+  ($(Q_A,Q_B)\ne(0,0)$, 270 states):}} \\[3pt]
 $(\mathbf{10},\,\mathbf{6})$  & 60 & $+2$ & $+2$
   & $\wedge^2(R_1)$ \\
 $(\overline{\mathbf{10}},\,\bar{\mathbf{6}})$ & 60 & $-2$ & $-2$
@@ -1480,69 +1413,35 @@ $(\bar{\mathbf{5}},\,\bar{\mathbf{3}})_{-}$ & 15 & $0$  & $-16$
 \subsection{Physical content and the projection problem}
 \label{subsec:so32_open}
 
-Restricting to the adjoint sector $Q_A = Q_B = 0$ and dropping the
-horizontal $SU(3)$ factor, one reads off the $SU(5)$ content:
-\begin{equation}
-\mathbf{24} \;\oplus\; \mathbf{1}\,,
-\end{equation}
-which is precisely the meson/slepton content of the sBootstrap.
-The matter sector at $|Q_A| = 2$ contains
-\begin{equation}
-\mathbf{15} \;\oplus\; \overline{\mathbf{15}}
-  \;\oplus\; \mathbf{10} \;\oplus\; \overline{\mathbf{10}}
-  \;\oplus\; \mathbf{5} \;\oplus\; \bar{\mathbf{5}}\,,
-\end{equation}
-among which the $\mathbf{15} + \overline{\mathbf{15}}$ are
-the symmetric diquarks demanded by the sBootstrap counting
-(\S\ref{subsec:sym15}).
+The joint representations in Table~\ref{tab:496} include
+$(24,1)+(15,\bar3)+(\overline{15},3)$, accounting for 114
+components when colour multiplicities are included. Treating the
+flavour representations alone gives 54 labels. Subtracting that
+number from a count which includes colour mixes conventions.
+There is no established projection of the remaining components
+that yields the observed chiral spectrum.
 
-Thus the sBootstrap representations appear in the $SO(32)$
-adjoint: the $\mathbf{24}$ in the neutral sector ($Q_A\!=\!Q_B\!=\!0$)
-and the $\mathbf{15} \oplus \overline{\mathbf{15}}$ in the matter
-sector ($|Q_A|\!=\!2$). However, the remaining $496 - 54 = 442$
-states (the $\mathbf{10}$, $\overline{\mathbf{10}}$,
-$\mathbf{5}$, $\bar{\mathbf{5}}$, the SU(3)-horizontal copies,
-and the neutral singlets) must be projected out or made massive.
-The mechanism for this projection---whether by an orbifold,
-a GSO-type condition, or a flux background---is an open problem.
+The common phase of the $(5,3)$ block acts in the same way
+on $(15,\bar3)$ and $(10,6)$. A Wilson line commuting with both
+factors cannot use that phase to distinguish them. In the standard
+Type~I $\mathbb Z_3$ orbifold the trace on all 32 labels is $-4$.
+There are three chiral copies of $(8,\overline{12})+(1,66)$
+under $SO(8)\times U(12)$. Candidate pairs, additional colour
+rotations and a calculable one-loop cancellation are described in the
+\href{https://github.com/arivero/physres2/blob/0152f651636e43c49c7916fd9791ad55171d6844/results/string-endpoints/README.md}{projected calculation}.
 
-This embedding was first noted in \cite{Rivero2005}.  Its role
-here is to provide a UV origin for the symmetric $\mathbf{15}$
-that the Pauli theorem (\S\ref{subsec:pauli}) forbids at the
-level of point-particle composites: in the string picture,
-diquarks are open-string states whose symmetry is determined by
-the gauge group, not by Fermi statistics of constituents.
-
-\paragraph{Why $SO(32)$ and not $E_8 \times E_8$.}
-Anomaly cancellation in ten dimensions selects two gauge groups:
-$SO(32)$ and $E_8 \times E_8$. The latter cannot accommodate the
-sBootstrap. Every decomposition of $E_8$ under $SU(5)$ produces
-the antisymmetric $\mathbf{10}$, never the symmetric $\mathbf{15}$:
-the maximal-subgroup chain $E_8 \supset SU(5) \times SU(5)$ gives
-$\mathbf{248} = (\mathbf{24},\mathbf{1}) + (\mathbf{1},\mathbf{24})
-+ (\mathbf{10},\bar{\mathbf{5}}) + (\overline{\mathbf{10}},\mathbf{5})
-+ (\mathbf{5},\mathbf{10}) + (\bar{\mathbf{5}},\overline{\mathbf{10}})$,
-with no $\mathbf{15}$ appearing anywhere.  The obstruction is
-irreducible: it reflects the fact that $E_8$'s simply-laced root
-lattice admits only antisymmetric tensor representations of
-$SU(5)$.  By contrast, $SO(32)$'s adjoint $\mathbf{496} =
-\wedge^2(\mathbf{32})$ naturally contains the symmetric
-$\mathbf{15}$ through the identity
-$\wedge^2(\mathbf{5} \otimes \mathbf{3}) \supset
-S^2(\mathbf{5}) \otimes \wedge^2(\mathbf{3})
-= (\mathbf{15}, \bar{\mathbf{3}})$.  The Type~I realization, where
-quark Chan-Paton factors directly generate $SO(32)$ from
-$5\!\times\!3 + 1 = 16$ endpoint labels, is the most natural home.
-
-The $E_8 \times E_8$ heterotic string is connected to Type~I $SO(32)$
-by a chain of dualities (S-duality to heterotic $SO(32)$, then
-T-duality on a non-simply-connected torus).  These dualities may
-allow the sBootstrap content to appear in the $E_8 \times E_8$ frame
-through a non-standard embedding, but the direct decomposition
-route is blocked by the $\mathbf{15}$ vs.\ $\mathbf{10}$
-obstruction.
+\paragraph{The exceptional comparison.}
+At the level of ten-dimensional gauge currents the $E_8$ adjoint
+cannot supply the joint $(15,\bar3)$ under commuting flavour and
+colour. The induced affine levels obey
+$24k/(k+5)+8l/(l+3)\le8$, forcing $k=1$.
+At index one the squared length $16/5$ of $2\omega_1$ exceeds
+the root projection bound of two. This does not exclude other
+representations or enhanced winding spectra. See the
+\href{https://github.com/arivero/physres2/blob/0152f651636e43c49c7916fd9791ad55171d6844/results/exceptional_lift.md}{exceptional lift}.
 
 %----------------------------------------------------------------------
+
 \subsection{Part B: The Casimir eigenvalue equation}
 \label{subsec:casimir_eq}
 %----------------------------------------------------------------------
@@ -3133,16 +3032,18 @@ $\sqrt{m_b} = 3\sqrt{m_s} + \sqrt{m_c}$
 superpotential combining mass, constraint, and Yukawa terms,
 %
 \begin{equation*}
-  W = \underbrace{\operatorname{Tr}(\hat m\, M)}_{\text{chiral mass}}
+\begin{aligned}
+  W &= \underbrace{\operatorname{Tr}(\hat m\, M)}_{\text{chiral mass}}
     + \underbrace{X\!\left(\det M^{(3)} - B\bar B
       - \Lambda_{\text{eff}}^{6}\right)}_{\text{Seiberg constraint}}
     + \underbrace{c_3\,\frac{(\det M^{(3)})^3}
       {\Lambda_{\text{eff}}^{18}}}_{\text{3-instanton}}
-    + \underbrace{y_c\, H_u\, M^c{}_c
+    \\ &\quad + \underbrace{y_c\, H_u\, M^c{}_c
       + y_b\, H_d\, M^b{}_b
       + y_t\, H_u\, Q^t \bar Q_t\phantom{X}}_{\text{Yukawa}}
     + \underbrace{\lambda_S\, S\, H_u\!\cdot\!H_d
       + \tfrac{\kappa}{3}\,S^3}_{\text{NMSSM}}\,,
+\end{aligned}
 \end{equation*}
 %
 where $M^{(3)}$ is the $3\times 3$ light-flavor block ($u,d,s$)
@@ -3500,20 +3401,11 @@ $(0, \pi, D_s)$ is the configuration at the moment of crossing.
 %======================================================================
 
 \subsection{The diquark sector}
-The Pauli theorem (\S\ref{subsec:pauli}) proves that no $J=0$,
-color-$\bar{3}$ diquark can have symmetric flavor.  The argument
-extends to all partial waves: $J = 0$ forces $L = S$, so the
-spatial--spin exchange sign is $(-1)^{L+S} = (-1)^{2S} = +1$,
-which combined with the antisymmetric color $\bar{3}$ gives
-overall $+1$; Pauli then requires antisymmetric flavor
-($\overline{\mathbf{10}}$).  The $\mathbf{15}$ is accessible
-only for $J \geq 1$.  In SQCD, the same conclusion holds
-algebraically: the $\varepsilon$-tensor on color indices in
-$B^{abc} = \varepsilon_{ijk}Q^{ia}Q^{jb}Q^{kc}$ forces
-antisymmetric flavor regardless of statistics.
-The sBootstrap's $\mathbf{15}$ diquark must therefore be non-composite:
-either an algebraic image of the Miyazawa supercharge
-(\S\ref{subsec:baryon_open}) or a fundamental $SO(32)$ string state.
+The ordinary two-spinor model of \S\ref{subsec:pauli} gives an
+antisymmetric flavour wave function. A more general composite
+or a string can have the symmetric labels. One must still exhibit
+the normalized current.
+
 However, the mixed anticommutator
 $\{Q_\alpha, \mathcal{Q}_{[ij],\beta}\} = \epsilon_{\alpha\beta}\,
 \mathcal{S}_{[ij]}$ produces a diquark generator in
@@ -4020,16 +3912,11 @@ for quarks the frozen-sign bion competes with the instanton term,
 while for leptons the bion is inert and the instanton acts unopposed.
 
 \subsection{The $SO(32)$ projection}
-The adjoint $\mathbf{496}$ contains the sBootstrap
-representations: $\mathbf{24}$ in the neutral sector and
-$\mathbf{15} \oplus \overline{\mathbf{15}}$ in the matter
-sector at $|Q_A| = 2$. The remaining 442 states must be
-projected out or made massive. No projection mechanism has been
-identified. The alternative anomaly-free gauge group
-$E_8 \times E_8$ is blocked by the $\mathbf{15}$ vs.\
-$\mathbf{10}$ obstruction (\S\ref{subsec:so32_open}),
-constraining the string embedding to the Type~I / $SO(32)$
-corner of the landscape.
+The adjoint contains the flavour-colour pairs of
+\S\ref{subsec:so32_open}. A chiral projection, common colour factor
+and normalized fermion transitions are still needed. The comparison
+of the ten-dimensional currents does not decide the entire string
+spectrum.
 
 \subsection{Generation uniqueness}
 The Diophantine system uniquely selects $N = 3$ generations,
@@ -4059,7 +3946,7 @@ Seed ratio $= 2-\sqrt{3}$ & Derived & From $Q = 2/3$ + one zero \\
 O'R seed at $gv/m = \sqrt{3}$ & Derived & Fermion eigenvalues \\
 Regular radial stabilization & Conditional & Radius $s_0$ in Eq.~\eqref{eq:regular-seed-metric} \\
 $\langle X\rangle/\mu = \sqrt{3}$ in magnetic dual & Input & Seed spectrum at this radius \\
-Pauli theorem (no symmetric $J{=}0$ diquark) & Derived & Angular momentum \\
+Two-spinor exchange bound & Derived & Angular momentum \\
 Diophantine: $(N,r,s) = (3,3,2)$ unique & Derived & Number theory \\
 Cyclic echo ($t \to c \to s \to \text{stall} \to c$) & Derived & Algebraic necessity \\
 Seed self-dual: $Q(a,b) = Q(1/a,1/b)$ & Derived & Identity for two masses \\
@@ -4206,24 +4093,11 @@ beyond the confined-meson effective theory.
 After Koide and $v_0$-doubling constraints,
 only $m_u$, $m_d$, and $m_s$ remain free; $m_u$ and
 $m_d$ are connected to the Cabibbo angle through the
-Gatto--Sartori--Tonin relation.  The $SO(32)$ adjoint provides the UV completion,
-with the $E_8 \times E_8$ alternative blocked by the
-$\mathbf{15}$-vs.-$\mathbf{10}$ obstruction.
-
-The diquark sector, required to complete the SUSY multiplet count,
-fills the symmetric $\mathbf{15} + \overline{\mathbf{15}}$ of
-$SU(5)_f$---the representation produced naturally by the SUSY
-generator acting on quarks and by the $SO(32)$ decomposition. A
-kinematic theorem (\S\ref{subsec:pauli}) shows that \emph{no}
-$J=0$ color-$\bar{3}$ diquark can have symmetric flavor, regardless
-of orbital angular momentum: the sBootstrap diquark in the
-$\mathbf{15}$ cannot be a $qq$ composite. The Miyazawa supercharge
-$\mathcal{Q}_{[ij]} \in \overline{\mathbf{10}}$
-(\S\ref{subsec:baryon_open}) connects mesons to baryons but
-generates diquark operators in $\overline{\mathbf{10}}$
-(antisymmetric), not $\mathbf{15}$ (symmetric).  The remaining
-candidate is a fundamental string-theoretic state from the
-$SO(32)$ adjoint.
+Gatto--Sartori--Tonin relation. The $SO(32)$ adjoint supplies a
+representation assignment. A full ultraviolet completion remains
+open. For the symmetric diquarks the two-spinor obstruction in
+\S\ref{subsec:pauli} leaves the static negative-parity channel,
+a further exchange index and a string realization to be tested.
 
 The organizing principle is that each sector of the spectrum begins
 with a massless member (a seed). Spontaneously broken rigid SUSY

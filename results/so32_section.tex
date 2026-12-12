@@ -36,7 +36,7 @@ $\mathbf{255}\!\oplus\!\mathbf{1}$
 $\mathbf{120}$
  & $\boldsymbol{(15,\bar{3})}$ & $\boldsymbol{45}$ & $+2$ & $+2$
    & $S^2(\mathbf{5})\otimes\wedge^2(\mathbf{3})$ \\
- & $(\overline{\mathbf{10}},\mathbf{6})$ & 60 & $+2$ & $+2$
+ & $(\mathbf{10},\mathbf{6})$ & 60 & $+2$ & $+2$
    & $\wedge^2(\mathbf{5})\otimes S^2(\mathbf{3})$ \\
  & $(\mathbf{5},\mathbf{3})$ & 15 & $+2$ & $-14$
    & cross-term \\
@@ -44,7 +44,7 @@ $\mathbf{120}$
 $\overline{\mathbf{120}}$
  & $\boldsymbol{(\overline{15},3)}$ & $\boldsymbol{45}$ & $-2$ & $-2$
    & conjugate \\
- & $(\mathbf{10},\bar{\mathbf{6}})$ & 60 & $-2$ & $-2$
+ & $(\overline{\mathbf{10}},\bar{\mathbf{6}})$ & 60 & $-2$ & $-2$
    & conjugate \\
  & $(\bar{\mathbf{5}},\bar{\mathbf{3}})$ & 15 & $-2$ & $+14$
    & conjugate \\
@@ -74,51 +74,27 @@ other.  Setting $V = \mathbf{5}$, $W = \mathbf{3}$:
 $$
 \wedge^2\bigl[(\mathbf{5},\mathbf{3})\bigr]
   \;=\; (\mathbf{15},\bar{\mathbf{3}})
-  \;\oplus\; (\overline{\mathbf{10}},\mathbf{6})\,.
+  \;\oplus\; (\mathbf{10},\mathbf{6})\,.
 $$
 The symmetric flavor $\mathbf{15}$ is forced into antisymmetric
 color $\bar{\mathbf{3}}$; the pairing is dictated by the
 tensor-product structure, not by a modeling choice.
 
-\paragraph{Minimality and obstructions.}
-The identity requires $(\mathbf{5},\mathbf{3})$ as a
-tensor-product block in the fundamental, hence dimension
-$\geq 15$ complex $= 30$ real; $SO(30)$ is the minimal
-orthogonal group, and $SO(32)$ adds only two inert singlets.
-$SO(16) \times SO(16)$ fails: no single $\mathbf{16}$ can hold
-the 15-dimensional block, so $SU(5)$ and $SU(3)$ embed as
-separate direct summands whose $\wedge^2$ produces only
-$\overline{\mathbf{10}}$ and $\bar{\mathbf{3}}$, never
-$\mathbf{15}$.
-$E_8 \times E_8$ is likewise blocked: every $E_8$ decomposition
-under $SU(5)$ yields only exterior powers
-($\mathbf{5}$, $\overline{\mathbf{10}}$, $\mathbf{24}$, \ldots).
-The symmetric $\mathbf{15} = S^2(\mathbf{5})$ is algebraically
-forbidden.
+\paragraph{Scope of the embedding, corrected 12 December 2026.}
+The tensor-product block needs thirty real dimensions. A further
+real plane extends the orthogonal assignment to 32. The two
+ten-dimensional $E_8$ adjoints lack the same joint $(15,\bar3)$,
+but higher representations and winding spectra can differ.
+A phase commuting with the full flavour and colour block acts on
+both exterior-square summands alike. An orientifold projection
+is a condition on the complete open-string state. One cannot
+independently choose two signs inside a single irreducible
+Chan--Paton block.
 
-\paragraph{Orientifold projection.}
-Wilson lines and orbifold projections cannot separate
-$(\mathbf{15},\bar{\mathbf{3}})$ from
-$(\overline{\mathbf{10}},\mathbf{6})$: both carry identical
-$U(1)$ charges $(q_A, q_B) = (+2,+2)$, and Schur's lemma forces
-any orbifold element commuting with $SU(5) \times SU(3)$ to act
-as a scalar on $(\mathbf{5},\mathbf{3})$ and hence on its exterior
-power.
-A mixed orientifold resolves this.  Placing the $SU(5)$ flavor
-branes near an $O^-$ plane (Sp-type, selecting symmetric
-$\mathbf{15}$) and the $SU(3)$ color branes near an $O^+$ plane
-(SO-type, selecting antisymmetric $\bar{\mathbf{3}}$), worldsheet
-parity~$\Omega$ acts with opposite signs on the two tensor
-factors and doubly projects out
-$(\overline{\mathbf{10}},\mathbf{6})$.  The remaining
-$(\mathbf{24},\mathbf{8})$ and bifundamental copies acquire
-compactification-scale masses from brane separation; the $U(1)$
-generators become massive via the St\"uckelberg mechanism.
-
-\paragraph{Open problem.}
-An explicit compactification with the mixed $O^-/O^+$ structure
-and correct tadpole cancellation has not been constructed.
-The self-referential numerology---$5 \times 3 + 1 = 16$
-Chan-Paton factors forming $SO(32)$, whose adjoint contains
-exactly the composites of those quarks---awaits a complete
-string vacuum.
+\paragraph{Projection and cancellation.}
+In the standard Type~I $T^6/\mathbb{Z}_3$ example the multiplicities
+are $(8,12,12)$. The trace on the 32 is $-4$. The projected chiral
+states include quark and lepton candidates but also exotic partners.
+The detailed projection, the colour obstruction and the softly
+broken one-loop test are in the accompanying open-string calculation
+in the results directory.

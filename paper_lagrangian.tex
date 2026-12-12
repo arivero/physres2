@@ -36,6 +36,11 @@ scale remain hypotheses. Distinguish the canonical sixteen-field example
 from the constrained meson theory. The
 \href{https://github.com/arivero/physres2/blob/main/results/supertrace_by_charge.md}{charge-block calculation}
 gives the normalization and stationarity checks.
+This revision also corrects the string projection. See the
+\href{https://github.com/arivero/physres2/blob/0152f651636e43c49c7916fd9791ad55171d6844/results/string-endpoints/README.md}{open-string calculation}
+for the full spectrum and the surviving soft loop cancellation.
+The assumed mass-charge seed is a boundary condition. Its vacuum selection
+and the identification of observed particles still require dynamics.
 Other parts retain the scope of the \href{https://github.com/arivero/physres2/blob/fc9478b4f33bb9645a0a4d063774193e1ca91b53/docs/paper_lagrangian.pdf}{March draft}.
 \end{quote}
 
@@ -49,25 +54,23 @@ constraints --- $rs = 2N$, $r(r+1)/2 = 2N$, $r^2 + s^2 - 1 = 4N$ ---
 whose only positive-integer solution is $N=3$, $r=3$, $s=2$. The five
 light quarks carry an $\mathrm{SU}(5)$ flavor symmetry under which the
 composites fill $\mathbf{24}\oplus\mathbf{15}\oplus\overline{\mathbf{15}}$,
-a representation that is anomaly-free and asymptotically free.
-The quark sector is described by $\mathrm{SU}(3)$ SQCD at
-$N_f = N_c = 3$ in the Intriligator--Seiberg--Shih magnetic dual; the
-lepton sector by $s$-confining $\mathrm{SU}(2)$ SQCD with $N_f = 3$.
-Both sectors admit an O'Raifeartaigh deformation whose
-Coleman--Weinberg-stabilized vacuum at $gv/m = \sqrt{3}$ fixes a
-structural mass ratio $(2+\sqrt{3})^2 \approx 13.93$ and enforces an
-algebraic identity $\langle z_k^2 \rangle = z_0^2$ on the
-mass charges $m_k = (z_0 + z_k)^2$. From the single input $m_u + m_d$
-(equivalently $m_\pi$ via GMOR), the isospin seed predicts $m_s$,
-the O'Raifeartaigh chain predicts $m_c = 1301\MeV$ (+2.0\%),
-$m_b = 4233\MeV$ (+1.3\%), and $m_t = 171\,250\MeV$ ($-$0.9\%);
+a real sum of flavour representations. The running of a gauge coupling depends on the full field content.
+The proposed quark sector uses the $N_f=N_c=3$ quantum-modified
+meson and baryon constraint. The lepton sector uses the $s$-confining
+$SU(2)$ theory with three flavours. The O'Raifeartaigh calculation
+at the assumed background $gv/m=\sqrt3$ gives a mass ratio
+$(2+\sqrt3)^2$ and a condition on the signed mass charges.
+With the source and matching assumptions in the text, the
+illustrative estimates are $m_c=1301\MeV$, $m_b=4233\MeV$ and
+$m_t=171250\MeV$. In this parametrization
 the dual mass-charge identity predicts $m_d$ and hence $m_u/m_d = 0.453$.
 The lepton sector predicts
 $m_\tau = 1776.97$ MeV (+0.006\%), and the GST relation predicts
 the Cabibbo angle.
-In total seven of the Standard Model's
-thirteen charged-fermion-sector parameters are determined, reducing the
-free parameter count from thirteen to six.
+The number of independent inputs depends on the matching and
+on which relations can be derived. The proposed string assignment
+has both a chirality problem and a colour problem.
+
 \end{abstract}
 
 %======================================================================
@@ -131,31 +134,29 @@ Seiberg seesaw gives meson vacuum expectation values $\langle M^j{}_j
 \rangle = C/m_j$, inversely proportional to the quark masses. Adding an
 O'Raifeartaigh deformation --- the minimal coupling $W \supset fX + m
 \phi_a \phi_b + gX\phi_a^2$ --- breaks supersymmetry at a metastable
-vacuum. The Coleman--Weinberg potential for the pseudo-modulus $X$,
-combined with a non-canonical K\"ahler correction $\delta K = -|X|^4
-/(12\mu^2)$, stabilizes the vacuum expectation value at $g\langle X
-\rangle / m = \sqrt{3}$.
-
-This stabilization has a remarkable consequence. The fermion mass matrix
-at the O'Raifeartaigh vacuum has eigenvalues $(0,\; m_-,\; m_+)$ with
+vacuum in the appropriate regime. The displayed negative quartic
+K\"ahler correction produces a vanishing metric at its boundary.
+It does not stabilize the broken branch there. We therefore ask what
+would follow if a regular completion selected $gv/m=\sqrt3$.
+For the canonical fixed-background fermion matrix the masses are
+$(0,m_-,m_+)$, with
 $m_\pm = (\sqrt{t^2 + 1} \pm t)\,m$ and $t = gv/m$. At $t = \sqrt{3}$
 the eigenvalues become $(0,\; (2-\sqrt{3})\,m,\; (2+\sqrt{3})\,m)$,
-whose ratio $m_+/m_- = (2+\sqrt{3})^2 \approx 13.93$ is a structural
-constant independent of all free parameters. This is the
+whose ratio $m_+/m_- = (2+\sqrt{3})^2 \approx 13.93$ is fixed
+once this value of $t$ is chosen. This is the
 \emph{O'Raifeartaigh mass ratio}. Applied to the quark seed with
 $m = m_s = 93.4$ MeV, it predicts $m_c = 13.93 \times m_s = 1301$ MeV,
 to be compared with the PDG value $1275 \pm 25$ MeV (2.0\% deviation,
 $1.0\sigma$).
 
-The same vacuum enforces an algebraic identity on the mass charges.
+The same conditional spectrum gives an algebraic identity on the mass charges.
 Writing each mass as $m_k = \mathfrak{z}_k^2$ with
 $\mathfrak{z}_k = z_0 + z_k$ and $\sum z_k = 0$, the eigenvalue
 triple $(0, m_-, m_+)$ at $t = \sqrt{3}$ satisfies
 $\langle z_k^2 \rangle = z_0^2$ --- the variance of the charge
-perturbations equals the squared mean charge. This is not an empirical
-observation extracted from data; it is a theorem about the
-O'Raifeartaigh superpotential at its stabilized vacuum. This identity
-serves as the organizing principle for all subsequent mass predictions.
+perturbations equals the squared mean charge.
+The algebra follows from the mass ratio. The value of $t$
+and the physical matching are additional inputs.
 
 To pass from the charm quark to the bottom quark, a second mechanism is
 needed. On $\mathbb{R}^3 \times S^1$, the SU(3) gauge theory admits
@@ -181,7 +182,7 @@ the entire heavy quark spectrum descends from a single input.
 The lepton sector is governed by the same algebraic structure.
 In the sBootstrap, charged leptons are the fermionic partners of
 mesons; their mass matrix therefore inherits the O'Raifeartaigh
-form, stabilized at the same $gv/m = \sqrt{3}$.  Because the
+form, evaluated at the same assumed $gv/m = \sqrt{3}$.  Because the
 lepton sector has no magnetic bion mechanism, the physical spectrum
 stays close to the O'Raifeartaigh seed. The mass-charge identity
 $\langle z_k^2 \rangle = z_0^2$ applied to $(m_e, m_\mu, m_\tau)$
@@ -218,8 +219,8 @@ the Diophantine bootstrap and proves the uniqueness of $N=3$, $r=3$,
 $s=2$. Section~\ref{sec:diquarks} describes the $\mathrm{SU}(5)$ flavor
 structure, the composite representations, and the anomaly cancellation.
 Section~\ref{sec:lagrangian} constructs the $\mathrm{SU}(3)$ SQCD
-Lagrangian in the Seiberg magnetic dual, derives the O'Raifeartaigh
-vacuum, and proves the mass-charge identity $\langle z_k^2\rangle = z_0^2$.
+Lagrangian on the constrained meson branch, tests the O'Raifeartaigh
+background, and derives the mass-charge identity $\langle z_k^2\rangle = z_0^2$.
 Section~\ref{sec:predictions} derives the bion mass relation and the
 Yukawa eigenvalue constraint, assembling the complete $m_s$ chain that
 predicts $m_c$, $m_b$, and $m_t$. Section~\ref{sec:leptons} presents the
@@ -228,12 +229,11 @@ through the Miyazawa superpartner identification. Section~\ref{sec:electroweak} 
 sector, the Cabibbo angle, and the electroweak predictions.
 Section~\ref{sec:spectrum} presents the complete particle spectrum and
 parameter budget.
-Section~\ref{sec:strings} offers a speculative UV interpretation
-as a low-scale Type~I superstring on $T^6/\mathbb{Z}_3$; this section
-is not required for the mass predictions and may be skipped by readers
-uninterested in string constructions.
+Section~\ref{sec:strings} tests an open-string interpretation and
+its loop cancellations independently of those mass estimates.
+
 Section~\ref{sec:open} discusses the remaining open problems ---
-the 15 versus $\overline{10}$ Pauli conflict, the
+the 15 versus $\mathbf{10}$ Pauli conflict, the
 nonperturbative bloom mechanism, and the mesino mass hierarchy ---
 and Section~\ref{sec:conclusions} concludes.
 
@@ -388,7 +388,7 @@ antidiquarks.
 \noindent\textbf{Proposition 1} (Symmetric product is forced).
 \textit{The counting equation selects the
 symmetric product $\mathbf{15}$, not the antisymmetric
-$\overline{\mathbf{10}}$.}
+$\mathbf{10}$.}
 
 \medskip
 \noindent\textit{Proof.}
@@ -506,7 +506,7 @@ The logical chain is:
 yields three Diophantine equations in $(N, r, s)$.
 \item The unique positive-integer solution is $(3, 3, 2)$:
 three generations, with the symmetric $\mathbf{15}$ forced over
-the antisymmetric $\overline{\mathbf{10}}$.
+the antisymmetric $\mathbf{10}$.
 \item The solution organizes into $SU(5)$ representations
 $\mathbf{24} \oplus \mathbf{15} \oplus \overline{\mathbf{15}}$,
 which are anomaly-free and asymptotically free.
@@ -531,100 +531,51 @@ diquarks ($qq$). For five active flavors, the meson matrix gives
 $5 \times 5 = 25$ scalars. The diquarks $[q_i q_j]$ form a
 representation of $SU(5)_f$:
 \begin{equation}
-\mathbf{5} \otimes \mathbf{5} = \overline{\mathbf{10}}_A
+\mathbf{5} \otimes \mathbf{5} = \mathbf{10}_A
 \oplus \mathbf{15}_S\,.
 \end{equation}
 
 The symmetric $\mathbf{15}_S$ gives 15 diquarks including
 same-flavor states $[uu]$, $[dd]$, \ldots, while the antisymmetric
-$\overline{\mathbf{10}}_A$ gives 10 diquarks with $i \neq j$ only.
+$\mathbf{10}_A$ gives 10 diquarks with $i \neq j$ only.
 
 \subsection{The symmetric representation}
 
-The sBootstrap SUSY generator acts asymmetrically on the two
-fermion sectors. When it acts on a \emph{lepton}, it produces a
-meson: $\mathcal{Q} \cdot \ell \sim q\bar{q}$. Since the quark and antiquark
-are distinguishable, the meson lies in the full
-$\mathbf{5} \otimes \bar{\mathbf{5}} = \mathbf{24} + \mathbf{1}$.
-There is no Pauli constraint, and the meson spectrum is perfectly
-reproduced.
+The proposed odd generator would connect a lepton to a meson
+and a quark to the charge-compatible diquark or conjugate.
+An end paired with a conjugate has the content
+$\mathbf5\otimes\bar{\mathbf5}=\mathbf{24}+\mathbf1$.
+Two like ends can supply $\mathrm{Sym}^2\mathbf5=\mathbf{15}$
+or $\wedge^2\mathbf5=\mathbf{10}$. The first possibility includes
+$uu,uc,cc$ at charge $+4/3$. The choice of representation requires
+a physical exchange structure. A supercharge is fermionic, and
+its spin alone does not choose the flavour symmetry.
+The string branching in \cite{Rivero2005} motivates a test of the
+symmetric option.
 
-When it acts on a \emph{quark}, it produces a diquark:
-$\mathcal{Q} \cdot q_i \sim q_i q_j$. The bosonic SUSY generator applied to
-a single flavor index $i$ naturally produces the \textbf{symmetric}
-product---the $\mathbf{15}_S$ representation, not the antisymmetric
-$\overline{\mathbf{10}}$. This is the representation identified
-in the $SO(32)$ decomposition~\cite{Rivero2005}: the adjoint of
-$SO(32)$ under $SU(5)_f$ decomposes to include the
-$\mathbf{15} + \overline{\mathbf{15}}$ (diquarks) alongside the
-$\mathbf{1} + \mathbf{24}$ (mesons).
+\subsection{The spin-orbital restriction for two quarks}
 
-\subsection{The Pauli theorem for scalar diquarks}
+Take just two spin-half constituents with colour, flavour and
+relative orbital motion. A scalar requires $L=S$. Its spin-orbital
+exchange parity is $(-1)^{L+S+1}=-1$ in the two allowed cases
+$(L,S)=(0,0),(1,1)$. The colour antitriplet contributes another
+minus sign. Fermi exchange then requires the antisymmetric flavour
+tensor, $\wedge^2\mathbf5=\mathbf{10}$ for fundamental labels.
 
-The requirement of the symmetric $\mathbf{15}$ conflicts with
-Fermi statistics---not merely for $L=0$ diquarks, but for
-\emph{all} scalar diquarks in the color $\bar{3}$ channel,
-regardless of internal orbital structure.
-
-\medskip
-\noindent\textbf{Theorem.}
-\textit{For a spin-0 ($J=0$) diquark in the color $\bar{3}$
-(antisymmetric) representation, the flavor wave function is
-antisymmetric for \textbf{all} values of the orbital angular
-momentum $L$ and spin $S$.}
-
-\medskip
-\noindent\textit{Proof.}
-$J = 0$ requires $L = S$ (since $|L - S| \leq J \leq L + S$).
-The exchange symmetry of the spin-orbital wave function is
-$(-1)^{L+S+1} = (-1)^{2L+1} = -1$ for all $L$. Combined with
-the color $\bar{3}$ factor $(-1)$, the non-flavor product is
-$(-1)(-1) = +1$ (symmetric). Total antisymmetry then requires
-flavor to be antisymmetric: $\overline{\mathbf{10}}$. \hfill$\square$
-
-\medskip
-This result is purely kinematic---independent of dynamics,
-binding mechanisms, or spatial extent. The key cases:
-
-\begin{center}
-\begin{tabular}{ccccc}
-\toprule
-$L$ & $S$ & Spin-orbital $(-1)^{2L+1}$ & $\times$ Color & Flavor \\
-\midrule
-0 & 0 & $-1$ & $\times\,(-1) = +1$ & must be A \\
-1 & 1 & $-1$ & $\times\,(-1) = +1$ & must be A \\
-2 & 2 & $-1$ & $\times\,(-1) = +1$ & must be A \\
-\bottomrule
-\end{tabular}
-\end{center}
-
-The theorem has a sharp consequence: \textbf{the sBootstrap
-diquark in the $\mathbf{15}$ cannot be a $qq$ composite.} It
-must be either:
-\begin{enumerate}
-\item An algebraically generated object---the image of the
-Miyazawa supercharge~\cite{Miyazawa, CattoGursey} acting on
-an antiquark, whose symmetry is determined by the superalgebra
-rather than by the statistics of constituent quarks; or
-\item A fundamental string-theoretic object, as in the $SO(32)$
-decomposition~\cite{Rivero2005}, where the $\mathbf{15}$
-arises from the adjoint representation of the gauge group and
-the open-string diquark is not built from point-like quarks.
-\end{enumerate}
-
-The contrast with the meson sector is instructive. When the
-SUSY generator acts on a lepton, it produces a meson
-($q\bar{q}$): the quark and antiquark are distinguishable,
-no Pauli constraint applies, and the meson spectrum is
-reproduced without tension. When it acts on a quark, it
-produces a diquark in the ``wrong'' representation---and the
-theorem shows this cannot be fixed by any internal structure
-of a $qq$ pair. This is an unresolved obstruction: the sBootstrap requires
-the symmetric $\mathbf{15}$, but QCD composite diquarks cannot
-fill it.
-
+This conclusion assumes that there is no further exchange index.
+It does not cover every relativistic light cloud in a baryon.
+With a static colour line, $q^T C\gamma_0 q$ has a symmetric
+flavour projection in the colour antitriplet and is a negative-parity
+rotation scalar in that frame. Its leading one-pion component must
+be separated from an isolated pole. See the
+\href{https://github.com/arivero/physres2/blob/bf177a47c7328468d89f7a1b4581d1e49c8b2b47/results/odd-diquark/README.md}{static-line calculation}.
+An additional antisymmetric hypercolour index or the two ends of
+an open string provide other possible realizations.
+For either a diquark or a meson, the transition to the proposed
+fermion still requires a normalized current.
 
 %======================================================================
+
 \section{The SUSY Lagrangian}
 \label{sec:lagrangian}
 %======================================================================
@@ -1667,15 +1618,10 @@ overshooting the PDG value $0.0422$ by more than $50\%$.
 This structural failure (known since the 1990s)
 signals that the 2--3 sector requires either a modified texture,
 RG running, or a separate mechanism for the top--bottom coupling.
-The $\mathbb{Z}_3$ orbifold of Section~\ref{sec:strings} provides
-a candidate: Yukawa couplings between different twisted sectors are
-suppressed by $\epsilon_1 = e^{-2\pi\sqrt{3}/12} \approx 0.40$
-per $T^2$ factor.  The product over the three tori in $T^6$
-gives $\epsilon_1^3 = e^{-\pi\sqrt{3}/2} \approx 0.066$, which is
-in the right range for~$|V_{cb}|$ but overshoots by~$56\%$.
-The precise value depends on the worldsheet instanton
-calculation and the fixed-point assignment of quarks --- details
-that await a concrete Type~I model.
+An earlier estimate used a product of triangle weights on three tori.
+The D9 disk vertex in Section~\ref{sec:strings} is instead
+antisymmetric in the oscillator labels. There is no derivation
+of the required mixing from the area of a fixed-point triangle.
 
 \subsection{The Casimir eigenvalue equation}
 
@@ -2166,14 +2112,11 @@ decomposes under $SU(5) \times SU(3) \times U(1)_B$ as
   \mathbf{16} = (\mathbf{5},\mathbf{3})_{+1}
     \oplus (\mathbf{1},\mathbf{1})_{-15}\,.
 \end{equation}
-The 15 entries $(\mathbf{5},\mathbf{3})$ are precisely the five quark
-flavors $(u,d,s,c,b)$ in three colors $(r,g,b)$.  The remaining
-singlet $(\mathbf{1},\mathbf{1})$ is the top quark, which does not
-participate in the composite sector.  The identity
-\begin{equation}
-  5 \times 3 + 1 = 16
-\end{equation}
-is the Chan-Paton dimension of a single D-brane stack.
+These 15 entries can carry five quark labels in three colours.
+The remaining singlet is a neutral direction of this subgroup.
+The physical top transforms under colour and cannot be identified
+with that singlet. The count $5\times3+1=16$ uses a complex
+polarization of the real Chan--Paton vector.
 
 \paragraph{Adjoint decomposition.}
 The adjoint $\mathbf{496} = \wedge^2(\mathbf{32})$ decomposes under
@@ -2207,7 +2150,7 @@ $\mathbf{255}\!\oplus\!\mathbf{1}$
 $\mathbf{120}$
  & $\boldsymbol{(15,\bar{3})}$ & $\boldsymbol{45}$ & $+2$ & $+2$
    & $\boldsymbol{\textbf{diquarks}}$ \\
- & $(\overline{\mathbf{10}},\mathbf{6})$ & 60 & $+2$ & $+2$
+ & $(\mathbf{10},\mathbf{6})$ & 60 & $+2$ & $+2$
    & $\wedge^2(\mathbf{5})\otimes S^2(\mathbf{3})$ \\
  & $(\mathbf{5},\mathbf{3})$ & 15 & $+2$ & $-14$
    & cross-term \\
@@ -2215,7 +2158,7 @@ $\mathbf{120}$
 $\overline{\mathbf{120}}$
  & $\boldsymbol{(\overline{15},3)}$ & $\boldsymbol{45}$ & $-2$ & $-2$
    & $\boldsymbol{\overline{\textbf{diquarks}}}$ \\
- & $(\mathbf{10},\bar{\mathbf{6}})$ & 60 & $-2$ & $-2$
+ & $(\overline{\mathbf{10}},\bar{\mathbf{6}})$ & 60 & $-2$ & $-2$
    & conjugate \\
  & $(\bar{\mathbf{5}},\bar{\mathbf{3}})$ & 15 & $-2$ & $+14$
    & conjugate \\
@@ -2251,7 +2194,7 @@ Setting $V = \mathbf{5}$ (flavour), $W = \mathbf{3}$ (colour):
   \wedge^2\bigl[(\mathbf{5},\mathbf{3})\bigr]
   = \underbrace{(\mathbf{15},\bar{\mathbf{3}})}_{\text{flavour-symmetric,
     colour-antisymmetric}}
-  \oplus \underbrace{(\overline{\mathbf{10}},\mathbf{6})}_{\text{flavour-antisymmetric,
+  \oplus \underbrace{(\mathbf{10},\mathbf{6})}_{\text{flavour-antisymmetric,
     colour-symmetric}}\,.
 \end{equation}
 The symmetric flavour $\mathbf{15} = S^2(\mathbf{5})$ is forced into
@@ -2259,379 +2202,147 @@ antisymmetric colour $\bar{\mathbf{3}} = \wedge^2(\mathbf{3})$; the
 pairing is not a modeling choice but a consequence of the tensor-product
 structure of open-string states.
 
-\paragraph{Why not $E_8 \times E_8$.}
-The heterotic string in ten dimensions admits two possible gauge groups:
-$SO(32)$ or $E_8 \times E_8$.  The second is excluded by the
-sBootstrap.  Under the chain $E_8 \supset SU(5) \times SU(5)$,
-every $E_8$ representation decomposes into exterior powers
-of $\mathbf{5}$ ($\mathbf{5}$, $\overline{\mathbf{10}} =
-\wedge^2\mathbf{5}$, $\mathbf{24}$, \ldots).  The symmetric product
-$S^2(\mathbf{5}) = \mathbf{15}$ never appears.
-This is not a matter of choosing a different embedding: it is an
-algebraic obstruction rooted in the structure of $E_8$.  In the
-$SO(16) \times SO(16)$ subgroup of $SO(32)$, the obstruction is
-equally sharp: no single $\mathbf{16}$ of $SO(16)$ can hold the
-15-dimensional block $(\mathbf{5},\mathbf{3})$, so $SU(5)$ and
-$SU(3)$ embed as separate direct summands whose $\wedge^2$ produces
-only $\overline{\mathbf{10}}$, never $\mathbf{15}$.
-The sBootstrap thus selects $SO(32)$ over $E_8 \times E_8$ as the
-unique string-theoretic gauge group compatible with its composite
-spectrum.
-
-\subsection{Compactification: the $\mathbb{Z}_3$ orbifold and three
-generations}
-
-Type~I superstring theory is consistent in ten spacetime dimensions.
-To make contact with four-dimensional physics, the six extra dimensions
-must be compact.  The simplest compact space is a six-torus
-$T^6 = (T^2)^3$, where each factor $T^2$ is a two-dimensional torus
-defined by a lattice $\Lambda \subset \mathbb{C}$.
-
-A torus alone preserves too much supersymmetry ($\mathcal{N}=4$ in
-4d) and produces no chiral fermions.  Both problems are solved by an
-\emph{orbifold}: the quotient of $T^6$ by a discrete symmetry
-group~$G$ that acts simultaneously on the compact coordinates and on
-the Chan-Paton labels.  The surviving states are $G$-invariant.
-
-For the sBootstrap, the natural choice is $G = \mathbb{Z}_3$, acting
-on the three complex extra coordinates as
+\paragraph{Scope of the exceptional comparison.}
+The joint $(\mathbf{15},\bar{\mathbf3})$ is absent from either
+ten-dimensional $E_8$ adjoint for commuting flavour and colour
+embeddings. At level one the central charge available is eight.
+Positive induced levels $k,l$ must obey
 \begin{equation}
-  \theta:\; (z_1, z_2, z_3)
-  \;\longrightarrow\;
-  (\omega\, z_1,\; \omega\, z_2,\; \omega\, z_3)\,,
-  \qquad \omega = e^{2\pi i/3}\,.
+ \frac{24k}{k+5}+\frac{8l}{l+3}\le8 .
 \end{equation}
-This is the unique $\mathbb{Z}_3$ action that preserves exactly
-$\mathcal{N}=1$ SUSY in four dimensions (it embeds into $SU(3)$
-holonomy, satisfying the Calabi--Yau condition).
+This forces $k=1$, where the squared length $16/5$ of
+$2\omega_1$ exceeds the maximum root projection length squared of two.
+This argument concerns the currents. Higher representations,
+products and winding states have different content. See the
+\href{https://github.com/arivero/physres2/blob/0152f651636e43c49c7916fd9791ad55171d6844/results/exceptional_lift.md}{exceptional lift}
+for examples. The tensor-product content of interest already occurs
+in $SO(30)$.
 
-\paragraph{Chan-Paton embedding and tadpole cancellation.}
-The $\mathbb{Z}_3$ must also act on the 16 D9-brane Chan-Paton labels
-(before orientifold images) via a matrix $\gamma_\theta$ in the
-fundamental.  Two consistency conditions must be satisfied:
-\begin{enumerate}
-\item The orientifold $\Omega$ exchanges branes with eigenvalue
-$\omega$ and those with $\omega^2 = \bar\omega$, so their
-multiplicities must be equal: $n_1 = n_2$.
-\item The \emph{twisted tadpole cancellation} condition requires
-$\mathrm{Tr}(\gamma_\theta) = 1$ (in the absence of D5-branes).
-\end{enumerate}
+\subsection{The projected open strings}
 
-With $n_0$ branes at eigenvalue 1, and $n_1 = n_2$ branes at
-eigenvalues $\omega, \omega^2$:
+For the standard Type~I $T^6/\mathbb{Z}_3$ orientifold with
+ordinary worldsheet reversal, no discrete rank reduction and
+$\omega=\exp(2\pi i/3)$, write the Chan--Paton eigenvalue
+multiplicities as $(n_0,n,n)$ for $(1,\omega,\omega^2)$.
+The untwisted and twisted conditions are
 \begin{equation}
-  \mathrm{Tr}(\gamma_\theta) = n_0 + n_1\omega + n_2\omega^2
-  = n_0 + n_1(\omega + \omega^2) = n_0 - n_1\,,
+ n_0+2n=32,\qquad {\rm Tr}\,\gamma_\theta=n_0-n=-4.
 \end{equation}
-using $\omega + \omega^2 = -1$.  The conditions $n_0 + 2n_1 = 16$ and
-$n_0 - n_1 = 1$ give the unique solution
+Thus $n_0=8,n=12$. The gauge algebra is that of $SO(8)\times U(12)$
+and the chiral multiplets are three copies of
 \begin{equation}
-  n_0 = 6\,,\qquad n_1 = n_2 = 5\,.
+ \psi=(8,\overline{12})_{-1},\qquad \chi=(1,66)_{+2}.
 \end{equation}
-The Chan-Paton matrix is therefore
+The three internal complex oscillators give the multiplicity.
+These are the D9 results of
+\href{https://arxiv.org/pdf/hep-th/9606169#page=4}{Angelantonj et al., Eq.~(2.13)}
+and \href{https://arxiv.org/pdf/hep-th/0006049#page=4}{Cveti\v c and Langacker, Eqs.~(5)--(12)}.
+The earlier trace-one condition on sixteen entries fails even
+after doubling. There is no independent local O5 projection in
+this standard model.
+
+\paragraph{A trial Standard Model subgroup.}
+A definite assignment is
+\begin{align}
+ 12&=(3,2)_{1/6}+(\bar3,1)_{-2/3}+(\bar3,1)_{1/3},\\
+ 8&=(3,1)_{-1/3}+(\bar3,1)_{1/3}+2(1,1)_0 .
+\end{align}
+Each $\psi$ contains the quark doublet and the two quark singlets
+in colour-antisymmetric pairs. The meson traces supply the lepton
+doublet and both lepton singlets. The complete content also includes
+mirror states, colour sextets and octets. Its chiral indices differ
+from three ordinary families. The cubic disk vertex is proportional
+to $\epsilon_{ijk}\psi_i\psi_j\chi_k$. A single Higgs direction gives
+two equal nonzero singular values and one zero. The measured
+hierarchy needs more physics.
+
+\paragraph{The colour problem.}
+If the unbroken algebra is the centralizer of the Chan--Paton
+background and includes both the electromagnetic generator $Q$
+and diagonal colour $T^a$, then the products $P_i T^a$ are separately
+preserved, where $P_i$ project on the distinct eigenvalues of $Q^2$.
+Thus the up and down endpoint magnitudes retain independent colour
+rotations. A neutral object with one up end, two down ends and one
+neutral end can transform as $(3_u,\bar3_d)$. Its appearance as a
+dynamical link has not been established.
+
+\subsection{What can cancel after soft breaking?}
+
+On a normal flat displacement of one family the commutator with
+the background cycles the three orbifold grades. Its nonzero singular
+squares $a$ occur with equal multiplicity in each grade. Let $M$
+be the common gaugino mass, $p,q$ transverse soft masses squared,
+and $A$ the trilinear multiplying the disk superpotential. In the
+canonical open action the remaining one-loop integrand per level
+with Euclidean squared momentum $s$ is proportional to
 \begin{equation}
-  \gamma_\theta = \mathrm{diag}(\underbrace{\omega,\ldots,\omega}_{5},\;
-    \underbrace{\omega^2,\ldots,\omega^2}_{5},\;
-    \underbrace{1,\ldots,1}_{6})\,.
+ \log\frac{(s+a+p)(s+a+q)-|A|^2a}{(s+a)^2+M^2s}.
 \end{equation}
-The five $\omega$-branes and five $\omega^2$-branes are exchanged by
-$\Omega$, forming an $SU(5)$ gauge factor.  The six $\omega^0$-branes
-must be partitioned into $\Omega$-exchanged pairs; the partition
-$[3,3]$ gives
+The field-dependent quadratic term cancels. The logarithm has no
+field dependence in its divergent coefficient if
+$p+q+|A|^2=2M^2$. At $p=0,q=|A|^2=M^2$ the integrand vanishes
+pointwise even with nonzero mass shifts. This pattern occurs in a
+related \href{https://arxiv.org/pdf/hep-th/0408036#page=27}{D7 flux calculation}.
+Here it is a choice of soft terms. The ten surplus vector directions,
+the anomalous abelian mass, closed fields and string thresholds require
+separate treatment. The
+\href{https://github.com/arivero/physres2/blob/0152f651636e43c49c7916fd9791ad55171d6844/results/string-endpoints/README.md}{independent calculation}
+gives the component spectra and a finite residual potential.
+
+\subsection{String scale and torus geometry}
+
+For an unwarped D9 gauge sector the gauge action and the bulk
+gravitational action sample the same six-volume. In the normalization
+of \href{https://arxiv.org/abs/hep-th/0502005}{Blumenhagen et al., Eq.~(3)},
 \begin{equation}
-  G = SU(5)_{\mathrm{flavour}} \times SU(3)_{\mathrm{colour}}
-  \times U(1)^2\,.
+ g_4^{-2}=\frac{M_s^6 V_6}{(2\pi)^7g_s},\qquad
+ M_P^2=\frac{M_s^8 V_6}{(2\pi)^7g_s^2}.
 \end{equation}
-The partition $[3,3]$ is the \emph{unique} choice yielding $SU(3)$
-as a direct gauge factor: $[6]$ gives $SO(6)$, $[4,2]$ gives
-$SU(4) \times SU(2)$, $[2,2,2]$ gives $SU(2)^3$.
+Hence $M_P^2=M_s^2/(g_4^2g_s)$. Varying the volume alone
+at fixed gauge coupling and fixed $g_s$ cannot yield a GeV fundamental
+string scale. A QCD flux tube can have a hadronic tension without
+identifying it with the fundamental D9 string.
 
-\paragraph{Three chiral generations.}
-The chiral spectrum from the D9-brane sector in the $\mathbb{Z}_3$
-orbifold is
+A factorized torus with the order-three rotation has
+$\tau=e^{i\pi/3}$ up to modular equivalence. With one generator of unit
+length the cell area is $\sqrt3/2$. Representatives of the three
+fixed points are $0,(1+\tau)/3,2(1+\tau)/3$. These lifts are collinear.
+Subtracting a lattice vector from the last point gives an equilateral
+triangle of area $\sqrt3/12$. The complex structure fixes a shape.
+The K\"ahler area and any disk amplitude still require independent
+inputs. Neither the choice $gv/m=\sqrt3$ nor a fractional-instanton
+operator is derived from this geometry. The possible harmonic follows
+algebraically from
 \begin{equation}
-  3 \times \bigl[(\mathbf{10},\mathbf{1})
-  + (\bar{\mathbf{5}},\mathbf{3})
-  + (\mathbf{5},\bar{\mathbf{3}})\bigr]\,,
+ \prod_{k=1}^{3}[1+\sqrt2\cos(\delta+2\pi k/3)]
+ =-\tfrac12+\cos(3\delta)/\sqrt2 .
 \end{equation}
-where the multiplicity~3 is the number of $\mathbb{Z}_3$ twisted
-sectors, and the $\mathbf{10}$ is the antisymmetric two-index
-representation of $SU(5)_f$.  This antisymmetric projection
-($\varepsilon = +1$) is forced by the odd dimension of the charge-0
-blocks ($n = 3$), which cannot support an Sp-type projection (Sp
-requires even dimension).  Whether the symmetric $\mathbf{15}$ can be
-obtained through a modified orientifold remains an open question
-(Section~\ref{sec:open}).
-
-\subsection{The string scale and extra dimensions}
-
-In string theory, gauge interactions (open strings) are confined to
-the D-branes, while gravity (closed strings) propagates in all ten
-dimensions.  The effective four-dimensional Planck mass $M_{\rm Pl}$
-depends on the total volume~$V_6$ of the compact space.
-
-\paragraph{Derivation.}
-In ten dimensions, Newton's constant is $G_{10} \sim g_s^2/M_s^8$.
-In four dimensions after compactification on a volume~$V_6$,
-Gauss's law gives $G_4 = G_{10}/V_6$, hence
-\begin{equation}\label{eq:Mpl-Ms}
-  M_{\rm Pl}^2 = \frac{1}{G_4}
-  \;\sim\;
-  \frac{M_s^{8}\,V_6}{g_s^2}\,.
-\end{equation}
-If $n$ of the six dimensions have a common radius~$R$ (the
-``large'' dimensions) and the remaining $6 - n$ have the string
-radius $R_s \sim 1/M_s$ (the ``small'' dimensions):
-\begin{equation}
-  V_6 \sim R^n \times M_s^{-(6-n)}\,,
-  \qquad\text{so}\qquad
-  M_{\rm Pl}^2 \;\sim\;
-  \frac{M_s^{n+2}\,R^n}{g_s^2}\,.
-\end{equation}
-Solving for~$R$:
-\begin{equation}\label{eq:R-extra}
-  R \;\sim\;
-  \left(\frac{g_s^2\,M_{\rm Pl}^2}{M_s^{n+2}}\right)^{\!1/n}\,.
-\end{equation}
-
-\paragraph{A hadronic string scale.}
-In the sBootstrap, the dynamical scale is
-$\Lambda_{\text{QCD}} \sim 300$~MeV.  Setting the string scale at
-$M_s \sim 1$~GeV places the string at the \emph{hadronic} scale ---
-historically, the setting in which string theory was
-invented~\cite{Veneziano1968, Nambu1970} as a model for the Regge
-trajectories of hadrons.
-
-With $M_s = 1$~GeV and $g_s = 1$, equation~\eqref{eq:R-extra}
-gives the extra-dimension radius as a function of~$n$.  Using
-$M_{\rm Pl} = 1.22 \times 10^{19}$~GeV:
-\begin{center}
-\begin{tabular}{ccl}
-\toprule
-Large dims $n$ & $R$ & Status \\
-\midrule
-2 & $\sim 400$~m & excluded \\
-3 & $\sim 0.2$~mm & excluded (short-range gravity tests) \\
-4 & $\sim 1\;\mu$m & marginally safe \\
-5 & $\sim 12$~nm & safe \\
-6 & $\sim 0.6$~nm & safe \\
-\bottomrule
-\end{tabular}
-\end{center}
-
-\noindent
-Current torsion-balance experiments~\cite{Adelberger2009} constrain
-deviations from Newton's law at distances down to $\sim 40\;\mu$m.
-The scenario with $n \geq 4$ large extra dimensions is experimentally
-viable.  The estimates above assume $g_s \sim 1$;
-a smaller coupling reduces~$R$.
-
-Equivalently, three of the six compact dimensions could be at the
-string scale and three large, giving
-$R \sim 0.2$~mm --- already excluded.  With four or more large
-dimensions the radii drop to the micrometre scale or below, safely
-out of reach.
-
-This is a low-scale string theory in the sense of
-Arkani-Hamed--Dimopoulos--Dvali, but applied at $M_s \sim 1$~GeV
-rather than $M_s \sim$~TeV.  The gauge hierarchy is not solved ---
-it is \emph{inverted}: the puzzle is why gravity is so weak
-compared to the hadronic scale.
-
-\subsection{The $SU(3)$ root lattice and $gv/m = \sqrt{3}$}
-
-The $\mathbb{Z}_3$ orbifold requires each $T^2$ to have a lattice
-compatible with the three-fold rotational symmetry.  The unique such
-lattice (up to scaling) is the $SU(3)$ root lattice, generated by
-the simple roots
-\begin{equation}
-  e_1 = 1\,,\qquad
-  e_2 = e^{i\pi/3} = \tfrac{1}{2} + i\tfrac{\sqrt{3}}{2}\,,
-\end{equation}
-in the complex plane.  The modular parameter of the resulting torus is
-$\tau = e^{i\pi/3}$, and the area of the fundamental domain is
-\begin{equation}
-  A = \mathrm{Im}(\tau) = \frac{\sqrt{3}}{2}
-  \qquad\text{(in units of $\alpha'$)}\,.
-\end{equation}
-
-The $\mathbb{Z}_3$ orbifold has three fixed points on each $T^2$,
-located at
-\begin{equation}
-  z = 0,\qquad
-  \tfrac{1}{3}(1 + \tau),\qquad
-  \tfrac{1}{3}(2 + 2\tau)\,.
-\end{equation}
-These form an equilateral triangle whose area is
-$\sqrt{3}/12$ (one-sixth of the fundamental domain).
-
-The number $\sqrt{3}$ appears here in a purely geometric role: it is
-the imaginary part of the modular parameter of the unique
-$\mathbb{Z}_3$-compatible torus.  In the sBootstrap Lagrangian, the
-pseudo-modulus is assumed to sit at $\langle X\rangle/\mu = \sqrt{3}$
-(equivalently $gv/m = \sqrt{3}$); no derived vacuum places it there.  Two suggestive connections
-deserve mention:
-\begin{itemize}
-\item The K\"ahler modulus $T$ of each $T^2$ satisfies
-  $\mathrm{Im}(T) = \sqrt{3}/2$, and
-  $gv/m = \sqrt{3} = 2\,\mathrm{Im}(T)$.
-\item The proper distance from $\langle X\rangle = 0$ to the
-  K\"ahler pole at $\sqrt{3}\,\mu$ is
-  $\sigma_{\max} = \sqrt{3}\,\pi\,m/(4g)$
-  (Section~\ref{sec:lagrangian}), a finite extent
-  that could correspond to the size of the fundamental domain
-  in the compact space.
-\end{itemize}
-
-Whether these coincidences reflect a physical mechanism --- the
-orbifold geometry fixing the pseudo-modulus VEV --- is an open
-problem.  A concrete realisation would require solving the moduli
-stabilisation problem on the $T^6/\mathbb{Z}_3$ orbifold with the
-sBootstrap D-brane configuration.
-
-\subsection{Fractional instantons and the bloom potential}
-
-At each $\mathbb{Z}_3$ fixed point of $T^2$, the gauge bundle can
-carry a \emph{fractional instanton}: an instanton configuration whose
-topological charge is $1/3$ of the bulk instanton charge.  The
-instanton action is correspondingly reduced:
-\begin{equation}
-  S_{\text{frac}} = \frac{S_0}{3}\,,
-\end{equation}
-where $S_0 = 8\pi^2/g_{\text{YM}}^2$ is the full instanton action.
-The fractional instanton amplitude is $\sim e^{-S_0/3}$, parametrically
-larger than the full instanton amplitude $\sim e^{-S_0}$.
-
-The three fixed points on a single $T^2$ each contribute a fractional
-instanton.  In the effective superpotential, the $\mathbb{Z}_3$ phases
-of the twisted sectors produce contributions proportional to
-$e^{2\pi i k/3}$ ($k = 0, 1, 2$).  The product over three
-eigenvalues (one per colour, in the colour-flavour locked phase)
-yields the determinant $\det M$, and the exact identity
-\begin{equation}
-  \prod_{k=1}^{3}\bigl[1 + \sqrt{2}\cos(\delta + 2\pi k/3)\bigr]
-  = -\tfrac{1}{2} + \tfrac{\cos 3\delta}{\sqrt{2}}
-\end{equation}
-(proved in Section~\ref{sec:bloom}) reflects the $\mathbb{Z}_3$
-averaging over fixed points.
-
-The three-instanton operator in the sBootstrap Lagrangian,
-\begin{equation}
-  W_3 = c_3\,\frac{(\det M^{(3)})^3}{\Lambda^{18}}\,,
-\end{equation}
-has a natural interpretation as the product over the three copies of
-$T^2$ in $T^6 = (T^2)^3$:
-\begin{center}
-\begin{tabular}{lcl}
-\toprule
-Orbifold structure & & Lagrangian term \\
-\midrule
-3 eigenvalues per $T^2$ & $\to$ & $\det M$ (product of 3) \\
-3 copies of $T^2$ & $\to$ & $(\det M)^3$ (cube) \\
-$3 \times 3 = 9$ fractional instantons & $\to$ &
-  $\mathbb{Z}_9 \subset \mathbb{Z}_{18}$ symmetry \\
-$\cos(3\delta)$ per $T^2$ & $\to$ &
-  $\cos(9\delta)$ subdominant harmonic \\
-\bottomrule
-\end{tabular}
-\end{center}
-
-\noindent
-The dominant $\cos(3\delta)$ harmonic is the $\mathbb{Z}_3$
-harmonic of a single torus; the $\cos(9\delta)$ subdominant
-(34\% of the $\cos(3\delta)$ amplitude) is the $\mathbb{Z}_9$
-harmonic arising from the product over all three tori.  The
-effective bloom potential inherits its harmonic structure from the
-orbifold geometry.
-
-\subsection{Self-referential structure}
-
-The sBootstrap is self-referential in a precise sense.  The
-Chan-Paton labels of the Type~I string are the quarks themselves:
-\begin{equation}
-  \underbrace{u,\, d,\, s,\, c,\, b}_{\text{5 flavours}}
-  \;\times\;
-  \underbrace{r,\, g,\, b}_{\text{3 colours}}
-  \;+\;
-  \underbrace{t}_{\text{singlet}}
-  \;=\; 16 \text{ labels}\,.
-\end{equation}
-In Type~I, each D9-brane and its orientifold image form a pair:
-16~branes $+$ 16~images $= 32$ Chan-Paton indices, giving $SO(32)$.
-The adjoint of this $SO(32)$ decomposes to contain
-$(\mathbf{24},\mathbf{1}) \oplus (\mathbf{15},\bar{\mathbf{3}})
-\oplus (\overline{\mathbf{15}},\mathbf{3})$ --- exactly the mesons
-and diquarks that those same quarks form as composites.
-
-The logical circle is:
-\begin{enumerate}
-\item The quarks define the Chan-Paton labels ($5 \times 3 + 1 = 16$).
-\item The labels define the gauge group ($SO(32)$).
-\item The adjoint of $SO(32)$ contains the scalar composites
-  of the quarks.
-\item Those composites fill the supermultiplets of the
-  $\mathcal{N}=1$ Lagrangian.
-\end{enumerate}
-
-\noindent
-Whether this circularity is a deep consistency condition --- a
-``bootstrap'' in the original sense of the word --- or a coincidence of
-small numbers is the central interpretive question raised by the
-$SO(32)$ embedding.
-
+Cubing this expression allows a ninth harmonic. Establishing
+that the cubic power occurs in the potential requires an actual
+selection rule and coefficient in a compactification.
 
 %======================================================================
+
 \section{Open problems}
 \label{sec:open}
 %======================================================================
 
 \subsection{The diquark sector}
-The Pauli theorem (Section~\ref{sec:diquarks}) proves that no $J=0$,
-color-$\bar{3}$ diquark can have symmetric flavor. The sBootstrap's
-$\mathbf{15}$ diquark must therefore be non-composite:
-either an algebraic image of the Miyazawa supercharge or a fundamental
-$SO(32)$ string state (Section~\ref{sec:strings}). However, the mixed anticommutator
-$\{Q_\alpha, \mathcal{Q}_{[ij],\beta}\} = \epsilon_{\alpha\beta}\,
-\mathcal{S}_{[ij]}$ produces a diquark generator in
-$\overline{\mathbf{10}}$ (antisymmetric), not the symmetric
-$\mathbf{15}$; thus the Miyazawa route alone does not resolve the
-conflict. The exotic $+4/3$-charged
-diquarks of the $\mathbf{15}$ would be a testable consequence.
+A symmetric flavour tensor needs an additional exchange structure
+in the two-spinor model. The static negative-parity channel, a
+pseudoreal gauge index and open-string modes have different
+predictions. A common normalized odd transition to the measured
+quark sector is still missing.
 
-\paragraph{Orientifold routes to the symmetric $\mathbf{15}$.}
-The $\mathbb{Z}_3$ orbifold of Section~\ref{sec:strings}
-produces the antisymmetric~$\mathbf{10}$ because the
-$SU(5)$ Chan-Paton block has odd dimension ($n_1 = 5$),
-which cannot support an Sp-type ($\varepsilon = -1$)
-projection.  Three natural modifications fail to
-circumvent this:
-\begin{enumerate}
-\item \emph{D5-branes.}  Adding D5-branes at fixed points
-  shifts the twisted tadpole.  The only even-$n_1$ solution
-  is $n_1 = 4$ (twisted tadpole~$=4$), giving $SU(4)$
-  rather than $SU(5)$.
-\item \emph{Discrete torsion.}  Flipping the twisted-sector
-  sign reverses the tadpole condition to
-  $n_0 - n_1 = -1$, giving $n_1 = 17/3$ --- not an integer.
-\item \emph{Changing the gauge group.}  The constraint
-  $n_0 + 2n_1 = 16$, $n_0 - n_1 = 1$ has the unique
-  solution $n_1 = 5$; no other integer satisfies both.
-\end{enumerate}
-Two viable routes remain, both involving deformations away
-from the strict orbifold point.  First, in \emph{magnetized
-brane models} (intersecting branes on~$T^6$), the chiral
-spectrum arises from intersection numbers $I_{aa'}$ of a
-brane stack~$a$ with its orientifold image~$a'$.  The
-symmetric~$\mathbf{15}$ appears when $a$ wraps cycles
-intersecting $O^-$~planes, and three generations require
-$I_{aa'} = 3$.  Second, \emph{local $O5^-$~planes} at
-the $\mathbb{Z}_3$ fixed points can flip the projection
-from antisymmetric to symmetric at the locus where the
-$SU(5)$ matter lives, even though the global gauge group
-remains~$SO(32)$.  Both mechanisms select a specific
-region of the Type~I moduli space; the sBootstrap's
-requirement of the symmetric~$\mathbf{15}$ is thus
-a \emph{moduli constraint} on the string vacuum.
+\paragraph{Orientifold projection.}
+An odd dimension of an exchanged complex block cannot fix the
+two-index projection. On a single irreducible $(5,3)$ both
+$(15,\bar3)$ and $(10,6)$ receive the same phase from any
+holonomy commuting with the whole flavour and colour action.
+The challenge is to retain the observed chiral indices and eliminate
+the unwanted colour channels without breaking the photon.
+A magnetized construction would require its own orientifold-plane
+and image intersections and charge cancellation conditions.
 
 \subsection{The bloom mechanism}
 \label{sec:bloom}
@@ -2895,28 +2606,11 @@ constraints would strengthen the argument considerably.
 
 \subsection{M-theory uplift and the top--neutrino duality}
 
-The Type~I $SO(32)$ string theory of Section~\ref{sec:strings}
-admits a lift to M-theory.  The route avoids the $E_8 \times E_8$
-obstruction: Type~I on a circle is T-dual to Type~I$'$
-(Type~IIA with O8-planes and D8-branes), and Type~IIA lifts to
-M-theory on~$S^1$.  The path is
-\begin{equation}
-  \text{Type I}\;(SO(32))
-  \;\xrightarrow{\;T\text{-dual}\;}
-  \text{Type I}'
-  \;\xrightarrow{\;g_s \to R_{11}\;}
-  \text{M-theory}\,.
-\end{equation}
-At no stage does $E_8 \times E_8$ appear.
-
-The electric--magnetic dualities that permeate the sBootstrap ---
-the Seiberg seesaw $\langle M_j\rangle = C/m_j$, the dual
-mass-charge identity $\xi_k \propto 1/\sqrt{m_k}$, the
-self-duality of the seed --- are precisely the structures that
-become geometric in M-theory, where S-duality of Type~IIB lifts
-to the $SL(2,\mathbb{Z})$ modular symmetry of the M-theory torus
-fiber.  A theory built entirely on Seiberg duality is a theory
-whose natural home is eleven-dimensional.
+A proposed relation to M-theory would need explicit compactification
+data. The T-dual of a circle in Type~I is an orientifold with
+boundaries and brane sources. The lift of ordinary massless Type~IIA
+on a circle does not by itself supply a lift of that background.
+The mass relations below are conjectural.
 
 A suggestive numerological structure supports this.  In $D = 11$
 supergravity, the on-shell bosonic degrees of freedom are
@@ -2934,7 +2628,7 @@ where $32$ is the dimension of the $SO(32)$ fundamental ---
 the Chan-Paton labels --- and $12 = r^2 + s^2 - 1 = 4N$ is the
 neutral-composite count from the Diophantine bootstrap.
 
-The ``$12$'' admits two dual interpretations corresponding to
+The ``$12$'' serves as a counting analogy for
 the two particles that sit outside the main composite spectrum:
 
 \begin{center}
@@ -2942,7 +2636,7 @@ the two particles that sit outside the main composite spectrum:
 \toprule
 Frame & The 12 is & Mass mechanism \\
 \midrule
-Electric & top quark (singlet, $5\!\times\!3+1$)
+Electric & top outside the five labels
   & Dirac ($y_t \sim 1$) \\
 Magnetic & neutrino (pseudo-modulus)
   & Majorana ($\sim (m/\Lambda_L)^6$) \\
@@ -2951,7 +2645,7 @@ Magnetic & neutrino (pseudo-modulus)
 \end{center}
 
 \noindent
-In the electric frame the top acquires its Dirac mass while the
+In this conjecture the electric frame gives the top its Dirac mass while the
 neutrino is massless; in the magnetic frame the neutrino acquires
 a Majorana mass while the top is massless.  The two particles are
 at opposite extremes of the mass spectrum ($m_t/m_\nu \sim 10^{12}$),
@@ -3041,17 +2735,13 @@ $p = 0.97$ against PDG values).
 \paragraph{7.\ The diquark obstruction and the hadronic superstring.}
 The symmetric $\mathbf{15}$ requires another exchange label in
 a local spin-zero colour-antitriplet pair. An antisymmetric hypercolour
-index is one possibility. The $SO(32)$ adjoint of Type~I string theory provides a
-natural UV completion containing both the $\mathbf{24}$ and
-$\mathbf{15} \oplus \overline{\mathbf{15}}$; the alternative
-$E_8 \times E_8$ is algebraically blocked. A $\mathbb{Z}_3$ orbifold
-on the $SU(3)$ root lattice gives three generations and connects the
-instanton structure to the bloom potential. The bloom mechanism
-and a Lagrangian derivation of the Diophantine counting remain the
-central open problems; the orientifold projection (which at the
-$\mathbb{Z}_3$ orbifold point produces the antisymmetric~$\mathbf{10}$)
-may be resolved by magnetized branes or local $O5^-$ planes that
-flip the projection to the symmetric~$\mathbf{15}$.
+index is one possibility. The $SO(32)$ adjoint contains the desired
+representations. The direct $E_8$ current comparison has the limited
+scope given in Section~\ref{sec:strings}. The standard Type~I orbifold
+does supply candidate scalar and spinor modes with a one-loop
+cancellation. Its mirror states, multiple colour factors and family
+mass degeneracy obstruct a direct identification with the measured
+spectrum. Deriving the vacuum and the mass-charge source remains open.
 
 The empirical evidence for the mass-charge identity---the
 precision of the lepton prediction, the accuracy of the meson

@@ -110,13 +110,13 @@ Apply the identity for exterior powers of tensor products:
 With V = 5 (fundamental of SU(5)) and W = 3 (fundamental of SU(3)):
 
     S²(5) = 15      (symmetric 2-tensor of SU(5))
-    ∧²(5) = 10-bar  (antisymmetric 2-tensor of SU(5) ≅ 10-bar via ε-tensor)
+    ∧²(5) = 10   (antisymmetric 2-tensor)
     S²(3) = 6        (symmetric 2-tensor of SU(3))
     ∧²(3) = 3-bar    (antisymmetric 2-tensor of SU(3) ≅ 3-bar via ε-tensor)
 
 Therefore:
 
-    ∧²(5 ⊗ 3) = (15, 3-bar) ⊕ (10-bar, 6)
+    ∧²(5 ⊗ 3) = (15, 3-bar) ⊕ (10, 6)
 
 Dimension check: 15 × 3 + 10 × 6 = 45 + 60 = **105** ✓ (= C(15,2))
 
@@ -133,7 +133,7 @@ Sum of 120: 105 + 15 = **120** ✓
 | SU(5) × SU(3) | Dim | q_A | q_B | Origin |
 |----------------|-----|-----|-----|--------|
 | **(15, 3-bar)** | **45** | **+2** | **+2** | **∧²(R₁): S²(5) ⊗ ∧²(3)** |
-| (10-bar, 6) | 60 | +2 | +2 | ∧²(R₁): ∧²(5) ⊗ S²(3) |
+| (10, 6) | 60 | +2 | +2 | ∧²(R₁): ∧²(5) ⊗ S²(3) |
 | (5, 3) | 15 | +2 | -14 | R₁ ⊗ R₃ |
 | **Total** | **120** | | | |
 
@@ -144,11 +144,11 @@ By conjugation of Section 2.2:
 | SU(5) × SU(3) | Dim | q_A | q_B | Origin |
 |----------------|-----|-----|-----|--------|
 | **(15-bar, 3)** | **45** | **-2** | **-2** | **∧²(R₂): S²(5-bar) ⊗ ∧²(3-bar)** |
-| (10, 6-bar) | 60 | -2 | -2 | ∧²(R₂): ∧²(5-bar) ⊗ S²(3-bar) |
+| (10-bar, 6-bar) | 60 | -2 | -2 | ∧²(R₂): ∧²(5-bar) ⊗ S²(3-bar) |
 | (5-bar, 3-bar) | 15 | -2 | +14 | R₂ ⊗ R₄ |
 | **Total** | **120** | | | |
 
-Note on conjugation: 6-bar = 6 for SU(3) (the symmetric tensor 6 is not self-conjugate — 6-bar is the conjugate symmetric tensor, same dimension). Similarly 10-bar of SU(5) conjugates to 10.
+The 6-bar and the 6 have equal dimensions for SU(3) (the symmetric tensor 6 is not self-conjugate — 6-bar is the conjugate symmetric tensor, same dimension). Similarly 10-bar of SU(5) conjugates to 10.
 
 ---
 
@@ -164,10 +164,10 @@ Note on conjugation: 6-bar = 6 for SU(3) (the symmetric tensor 6 is not self-con
 | 6 | 5-bar | 3-bar | 15 | 0 | -16 | 255: 16-bar-singlet mixing |
 | 7 | 1 | 1 | 1 | 0 | 0 | 1: U(1)_A generator |
 | 8 | **15** | **3-bar** | **45** | **+2** | **+2** | **120: S²(5) ⊗ ∧²(3)** |
-| 9 | 10-bar | 6 | 60 | +2 | +2 | 120: ∧²(5) ⊗ S²(3) |
+| 9 | 10 | 6 | 60 | +2 | +2 | 120: ∧²(5) ⊗ S²(3) |
 | 10 | 5 | 3 | 15 | +2 | -14 | 120: R₁ ⊗ R₃ |
 | 11 | **15-bar** | **3** | **45** | **-2** | **-2** | **120-bar: S²(5-bar) ⊗ ∧²(3-bar)** |
-| 12 | 10 | 6-bar | 60 | -2 | -2 | 120-bar: ∧²(5-bar) ⊗ S²(3-bar) |
+| 12 | 10-bar | 6-bar | 60 | -2 | -2 | 120-bar: ∧²(5-bar) ⊗ S²(3-bar) |
 | 13 | 5-bar | 3-bar | 15 | -2 | +14 | 120-bar: R₂ ⊗ R₄ |
 | **Total** | | | **496** | | | |
 
@@ -227,7 +227,7 @@ The target pieces sit at distinct U(1)_A charges:
 - (15, 3-bar): q_A = +2 (∧² sector)
 - (15-bar, 3): q_A = -2 (∧²-bar sector)
 
-This means the target states are not an arbitrary subset — they are partially selected by U(1) quantum numbers. The q_A = 0 sector needs further projection (to remove the (24,8) and singlets), but the q_A = ±2 sectors need only the removal of (10-bar, 6) / (10, 6-bar) and the extra (5,3) / (5-bar, 3-bar) pieces.
+This means the target states are not an arbitrary subset — they are partially selected by U(1) quantum numbers. The q_A = 0 sector needs further projection (to remove the (24,8) and singlets), but the q_A = ±2 sectors need only the removal of (10, 6) / (10-bar, 6-bar) and the extra (5,3) / (5-bar, 3-bar) pieces.
 
 ---
 
@@ -240,9 +240,9 @@ This means the target states are not an arbitrary subset — they are partially 
 | 5 | (5, 3) | 15 | 0 | +16 | Quark-like, but wrong quantum numbers for composites |
 | 6 | (5-bar, 3-bar) | 15 | 0 | -16 | Conjugate of above |
 | 7 | (1, 1) | 1 | 0 | 0 | U(1)_A generator — gauge direction |
-| 9 | (10-bar, 6) | 60 | +2 | +2 | Color-sextet diquarks: wrong color channel |
+| 9 | (10, 6) | 60 | +2 | +2 | Color-sextet diquarks: wrong color channel |
 | 10 | (5, 3) | 15 | +2 | -14 | From ∧²(16), quark-like |
-| 12 | (10, 6-bar) | 60 | -2 | -2 | Color-sextet antidiquarks: wrong color channel |
+| 12 | (10-bar, 6-bar) | 60 | -2 | -2 | Color-sextet antidiquarks: wrong color channel |
 | 13 | (5-bar, 3-bar) | 15 | -2 | +14 | From ∧²(16-bar), antiquark-like |
 
 Total projected out: 192 + 1 + 15 + 15 + 1 + 60 + 15 + 60 + 15 = **374** ✓  (496 - 122 = 374)
@@ -253,7 +253,7 @@ The 374 states group into three categories:
 
 **(A) The (24,8) block — 192 states.** This is the largest unwanted piece. It lives at q_A = q_B = 0 (same as the target (24,1) and (1,8)), so it cannot be projected by U(1) charges alone. It represents the coset generators of SU(15)/[SU(5)×SU(3)×U(1)_B]. In a string-theoretic context, these would need to gain mass through the compactification or an orbifold projection.
 
-**(B) The (10-bar, 6) ⊕ (10, 6-bar) block — 120 states.** These carry the same U(1) charges as the target diquarks (q_A = ±2, q_B = ±2) but sit in the wrong SU(3) representation: color-6 instead of color-3-bar. They are distinguished from the target by their SU(3)_c quantum numbers. A color-sensitive projection (e.g., an orientifold that acts nontrivially on color indices) can separate them.
+**(B) The (10, 6) ⊕ (10-bar, 6-bar) block — 120 states.** These carry the same U(1) charges as the target diquarks (q_A = ±2, q_B = ±2) but sit in the wrong SU(3) representation: color-6 instead of color-3-bar. They are distinguished from the target by their SU(3)_c quantum numbers. A color-sensitive projection (e.g., an orientifold that acts nontrivially on color indices) can separate them.
 
 **(C) The (5,3) ⊕ (5-bar, 3-bar) "quark-like" states — 60 states total (four copies of 15).** These transform in the fundamental of SU(5) and fundamental of SU(3), resembling quarks rather than composites. Two pairs sit at q_A = 0 with q_B = ±16 (distinguishable by U(1)_B), and two pairs at q_A = ±2 with q_B = ∓14 (distinguishable by both U(1) charges). All are separated from the target by their U(1)_B charges.
 
@@ -267,9 +267,9 @@ The projection to the target spectrum requires removing 374 out of 496 states. T
 |---------------|----------------|-------------------|-------------------|
 | (24, 1) | (24, 8) | YES: (0, 0) | YES: 1 vs 8 |
 | (1, 8) | (24, 8) | YES: (0, 0) | Overlap — both have 8 |
-| (15, 3-bar) | (10-bar, 6) | YES: (+2, +2) | YES: 3-bar vs 6 |
+| (15, 3-bar) | (10, 6) | YES: (+2, +2) | YES: 3-bar vs 6 |
 | (15, 3-bar) | (5, 3) | NO: different q_B | — |
-| (15-bar, 3) | (10, 6-bar) | YES: (-2, -2) | YES: 3 vs 6-bar |
+| (15-bar, 3) | (10-bar, 6-bar) | YES: (-2, -2) | YES: 3 vs 6-bar |
 
 The critical separation is always by SU(3)_c representation (3-bar vs 6 for diquarks; 1 vs 8 for mesons). This is precisely the kind of projection provided by **orientifold planes** in Type I string theory: the worldsheet parity Ω acts on the Chan-Paton factors and can select symmetric vs antisymmetric color channels.
 
@@ -277,7 +277,7 @@ The critical separation is always by SU(3)_c representation (3-bar vs 6 for diqu
 
 ## 6. The ∧²(5 ⊗ 3) Identity — Detailed Derivation
 
-This is the crucial step that produces the **15** (symmetric) rather than the **10-bar** (antisymmetric) of SU(5). It deserves careful treatment.
+This is the crucial step that produces the **15** (symmetric) rather than the **10** (antisymmetric) of SU(5). It deserves careful treatment.
 
 ### 6.1 General identity
 
@@ -296,27 +296,21 @@ The second term is antisymmetric under (i↔j) and the overall antisymmetry forc
 ### 6.2 Application to V = 5, W = 3
 
     S²(5) = 15   (the symmetric representation — this is the one needed for diquarks)
-    ∧²(5) = 10   (but as a subspace of ∧²(5), this is the conjugate: 10-bar)
+    ∧²(5) = 10
     ∧²(3) = 3-bar  (color antitriplet — the physical diquark color)
     S²(3) = 6    (color sextet)
 
 Therefore:
 
-    ∧²(5 ⊗ 3) = (15, 3-bar) ⊕ (10-bar, 6)
+    ∧²(5 ⊗ 3) = (15, 3-bar) ⊕ (10, 6)
 
-**The 15 of SU(5) is paired with the 3-bar of SU(3).** The 10-bar of SU(5) is paired with the 6 of SU(3).
+**The 15 of SU(5) is paired with the 3-bar of SU(3).** The 10 of SU(5) is paired with the 6 of SU(3).
 
 This is a representation-theoretic fact: within the antisymmetric square of the (5 ⊗ 3) space, the symmetric flavor channel (15) is forced into the antisymmetric color channel (3-bar), and vice versa. The pairing is dictated by the overall antisymmetry of ∧².
 
 ### 6.3 Physical interpretation
 
-For scalar composites (J = 0, S-wave), Pauli/Fermi statistics require the total wavefunction to be antisymmetric. If color is in the 3-bar (antisymmetric), then flavor must be in the 10-bar (antisymmetric) — this is the standard Pauli argument.
-
-But the SO(32) adjoint decomposition produces the (15, 3-bar) pairing because the representation theory of ∧² works differently from Pauli statistics: ∧²(V ⊗ W) is the exterior algebra of the product space (antisymmetric under exchange of the composite index pair (i,a)), which is NOT the same as requiring antisymmetry separately in each factor. The antisymmetry of the composite index (ia) forces a CORRELATION: symmetric in one factor implies antisymmetric in the other.
-
-The fact that (15, 3-bar) appears in the decomposition means that the SO(32) adjoint naturally houses states where flavor-symmetric pairs sit in color-antisymmetric combinations. The resolution of the Pauli tension (15 vs 10-bar for J=0 diquarks) must come from the reinterpretation: these are not ordinary fermionic composites but fields in a dual description (Seiberg duality, string theory) where the compositeness constraints differ.
-
----
+The spin-orbital argument for two spin-half colour endpoints has an antisymmetric flavour tensor for a scalar. The orthogonal exterior square is a statement about string labels. A static colour line with an odd-parity light cloud and a further antisymmetric binding index give other possibilities. See the [operator test](odd-diquark/README.md).
 
 ## 7. Subgroup chain through SU(15)
 
@@ -337,7 +331,7 @@ Dimension: 192 + 24 + 8 = **224** ✓
 
 ### 7.2 ∧²(15) under SU(5) × SU(3): 105
 
-    ∧²(15) = ∧²(5 ⊗ 3) = (15, 3-bar) ⊕ (10-bar, 6)
+    ∧²(15) = ∧²(5 ⊗ 3) = (15, 3-bar) ⊕ (10, 6)
 
 Dimension: 45 + 60 = **105** ✓
 
@@ -359,7 +353,7 @@ Under SU(15) × U(1)_B':
 
 Under SU(5) × SU(3):
 
-    = [(15,3-bar)⊕(10-bar,6)] ⊕ (5,3)
+    = [(15,3-bar)⊕(10,6)] ⊕ (5,3)
 
 Dimension: 45 + 60 + 15 = **120** ✓
 
@@ -453,8 +447,8 @@ Neither factor contains a 15 here. The earlier inference from this example to ev
 | (1,1) | 1 | 1 | 1 | 2 | 2 |
 | (15,3-bar) | 15 | 3 | 45 | 1 | 45 |
 | (15-bar,3) | 15 | 3 | 45 | 1 | 45 |
-| (10-bar,6) | 10 | 6 | 60 | 1 | 60 |
-| (10,6-bar) | 10 | 6 | 60 | 1 | 60 |
+| (10,6) | 10 | 6 | 60 | 1 | 60 |
+| (10-bar,6-bar) | 10 | 6 | 60 | 1 | 60 |
 | (5,3) | 5 | 3 | 15 | 2 | 30 |
 | (5-bar,3-bar) | 5 | 3 | 15 | 2 | 30 |
 | | | | | **Total:** | **496** ✓ |
@@ -468,25 +462,9 @@ Neither factor contains a 15 here. The earlier inference from this example to ev
 
 This is guaranteed: the 496 inherits anomaly cancellation from SO(32), which is anomaly-free. Any real subrepresentation of an anomaly-free representation is anomaly-free.
 
-### 10.6 Asymptotic freedom
+### 10.6 What contributes to running?
 
-The one-loop beta function coefficient for SU(5) gauge theory with matter in 24 ⊕ 15 ⊕ 15-bar:
-
-    b₀ = (11/3)C₂(G) - (2/3)∑_f T(R_f)
-
-For SU(5): C₂(G) = 5, and:
-
-    T(24) = 5,   T(15) = 7/2,   T(15-bar) = 7/2
-
-If these are scalar fields (contributing 1/3 of the fermionic amount to the beta function):
-
-    b₀ = (11/3)(5) - (1/3)[5 + 7/2 + 7/2] = 55/3 - 12/3 = 43/3 > 0
-
-If fermionic: b₀ = 55/3 - (2/3)(12) = 55/3 - 24/3 = 31/3 > 0.
-
-Either way, **asymptotic freedom is maintained**.
-
----
+For one copy of each flavour representation 24, 15 and its conjugate, the Dynkin indices are 5, 7/2 and 7/2. With the colour multiplicities of the actual target the sum is $5+3(7/2+7/2)=26$. For example, an $N=1$ gauged $SU(5)$ with just these chiral fields would have $b_0=15-26=-11$. Horizontal labels need not be gauged. Running is a property of the specified fields and interactions.
 
 ## 11. Summary
 
@@ -499,10 +477,10 @@ The adjoint 496 of SO(32), decomposed under SU(5)_flavor × SU(3)_color through 
 
 The total target spectrum accounts for 122 of the 496 states. The remaining 374 states decompose into:
 - (24, 8): 192 colored mesons
-- (10-bar, 6) ⊕ (10, 6-bar): 120 color-sextet (anti)diquarks
+- (10, 6) ⊕ (10-bar, 6-bar): 120 color-sextet (anti)diquarks
 - 4 × (5, 3) or (5-bar, 3-bar): 60 quark-like states
 - 2 × (1, 1): 2 U(1) generators
 
-The color-sextet pieces (10-bar, 6) and (10, 6-bar) are the natural candidates for orientifold projection: Type I string theory's Ω-projection acts on color indices and can select 3-bar over 6 (or vice versa), keeping precisely (15, 3-bar) while removing (10-bar, 6) from the ∧² sector.
+No independent projection on colour inside the tensor-product block was established. See the [corrected D9 calculation](string-endpoints/README.md).
 
 The discriminant here is the uncompactified adjoint at the massless gauge level. See [the exceptional lift](exceptional_lift.md) for what changes at higher levels and on a circle.

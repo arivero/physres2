@@ -1,38 +1,11 @@
-# Chiral Spectrum of T⁶/Z₃ Type I Orientifold
+# Chiral matter in the standard D9 projection
 
-## Setup
-- T⁶/Z₃ with SU(3) root lattice, twist (1/3,1/3,1/3)
-- γ_θ = diag(ω·1₅, ω²·1₅, 1₃, 1₃)
-- Ω swaps 5-blocks (A↔B) and 3-blocks (C↔D)
-- Gauge group: SU(5) × SU(3) × U(1)²
+**Correction of 12 December 2026.** [Original working note](https://github.com/arivero/physres2/blob/bdad0c613f6b4ebe5b8c8a706e07ec6fdd261854/results/chiral_spectrum_z3.md) · [Projection and loop calculation](string-endpoints/README.md) · [Code](../calculations/orientifold_15vs10.py)
 
-## D9-Brane Chiral Spectrum
+The gauge algebra is that of $SO(8)\times U(12)$. The three complex internal oscillators give three copies of
+$$
+ (8,\overline{12})_{-1}+(1,66)_{+2}.
+$$
+The $SU(12)^3$ anomaly cancels in each copy since the two-index antisymmetric has coefficient $12-4=8$. The central abelian factor has its own anomaly and closed-sector coupling. See [Eqs. (5)–(12)](https://arxiv.org/pdf/hep-th/0006049#page=4).
 
-| Mult | SU(5) | SU(3) | U(1)_A | U(1)_C | Source |
-|------|-------|-------|--------|--------|--------|
-| 3    | 10    | 1     | +2     | 0      | (A,B) sector |
-| 3    | 5̄    | 3     | -1     | +1     | (C,A)/(D,B) sector |
-| 3    | 5     | 3̄    | +1     | -1     | (B,C)/(A,D) sector |
-
-## D5-Brane Contribution (from anomaly cancellation)
-
-| Mult | SU(5) | SU(3) | Source |
-|------|-------|-------|--------|
-| 3    | 5̄    | 1     | D5-branes at fixed points |
-
-## Anomaly Check
-- SU(5)³: 3(1) + 9(-1) + 9(1) = 3 from D9 → needs D5 contribution
-- With D5: 3 + 3(-1) = 0 ✓
-- SU(3)³: 9 - 9 = 0 ✓
-
-## Generation count: 3
-From the 3 complex dimensions of T⁶, each contributing one chiral multiplet.
-
-## CRITICAL TENSION: 10 vs 15
-The (A,B) sector gives ANTISYMMETRIC 10 of SU(5), not symmetric 15.
-The orientifold sign argument (odd n=5 forces symmetric) applies to the
-(A,A) sector, but (A,A) has no chiral matter (Z₃ phase = 0).
-The chiral matter comes from (A,B), where the sign is determined by the
-SO(32) parent's antisymmetric form, giving 10.
-
-This is the standard SU(5) GUT spectrum: 10 + 5̄, not the sBootstrap's 15 + 5̄.
+The [complete branching table](string-endpoints/spectrum.tsv) tests a specific trial Standard Model subgroup. Every desired matter representation is present, but its net chiral multiplicity and the remaining sextets and octets matter. No extra D5 spectrum has been added by hand.

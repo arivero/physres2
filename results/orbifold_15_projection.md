@@ -26,6 +26,6 @@ The constraint 2p + 2q ≡ 2(p+q) mod 3 means: if (6,1) and (3,2) survive (charg
 | (2,1) |  ✗    |  ✓    |  ✗    |
 | (2,2) |  ✗    |  ✗    |  ✗    |
 
-## Type I construction
-γ_θ = ω·1₅ → p=q=1 → ALL components projected out.
-SU(5)→SU(3)×SU(2) breaking must come from Wilson lines or Higgsing, not the orbifold.
+## Scope
+
+This table is for invariance of the Chan–Paton factor alone. A chiral state on the D9 orbifold also carries an oscillator phase. The exponent of the two ends must then cancel the oscillator exponent. The rectangle identity for the three charges still applies with a common required exponent. See [the actual projected spectrum](string-endpoints/README.md).

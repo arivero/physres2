@@ -44,14 +44,6 @@ The E₈×E₈ heterotic has visible E₈ breaking:
 E₈ → E₆ → SO(10) → SU(5) → SM
 Three generations from |χ(CY)|/2 = 3
 
-## Type I vs Heterotic
-Type I is more natural for sBootstrap:
-- Quarks ARE the Chan-Paton factors (direct identification)
-- The 16 = 15+1 numerology is clean
-- Chirality from D-brane intersections
+## Open strings and gauge tests
 
-## Anomaly Properties
-24⊕15⊕15̄ of SU(5):
-- Anomaly-free: A(24) + A(15) + A(15̄) = 0 + 9 - 9 = 0
-- Asymptotically free: b₀ = 31/3 > 0
-- Inherited from anomaly-free SO(32)
+Type I has explicit Chan–Paton labels for the proposed pairs. The [projection](string-endpoints/README.md) has both chiral candidates and additional representations. The full multiplet content is needed for a running-coupling test. The cancellation of the cubic $SU(5)$ anomaly in $24+15+\\bar{15}$ does not fix that coefficient.

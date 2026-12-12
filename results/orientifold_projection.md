@@ -1,5 +1,11 @@
 # Orientifold Projections for the 114-State Target in SO(32)
 
+**Correction of 12 December 2026.** [Original working note](https://github.com/arivero/physres2/blob/bdad0c613f6b4ebe5b8c8a706e07ec6fdd261854/results/orientifold_projection.md) · [Projection and loop calculation](string-endpoints/README.md) · [Code](../calculations/orientifold_15vs10.py)
+
+The sections below record a historical exploration. The claim that mixed orientifold signs or the listed separate wrapping numbers give the required product is withdrawn. An ordinary perturbative open string has two Chan–Paton ends. A symmetric pair on one stack and an antisymmetric pair on another would require four labels unless a tensor-product endpoint and a consistent projection are actually exhibited. The mixed-plane charge and mass estimates below do not establish such a projection. With a fundamental 5 the exterior square is 10, with the conjugate representation on the conjugate block.
+
+## Archived calculation
+
 ## Problem Statement
 
 The adjoint **496** of SO(32), decomposed under SU(5)_f x SU(3)_c via the embedding
@@ -697,7 +703,7 @@ indistinguishable to any such orbifold.
 
 ### Mechanism 3: Mixed Orientifold (O-plane type)
 
-**CAN achieve the target projection.**
+**Withdrawn proposal.** See the correction at the top of this file.
 
 Construction: Use Type I compactified on a space with multiple orientifold planes
 of opposite type (O+ and O-). Place the SU(5)_f brane stack near an O- plane
@@ -714,7 +720,7 @@ content.
 
 ### Mechanism 4: Intersecting Branes (Wrapping Number Conditions)
 
-**CAN achieve the target projection.**
+**Withdrawn proposal.** See the correction at the top of this file.
 
 Construction: Choose wrapping numbers for the 5-stack and 3-stack such that:
 
