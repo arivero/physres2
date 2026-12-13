@@ -74,6 +74,7 @@ def bond():
         assert abs(e-f)<1e-10 and r>.95
         if lam==.001:
             assert abs(e/lam**2+7/6)<1e-5
+            assert abs((1-r)/lam**2-17/36)<1e-5
 
 
 def green(k, L, j, h=.05, t=.1):

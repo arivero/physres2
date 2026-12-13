@@ -4,7 +4,7 @@
 
 ## Abstract
 
-We construct a one-dimensional gauge model with a mobile scalar core, a dynamical electric string and three distinct fermion charges. No constituent fermion is gauge neutral. In the physical Hilbert space the lowest band has two spin singlets of even fermion parity and one odd spin doublet at each momentum. A local cubic operator connects the first singlet to the doublet. At the stated parameters its squared matrix element is at least $529/625$ uniformly in volume. The bound includes particle exchange with a propagating bath. The second-order shift of the band is a Green function of a linearly rising potential. A local density interaction splits the band while preserving gauge symmetry.
+We construct a one-dimensional gauge model with a mobile scalar core, a dynamical electric string and three distinct fermion charges. No constituent fermion is gauge neutral. In the physical Hilbert space the lowest band has two spin singlets of even fermion parity and one odd spin doublet at each momentum. A local cubic operator connects the first singlet to the doublet. At the stated parameters its squared matrix element is at least $529/625$ uniformly in volume. The bound includes particle exchange with a propagating bath. The second-order shift of the band is a Green function of a linearly rising potential. To second order the lost transition weight equals the energy derivative with respect to the bath excitation cost. A local density interaction splits the band while preserving gauge symmetry.
 
 ## Why this test
 
@@ -119,7 +119,46 @@ The dispersion correction is common to all four states. Its momentum dependence 
 
 <!-- page -->
 
-# 6 · The limiting band and its algebra
+# 6 · A prediction for the lost residue
+
+Write $Z(k)$ for the squared cubic matrix element of §4 and $R_j(k)$ for the inverse in §5. In the infinite line define $B_j=\|R_j(k)|1\rangle\|^2$. The prediction with no further fitted coefficient is
+$$
+ \boxed{1-Z(k)=\lambda^2(B_0+2B_J)+O(\lambda^4)
+          =\partial_d E(k)+O(\lambda^4).}
+$$
+In this derivative vary the intracell hopping and the sea subtraction together at fixed $g,J,t,h,\lambda,m_0$. Thus $\partial_d H$ counts the total bath excitations. Differentiating $G_j$ gives $-B_j$. Analytic differentiation near the specified $d$ is justified by the free excitation gap growing at least linearly with excitation number. On the contour in the next section the product of this number operator and the free resolvent is uniformly bounded in volume. Small changes of $d$ therefore admit a uniform resolvent expansion.
+
+To see why the probe has this coefficient, put $Y=X_\alpha^\dagger$. Each external state's first-order wavefunction correction has squared norm $B_0+2B_J$ after removing $\lambda^2$. Normalizing the two external legs costs this sum in the amplitude. Other second-order terms against a bare leg vanish by the two exact bare mappings of §4.
+
+In the first-order to first-order contribution, the particle and hole from a given spin each give a factor $1/2$ from the bath orbital. Moving the odd probe past the bath fermion gives a minus sign. For each species $i$ the remaining operator is
+$$
+ -\tfrac12\sum_\sigma
+ (c_{i\sigma} Y c_{i\sigma}^\dagger+c_{i\sigma}^\dagger Y c_{i\sigma})
+ =\tfrac12 Y .
+$$
+Each monomial contains one letter of this species. Its own spin gives zero by nilpotence and the unused spin gives $-Y$ before the prefactor. Thus the cross term restores half the amplitude loss. Squaring proves the formula. Sign reversal of $\lambda$ makes the squared weight even.
+
+<!-- page -->
+
+# 7 · An electric-basis check
+
+The relative-coordinate reduction chooses a gauge for the hopping phase. A separate calculation on a ring keeps both particle positions and all electric links. In the one-excitation subspace label the state by core position $x$, bath position $y$ and a subset $F$ of links carrying the species character. Its boundary modulo two is $\{x\}+\{y\}$. In the sector accessible from the trivial vacuum there are exactly two choices for each ordered pair. The second is the complement of the first.
+
+Use diagonal cost $d+j+2h\cos k+g|F|$. A core step costs hopping $-h$ and a bath step $+t$, each toggling the crossed link. The unit source is the sum with amplitudes $e^{ikx}/\sqrt L$ at $y=x+1$ and $F$ the single link $x$. Solve the resulting positive system. The source inner product with the solution and the squared solution norm give the two coefficients separately.
+
+| Momentum | Energy lowering per $\lambda^2$ | Lost weight per $\lambda^2$ |
+|---|---:|---:|
+| $0$ | 1.122426601 | 0.436462527 |
+| $\pi/2$ | 1.172982703 | 0.482320697 |
+| $\pi$ | 1.229532164 | 0.538539528 |
+
+Run `python3 ring.py` with NumPy and SciPy. It checks the cubic contraction on all 64 core states for both spins, enforces the electric constraint on every configuration and compares rings of 4, 8, 12 and 16 cells with the line truncated at $|r|=24$. At 16 cells the largest absolute discrepancy in the table is below $2\times10^{-13}$. These computations evaluate perturbative coefficients. They do not diagonalize a many-body ring at finite hybridization.
+
+For the stationary one-bond calculation below the independent prediction is $1-Z=(1/4+2/9)\lambda^2+O(\lambda^4)$. At $\lambda=0.001$ the measured quotient is $0.47222252$, against $17/36$. This comparison includes all excitations allowed on the bond.
+
+<!-- page -->
+
+# 8 · The limiting band and its algebra
 
 For clarity, the small-coupling band need not be inferred from extrapolating finite sizes. Work in a momentum fibre relative to the core. On a circle of radius $\delta/2$ about $E_0(k)$ the free resolvent norm is at most $2/\delta$. The Neumann series in $V$ converges uniformly since $2v/\delta\le0.4$. Contour integration computes the projection and its first energy moment. In a fixed occupation sector divide their matrix elements in the bare state to recover the energy. The denominator is bounded below by $24/25$.
 
@@ -131,7 +170,7 @@ Consequently the source spectral measures retain an isolated atom in each limiti
 
 <!-- page -->
 
-# 7 · What protects the pairing?
+# 9 · What protects the pairing?
 
 On the band choose phases to identify the two singlets and the doublet with the empty, doubly and singly occupied states of two abstract modes $b_\alpha$. The band Hamiltonian acts by the positive scalar $E(k)$. Then $Q_\alpha=\sqrt{2E(k)}\,b_\alpha$ obeys
 $$
@@ -148,7 +187,7 @@ Run `OPENBLAS_NUM_THREADS=1 python3 check.py` with SciPy and NumPy. On an open b
 
 <!-- page -->
 
-# 8 · Interpretation and a physical test
+# 10 · Interpretation and a physical test
 
 The construction uses three charges whose product is trivial. On removing a species while keeping the other assignments, a partial particle-hole transformation changes the core Gauss character. This explains why an unprojected free-mode count is insufficient. Here the charge assignments permit the transformation, the real hoppings and matched exchange terms realize it, and the electric energy controls separated intermediate states. The spin singlet and pair singlet have a common exchange coefficient by assumption. A model that permits independent coefficients has another way to split the levels.
 
