@@ -6,6 +6,8 @@ This project tests Alejandro Rivero's [composite supersymmetry proposal](https:/
 
 [Explore the one-loop cancellation](https://arivero.github.io/physres2/loops.html) · [Research notes](notes.md) · [Papers](https://arivero.github.io/physres2/) · [Mitchell Porter’s 262 forum contributions](results/porter-review/README.md) · [DualSM](https://github.com/arivero/dualsm)
 
+[How many breaking operators does the Koide fold need?](results/fold-response/paper.md) · [PDF](results/fold-response/paper.pdf) · [Numerical checks](results/fold-response/). The three charged meson pairs distinguish a common diagonal perturbation from two independent directions in the [mobile gauge model](results/gauge-string/paper.md).
+
 [A confined spinor with moving endpoints](results/adjoint-recoil/README.md) · [PDF](results/adjoint-recoil/README.pdf) · [Numerical test](results/adjoint-recoil/recoil.py). The electric string gives a discrete odd state in one dimension. Even a normalized transition with over 99 percent of its strength in that state can fail the energy test.
 
 [Adding a pion channel](results/adjoint-recoil/pion-channel.md) · [PDF](results/adjoint-recoil/pion-channel.pdf) · [Finite boxes](results/adjoint-recoil/pion_channel.py). When both lowest levels approach a scattering threshold the normalized transition can tend to one as both compact residues vanish.
