@@ -277,4 +277,58 @@ $$
 $$
 For this example the maximum is $0.0073293$ for the muon pair and $2.1861\times10^{-5}$ for the tau pair. Equivalently a residual measured **relative to one of the opposing terms** must be below $0.014659$ and $4.373\times10^{-5}$ respectively. These are necessary spectral conditions even allowing readjustment of the diagonal entries. The discrete symmetry enforces exact cancellation in the isolated model. Its breaking by the weak embedding and the absence of independent orthogonal couplings are the remaining physical tests.
 
+<!-- page -->
+
+# 10 · A rate lock for any number of sectors
+
+**Added 16 December 2026 for [issue 6](https://github.com/arivero/physres2/issues/6). Unreviewed.**
+
+Let sectors $i=1,\dots,N$ have F-terms $F_i\ne0$, which may be complex. Let their Hermitian soft tensors $\Delta_i$ act in the charge-minus basis $(L,R^{\ast})$. Sector $i$ couples its own fermion $\psi_i$ through $\Delta_i/F_i$, with unit on-shell form factors. Let the invisible mass eigenstates be $\eta_a=\sum_iU_{ai}\psi_i$ with $U$ unitary, all massless and distinct from neutrinos. Keep $\pi^-=L$ and $D_s^-=R^{\ast}$ unmixed. The amplitude for parent $y$ to emit helicity component $j$ with $\eta_a$ is the component $j$ of $H^ay$, where
+
+$$
+ H^a=\sum_iU_{ai}\Delta_i/F_i .
+$$
+
+Unitarity and the equal moduli of the two off-diagonal entries of each Hermitian $\Delta_i$ give
+
+$$
+ \sum_a|H^a_{21}|^2=\sum_i\frac{|(\Delta_i)_{21}|^2}{|F_i|^2}
+ =\sum_i\frac{|(\Delta_i)_{12}|^2}{|F_i|^2}=\sum_a|H^a_{12}|^2 .
+$$
+
+With $J$ of §2, this means
+
+$$
+ \boxed{\frac{\Gamma(\pi^-\to\mu^-_{+}+{\rm inv})}{J(M_\pi,m_\mu)}
+ =\frac{\Gamma(D_s^-\to\mu^-_{-}+{\rm inv})}{J(M_{D_s},m_\mu)},\qquad
+ \frac{\Gamma(D_s^-\to\mu^-_{-}+{\rm inv})}{\Gamma_{D_s}^{\rm tot}}=0.00148101\thinspace f_+ .}
+$$
+
+The coefficient is $B$ of §2. This is the content of the two-state check of §8, now summed over all massless modes. The sum needs neither the exchange symmetry nor real F-terms.
+
+**Answer to the issue.**
+- In the exchange-symmetric model of §§1–2, two sectors separate the positive-helicity pion rate from the true-Goldstino $D_s$ rate. The coefficients are $0.00148101$ for $f_+$ and $319.604$ for $f_-$. The $D_s$ lifetime alone therefore allows $f_+$ up to one, against $f\le0.00313$ for a single sector at equal overlaps.
+- $P_\pi+P_{D_s}=0$ is replaced by the polarization product of §3, which holds in the exchange-symmetric model.
+- No choice of sectors, mixings or phases separates the positive-helicity pion rate from the negative-helicity $D_s$ rate. The rate lock above ties them.
+
+**Status of the evidence.** $f_+$ and $f_-$ are free strengths, so the existence of an allowed region is support for the construction. The parameter-free consequences are the rate lock and the polarization product. Present data cannot fail them: the lock gives at most $0.00148$ of the $D_s$ width, below the whole $D_s\to\mu\nu$ budget $0.00537$.
+
+**Escapes.** The lock fails for each of the following:
+- a massive invisible mode, for which the two phase-space factors differ (§3);
+- scalar mixing of $\pi$ and $D_s$, where §8 gives only an inequality;
+- different on-shell form factors at the recoil momenta $29.792$ and $981.339$ MeV;
+- vertices beyond the soft tensors;
+- an invisible state identified with the ordinary antineutrino, which interferes with the weak amplitude.
+
+**Frozen inputs.** The pion, kaon, $B^\pm$ and lepton masses and lifetimes in pdghist `data/decay_inputs/2026.yaml` (database release of 30 May 2026) equal the values of §5. With them, a short calculation reproduces the following numbers to the printed digits:
+- $\Gamma_\pi^\mu=2.52806\times10^{-17}$ GeV;
+- $B=0.00148101$ and $A=319.604$;
+- $(D_R/D_L)^2=215800.74$;
+- $\sqrt F\ge3346.72$ GeV from the $B$ lifetime, with $A_{B\tau}=90618.2$;
+- the $\tau\to K$ ceiling $f_+\le0.0376936$.
+
+The $D$, $D_s$ and $B_c$ inputs are not frozen there, and they come from the 2026 summary tables cited in §5.
+
+**Open.** A measurement of the helicity-resolved rates of $\pi\to\mu$ and $D_s\to\mu$ with missing energy would test the lock. Each $D_s$ limit on a negative-helicity exotic fraction transfers to the pion through $f_+=\mathcal B/0.00148101$. Exchange breaking by the weak embedding (§3) and the on-shell form factors remain open.
+
 **Reproduction.** Run [widths.py](widths.py) with Python 3 and the optional flag `--all` to print all assignments for both flavour laws. Run [mixing.py](mixing.py) with NumPy for the rotated vertices, helicities, finite-mass tests and orthogonal witnesses. [build.sh](build.sh) uses Pandoc and XeLaTeX to rebuild the [PDF](goldstino-pairs.pdf).

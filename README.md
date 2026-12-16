@@ -10,6 +10,8 @@ This project tests Alejandro Rivero's [composite supersymmetry proposal](https:/
 
 [Registered inverse down-quark prediction](results/inverse-down-registration/README.md) (9 December 2026, unreviewed). Imposed at the low scale, $K_{\rm inv}=2/3$ for $(d,s,b)$ requires $m_s/m_d=19.6944(61)$. The next isospin-breaking lattice average is the held-out test. Two proposed origins of the down-quark phase fail.
 
+[Two Goldstino helicities from two breaking sectors](results/goldstino-pairs/README.md) (12 December 2026; §10 added 16 December, unreviewed; [issue 6](https://github.com/arivero/physres2/issues/6)). An exchange symmetry gives the pion a positive-helicity invisible channel that costs the $D_s$ only $0.00148$ of its width per unit pion fraction. For any number of sectors with massless invisible fermions and unmixed scalars, a rate lock fixes the negative-helicity $D_s$ rate at that value.
+
 [A confined spinor with moving endpoints](results/adjoint-recoil/README.md) · [PDF](results/adjoint-recoil/README.pdf) · [Numerical test](results/adjoint-recoil/recoil.py). The electric string gives a discrete odd state in one dimension. Even a normalized transition with over 99 percent of its strength in that state can fail the energy test.
 
 [Adding a pion channel](results/adjoint-recoil/pion-channel.md) · [PDF](results/adjoint-recoil/pion-channel.pdf) · [Finite boxes](results/adjoint-recoil/pion_channel.py). When both lowest levels approach a scattering threshold the normalized transition can tend to one as both compact residues vanish.
