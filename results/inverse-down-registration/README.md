@@ -23,7 +23,7 @@ Inputs of the first row: $(m_b,m_s,m_d,m_u)/m_c$ of [Bazavov et al., arXiv:1802.
 
 **Calibration check, made before registration.** The same Table IV gives $m_s/m_d=19.7786(1658)$, $K_{\rm inv}=0.6671065(8737)$ and the inverse phase $\delta_d=0.19051(89)$ rad. Observed minus predicted is $0.0842\pm0.1677$, a $0.50\sigma$ difference with the shared inputs propagated. This check uses data that existed before the registration and does not count as a test.
 
-**Held-out observable.** The next independent isospin-breaking lattice determination of $m_s/m_d$, or of the pair $(m_u/m_d,\,m_s/m_{ud})$ in a compatible QED subtraction convention, with $m_s/m_d=(m_s/m_{ud})(1+m_u/m_d)/2$ and its covariance propagated. Record the ensemble overlap with Bazavov et al. before quoting a pull. Separating the low-scale row from the Planck-scale row at three standard deviations needs $\sigma(m_s/m_d)\simeq0.149$; separating $M_Z$ from 280 TeV needs $0.054$. At fixed $m_s/m_{ud}$ these correspond to $\sigma(m_u/m_d)\simeq0.011$ and $0.0039$.
+**Held-out observable.** The next independent isospin-breaking lattice determination of $m_s/m_d$, or of the pair $(m_u/m_d,\thinspace m_s/m_{ud})$ in a compatible QED subtraction convention, with $m_s/m_d=(m_s/m_{ud})(1+m_u/m_d)/2$ and its covariance propagated. Record the ensemble overlap with Bazavov et al. before quoting a pull. Separating the low-scale row from the Planck-scale row at three standard deviations needs $\sigma(m_s/m_d)\simeq0.149$; separating $M_Z$ from 280 TeV needs $0.054$. At fixed $m_s/m_{ud}$ these correspond to $\sigma(m_u/m_d)\simeq0.011$ and $0.0039$.
 
 ## Which structure fixes the phase?
 
