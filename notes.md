@@ -150,6 +150,11 @@ constituent hypercharges instead needs nine rows in this ansatz.
 The determinant gives a test of inverse Yukawa ratios, with a specific
 kinetic and coordinate ambiguity. [PDF](results/porter-meson/porter-meson.pdf)
 
+[The inverse Yukawa law survives physical normalization](results/inverse-yukawa/README.md)
+removes that ambiguity for the mass ratios. For every chirally invariant Kähler
+potential the flavour-dependent factors cancel exactly. The neutral sector
+needs a second flavour source. [PDF](results/inverse-yukawa/inverse-yukawa.pdf) · unreviewed
+
 [The quark-only truncation](results/porter-prebaryons/README.md)
 answers pairing post 342. In the antisymmetric prebaryon model the
 coloured chiral character fixes all the colourless inputs. This
