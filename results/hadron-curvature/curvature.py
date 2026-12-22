@@ -31,14 +31,22 @@ def run(x, mu0, mu1, n, steps=1000):
 xz = ALPHA / (4 * np.pi)
 xt, xb = run(xz, MZ, MT, 5), run(xz, MZ, MB, 5)
 xc = run(xb, MB, MC, 4)
-eta = {l: 1 - beta(6, xt, l) / beta(5, xt, l) * beta(5, xb, l) / beta(4, xb, l) for l in (1, 2, 3)}      # d log Lambda_4 / d log v
-eta3 = {l: 1 - (1 - eta[l]) * beta(4, xc, l) / beta(3, xc, l) for l in (1, 2, 3)}                        # d log Lambda_3 / d log v
-sea = {l: 1 - beta(4, xc, l) / beta(3, xc, l) for l in (1, 2, 3)}                                        # charm loop, at fixed Lambda_4
-b4, b5, b6 = (coef(n)[0] for n in (4, 5, 6))
-zeta = 1 - 8 * xt * (1 - b6 / b5) - 8 * xb * b6 * (1 / b5 - 1 / b4)                                      # d log m_q^(4) / d log v
+b3, b4, b5, b6 = (coef(n)[0] for n in (3, 4, 5, 6))
+step = lambda n, x, l: 1 - beta(n, x, l) / beta(n - 1, x, l)                              # d log Lambda_(n-1) / d log m_Q(m_Q)
+# exponents of the running masses m_Q(m_Q) and of the light and charm masses, with the one-loop mass anomalous dimension 8 x
+tau_t = 1 / (1 + 8 * xt)
+eta5 = {l: step(6, xt, l) * tau_t for l in (1, 2, 3)}
+tau_b = (1 - 8 * xt * (1 - b6 / b5) * tau_t + 8 * xb * eta5[2]) / (1 + 8 * xb)
+eta = {l: (1 - step(5, xb, l)) * eta5[l] + step(5, xb, l) * tau_b for l in (1, 2, 3)}    # d log Lambda_4 / d log v
+zeta = 1 - 8 * xt * (1 - b6 / b5) * tau_t - 8 * xb * (1 - b5 / b4) * (tau_b - eta5[2])   # d log m_q (four flavours) / d log v
+tau_c = (zeta + 8 * xc * eta[2]) / (1 + 8 * xc)
+eta3 = {l: (1 - step(4, xc, l)) * eta[l] + step(4, xc, l) * tau_c for l in (1, 2, 3)}    # d log Lambda_3 / d log v
+sea = {l: step(4, xc, l) / (1 + 8 * xc) for l in (1, 2, 3)}                              # charm loop, per invariant charm mass at fixed Lambda_4
+print("exponents of m_t(m_t), m_b(m_b), m_c(m_c): %.3f %.3f %.3f" % (tau_t, tau_b, tau_c))
 print("eta (Lambda_4) one, two, three loops: %.3f %.3f %.3f;  Lambda_3: %.3f %.3f %.3f" % (*eta.values(), *eta3.values()))
 print("charm loop factor %.3f, exponent of the light and charm masses %.3f" % (sea[2], zeta))
-assert abs(eta[1] - 4 / 25) < 1e-12 and abs(eta3[1] - 2 / 9) < 1e-12
+print("exponent of the mixed term in H^dagger H: %.2f, of the confinement term: %.2f" % ((zeta + eta3[2]) / 2, eta3[2]))
+assert abs(step(6, xt, 1) - 2 / 23) < 1e-12 and abs(step(5, xb, 1) - 2 / 25) < 1e-12
 
 # valence charm derivative: heavy-light masses in lattice units, tables quoted in ../charm-response/README.md, section 4
 points = {"D": [(0.433, 0.83388), (0.683, 1.11418), (0.800, 1.23589)], "Ds": [(0.433, 0.87715), (0.500, 0.95446), (0.800, 1.27560)]}
@@ -65,8 +73,10 @@ for h in ("D", "Ds"):
     x = M[h] ** 2
     sdot = val[h] + second[h] - val[h] ** 2
     w[h] = r[h] * x
-    c[h] = (r[h] ** 2 - r[h] + 0.5 * (zeta - eta[2]) ** 2 * sdot) * x
+    rdot = (zeta - eta[2]) ** 2 * sdot
+    c[h] = (r[h] ** 2 - r[h] + 0.5 * rdot) * x
     print("%-2s sigma fraction %.3f, r = %.3f, slope w = %.2f GeV^2, curvature c = %+.2f GeV^2, x c = %+.2f GeV^4" % (h, s[h], r[h], w[h], c[h], x * c[h]))
+    print("   d r / d log v = %.3f, needed for negative curvature: below %.2f; bound of Proposition 2: %+.2f GeV^2" % (rdot, 2 * r[h] * (1 - r[h]), -0.5 * r[h] * (1 - r[h]) * x))
     assert c[h] <= -0.5 * r[h] * (1 - r[h]) * x
 err = 0.03
 xd, xs = M["D"] ** 2, M["Ds"] ** 2
@@ -75,15 +85,15 @@ print("quadratic sum: %.2f +- %.2f of A = %.2f;  logarithmic sum: %.2f +- %.2f o
 R = A - first - sum(W_LIGHT.values())
 T = B - logsum - sum(M[p] ** 2 * W_LIGHT[p] for p in W_LIGHT)
 print("left over: slope R = %.2f GeV^2, mass-weighted slope T = %.2f GeV^4" % (R, T))
-need = B - w["D"] ** 2 - w["Ds"] ** 2
+need = B - w["D"] ** 2 - w["Ds"] ** 2 - sum(y * y for y in W_LIGHT.values())
 print("needed sum x c between %.1f and %.1f GeV^4, the two mesons give %.1f" % (need - R ** 2, need, xd * c["D"] + xs * c["Ds"]))
 print("B+ alone fills the logarithmic sum for r = %.3f, the top threshold alone gives %.3f" % (B / M["B"] ** 4, 2 / 23))
 assert 2 / 23 > 3 * B / M["B"] ** 4
 
-# a fermionic hadron with the same charm part: Lambda_c+, 2.28646 GeV
-mass, sigma = 2.28646, val["D"] * M["D"]
-e = sigma / mass
-sl = e + sea[2] * (1 - e - 0.01) + 0.01
+# a fermionic hadron: Lambda_c+ with the valence sigma terms of arXiv:2411.18402, Table III, in GeV
+mass, parts = 2.2729, {"charm": 1.0759, "light": 0.0262, "strange": 0.0597}
+e, light_l = parts["charm"] / mass, (parts["light"] + parts["strange"]) / mass
+sl = e + sea[2] * (1 - e - light_l) + light_l
 rl = eta[2] * (1 - sl) + zeta * sl
 cl = (rl ** 2 - rl + 0.5 * (zeta - eta[2]) ** 2 * 0.14) * mass ** 2
 print("Lambda_c+: r = %.2f, contribution to the sum of curvatures %+.1f GeV^2, to the sum of slopes %+.1f GeV^2; D and Ds: %+.2f and %+.2f" % (rl, -2 * cl, -2 * rl * mass ** 2, c["D"] + c["Ds"], first))

@@ -76,6 +76,37 @@ y = (1 + kap * e * x ** 2) / sp.sqrt((1 + aL * e * x ** 2) * (1 + aE * e * x ** 
 assert sp.simplify(sp.series(y, e, 0, 2).removeO() - 1 - e * x ** 2 * (kap - (aL + aE) / 2)) == 0
 print("with SU(3) x SU(3) alone: Y_i = lambda p_j p_k [1 + (kappa - (a_L + a_E)/2) p_i^2]")
 
+
+def leptons(phi, hd, hu, a2):
+    """Normalized charged-lepton masses for K = tr MM^+ + a2 tr (MM^+)^2, W = det M, with both Higgs expectation values."""
+    M = np.diag([*phi, hd, hu]).astype(float)
+    basis = [(i, j) for i in range(5) for j in range(5)]
+    E = np.zeros((25, 5, 5))
+    for k, (i, j) in enumerate(basis):
+        E[k, i, j] = 1
+    metric = np.einsum("aij,bij->ab", E, E) + 2 * a2 * (np.einsum("aij,bkj,ki->ab", E, E, M @ M.T) + np.einsum("aij,jk,bik->ab", E, M.T @ M, E))
+    third = 2 * a2 * (np.einsum("aij,bkj,ckl,il->bac", E, E, E, M) + np.einsum("aij,kj,ckl,bil->bac", E, M, E, E))
+    d = np.diag(M)
+    W1 = np.array([np.prod(np.delete(d, i)) if i == j else 0 for i, j in basis])
+    out = []
+    for i in range(3):
+        L, X = basis.index((4, i)), basis.index((i, 4))                                  # paired by the expectation value of H_d
+        W2 = -np.prod(np.delete(d, [i, 4]))
+        mass = W2 - np.linalg.solve(metric, W1) @ third[:, L, X]
+        out.append(abs(mass) / np.sqrt(metric[L, L] * metric[X, X]))
+    return np.array(out)
+
+
+trial = np.array([0.3, 0.7, 1.1])
+for a2 in (0.2, -0.05):
+    flat = leptons(trial, 0.2, 0.0, a2) * trial
+    assert np.ptp(flat) < 1e-12 * flat[0]
+    hu = 0.02
+    ratio = leptons(trial, 0.2, hu, a2) * trial
+    law = 1 - 16 * a2 ** 2 * trial ** 2 * hu ** 2 / (1 + 4 * a2 * trial ** 2)
+    assert np.abs(ratio / ratio[0] - law / law[0]).max() < 1e-7
+print("m_i p_i is common for <H_u> = 0; a second expectation value gives 1 - 16 a2^2 p_i^2 <H_u>^2/(1 + 4 a2 p_i^2)")
+
 # charged leptons fix the nonet: p_i proportional to 1/m_i
 m = np.array([0.51099895e-3, 0.1056583755, 1.77693])
 phi = m[2] / m
