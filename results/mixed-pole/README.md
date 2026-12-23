@@ -11,7 +11,7 @@ The scalar pairs $uu$, $uc$ and $cc$ have charge $\frac43$ and no quark as partn
 * **For charm the pole is at the threshold.** Estimates for a source heavier than charm place it within $100$ MeV of two heavy mesons on either side. The measured state with two charm quarks lies $0.36$ MeV below its threshold, and its compact weight has only an upper limit, $0.52$. For two bottom quarks the estimate is $121$ MeV below threshold.
 * **Meaning of the mixed pair.** When the heavy quarks form a compact pair the light cloud contains one light quark and no pair $uc$. The odd transitions then equal those between $B$ and $\Lambda_b,\Sigma_b$.
 
-So the mixed transition with a charm quark has no established isolated pole of large weight. An isolated pole needs a heavier second quark.
+So the mixed transition with a charm quark has no established isolated pole of large weight. In the estimates an isolated pole appears only for two bottom quarks. For a bottom source with charm the lattice results range from a virtual state to $43$ MeV of binding.
 
 Claude Fable 5.2 refereed a first version and limited its claims on the weights and on the charm state. No person has reviewed the note.
 
@@ -39,7 +39,7 @@ The exotic field $X_{ij}=S_{ij}N$ of the [partner count](../diquark_fermions.md)
 
 Let the source and the second heavy quark form a pair in the colour antitriplet whose size is small against $1/\Lambda_{\rm QCD}$. Its field is the one of a heavy antiquark. The doubly heavy baryon $\Xi_{Qc}$ then contains one light quark in the field of an antitriplet, the charge conjugate of the cloud of a heavy meson.
 
-**Proposition.** At leading order in the size of the pair and in the inverse heavy masses all matrix elements of a light operator between $\Xi_{Qc}$ and the tetraquarks $T_{Qc}$ equal those between $B$ and $\Lambda_b,\Sigma_b$ for the conjugate operator. With spin averages the masses obey
+**Proposition.** At leading order in the size of the pair and in the inverse heavy masses all matrix elements of a light operator between $\Xi_{Qc}$ and the tetraquarks $T_{Qc}$ equal those between $B$ and $\Lambda_b,\Sigma_b$ for the conjugate operator. With spin averages the masses of the isoscalar tetraquarks obey
 
 $$
  M(T_{Qc})-M(\Xi_{Qc})=M(\Lambda_b)-M(B)=306\ {\rm MeV}.                                                                 \tag{1}
@@ -61,7 +61,7 @@ The mass relation is known. The statement on odd operators is the same argument.
 | $bc$ | $7229$ and $7272$ | $BD$ and $B^\ast D$ | $+83$ and $+82$ | lattice: [shallow bound or virtual states](https://arxiv.org/abs/2312.02925), or $43$ MeV of [binding](https://arxiv.org/abs/2307.14128) |
 | $bb$ | $10482$ | $BB^\ast$, $10603$ | $-121$ | stable in this estimate |
 
-Masses are in MeV and the estimates are those of the [heavy-quark relations](https://arxiv.org/abs/1707.09575) with corrections. The isovector tetraquarks lie above threshold in all three cases, so their share is a continuum. The measured state lies $100$ MeV below the estimate. Its [compact weight](https://arxiv.org/abs/2109.01056) is below $0.52$ at $90$ percent confidence and compatible with zero. The transition to this pole carries at most $0.52/(1+r)$ of the direct strength.
+Masses are in MeV and the estimates are those of the [heavy-quark relations](https://arxiv.org/abs/1707.09575) with corrections. The isovector tetraquarks lie above threshold in all three cases, so their share is a continuum. The measured state lies $100$ MeV below the estimate. Its [compact weight](https://arxiv.org/abs/2109.01056) is below $0.52$ at $90$ percent confidence and compatible with zero. In the approximation of a compact pair, which is poor for charm, the transition to this pole carries at most $0.52/(1+r)$ of the direct strength.
 
 **Volume dependence.** For a bound state with binding momentum $\kappa$ the weight of a compact operator reaches a constant with corrections of order $e^{-\kappa L}$. A pure two-meson level has a weight that falls as $L^{-3}$. For $T_{cc}$ the length $1/\kappa$ is $7.5$ fm. On present lattices the two cannot be separated by volume alone, and a scattering analysis is needed. With two bottom quarks this problem is absent.
 

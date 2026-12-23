@@ -119,6 +119,44 @@ Gd, Gu, weak = 3 * PQ["X"] + PQ["Y"] + 4 * PQ["qt"], 3 * PQ["X"] + PQ["dc2"] + 2
 print("anomalies of this charge with G_d, G_u, SU(2):", Gd, Gu, weak)
 assert Gd == 0 and Gu != 0 and weak != 0
 
+# second completion: antitriplets qt (weak doublet), a, b (weak singlets); one composite family, two elementary ones
+F2 = {"X": (3, 3, 1, sp.Rational(1, 3), 1), "Y": (3, 1, 1, -sp.Rational(1, 3), 1), "qt": (-3, 1, 2, -sp.Rational(1, 6), 1), "a": (-3, 1, 1, sp.Rational(1, 3), 1),
+      "b": (-3, 1, 1, -sp.Rational(2, 3), 1), "tc, Uc": (1, -3, 1, -sp.Rational(2, 3), 2), "Dc": (1, -3, 1, sp.Rational(1, 3), 1), "Ec, S+": (1, 1, 1, 1, 2), "Hu": (1, 1, 2, sp.Rational(1, 2), 1),
+      "Q": (1, 3, 2, sp.Rational(1, 6), 2), "uc": (1, -3, 1, -sp.Rational(2, 3), 2), "dc": (1, -3, 1, sp.Rational(1, 3), 2), "L": (1, 1, 2, -sp.Rational(1, 2), 2), "ec": (1, 1, 1, 1, 2)}
+dim = lambda v, skip=None: sp.prod([abs(v[k]) for k in range(3) if k != skip])
+total2 = lambda g: sum(v[4] * g(v) for v in F2.values())
+gauge = [total2(lambda v: sp.sign(v[0]) * (abs(v[0]) == 3) * dim(v, 0)), total2(lambda v: sp.sign(v[1]) * (abs(v[1]) == 3) * dim(v, 1)), total2(lambda v: (abs(v[0]) == 3) * dim(v, 0) * v[3]),
+         total2(lambda v: (abs(v[1]) == 3) * dim(v, 1) * v[3]), total2(lambda v: (v[2] == 2) * dim(v, 2) * v[3]), total2(lambda v: dim(v) * v[3] ** 3), total2(lambda v: dim(v) * v[3])]
+assert gauge == [0] * 7 and total2(lambda v: (v[2] == 2) * dim(v, 2)) % 2 == 0
+made = {"Q3": ("X", "qt"), "L3": ("Y", "qt"), "U": ("X", "a"), "D": ("X", "b"), "N": ("Y", "a"), "E": ("Y", "b"), "bc": ("X", "X", "Y"), "tauc": ("X", "X", "X"), "h": ("qt", "a", "b"), "S0": ("qt", "qt", "a"), "S-": ("qt", "qt", "b")}
+u = dict(zip(("X", "Y", "qt", "a", "b"), sp.symbols("u1:6")))
+q2 = lambda n: sum(u[c] for c in made[n])
+for label, usual2 in (("baryon number", {"Q3": sp.Rational(1, 3), "L3": 0, "bc": -sp.Rational(1, 3), "tauc": 0, "h": 0}), ("lepton number", {"Q3": 0, "L3": 1, "bc": 0, "tauc": -1, "h": 0})):
+    s2 = sp.solve([q2(n) - v for n, v in usual2.items()], list(u.values()), dict=True)[0]
+    Gd2 = sp.expand((3 * u["X"] + u["Y"] + 2 * u["qt"] + u["a"] + u["b"]).subs(s2))
+    Gu2 = sp.expand((3 * u["X"] - q2("U") - q2("D")).subs(s2) - usual2["Q3"])          # partners of U, D and the antiquark tc
+    assert Gd2 == 0 == Gu2 and all(sp.expand((q2(x) + q2(y) + q2(z)).subs(s2)) == 0 for x, y, z in (("bc", "Q3", "h"), ("tauc", "L3", "h"), ("bc", "U", "S-"), ("bc", "D", "S0"), ("tauc", "N", "S-"), ("tauc", "E", "S0")))
+    print("second completion,", label, "of X, Y, qt:", [str(s2[u[n]]) for n in ("X", "Y", "qt")], " a + b:", sp.expand((u["a"] + u["b"]).subs(s2)), " no anomaly with G_d, G_u")
+heavy = {"U", "D", "E"}
+assert all({x, y} & heavy for x in ("U", "N") for y in ("D", "E"))                       # one entry of column a and one of column b in every term of det M
+
+# baryon number of G_d in the second completion, broken by a singlet P of charge 3/2
+g = {"X": 1, "Y": 1, "qt": -1, "a": -1, "b": -1, "Uc": 0, "tc": 0, "Dc": 0, "Ec": 0, "S+": 3, "Hu": 0, "Q": 0, "L": 0, "uc": 0, "dc": 3, "ec": 3, "P": sp.Rational(3, 2)}
+w2 = lambda *names: sum(sum(g[c] for c in made[n]) if n in made else g[n] for n in names)
+assert all(w2(*x) == 0 for x in (("h", "bc", "Q3"), ("h", "tauc", "L3"), ("h", "dc", "Q"), ("h", "ec", "L"), ("U", "Uc"), ("D", "Dc"), ("E", "Ec"), ("S-", "S+"), ("tc", "Q3", "Hu"), ("h", "Hu", "P", "P")))
+assert w2("h", "Hu") == -3 == w2("S0") and 3 * g["X"] + g["Y"] + 2 * g["qt"] + g["a"] + g["b"] == 0
+colour = w2("bc") + 2 * g["dc"]
+print("charge of h H_u:", w2("h", "Hu"), " colour anomaly:", colour, " degenerate vacua:", colour / g["P"])
+for scale in (1e9, 1e14):
+    print("  M = Lambda_d = %.0e GeV, mu = 1 TeV: <P> = %.1e GeV" % (scale, (1e3 * scale) ** .5))
+print("  neutrino mass y_t^2 v^2 / M = 0.05 eV for y_t = 0.65: M = %.1e GeV" % (.65 ** 2 * 174 ** 2 / 5e-11))
+# the light singlet S0 against h in the soft-mass formula: quartet (qt1, qt2, a, b), one member missing
+nq, na, nb = sp.symbols("nq na nb")
+four = [nq, nq, na, nb]
+bt = lambda j: sum(four) - four[j] - 2 * (sum(mq) + sum(four)) / sp.Integer(beta)
+assert sp.expand(bt(3) - bt(0) - (nq - nb)) == 0
+print("  m^2(S0) - m^2(h) = m^2(qt) - m^2(b); masses of X and Y alone give S0 %s, h %s" % tuple(bt(j).subs({**{x: 1 for x in mq}, nq: 0, na: 0, nb: 0}) for j in (3, 0)))
+
 # proton decay: lifetime short by 10^14 for coefficient one over the reduced Planck mass and superpartners at 1 TeV, rate ~ 1/(Lambda m)^2
 product = 10 ** 7 * 2.4e18 * 1e3
 print("Lambda_d m > %.0e GeV^2, superpartners above %.0e GeV for Lambda_d at the reduced Planck mass" % (product, product / 2.4e18))
