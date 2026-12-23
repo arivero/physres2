@@ -69,4 +69,33 @@ assert abs(Lb - B - 306) < 2 and abs(Sb - Lb - 206) < 4
 kappa = (2 * 1864.84 * 2010.26 / (1864.84 + 2010.26) * 0.36) ** .5
 print("T_cc - Xi_cc = %.0f MeV, binding length %.1f fm" % (3874.8 - 3621.6, 197.327 / kappa))
 assert abs(197.327 / kappa - 7.5) < .1
+# 5. a charged spectator line: content of the ten triplets, masses that conserve flavour
+charge.update(s=Fr(-1, 3), b=Fr(-1, 3))
+iso.update(s=Fr(0), b=Fr(0))
+clean = lambda c: Counter({f: n for f, n in c.items() if n})
+ordinary = []
+for f in "udscb":
+    for sign in (-1, 1):
+        c = clean(Counter({f: 1, "u": 2 * sign + (f == "u"), "d": sign + (f == "d")}))
+        assert q(c) == charge[f] + sign
+        ordinary += [(f, sign)] if sum(abs(n) for n in c.values()) == 2 else []
+        print("%s with the line of charge %+d: charge %s, cloud %s, I3 = %s" % (f, sign, q(c), fmt(c), i3(c)))
+assert ordinary == [("u", -1), ("d", -1)]
+needed = {(pair, a): tuple(sorted((Counter(pair) + Counter(a)).items())) for pair in ("uu", "uc", "cc") for a in "dsb"}
+assert len(set(needed.values())) == 9                                       # one line of definite flavour allows one entry
+assert needed["uu", "d"] == (("d", 1), ("u", 2)) and 2 * 105 + 225 + 4 * 15 + 1 == 496
+
+# 6. crossing for a Lorentz spinor without derivatives, flavour tensor antisymmetric in the first two indices
+seed, k = 1, {}
+for i, j, l in product(range(5), repeat=3):
+    if i < j:
+        seed = seed * 48271 % 2147483647
+        k[i, j, l] = seed % 1000 - 500
+        k[j, i, l] = -k[i, j, l]
+get = lambda i, j, l: k.get((i, j, l), 0)
+T = {(i, j, l): get(l, i, j) + get(l, j, i) for i, j, l in product(range(5), repeat=3)}   # pair ij from the antiquark l
+assert all(T[i, j, l] == T[j, i, l] and T[i, j, l] + T[j, l, i] + T[l, i, j] == 0 for i, j, l in T)
+assert all(T[a, b, u] == -(T[u, a, b] + T[u, b, a]) for u in (0, 1) for a, b in product((2, 3, 4), repeat=2))
+print("crossing: A = -(B + B^T), no part symmetric in the three flavours")
+assert 3 / (3 + Fr(1, 9)) == Fr(27, 28) and 1 / (1 + Fr(1, 9)) == Fr(9, 10)
 print("all assertions hold")
