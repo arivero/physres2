@@ -11,9 +11,11 @@ The scalar pairs $uu$, $uc$ and $cc$ have charge $\frac43$ and no quark as partn
 * **For charm the pole is at the threshold.** Estimates for a source heavier than charm place it within $100$ MeV of two heavy mesons on either side. The measured state with two charm quarks lies $0.36$ MeV below its threshold, and its compact weight has only an upper limit, $0.52$. For two bottom quarks the estimate is $121$ MeV below threshold.
 * **Meaning of the mixed pair.** When the heavy quarks form a compact pair the light cloud contains one light quark and no pair $uc$. The odd transitions then equal those between $B$ and $\Lambda_b,\Sigma_b$.
 
+* **The weight for definite operators.** With light Dirac quarks in a central potential the operator $(u^{\mathsf T}Cd)\gamma_5d$ and its isospin partner give the isoscalar tetraquark one quarter of the direct strength of the charged member. Operators of mixed chirality give $0.4$ to $0.6$.
+
 So the mixed transition with a charm quark has no established isolated pole of large weight. In the estimates an isolated pole appears only for two bottom quarks. For a bottom source with charm the lattice results range from a virtual state to $43$ MeV of binding.
 
-Claude Fable 5.2 refereed a first version and limited its claims on the weights and on the charm state. No person has reviewed the note.
+Claude Fable 5.2 refereed a first version and limited its claims on the weights and on the charm state. Section 5 was added on 23 December 2026, and Claude Sonnet 5.6 limited five of its statements. No person has reviewed the note.
 
 [Checks](mixed_pole.py) · [PDF](mixed-pole.pdf) · [Earlier control of the mixed channel](../odd-diquark/README.md)
 
@@ -75,14 +77,31 @@ Masses are in MeV and the estimates are those of the [heavy-quark relations](htt
 
 A supercharge needs in addition that the strengths saturate the anticommutator. The [static bounds](https://github.com/arivero/qcdstring/blob/main/outputs/2025-where-the-flux-lives/extra-third.md) address that question.
 
-# 5 · Novelty
+# 5 · Weights for definite operators
+
+The ratio $r$ is a property of the operator, integrated over space and restricted to one parity, between the ground states of the light clouds. The direct strength is the summed strength into the two lowest tetraquark multiplets, without excited states. A [calculation with Dirac orbitals](https://github.com/arivero/qcdstring/blob/main/outputs/2025-where-the-flux-lives/extra-third.md#4-the-mesons-with-j--32) gives it for operators without derivatives in five central potentials. The shares follow from section 2.
+
+| Operator | $r$ | isoscalar share, charged member | the same, both members |
+|:--|:--:|:--:|:--:|
+| $(u^{\mathsf T}Cd)\thinspace\gamma_5d$ | $9$, exact | $\frac14$ | $\frac1{10}$ |
+| mixed chirality, $(u_R^{\mathsf T}Cd_R)\thinspace d_L$ | $1.9$ to $4.3$ | $0.61$ to $0.41$ | $0.34$ to $0.19$ |
+| one chirality, $(u_R^{\mathsf T}Cd_R)\thinspace d_R$ | $0.30$ to $0.64$ | $0.91$ to $0.82$ | $0.77$ to $0.61$ |
+
+The operators are written for the neutral member, and isospin gives the charged one. A conserved charge without extra channels needs $r\ge\frac94$. The first operator satisfies this, the second one in four of the five potentials, and the third one in none.
+
+**Prediction.** For a compact heavy pair the isolated pole of the isoscalar tetraquark carries these shares of the direct strength of the odd transition from $\Xi_{Qc}$ or $\Xi_{bb}$. The rest goes to the isovector channel. The normalization is the one of the transition between $B$ and $\Lambda_b$ with the same operator, so the pole itself is used in no fit. For two charm quarks the compact weight enters as a further factor. With the measured upper limit $0.52$ the share for the first operator and the charged member is below $0.13$, or $0.05$ for both members together. This assumes a compact pair and no overlap with the molecular part.
+
+The masses of the light quarks, the tensions and the Coulomb part vary in the five potentials. Pions and gluonic excitations are absent. The value $9$ is a count of states and does not depend on the potential.
+
+# 6 · Novelty
 
 | Statement | Status |
 |:--|:--|
 | Heavy-pair symmetry and the masses of the tetraquarks | **Known**, cited above. |
 | Tetraquarks as partners of baryons in hadronic supersymmetry | **Known idea**, see [this construction](https://arxiv.org/abs/1606.04638). |
+| Shares of the isolated pole for definite operators | **New here to our knowledge.** Elementary, with the ratio $r$ of the static note. |
 | Channels of the two members for the pairs of charge $\frac43$ and the selection of the charged member | **New here to our knowledge.** Bookkeeping of conserved flavour. No systematic search. |
 
-**Status of the issue.** Narrowed. A neutral spinor is excluded as the carrier of an isolated pole, as far as the known interactions of the exotic channels go. The charged member has one candidate. For charm it sits at the threshold, and the decision needs the calculation of section 4.
+**Status of the issue.** Narrowed. A neutral spinor is excluded as the carrier of an isolated pole, as far as the known interactions of the exotic channels go. The charged member has one candidate, the isoscalar doubly heavy tetraquark. In the estimates it is an isolated pole with two bottom quarks and sits at the threshold with two charm quarks. Its share of the direct strength is a definite number for each operator.
 
-**What stays open.** The static calculation with two volumes, the value of $r$ in QCD, and a dynamical reason for a conserved odd charge.
+**What stays open.** The static measurement of section 4 with two volumes, which tests the shares and the pole with bottom quarks. The choice of the operator, that is a dynamical reason for a conserved odd charge. The weights of $dd$ and $bb$ in the input with the top involve the top antiquark, and the operators with light flavours do not reach them.
