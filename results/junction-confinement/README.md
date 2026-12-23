@@ -187,7 +187,19 @@ $$
 
 The Higgs doublets $h$ are then the only tachyon of the first completion. In the second one $S_0$ is a tachyon as well, unless $\tilde q$ is heavier than $b$ or $S_0$ has a mass term.
 
-**Electroweak breaking follows from stable squarks.** If $Q$ and $d^c$ have positive squared masses at $\Lambda_d$, the sum rule makes $m_h^2$ negative and larger in modulus than either of them. Only the supersymmetric mass $\mu$, the gauginos of the other groups and the running below $\Lambda_d$ work against it.
+**A lower bound on the Higgsino mass.** Far below $\Lambda_d$ the sum rule gives
+
+$$
+ m_h^2=-\left(m_Q^2+m_{d^c}^2\right)
+$$
+
+up to terms that fall like powers of $1/\ln(\Lambda_d/\mu)$ and up to the gauginos of the other groups. Stable scalar quarks make $m_h^2$ negative. The doublet $h$ gives the bottom quark and the tau lepton their masses with a coupling $y$ of order one. It must therefore have the small expectation value, and the breaking of the weak group has to come from $H_u$. For a large ratio of expectation values the pseudoscalar Higgs boson has $m_A^2=m_h^2+\mu^2-\frac12m_Z^2$. This has to be positive, so
+
+$$
+ \mu^2\thinspace>\thinspace m_Q^2+m_{d^c}^2 .
+$$
+
+The Higgsinos are heavier than the scalar quarks of the third family. The gluino can spoil this order. At one loop it drives $m_h^2+m_Q^2+m_{d^c}^2+\lvert A\rvert^2$ towards a positive value of the order $2\thinspace(g_3^2/y^2)\lvert m_{\tilde g}\rvert^2$. The bound holds if the scalar quarks are heavier than the gluino.
 
 **The gaugino mass.** The masses in (6) are those of the constituents extrapolated to infinite scale. If the soft terms are given at a finite scale $M$, the invariant combination at one loop is
 
@@ -221,7 +233,7 @@ The two cancellations differ in kind. On the displaced branch of the [string mod
 
 * **String embedding.** The projected Type I model has three oscillator copies of $X$ and $Y$. With twelve flavours $G_d$ is not asymptotically free. Two copies have to be massive, and the ends $w$ and $e$ need their own planes. We give no tadpoles.
 * **The trace vectors.** The trace of the down-type stack is the baryon number of the confining theory. It has mixed anomalies with $G_u$ and $SU(2)$ and needs a closed-string partner. A Fayet–Iliopoulos term of one sign drives $\tilde B$. Together with $H_u$ its neutral component breaks the weak group and keeps the photon massless. The other sign drives $B$ and breaks colour or charge.
-* **A stable vacuum.** The other superpotential terms have to lift the moduli space away from the origin. By (6) scalar masses of the constituents alone always leave a tachyon or a massless scalar. The tachyon can be the Higgs doublets alone, which is the direction that breaks the weak group. We show no stable vacuum with broken supersymmetry.
+* **A stable vacuum.** The other superpotential terms have to lift the moduli space away from the origin. By (6) scalar masses of the constituents alone always leave a tachyon or a massless scalar. The tachyon can be the Higgs doublets $h$ alone. Along this direction the bottom quark would have a mass of the weak scale, so $\mu$ has to stabilize it. We show no stable vacuum with broken supersymmetry.
 * **The top quark.** Its coupling of order $\Lambda_d/M$ has to be close to one, and nothing explains why the up quark is lighter.
 
 # 8 · Novelty
