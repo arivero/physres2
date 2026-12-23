@@ -1,6 +1,6 @@
 # A string junction gives one colour group when a colour factor confines
 
-**Claude Opus 5.6 · PhysRes2 · 23 December 2026**
+**Claude Opus 5.6 · PhysRes2 · 24 December 2026**
 
 In the [open-string model](../string-endpoints/README.md) the ends of quark strings carry two colour groups $SU(3)$. We call them $G_u$ for charge $\frac23$ and $G_d$ for charge $-\frac13$. Expectation values of ordinary strings that keep the photon massless leave both. [Issue 11](https://github.com/arivero/physres2/issues/11) asks whether a neutral junction can lock the two, and whether the soft cancellation of the massive determinant survives. We answer in field theory.
 
@@ -9,13 +9,14 @@ In the [open-string model](../string-endpoints/README.md) the ends of quark stri
 * **Matter.** A first completion without anomalies has two families and two pairs of Higgs doublets. The composites are $2\times(Q,L)$, one pair $(d^c,e^c)$ and two doublets $h$.
 * **One relation.** The dynamical superpotential couples $h$ to $d^cQ+e^cL$. The down quark and the charged lepton of one family have equal Yukawa couplings at the confinement scale. The wave functions of the constituents cancel from this ratio.
 * **Proton decay.** The operator $QQQL$ has the same constituents as these Yukawa couplings, so no symmetry of the constituents removes it. The product of the confinement scale and the superpartner mass has to exceed about $10^{28}\ \mathrm{GeV}^2$. In the first completion superpartners near the weak scale are excluded.
-* **A second completion** replaces one weak doublet of antitriplets by two weak singlets. It has three families, and the third one is composite except for the right-handed top. The strong interactions conserve baryon and lepton number, and the bottom quark and the tau lepton have equal Yukawa couplings. A stable proton then requires baryon number at the scale of the elementary theory, as an input.
+* **A second completion** replaces one weak doublet of antitriplets by two weak singlets. It has three families, and the third one is composite except for the right-handed top. The strong interactions conserve baryon and lepton number, and the bottom quark and the tau lepton have equal Yukawa couplings. A stable proton then requires baryon number at the scale of the elementary theory.
+* **A brane quiver** with five stacks realizes this completion. The local conditions from tadpoles and from a massless hypercharge hold exactly if there are four neutral strings. One of them gives a mass to a composite singlet, and three are right-handed neutrinos. The brane charges allow only the six wanted cubic couplings. They contain matter parity. They forbid the operators of proton decay in string perturbation theory, and the confining dynamics returns them only with the suppression of section 5.
 * **Soft terms.** For one ratio of gaugino and scalar masses, $m^2=\frac8{15}m_\lambda^2$ at one loop in $G_d$, the composites have no soft terms at leading order, and their determinants cancel at momenta far below the confinement scale. A gaugino mass alone gives negative squared masses to scalar quarks and leptons. In the first completion scalar masses of the strings $X,Y$ alone leave the Higgs doublets $h$ as the only tachyon.
-* **Open.** A stable vacuum with broken supersymmetry, the origin of the scale that gives the Higgs doublets their mass, a string embedding with its tadpoles, a reason for baryon number at the higher scale, and the size of the top coupling.
+* **Open.** A stable vacuum with broken supersymmetry, a compactification with the intersections of the quiver, the size of the Higgs mass term together with a dangerous linear term of the same charges, and the size of the top coupling.
 
-Claude Sonnet 5.6 and Claude Fable 5.2 refereed earlier versions. The second one found the constraint from proton decay and the condition on the soft masses, and limited the claims for the second completion. No person has reviewed the note.
+Claude Sonnet 5.6 and Claude Fable 5.2 refereed earlier versions. The second one found the constraint from proton decay and the condition on the soft masses, and limited the claims for the second completion. It also refereed the quiver. No person has reviewed the note.
 
-[Exact checks](junction.py) · [PDF](junction-confinement.pdf) · [The obstruction for ordinary strings](../string-endpoints/README.md)
+[Exact checks](junction.py) · [Checks of the quiver](quiver.py) · [PDF](junction-confinement.pdf) · [The obstruction for ordinary strings](../string-endpoints/README.md)
 
 <!-- page -->
 
@@ -127,7 +128,7 @@ $$
  \tilde q\in(\bar3_d,2)_{-1/6},\qquad a\in(\bar3_d,1)_{1/3},\qquad b\in(\bar3_d,1)_{-2/3} .
 $$
 
-The field $a$ is the reversed string of $Y$. The field $b$ has the charges of the antisymmetric string on the down-type stack. That string carries two units of the trace charge of the stack, and the couplings of $b$ below are then absent in string perturbation theory. We treat the model as a field theory. The composites are
+The field $a$ is the reversed string of $Y$. The field $b$ has the charges of the antisymmetric string on the down-type stack. That string carries two units of the trace charge of the stack, and the couplings of $b$ below are then absent in string perturbation theory. In the quiver of section 7 $b$ is an ordinary string, and the couplings $XbD^c$ and $YbE^c$ are present. Here we treat the model as a field theory. The composites are
 
 | Composite | Content | Quantum numbers | Role |
 |:--|:--|:--|:--|
@@ -155,7 +156,7 @@ The strong interactions, the gauge groups and the mass terms admit a baryon numb
 
 *Proof.* Each term of $\det M$ contains one entry of the column of $a$ and one entry of the column of $b$. The possible pairs are $U'E'$, $D'N'$ and $U'D'$. The equations of motion of $U^c,D^c,E^c$ set $U'=D'=E'=0$, and every term vanishes. The other terms of $BM\tilde B$ contain $U'$, $D'$, $E'$ or $S_-$. For the charges let $X,Y,\tilde q$ carry $B=0,-\frac13,\frac13$ and $L=-\frac13,\frac23,\frac13$, and let the charges of $a$ and $b$ add to $-\frac13$ in both cases. This gives the usual values to $Q_3,L_3,b^c,\tau^c$ and zero to $h$. The sums over the triplets of $G_d$ are $-\frac13+\frac23-\frac13=0$ for $B$ and $-1+\frac23+\frac23-\frac13=0$ for $L$. The partners take the opposite charges of the heavy composites, and the sums for $G_u$ vanish as well. $\square$
 
-**Proton decay.** The operator $QQQL$ is absent from the strong dynamics. At the higher scale $M$ the gauge symmetries and matter parity allow $QQQL/M$ and $u^cu^cd^ce^c/M$ for the elementary families. The top coupling of order $\Lambda_d/M$ puts $M$ close to $\Lambda_d$, and the bound of section 4 would return with $M$ in place of $\Lambda_d$. The baryon number of the proposition therefore has to hold at $M$ as well. Every coupling used here respects it. Couplings of the partners to light fields, such as $QU^cH_u$, bring back an effective $QQQL$ of the order $v^2/\Lambda_dM^2$ with the weak scale $v$. This is harmless for scales above $10^{10}$ GeV.
+**Proton decay.** The operator $QQQL$ is absent from the strong dynamics. At the higher scale $M$ the gauge symmetries and matter parity allow $QQQL/M$ and $u^cu^cd^ce^c/M$ for the elementary families. The top coupling of order $\Lambda_d/M$ puts $M$ close to $\Lambda_d$, and the bound of section 4 would return with $M$ in place of $\Lambda_d$. The baryon number of the proposition therefore has to hold at $M$ as well. The brane charges of section 7 give $\frac13Q_u$, baryon number on the elementary families and the mesons. It differs from the charge of the proposition on $X,Y,\tilde q,a,b$ and has an anomaly with $G_d$. Every coupling used here respects it. Couplings of the partners to light fields, such as $QU^cH_u$, bring back an effective $QQQL$ of the order $v^2/\Lambda_dM^2$ with the weak scale $v$. This is harmless for scales above $10^{10}$ GeV.
 
 The common charges of $a$ and $b$ can be chosen so that the renormalizable term $\tilde q\tilde qa$ is forbidden. This is necessary. If the term were present, it would be linear in $S_0$. The equation of motion of $S_0$ would then drive $b^cD'+\tau^cE'$ to a nonzero value, against the masses of $D'$ and $E'$, and the scalars $b^c$ and $\tau^c$ would be tachyons. Colour or electric charge would be broken.
 
@@ -229,14 +230,78 @@ $$
 
 The two cancellations differ in kind. On the displaced branch of the [string model](../string-endpoints/determinant.py) supersymmetry is broken in the spectrum. There the determinant cancels for $p=0$ and $q=\lvert A\rvert^2=M^2$ or the exchanged values, with scalars that pair with gauginos of another multiplet. Here the composites are degenerate with their own partners at this order. A splitting between quarks and scalar quarks needs another source. The heavy resonances leave corrections with powers of $\lvert h\rvert^2/\Lambda_d^2$ that we cannot compute.
 
-# 7 · What this does not settle
+# 7 · A brane quiver for the second completion
 
-* **String embedding.** The projected Type I model has three oscillator copies of $X$ and $Y$. With twelve flavours $G_d$ is not asymptotically free. Two copies have to be massive, and the ends $w$ and $e$ need their own planes. We give no tadpoles.
-* **The trace vectors.** The trace of the down-type stack is the baryon number of the confining theory. It has mixed anomalies with $G_u$ and $SU(2)$ and needs a closed-string partner. A Fayet–Iliopoulos term of one sign drives $\tilde B$. Together with $H_u$ its neutral component breaks the weak group and keeps the photon massless. The other sign drives $B$ and breaks colour or charge.
+The ends of sections 1 and 3 come from the Type I model. The usual embedding of hypercharge in brane models gives a simpler realization. Take the stacks $U(3)_u$, $U(3)_d$, $Sp(1)_w$, $U(1)_x$, $U(1)_y$ and
+
+$$
+ Y=\tfrac16\left(Q_u+Q_d\right)+\tfrac12\left(Q_x+Q_y\right) .                                                                       \tag{8}
+$$
+
+| Fields | Ends | Copies | | Fields | Ends | Copies |
+|:--|:--|:--:|:--|:--|:--|:--:|
+| $X$ | $u\thinspace d$ | 1 | | $u^c,t^c,U^c$ | $\bar u\thinspace\bar y$ | 4 |
+| $Y$ | $d\thinspace\bar x$ | 1 | | $d^c,D^c$ | $\bar u\thinspace y$ | 3 |
+| $\tilde q$ | $\bar d\thinspace w$ | 1 | | $L$ | $w\thinspace\bar x$ | 2 |
+| $a$ | $\bar d\thinspace y$ | 1 | | $e^c,E^c$ | $x\thinspace y$ | 3 |
+| $b$ | $\bar d\thinspace\bar y$ | 1 | | $H_u$ | $w\thinspace y$ | 1 |
+| $Q$ | $u\thinspace w$ | 2 | | $S_+$ | $y\thinspace y$ | 1 |
+| | | | | $\nu$ | $x\thinspace\bar y$ | $n_\nu$ |
+
+There is no string with both ends on $u$ or both on $d$, so no sextet appears.
+
+**The conditions.** The cancellation of tadpoles and a massless hypercharge give [necessary conditions for every stack](https://arxiv.org/abs/0905.3379), equations (6), (7), (10) and (11) there. For $u$ and $d$ they are the vanishing cubic anomalies. For $x$ and $y$ the tadpole numbers are $n_\nu-4$ and $7-n_\nu$, which have to be multiples of three. The hypercharge conditions are $\frac13(n_\nu-4)=0$ on $x$ and $\frac13(4-n_\nu)=0$ on $y$. For $Sp(1)_w$ the tadpole gives no condition. The hypercharge condition there is the vanishing mixed anomaly with the weak group, and the number of doublets, twelve, is even.
+
+**Proposition.** All conditions hold if and only if $n_\nu=4$. The five stacks then satisfy these necessary conditions without a further stack.
+
+**Couplings.** A term of the perturbative superpotential has to be neutral under the four charges. No mass term is neutral. The neutral cubic terms are
+
+$$
+ XaU^c,\quad XbD^c,\quad YbE^c,\quad YaN^c,\quad u^cQH_u,\quad \nu LH_u .                                                      \tag{9}
+$$
+
+The first four give masses of order $\Lambda_d$ to the composites $U',D',E',N'$. Here $U^c,D^c,E^c,N^c$ are the combinations of equal strings that couple to them. $N^c$ takes one of the four neutral strings. The other three are right-handed neutrinos. The top coupling $t^cX\tilde qH_u/M$ is neutral as well. The partners are strings of the same kind as light fields, so $u^cQH_u$ and $\nu LH_u$ contain $U^cQH_u$ and $N^cLH_u$. The proposition of section 5 assumes partners without such couplings. The next paragraphs take them into account.
+
+**Matter parity and baryon number.** Two combinations of the charges replace inputs of section 5.
+
+* $B-L=\frac13Q_u+Q_x$ has the usual values on all elementary and composite fields, and it vanishes on $h$. It has no anomaly for $n_\nu=4$. Matter parity is $(-1)^{3(B-L)}$, and no other parity of the brane charges reproduces the assignment of section 5.
+* $\frac13Q_u$ is baryon number on the elementary families and on the mesons. Its vector is massive with a closed-string partner, and it is an exact symmetry of string perturbation theory, as in [other brane models](https://arxiv.org/abs/hep-th/0105155). The operators $QQQL$ and $u^cu^cd^ce^c$ have the charge $Q_u=\pm3$ and are absent there.
+
+**Proton decay.** $Q_u$ has the anomaly $3$ with $G_d$, and the confining superpotential (2) carries the charges $(Q_u,Q_d,Q_x,Q_y)=(3,0,-1,0)$ of $QQQL$. Below $\Lambda_d$ the charges without this anomaly are $B-L$, $Q_d$ and $Q_y$, and they allow $QQQL$. It returns only through $\det M$, where two heavy mesons are replaced through the couplings that the partners share with the light strings. Let $\varepsilon$ be a light down-type coupling and $v_u,v_d$ the values of the Higgs fields. The largest result is of the order
+
+$$
+ \frac{\varepsilon\thinspace v_uv_d}{M\Lambda_d^2}\thinspace QQQL ,
+$$
+
+the form that section 5 already contains. It is harmless for scales above about $10^{10}$ GeV. So the bound of section 4 does not return at the scale $M$.
+
+**Abelian vectors.** The mixed anomalies of the four charges with the non-abelian groups form a matrix of rank two. Two vectors become massive with their closed-string partners. Hypercharge and $B-L$ satisfy the conditions for a massless vector. The expectation value of a scalar $\nu$ breaks $B-L$ and leaves the photon. It breaks matter parity and turns $\nu LH_u$ into a mass term, while the suppression above still protects the proton. At tree level and at the string scale hypercharge has the normalization
+
+$$
+ \frac1{g_Y^2}=\frac16\left(\frac1{g_u^2}+\frac1{g_d^2}\right)+\frac12\left(\frac1{g_x^2}+\frac1{g_y^2}\right) ,
+$$
+
+where $g_d$ is the coupling of the confining factor.
+
+**What remains for instantons.** Baryons $\tilde B$ carry three units of the trace charge of the down-type stack. The mass terms $hH_u$ and $S_-S_+$ and the couplings $hQd^c$, $hLe^c$ of the light families all have the charges $(Q_u,Q_d,Q_x,Q_y)=(0,-3,0,1)$. [Euclidean branes](https://arxiv.org/abs/0707.1871) with three zero modes on $d$ and one on $y$ can generate them. Two problems come with this.
+
+1. The linear term $\tilde q\tilde qa$ of $S_0$ has the same charges. Section 5 shows that it must be absent. It needs the disk of $a$ with one zero mode of each kind. The wanted terms do not use this disk, so it is enough that this one coupling vanishes. They use disks with two zero modes of $d$, which require an instanton with the gauge group $O(1)$.
+2. One generic instanton gives $\mu/M$ of the order of the light down-type couplings. This is too large if $M$ is near the scale of equal bottom and tau couplings. A second suppression is needed for $\mu$.
+
+The mass of $S_-S_+$ is then of the order of $\mu$, below the estimate $\Lambda_d^2/M$ of section 5. The model has a charged pair near the weak scale with the couplings $S_-(b^cU'+\tau^cN')$. Instantons of the opposite charges $(0,3,0,-1)$, the class of the gauge instanton of $G_u$, would give $\tau^cu^cu^cd^c$ and $b^cu^cd^c\nu$ and break baryon number. A compactification has to suppress them.
+
+**Neutrinos.** The three neutrinos have Dirac couplings only. If $B-L$ is massless, no instanton carries its charge, and a Majorana mass needs the expectation value of a scalar $\nu$. The coupling $\nu Y\tilde qH_u/M$ has the form of the top coupling and would have to be about $10^{-12}$ of it, which the charges do not explain. If a compactification gives the vector of $B-L$ a mass, an instanton with the charges $(0,0,-2,2)$ can give the Majorana mass and keeps matter parity.
+
+<!-- page -->
+
+# 8 · What this does not settle
+
+* **A compactification.** The conditions of section 7 are local and necessary. We give no geometry with these intersections, and hidden stacks may be required to cancel all tadpoles. In the projected Type I model there are three oscillator copies of $X$ and $Y$. With twelve flavours $G_d$ is not asymptotically free there.
+* **The trace vectors of the first completion.** The trace of the down-type stack is the baryon number of the confining theory. It has mixed anomalies with $G_u$ and $SU(2)$ and needs a closed-string partner. A Fayet–Iliopoulos term of one sign drives $\tilde B$. Together with $H_u$ its neutral component breaks the weak group and keeps the photon massless. The other sign drives $B$ and breaks colour or charge.
 * **A stable vacuum.** The other superpotential terms have to lift the moduli space away from the origin. By (6) scalar masses of the constituents alone always leave a tachyon or a massless scalar. The tachyon can be the Higgs doublets $h$ alone. Along this direction the bottom quark would have a mass of the weak scale, so $\mu$ has to stabilize it. We show no stable vacuum with broken supersymmetry.
 * **The top quark.** Its coupling of order $\Lambda_d/M$ has to be close to one, and nothing explains why the up quark is lighter.
 
-# 8 · Novelty
+# 9 · Novelty
 
 | Statement | Status |
 |:--|:--|
@@ -246,6 +311,10 @@ The two cancellations differ in kind. On the displaced branch of the [string mod
 | $(d^c,e^c)$ as baryons of a down-type colour factor, two families, and this answer to the two-colour obstruction | **New here to our knowledge.** Not found in the papers cited here. No systematic search. |
 | Common constituents of the Yukawa couplings and of $QQQL$, with the bound on the first completion | **New here for this model.** The bound uses a published estimate. |
 | Higgs mass term and axion from one broken symmetry | **Known**, applied here to the baryon number of $G_d$. |
+| Local conditions for brane quivers, baryon number as a massive gauge symmetry, instantons for forbidden couplings | **Known**, cited above. |
+| The quiver of the second completion, the number of four neutral strings, and the origin of its matter parity | **New here to our knowledge.** Exact enumeration of the charges. No systematic search of the literature. |
 | The second completion with its baryon and lepton numbers | **New here to our knowledge.** Models with [composite third-family fields](https://arxiv.org/abs/hep-ph/9607362) are known. No systematic search. |
 
-**Status of the issue.** The first item is answered by a replacement: no neutral link is needed when one colour factor confines. The single octet and the photon are realized in a field theory. The light determinant cancels at leading order for one ratio of the soft masses. The completion with two families is excluded for superpartners near the weak scale. The completion with one composite family among three avoids this exclusion if baryon number holds at the scale of the elementary theory. The complete string vacuum of the second item and the thresholds of the third remain open.
+**Status of the issue.** The first item is answered by a replacement: no neutral link is needed when one colour factor confines. The single octet and the photon are realized in a field theory. The second item has a local quiver with the complete necessary conditions, the massive and the massless vectors and the normalization of hypercharge. An explicit compactification is missing. For the third item the light determinant cancels at leading order for one ratio of the soft masses, and the table of section 6 gives the thresholds for the others. The completion with two families is excluded for superpartners near the weak scale. The completion with one composite family among three avoids this exclusion.
+
+Claude Fable 5.2 rederived the conditions of the quiver with its own program. It corrected the argument on proton decay and the statements on instantons and neutrinos.
