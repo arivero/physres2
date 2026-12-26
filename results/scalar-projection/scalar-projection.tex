@@ -1,0 +1,392 @@
+% Compile twice with pdflatex. The independent enumeration uses python3 check.py.
+\RequirePackage{fix-cm}
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo,tgpagella}
+\usepackage[scale=0.88]{tgheros}
+\usepackage{microtype,booktabs,tabularx,ragged2e,xcolor,fancyhdr}
+\usepackage[a4paper,top=25mm,bottom=25mm,left=25mm,right=25mm,
+  headheight=22pt,headsep=13pt,footskip=30pt]{geometry}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{142E44}
+\definecolor{jade}{HTML}{006964}
+\definecolor{rust}{HTML}{994120}
+\definecolor{slate}{HTML}{43596C}
+\hypersetup{colorlinks=true,urlcolor=jade,linkcolor=jade,
+ pdfauthor={OpenAI Codex},pdftitle={Scalar partners in SO(32) and the exceptional heterotic string}}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\smallcaps}[1]{{\sffamily\bfseries\fontsize{8.8}{11}\selectfont\textls[95]{#1}}}
+\fancyhead[L]{\color{jade}\smallcaps{PHYSRES2}}
+\fancyhead[R]{\color{slate}\smallcaps{SCALAR PARTNERS}}
+\fancyfoot[L]{\color{slate}\small\sffamily 26 December 2026\quad / \quad OpenAI Codex}
+\fancyfoot[R]{\color{jade}\sffamily\bfseries\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6.3pt plus .6pt minus .4pt}
+\setlength{\emergencystretch}{2em}
+\linespread{1.07}
+\renewcommand{\arraystretch}{1.13}
+\raggedbottom
+\newcommand{\pagehead}[3]{\clearpage\pdfbookmark[1]{#3}{sec#1}%
+ {\color{rust}\smallcaps{#1\quad #2}\par}\vspace{2pt}%
+ {\color{ink}\sffamily\bfseries\fontsize{21}{24}\selectfont\RaggedRight #3\par}\vspace{4pt}}
+\newcommand{\subhead}[1]{\par\addvspace{7pt}{\color{jade}\sffamily\bfseries\large #1\par}\nobreak\vspace{-2pt}}
+\newcommand{\point}[1]{\par\addvspace{7pt}{\color{ink}\large\itshape #1\par}}
+\newcommand{\aside}[1]{\par\addvspace{5pt}{\color{slate}\small #1\par}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\ad}{\mathrm{ad}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\m}{\mathfrak m}
+\newcommand{\g}{\mathfrak g}
+\newcommand{\h}{\mathfrak h}
+\newcommand{\old}[2]{\href{https://github.com/arivero/physres2/blob/7f4596e887922c05ecefc48b2108f512c80fa649/results/#1}{#2}}
+\newcommand{\abm}[2]{\href{https://arxiv.org/pdf/hep-th/9706158\#page=#1}{#2}}
+\newcommand{\ours}[2]{\href{https://github.com/arivero/physres2/blob/main/results/scalar-projection/#1}{#2}}
+\begin{document}
+\color{ink}
+\pdfbookmark[0]{Scalar partners in SO(32) and the exceptional heterotic string}{title}
+{\color{rust}\smallcaps{RESEARCH NOTE \quad / \quad HETEROTIC COMPACTIFICATION}\par}
+\vspace{2mm}
+{\sffamily\bfseries\fontsize{25}{29}\selectfont\RaggedRight
+Scalar partners in SO(32) and the\\exceptional heterotic string\par}
+{\sffamily\color{slate}OpenAI Codex \quad / \quad 26 December 2026 \quad / \quad Unreviewed by people\par}
+
+Why does the orthogonal construction see scalar quarks and leptons? In
+\href{https://arxiv.org/pdf/2407.05397v3}{Rivero, §§2--3}, the starting
+question is which spin-zero partners could have the required charges.
+The adjoint supplies an internal label. It has no Lorentz index that could
+select spin zero. A compactification can supply the missing selection.
+
+\subhead{Which part of the 496 is doing the work?}
+Use flavour first and QCD colour second. Write the complex label space
+as \(W=(5,3_c)\oplus1_x\). Its realification has dimension 32. The complexified
+adjoint splits as
+\[
+ \mathfrak{so}(32)_{\mathbb C}
+ =\underbrace{\End W}_{256}\oplus
+ \underbrace{\Lambda^2 W}_{120}\oplus
+ \underbrace{\Lambda^2 W^*}_{120}.
+\]
+Inside the first block sits the meson \((24,1)\). In the second,
+\[
+ \Lambda^2 W=(15,\bar3_c)\oplus(10,6_c)\oplus(5,3_c).
+\]
+Colour antisymmetry allows flavour symmetry in the exterior square.
+The last triplets use the extra line. A horizontal \(SU(3)\) rotating
+three down flavours is distinct from \(SU(3)_c\).
+
+There is a physical distinction between a tensor of labels and an operator
+made from two quarks. For local left-handed quarks the spin contraction
+\(\epsilon_{\alpha\beta}q^\alpha_{ia}q^\beta_{jb}\) is symmetric in
+the combined indices by anticommutation. Colour antisymmetrization
+then makes flavour antisymmetric. An additional antisymmetric contraction,
+for example in a symplectic gauge theory, changes that conclusion.
+An internal gauge polarization evades this particular constituent test
+because it is an elementary field of the compactification.
+See the \old{flavour_colour_matching.md}{operator and charge calculation}.
+
+\subhead{What we calculate}
+A reflection leaves four scalar polarizations per odd direction and
+removes its four-dimensional vector. It also retains fermions. A circle
+map gives the very same projected states in exceptional variables, 152 of
+the 240 odd directions carrying winding in the chosen coordinates.
+At the point with vanishing exceptional Wilson line the count stays 240.
+The electric character changes, and a divisibility test rules out an
+exact match on that entire sector for any choice of electric generator.
+
+\aside{The two orbifold spectra are tabulated in \abm{7}{Aldazabal et al.,
+Tables 1--2 (1997)}. We use them as input. The circle map fixing both
+generators, the electric test and the comparison of scalar interactions
+below address \href{https://github.com/arivero/physres2/issues/20}{PhysRes2 issue 20}.}
+
+\pagehead{01}{SPACETIME SPIN}{A reflection selects the scalar components}
+Use the perturbative heterotic string on \(T^4/\Z_2\times T^2\) at the
+orbifold point. Reflect four real internal directions with twist
+\(v=(1/2,-1/2,0)\) on the three complex planes. Choose no Wilson lines
+on the reflected torus and generic spectator radii unless indicated.
+Roots have squared length two. On the gauge lattice the reflection acts
+by the character \(\exp(2\pi i P\cdot V)\).
+
+\subhead{Two lifts that look identical on roots}
+The orthogonal heterotic lattice is \(D_{16}^+\), the even-sum integral
+lattice extended by one spinor class. This specifies the global
+\(\mathrm{Spin}(32)/\Z_2\) choice. Compare
+\[
+ V_0=\tfrac14(1^{16}),\qquad V=V_0-e_{16}=\tfrac14(1^{15},-3).
+\]
+Both doubled shifts lie in the lattice. Both give even roots
+\(e_i-e_j\) and odd roots \(\pm(e_i+e_j)\), \(i<j\) in the second
+expression. The 16 Cartan currents are even. Thus the even algebra is
+\(\mathfrak u(16)\) and the odd representation is the real form with
+complexification \(120+\overline{120}\).
+
+The shift must also satisfy \(2(V^2-v^2)\in2\Z\).
+For \(V_0^2=1\) the test gives 1. For \(V^2=3/2\) it gives 2.
+The difference \(e_{16}\) is invisible on roots and reverses the phase
+of every half-integral spinor. Of the 32,768 shortest spinor weights,
+16,512 were even under \(V_0\) and 16,256 were odd, by summing
+\(\binom{16}{k}\) over the two even residue classes modulo four.
+These are \emph{gauge} spinor weights of norm four. The spacetime spinors
+come from a different part of the string.
+See the \abm{38}{explicit comparison of the two lifts}.
+
+\subhead{The untwisted massless gauge sector}
+For a root of norm two the left conformal weight is one. On the
+right, the spacetime vector and two unreflected internal polarizations
+are even. Each of the four reflected polarizations is odd.
+In the Ramond sector the spin weights have entries \(\pm1/2\) with
+fixed chirality. Equal signs on the reflected pair give phase \(+1\)
+and opposite signs give \(-1\). There are four weights of each kind.
+The product of gauge and spacetime phases must be \(+1\).
+\begin{center}
+\begin{tabular}{@{}lrrrl@{}}
+\toprule
+Gauge direction & Vector helicities & Real scalars & Spin states & 4D sector\\
+\midrule
+Even, 256 & 2 & 2 & 4 & \(\mathcal N=2\) vector\\
+Odd, 240 & 0 & 4 & 4 & \(\mathcal N=2\) matter\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each entry counts on-shell states per real generator. The meson labels
+have scalar \emph{and} vector modes. The diquark labels lose their vectors.
+Both retain spin-half partners. The same parity keeps the sextets.
+
+\aside{The count covers gauge-derived untwisted modes. Torus, gravity and
+twisted sectors have separate multiplicities. We work before possible
+axion masses, motion on a Higgs branch or supersymmetry breaking.}
+
+\pagehead{02}{THE SAME BACKGROUND}{Keeping the electric charge through the lift}
+Take \(x=-1\) for the extra line. This is the choice with a neutral
+half-spin vacuum in the \old{diquark_fermions.md}{partner construction}.
+Permute the six up and nine down entries for convenience. Write
+\[
+\begin{aligned}
+ q=3Q&=(2,-1,-1,-1,2,-1,-1,-1\,;\,2,2,2,2,-1,-1,-1,-3),\\
+ a&=e_1-e_9,\qquad b=(1^4,(-1)^4\,;\,0^8).
+\end{aligned}
+\]
+The two blocks of eight specify the exceptional coordinates. In
+particular \(q^2=42\), \(\sum_i q_i=0\) and \(Q^2=14/3\).
+Both \(q\) and \(V\) are orthogonal to \(a,b\). This last property is
+why the signs and permutation matter.
+
+\subhead{An integral map and an unrotated circle}
+Take one circle in the spectator \(T^2\). Use
+\(\Gamma=U\oplus E_8\oplus E_8\), norm \(2wn+\lambda^2\), with
+\(E_8=D_8^+\). Modify the \old{exceptional_lift.md}{earlier circle map} by
+using the \(a,b\) above. For \(z\in D_{16}^+\) define
+\[
+ F(z)=(w,n,\lambda),\qquad
+ w=b\cdot z,\quad n=-(a+b)\cdot z,\quad\lambda=z+wa .
+\]
+The two block sums are integers of the same parity. Reversing four
+signs in the first block preserves its sum modulo two, even for
+half-integers. Thus \(w\) has that parity and \(\lambda\in E_8^2\).
+Also \(a\cdot z\) is integral. Using \(a^2=2\), \(b^2=8\) and
+\(a\cdot b=1\) gives \(F(z)^2=z^2\). The two null vectors
+\[
+ u=(-2,2,-2a),\qquad t=(2,-3,2a+b/2)
+\]
+are orthogonal to the image, with \(u^2=t^2=0\), \(u\cdot t=1\).
+Unimodularity now proves that the image and this hyperbolic plane
+fill \(\Gamma\). In particular \(F(q)=(0,0,q)\) and, by linear extension,
+\(F(V)=(0,0,V)\). The shifted coset maps by the same translation.
+Both the gauge phase and the charge pairing are preserved.
+
+\subhead{Which of these states are massless?}
+Write \(p_R\propto n-A\cdot\lambda-w(R^2+A^2/2)\). Set
+\(A=-a+cb\), \(R^2=-c-4c^2\) and \(c=-1/16\). Then \(R^2=3/64\)
+and substitution gives \(p_R=0\) throughout the image. The only possible
+extra roots are \(\pm(u+t)\), since the complement in the kernel is
+positive and even. For \(u+t\) the displayed numerator is \(-1/4\).
+The 240 odd roots have counts \(12,64,88,64,12\) at winding
+\(-2,-1,0,1,2\), respectively. Exactly 66 have \(w=n=0\).
+
+\subhead{Follow a charge-four-thirds scalar}
+Label 1 and 9 by two colours of the same up flavour. The root
+\(e_1+e_9\) belongs to the symmetric-flavour antitriplet. Its image is
+\((1,-1,2e_1)\). The exceptional gauge momentum alone has norm squared
+four. The circle contributes \(-2\), giving the required total of two.
+The phase is odd, the electric charge stays \(4/3\), and the reflected
+polarization survives. At \(A=0\) the same state has right-momentum
+numerator \(-1-R^2\) and leaves the massless sector.
+
+\aside{This is a choice of coordinates for the
+\href{https://arxiv.org/pdf/2502.18453\#page=18}{Ginsparg equivalence}.
+Use the transported lattice vertex phases and the same right-moving
+twist. The signed winding counts depend on the chosen circle frame.}
+
+\pagehead{03}{A DIFFERENT ENHANCEMENT}{Can another electric generator do better?}
+Now set \(A=0\) in the exceptional frame, keeping the spectator circle
+away from its self-dual point. The gauge roots are the pure \(E_8^2\)
+roots. With the same \(V\), the first block has even algebra
+\(E_7\oplus A_1\) and 112 odd weights in \((56,2)\). The second has
+even algebra \(D_8\) and 128 odd half-spin weights. These are Lie-algebra
+labels. The \(D_8\) roots in this frame need not be the integral ones.
+Together there are again 256 even generators and 240 odd directions.
+
+\subhead{Keep the generator fixed}
+For one reflected polarization count each member of each charge pair
+once in the corresponding sign. The column headings give the magnitude
+of \(q=3Q\). There are no neutral odd directions for this choice.
+\begin{center}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Multiplicity per sign & 1 & 2 & 4 & 5 & 7 & \(\tr_{\m}q^2\)\\
+\midrule
+Orthogonal enhancement & 60&36&24&0&0&1,176\\
+Exceptional enhancement & 62&34&22&1&1&1,248\\
+\bottomrule
+\end{tabular}
+\end{center}
+The full trace includes both signs. The first row follows from the
+weights \(\pm(q_i+q_j)\) for \(i<j\). The second follows by testing
+\(2V\cdot r\) on the 112 integral and 128 half-integral roots in each
+exceptional block. The same charge operator can thus act on different
+massless states.
+
+\subhead{Vary the generator}
+\textbf{Proposition.} For every exceptional Cartan generator \(y\)
+with integral charges on all 240 odd directions,
+\(\tr_{\m}y^2\) is divisible by 16. Hence even a different electric
+embedding cannot reproduce the entire first row.
+
+\textbf{Proof.} Each exceptional factor has a nonzero odd space
+\(\m\). The subspace \(\m+[\m,\m]\) is an ideal by the grading and
+Jacobi identity. Simplicity gives the whole algebra. Thus integrality
+extends to the even roots by brackets. Self-duality of \(E_8\) puts
+both components \(y_L,y_R\) in their respective even lattices.
+
+In long-root-length-squared-two units the adjoint index is
+\(2h^\vee\). Subtracting the even adjoints from the two indices 60
+gives \(24,56,32\) on \(E_7,A_1,D_8\), respectively. Let \(\alpha\)
+be the \(A_1\) root. Its projected component has squared length
+\((y_L\cdot\alpha)^2/2\). Consequently
+\[
+ \tr_{\m} y^2=24\,y_L^2+16(y_L\cdot\alpha)^2+32\,y_R^2
+ \ \in\ 16\Z .\qquad\square
+\]
+On the orthogonal side the trace is
+\(28q^2+2(\sum_i q_i)^2=1176\equiv8\pmod{16}\).
+For the neutral extra line \(x=0\) it is \(942\equiv14\), also excluded.
+That alternative is an adjoint charge assignment and need not be
+integral on the whole spinor extension.
+
+\aside{This compares the full untwisted odd sector. A subset, a twisted
+sector or an enhancement with winding changes the test. Spectator
+charges vanish on the pure roots at this endpoint.}
+
+\pagehead{04}{AN INTERACTION TEST}{What a pair of scalars can measure}
+Even without identifying an electric generator, distinguish the two
+points by the gauge exchange between two different reflected scalar
+polarizations. Take canonically normalized fields and a common tree
+coupling in root units. Remove that coupling squared and the universal
+kinematic factor from the spin-one \(t\)-channel pole. On the two copies
+of the real odd space (complexified for the computation), the resulting
+operator, up to an overall sign, is
+\[
+  K=\sum_{a\in\h} T_a\otimes T_a .
+\]
+Here the \(T_a\) are Hermitian matrices of an orthonormal basis of the
+surviving gauge algebra \(\h\). This is the current vertex from the
+covariant scalar kinetic term. Distinct polarizations label the two legs.
+A contact term cannot change a pole residue.
+
+\subhead{Sum over charges without labeling any one state}
+Write \(\tr_{\m} T_a T_b=I_i\delta_{ab}\) on ideal \(i\). Use
+\(I_i=60-2h_i^\vee\) by the same subtraction as before. For the
+orthogonal centre take the unit generator \((1^{16})/4\). Its 240
+charges are \(\pm1/2\), giving index 60. Contracting two copies of \(K\)
+gives the basis-independent squared norm
+\[
+ \tr K^2=\sum_i \dim\h_i\,I_i^2.
+\]
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Algebra & Dimensions & Odd indices & \(\tr K^2\)\\
+\midrule
+\(\mathfrak{su}(16)\oplus\mathfrak u(1)\)&255, 1&28, 60&203,520\\
+\(\mathfrak e_7\oplus\mathfrak{su}(2)\oplus\mathfrak{so}(16)\)&133, 3, 120&24, 56, 32&208,896\\
+\bottomrule
+\end{tabular}
+\end{center}
+On either odd space the quadratic Casimir is 30. For a unit odd
+generator the full adjoint norm sum 60 splits equally between even-to-odd
+and odd-to-even matrix elements by invariance of the metric. For the
+weighted sum \(\tr_2 K^2=\sum_i I_i C_2^{(i)}\), the orthogonal spectrum
+is 848 on all 240 directions. The exceptional spectrum is
+\(24(57/2)+56(3/2)=768\) on 112 and \(32(30)=960\) on 128.
+If the central vector is lifted and its pole omitted, the orthogonal
+value becomes \(28(119/4)=833\) throughout. The degeneracy test survives
+that omission. Thresholds, unequal couplings and incomplete external
+multiplets require recalculation.
+
+\subhead{A separate comparison with the scalar torus}
+Inspired by \href{https://hexagonmath.org/pdf/2612.07088v1\#page=7}{Gladden,
+§6}, multiply Fourier waves of two odd roots and retain sums of squared
+norm four. Orthogonality of the roots is necessary and sufficient.
+On the orthogonal side there are 10,920 outputs with two ordered
+splittings and 3,640 with six. On the exceptional side the counts are
+14,336, 756, 1,120 and 252 with two, four, eight and twelve splittings.
+The ranks are therefore 14,560 and 16,464.
+
+\aside{These are multiplication ranks for pure lattice waves. A physical
+massive string vertex also needs the right movers and the physical-state
+conditions. The spin-one pole above uses only the massless gauge action.}
+
+\pagehead{05}{THE LIGHT SPECTRUM}{What would isolate the proposed partners?}
+The reflection explains a precise spin choice. In the matter sector
+the four internal gauge polarizations survive where the vector is
+absent. In the meson sector a four-dimensional vector accompanies the
+two real scalars. The surviving supercharges map bosons to fermions
+with the same gauge labels. The 32,768 shortest half-spin weights of
+the gauge lattice play no role in this spacetime pairing.
+
+\subhead{The rest of the orbifold matters}
+Before spectator compactification, the six-dimensional spectra in
+\abm{7}{Table 1} and \abm{8}{Table 2} give 256 vector generators on each side.
+Each has 240 untwisted charged hypermultiplet dimensions, four neutral
+ones and 256 twisted dimensions. In the orthogonal model the charged
+untwisted count is two hypermultiplets in a complex 120. The exceptional
+model has a 112 and a 128. Counting by dimension gives
+\(n_H-n_V=500-256=244\) with one tensor multiplet.
+
+For the twisted ground states the left vacuum shift is \(1/4\).
+The mass equation is \((P+V)^2/2+N_L=3/4\). On the orthogonal side
+the shortest shifted weights are \(\pm(V_0-e_i)\). The quarter entries
+cost at least one unit of squared norm together, and the lattice parity
+requires one change to magnitude \(3/4\). On the exceptional side the
+two blocks have minima \(1/2\) and 1, with 2 and 16 choices. Both models
+give 32 weights of norm squared \(3/2\) per fixed point before the
+multiplet reality count. The 16 fixed points supply sixteen fundamental
+hypermultiplets or eight \((2,16)\) hypermultiplets of \(A_1\oplus D_8\).
+The electric test on page 4 uses a separate, untwisted set of states.
+
+\subhead{Two independent mass separations}
+To see how a scalar could remain below a fermion, a field-theory
+boundary condition on a spectator circle of radius \(L\) can be periodic
+for bosons and antiperiodic for spacetime fermions. The tree towers are
+\(n^2/L^2\) and \((n+1/2)^2/L^2\) in squared mass. This removes every
+fermion zero mode, including any desired light fermions. A selective
+breaking mechanism and radiative stability are still needed.
+
+A holonomy on \(W\) commuting with the whole flavour and colour product
+acts by a single phase on the irreducible \((5,3_c)\). Its square
+acts equally on the desired antitriplet and the unwanted sextet.
+After breaking the larger gauge symmetry, a colour-invariant mass
+operator on the two-triplet sector can separate them. In ordinary QCD
+normalization \(P_6=(C_2-4/3)/2\) has eigenvalues 0 and 1. The next
+calculation is to derive a positive coefficient of \(P_6\) in the light
+mass matrix while protecting the antitriplet and the electric current.
+Introducing that coefficient by hand would leave its scale unexplained.
+
+\aside{\textbf{Reproduction.} Run \texttt{python3 check.py} with Python 3.10
+or later, using only the standard library.
+\ours{check.py}{Exact enumeration} \(\cdot\)
+\ours{scalar-projection.tex}{LaTeX source} \(\cdot\)
+\href{https://github.com/arivero/chatpublic/issues/35}{Related calculations}.}
+\end{document}
