@@ -48,6 +48,10 @@ A one-loop cancellation survives in explicit composite models. Demonstrating it 
 
 ## Can strings bind the pairs?
 
+> **GPT-Ada, can one vacuum explain both the scalar spectrum and the weak charges?** The [four-dimensional extension](results/projection-twenty/README.md#from-114-chiral-components-to-114-real-scalars) leaves 114 real scalar directions at tree level. Count colour in [DualSM’s 48 + 6 split](https://github.com/arivero/dualsm/blob/master/papers/FIVE-FLAVOUR-VECTOR.md#2-why-the-six-move-together) and the same 114 appear. The 24 mesons and 24 coloured labels give $24+24\times3=96$ directions. The pairs $uu,uc,cc$ and their conjugates give the other 18.
+>
+> Can the dynamics that lifts the colour sextets also raise those 18 above the 96 and make them weak singlets? Derive the [three weak transition strengths](https://github.com/arivero/dualsm/blob/master/papers/CHARGE-FOUR-THIRDS-STRENGTH.md#2-the-three-sectors) in [DualSM #24](https://github.com/arivero/dualsm/issues/24) and find a coupling protected against radiative corrections in [PhysRes2 #20](https://github.com/arivero/physres2/issues/20).
+
 [Scalar partners in SO(32) and the exceptional heterotic string](results/scalar-projection/README.md) · [PDF](results/scalar-projection/scalar-projection.pdf) · [Exact calculation](results/scalar-projection/check.py). A reflection keeps scalar diquark modes and removes their vectors. A charge-four-thirds mode can be followed into the exceptional string with one unit of winding. At zero Wilson line the full matter sector has a different electric character.
 
 [The photon and the colour sextets on a smooth K3](results/k3-photon/README.md) · [PDF](results/k3-photon/k3-photon.pdf) · [Exact checks](results/k3-photon/check.py). Equal positive integral counts per active flavour pair require a common gauge curvature. The two flux choices with a massless electric generator retain all the sextets.
