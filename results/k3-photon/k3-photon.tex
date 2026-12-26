@@ -1,0 +1,477 @@
+% Compile twice with pdflatex. The independent enumeration uses python3 check.py.
+\RequirePackage{fix-cm}
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo,tgpagella}
+\usepackage[scale=0.88]{tgheros}
+\usepackage{microtype,booktabs,tabularx,ragged2e,xcolor,fancyhdr}
+\usepackage[a4paper,top=25mm,bottom=25mm,left=25mm,right=25mm,
+  headheight=22pt,headsep=13pt,footskip=30pt]{geometry}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{142E44}
+\definecolor{jade}{HTML}{006964}
+\definecolor{rust}{HTML}{994120}
+\definecolor{slate}{HTML}{43596C}
+\hypersetup{colorlinks=true,urlcolor=jade,linkcolor=jade,
+ pdfauthor={OpenAI Codex},pdftitle={The photon and the colour sextets on a smooth K3}}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\smallcaps}[1]{{\sffamily\bfseries\fontsize{8.8}{11}\selectfont\textls[95]{#1}}}
+\fancyhead[L]{\color{jade}\smallcaps{PHYSRES2}}
+\fancyhead[R]{\color{slate}\smallcaps{GAUGE BUNDLES ON K3}}
+\fancyfoot[L]{\color{slate}\small\sffamily 26 December 2026\quad / \quad OpenAI Codex}
+\fancyfoot[R]{\color{jade}\sffamily\bfseries\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6.3pt plus .6pt minus .4pt}
+\setlength{\emergencystretch}{2em}
+\linespread{1.07}
+\renewcommand{\arraystretch}{1.13}
+\raggedbottom
+\newcommand{\pagehead}[3]{\clearpage\pdfbookmark[1]{#3}{sec#1}%
+ {\color{rust}\smallcaps{#1\quad #2}\par}\vspace{2pt}%
+ {\color{ink}\sffamily\bfseries\fontsize{21}{24}\selectfont\RaggedRight #3\par}\vspace{4pt}}
+\newcommand{\subhead}[1]{\par\addvspace{7pt}{\color{jade}\sffamily\bfseries\large #1\par}\nobreak\vspace{-2pt}}
+\newcommand{\point}[1]{\par\addvspace{7pt}{\color{ink}\large\itshape #1\par}}
+\newcommand{\aside}[1]{\par\addvspace{5pt}{\color{slate}\small #1\par}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\ad}{\mathrm{ad}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\m}{m}
+\newcommand{\g}{g}
+\newcommand{\h}{\mathfrak h}
+\newcommand{\old}[2]{\href{https://github.com/arivero/physres2/blob/7f4596e887922c05ecefc48b2108f512c80fa649/results/#1}{#2}}
+\newcommand{\abm}[2]{\href{https://arxiv.org/pdf/hep-th/9706158\#page=#1}{#2}}
+\newcommand{\ours}[2]{\href{https://github.com/arivero/physres2/blob/main/results/k3-photon/#1}{#2}}
+\newcommand{\six}{\mathbf{6}}
+\newcommand{\barc}{\overline{\mathbf{3}}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\htr}[2]{\href{https://arxiv.org/pdf/hep-th/0612030\#page=#1}{#2}}
+\newcommand{\hgs}[2]{\href{https://arxiv.org/pdf/hep-th/0602101\#page=#1}{#2}}
+\newcommand{\rr}{\mathcal R}
+\newcommand{\su}{\mathfrak{su}}
+\begin{document}
+\color{ink}
+\pdfbookmark[0]{The photon and the colour sextets on a smooth K3}{title}
+{\color{rust}\smallcaps{RESEARCH NOTE \quad / \quad HETEROTIC COMPACTIFICATION}\par}
+\vspace{2mm}
+{\sffamily\bfseries\fontsize{25}{29}\selectfont\RaggedRight
+The photon and the colour sextets\\on a smooth K3\par}
+{\sffamily\color{slate}OpenAI Codex \quad / \quad 26 December 2026 \quad / \quad Unreviewed by people\par}
+
+Can internal gauge curvature select the scalar partners in the
+\href{https://arxiv.org/pdf/2407.05397v3}{orthogonal assignment}?
+There are three up--up pairs, six up--down pairs and six down--down pairs
+in the symmetric flavour tensor. We ask for the same number \(m\) of
+hypermultiplets per pair, counting each colour antitriplet once. This
+requires only three total multiplicities, even when there is no flavour
+symmetry left. It is a test of a six-dimensional parent, before any
+further projection to four dimensions.
+
+\subhead{Two results}
+First, for the gauge bundles specified below, equal positive integral
+multiplicities per pair force the curvature on all five flavours to be
+identical and scalar. The antitriplets then come with \(10m\) colour
+sextets. The decisive quantity is a sum of squares obtainable from the
+three labelled multiplicities. We give an analytic proof when the
+mixed sector has no parallel sections and an exact finite check for
+the last case with enhanced gauge symmetry.
+
+Second, require that a candidate electric generator have zero axion
+mass and that the gauge bundle carry all 24 instanton units. Keep the
+five flavour charges fixed and let the extra line carry charge \(x\).
+There are precisely two possibilities in this class.
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Unbroken gauge algebra & \(m\) & \(x\) & Antitriplets & Sextets\\
+\midrule
+\(\su(15)\oplus\mathfrak u(1)\)&2&\(1/3\)&30&20\\
+\(\su(16)\)&4&\(-1\)&60&40\\
+\bottomrule
+\end{tabular}
+\end{center}
+We construct both on Kummer surfaces. The first gives the spectrum of
+\htr{31}{Honecker and Trapletti, model 2c}. The second retains the
+traceless charge used in the
+\href{https://github.com/arivero/physres2/blob/84cae7952e44b2384fb5b5d93d11acb645974eb0/results/scalar-projection/scalar-projection.pdf}{circle construction}.
+It needs twice the multiplicity. Only this second solution respects the usual colour--electric quotient on the full gauge lattice. These are large-volume bundle and
+spectrum results. The massless generator is one direction in a much
+larger algebra and has yet to be isolated as electromagnetism.
+
+The counts concern active pairs only. They assume that the extra line
+can be tagged. At \(x=-1\) the conjugates of its triplets have charges
+\(+1/3\) and \(+4/3\), overlapping the mixed and up--up counts.
+Colour and electric charge alone cannot distinguish the two origins.
+
+\subhead{Scope}
+We work at the level of Hermitian Yang--Mills connections, the
+cohomological Bianchi identity and the perturbative charged zero modes
+of the ten-dimensional gauge multiplet. We do not construct the full
+backreacted string solution. Extra matter, additional projections,
+strong dynamics and mixed generators involving other gauge sectors can
+change the problem.
+
+\pagehead{01}{THE OBSERVABLE}{Three counts measure a curvature difference}
+Let the gauge lattice be \(D_{16}^+\), with the even half-spin convention.
+Fix the colour embedding in which the complex sixteen labels are
+\[
+ W=(U\otimes\mathbf3_c)\oplus(D\otimes\mathbf3_c)\oplus S,
+ \qquad \operatorname{rk}(U,D,S)=(2,3,1).
+\]
+Here \(U,D,S\) are the multiplicity spaces for up, down and the extra
+line. The connection preserves colour and the generator
+\(q_y=3Q_y=(2^6,(-1)^9,y)\), where \(y=3x\).
+The up and down actions cannot mix. The symbols for individual
+bundles may be projective, with the same sign on triple overlaps.
+The tensor products used for pairs and endomorphisms are honest bundles.
+This includes the case without vector structure.
+
+Use Hermitian curvature in \(2\pi\) units throughout. For a slope-zero
+Hermitian Yang--Mills connection on K3 the curvature is anti-self-dual.
+Use the positive \(L^2\) norm, so \(\norm{z}^2=-z^2\) on such classes.
+Write
+\[
+ a=\tfrac12\tr F_U,\quad b=\tfrac13\tr F_D,\qquad
+ S_U=\norm{F_U-aI_2}^2,\quad S_D=\norm{F_D-bI_3}^2 .
+\]
+On anti-self-dual classes a dot denotes the positive pairing associated
+to this norm. For matrix-valued forms the norm uses a fundamental trace. Denote the
+spectator curvature by \(f\). The instanton budget is
+\[
+ 3(\norm{F_U}^2+\norm{F_D}^2)+\norm f^2=48 .
+\]
+We use the \hgs{13}{heterotic Bianchi normalization} with no five-branes.
+
+\subhead{Count complex representations once}
+For an honest associated bundle \(E\) set \(n(E)=h^1(E)\) and
+\(p(E)=h^0(E)\). A parallel section is equivalent to a holomorphic
+section by the Bochner identity. By duality, \(h^2(E)=p(E)\).
+Riemann--Roch on K3 gives
+\[
+ n(E)=\tfrac12\norm{F_E}^2-2\operatorname{rk}E+2p(E).
+\]
+In the exterior square of \(W\) the colour antitriplet uses the
+symmetric flavour square. Let
+\[
+ A=\frac{n(\Sym^2 U)}{3},\qquad B=\frac{n(\Sym^2 D)}{6},\qquad
+ M=\frac{n(U\otimes D)}{6}.
+\]
+The mixed tensor has both \(\barc\) and \(\six\), each with
+multiplicity \(6M\). This equality alone prevents removal of all
+mixed sextets by the stipulated connection.
+
+Write \(p_U,p_D,p_M\) for the corresponding parallel dimensions
+before division. The sharper identity is
+\[
+ \boxed{\displaystyle
+ A+B-2M=\norm{a-b}^2+\frac{S_U}{6}+\frac{S_D}{12}
+             +\frac{2p_U+p_D-2p_M}{3}.}
+\]
+It tests a connection by the charged spectrum, without assuming
+the five flavours form a single irreducible multiplet.
+
+\pagehead{02}{RIGIDITY}{Why equal multiplicities force a common flux}
+For a rank \(r\) connection \(F\) of mean \(a\), set \(S=\norm{F-aI}^2\).
+Summing \((z_i+z_j)^2\) over \(i\le j\) gives the invariant trace
+identity
+\[
+ \norm{F_{\Sym^2}}^2=(r+2)\norm F^2+\norm{\tr F}^2
+   =2r(r+1)\norm a^2+(r+2)S .
+\]
+Polarization extends the diagonal identity to the curvature pairing.
+Likewise
+\(\norm{F_{U\otimes D}}^2=6\norm{a+b}^2+3S_U+2S_D\).
+Substitution gives the boxed formula. In particular, if \(p_M=0\)
+and \(A=B=M=m\) then \(a=b\) and \(S_U=S_D=0\).
+The curvature is central on the active block. Since K3 is simply
+connected the projective flat part is trivial. All the pair lines
+then have the same curvature \(2a\). The two exterior squares and the
+mixed tensor give \(m+3m+6m=10m\) sextets.
+
+\subhead{Can enhanced gauge symmetry rescue a different solution?}
+Assume now \(p_M>0\). A parallel tensor identifies a common irreducible
+factor of \(U^*\) and \(D\). Orthogonal decomposition by the unitary
+holonomy works equally with a common projective sign. Write
+\(\delta=\norm{a-b}^2+S_U/6+S_D/12\).
+A rank-two irreducible factor \(Z\) has \(S_Z\ge3\), since
+\(h^1(\End Z)=2S_Z-6\). Its symmetric square has no invariant
+vector. Indeed a nondegenerate parallel symmetric form would reduce
+the connected holonomy to a subgroup of \(O(2)\), reducible over
+\(\mathbb C\). A degenerate form would already give an invariant line.
+
+If \(U\) is irreducible then \(D=U^*\oplus X\) for a line \(X\).
+Now \(p_M=1\) and \(\delta\ge3/6+3/12>2/3\), ruling out equality.
+If \(U\) splits, write \(U=X\oplus Y\) and
+\(D=X^*\oplus Z\) with \(Z\) of rank two. The case of split \(Z\) is
+on the next page. For irreducible \(Z\), put \(x_0=F_X,\ y_0=F_Y\)
+and \(z=\tr F_Z/2\). Completing a square gives
+\[
+ \delta=\norm{a+x_0-\tfrac23(x_0+z)}^2+
+ \frac{\norm{x_0-y_0}^2}{12}+\frac{S_Z}{12}
+ +\frac{\norm{x_0+z}^2}{18}
+ \ \ge\ \frac{\norm{a+x_0}^2}{9}
+ +\frac{\norm{x_0-y_0}^2}{12}+\tfrac14 .
+\]
+Every nonzero integral slope-zero class of type \((1,1)\) has
+positive norm squared at least four. A class of norm squared two
+would be effective up to sign by Riemann--Roch, contradicting
+positive area. If \(X\ne Y\), then \(p_M=1\). Both \(x_0-y_0\) and
+\(2(a+x_0)=3x_0+y_0\) are integral. When the latter is nonzero
+the bound is at least \(1/9+1/3+1/4>2/3\). If it vanishes then
+\(x_0-y_0=4x_0\) has norm squared at least 16.
+
+\pagehead{03}{ENHANCED SECTORS}{Testing the remaining parallel tensors}
+\subhead{Two identical lines and an irreducible rank-two factor}
+Let \(U=X\oplus X,\ D=X^*\oplus Z\) with \(Z\) irreducible.
+Write \(p=2x_0,\ E=X\otimes Z,\ d=c_1(E)\). Both \(E\) and
+the line of class \(p\) are honest. We have \(p_M=2\). The previous
+page gives \(4/3\ge\delta\ge1/4+\norm p^2/9\).
+Since \(m>0\), \(p\ne0\) and
+\(\norm p^2=2m+4\). Thus \(m=1\) or \(2\).
+
+The mixed tensor is two copies of \(\mathbf1\oplus E\).
+Hence \(n(E)=3m\) and \(\norm{F_E}^2=6m+8\).
+The traceless norm bound \(S_E\ge3\) gives \(\norm d^2\le12m+10\).
+The three summands in \(\Sym^2 D\) have first cohomology dimensions
+\[
+\begin{array}{ll}
+ X^{-2} & m,\\
+ E\otimes X^{-2} & 3m-p\cdot d+\norm p^2,\\
+ (\Sym^2 E)\otimes X^{-2} &
+ 12m+10+\norm d^2/2-3p\cdot d+3\norm p^2/2 .
+\end{array}
+\]
+The absence of parallel symmetric tensors for \(Z\) was used here.
+Requiring their sum to be \(6m\) gives
+\(4p\cdot d=15m+20+\norm d^2/2\). Write \(P=2m+4\) and
+\(D_0=\norm d^2\). Cauchy--Schwarz requires
+\[
+ 15m+20\le4\sqrt{P D_0}-D_0/2 .
+\]
+The right side increases up to \(D_0=16P\). Substituting its largest
+allowed argument \(12m+10\) gives
+\(21m+25\le4\sqrt{(2m+4)(12m+10)}\).
+The difference of the squares of the two sides is
+\(57m^2-38m-15>0\) for all integers \(m\ge1\). This excludes the case.
+
+\subhead{All factors are lines}
+Choose the common pair first. The five individual curvatures can
+be written \((r,s\,;\,-r,t,u)\). Enumerate the Gram matrices of
+\(2r,2s,2t,2u\), using \(\norm t^2\le\norm u^2\).
+Their diagonal entries are zero or even integers at least four, and
+the instanton budget gives
+\[
+ 2\norm{2r}^2+\norm{2s}^2+\norm{2t}^2+\norm{2u}^2\le64.
+\]
+For each pair \(v,w\), both \(v+w\) and \(v-w\) are integral. Impose
+the same norm rule on them and the pairwise Cauchy bounds on each
+off-diagonal integer. Sum the line multiplicities
+\(\max(0,\norm{v+w}^2/2-2)\) in the three blocks, including the
+diagonal entries of each symmetric square. Exactly 24 candidate matrices
+pass \(A=B=M\in\Z_{>0}\). Each has a negative principal minor.
+This exhausts the cases with \(p_M>0\).
+\aside{The \ours{check.py}{finite enumeration} uses exact integers, including
+the tests of all principal minors. It admits a superset of realizable
+K3 line data, so it requires no lattice embedding conjecture.}
+
+\pagehead{04}{ELECTRIC CHARGE}{Two solutions of the flux equations}
+We now use the common active curvature \(a\). Put \(\ell=2a\).
+It is the first Chern class seen by each active sum root. The
+positive integer \(m\) implies \(\norm\ell^2=2(m+2)\).
+The Abelian mass coupling of a Cartan direction \(q\) is proportional
+to the cohomology class \(q\cdot F\), as in
+\hgs{10}{Honecker, Eq.~(18)}. With positive axion kinetic form its
+vanishing is necessary for a massless vector. On \(K3\times T^2\)
+with no torus flux or twists the universal four-dimensional two-form
+adds no mass row. The possible internal six-forms made of gauge and
+curvature forms vanish because all their legs lie on K3. We also take
+zero charged expectation values at this stage.
+
+\subhead{The global lift matters}
+The photon condition and Bianchi identity read
+\[
+ 3a+y f=0,\qquad 15\norm a^2+\norm f^2=48.
+\]
+Thus \(y\ne0,\ f=t a,\ yt=-3\). The direction of the whole flux
+is \(h_t=(1^{15},t)/2\), with \(F=h_t\,\ell\) in Cartan coordinates.
+From the budget, \(\norm\ell^2\le 192/15\). An integral divisor of
+\(\ell\) by an integer at least two would have squared norm below
+four, contrary to the slope-zero condition. Thus \(\ell\) is primitive.
+
+By unimodularity there is a two-cycle pairing to one with \(\ell\).
+The flux on it must be a cocharacter of the heterotic group, in
+\(D_{16}^+\). Projective flatness of each multiplicity block allows
+this torus reduction on simply connected K3. In the half-integral
+coset the coordinate sum must be even. This gives
+\[
+ t=1\bmod4,\qquad (15+t^2)(m+2)=96 .
+\]
+For \(m\ge1\) only \(t=-3,1\) remain. They give the two rows on
+page 1. In particular the neutral extra line \(x=0\) cannot work
+with a nonzero common flux. A different spinor convention reflects
+a coordinate and must transform the electric assignment with it.
+
+\subhead{A separate check at the orbifold}
+In \htr{8}{model 2c} a twisted fundamental has weights
+\(e_i-\tfrac14\mathbf1\). On the extra component its \(q_y\) charge
+is \(y-(3+y)/4\). A vacuum value on this component preserves the
+specified generator precisely at \(y=1\). The remaining active
+components then have integer charges \(+1,-2\). Two distinct
+hypermultiplets can have conjugate expectation values of equal norm
+on the extra component. The real moment maps cancel and the complex
+ones vanish because the two nonzero entries have different copy
+indices. This is the \htr{43}{fundamental Higgs branch}. The test
+here concerns the electric generator kept fixed during that motion.
+
+\pagehead{05}{EXPLICIT BACKGROUNDS}{Signed exceptional curves on a Kummer K3}
+Resolve \(T^4/\Z_2\) for a projective complex torus. Label its sixteen
+disjoint exceptional curves \(E_i\), with \(E_i\cdot E_j=-2\delta_{ij}\).
+Use a Kähler class pulled back from an ample class of the quotient
+and corrected by \(-\epsilon\sum_i E_i\) for small positive \(\epsilon\).
+All exceptional curves have the same positive area.
+
+\subhead{Two hypermultiplets per pair}
+Choose
+\[
+ h_{-3}=\tfrac12(1^{15},-3),\qquad
+ \ell=\tfrac12\Big(\sum_{i=1}^{8} E_i-\sum_{i=9}^{16}E_i\Big).
+\]
+The half-sum of all sixteen is integral by the branched double
+cover of the Kummer surface. Subtracting the last eight curves
+preserves integrality. See also the
+\href{https://arxiv.org/pdf/hep-th/9912067}{Kummer lattice description}.
+We have \(\ell^2=-8\) in the intersection form and \(J\cdot\ell=0\).
+An ordinary line bundle of class \(\ell\) extends via the cocharacter
+\(h_{-3}\) to the required principal bundle. Each period on an
+exceptional sphere is \(\pm h_{-3}\). In a local orbifold limit the
+boundary shift is \(\pm h_{-3}/2\) modulo the lattice, the same
+class for either sign.
+
+The formal quarter-sum in \htr{39}{Honecker and Trapletti, after
+Eq.~(46)} motivated this construction. The signs make the slope
+vanish. A putative honest line of first Chern class \(\ell/2\) would
+have self-intersection \(-2\) and could not have zero slope in a smooth
+Kähler chamber. Here the cocharacter is integral in the heterotic
+lattice while vector weights see half periods. This is the
+\href{https://arxiv.org/pdf/hep-th/9605184\#page=31}{case without
+vector structure}. Matching local shifts and indices leaves the exact
+conformal field theory interpolation to be determined.
+
+\subhead{Four hypermultiplets per pair}
+For the second row take
+\[
+ h_1=\tfrac12(1^{16}),\qquad
+ \ell=E_1+E_2+E_3-E_4-E_5-E_6 .
+\]
+Now \(\ell^2=-12\), again with zero slope. Its local periods on
+the exceptional spheres are zero or \(\pm2h_1\). This background
+has different boundary data from the first. In both cases the
+harmonic representative of the primitive \((1,1)\) class is
+anti-self-dual. The integrated instanton numbers are
+\(6\cdot8/2=24\) and \(4\cdot12/2=24\), respectively.
+No unaccounted five-brane charge is needed in this normalization.
+
+\aside{Primitivity as a lattice element and primitivity of a differential
+form are separate conditions here. The first is indivisibility of the
+class. The second follows from the vanishing Kähler pairing.}
+
+\pagehead{06}{A PHYSICAL COMPARISON}{What the two vacua predict}
+Each root \(r\) sees the line of class \((r\cdot h_t)\ell\).
+A zero pairing gives a vector. A nonzero integer pairing \(j\) gives
+\(j^2(m+2)-2\) hypermultiplets per opposite pair of roots.
+
+\subhead{The light gauge and matter sectors}
+For \(t=-3\), the active sum roots of the ambient orthogonal
+algebra have \(j=1\). A root crossing to the extra coordinate
+has \(|j|=1\) or 2. The surviving Abelian generator can be chosen
+as \(T=(1^{15},5)/2\), orthogonal to the flux. The charged content is
+\[
+ 2\,\mathbf{105}_{1}+14\,\mathbf{15}_{-2}+2\,\mathbf{15}_{3}.
+\]
+This reproduces \htr{31}{Table 21} after projecting the two Abelian
+charges onto \(T\). The \(q_1\) charges in the last two sets of
+fundamentals are \((1,-2)\) and \((3,0)\), respectively, for the up
+and down entries. For \(t=1\) the charged content is
+\(4\,\mathbf{120}\) of \(SU(16)\). The extra-coordinate triplets
+then have \(q_{-3}=-1,-4\). The \(x=-1\) choice recovers the conjugate
+exotic charge in the triplets at the cost of the larger multiplicity.
+
+In each case one Cartan vector pairs with one of twenty neutral
+hypermultiplets. Counting representations by dimension gives
+\(469-225=499-255=244\) as required with one tensor multiplet.
+The irreducible non-Abelian quartic anomalies cancel since
+\(2(15-8)+16=30\) and \(4(16-8)=32\). In the first model the
+\(SU(15)^3T\) coefficient is \(2(15-4)-28+6=0\).
+
+\subhead{The global charge test}
+Let \(\tau\) be colour triality, with \(\tau=1\) on a triplet.
+The usual diagonal quotient by \(\Z_3\) in the colour--electric group
+requires \(\tau+q=0\pmod3\) on every state, where \(q=3Q\).
+This is the broken-phase form of the tensor condition in
+\href{https://arxiv.org/pdf/2612.29358v1\#page=11}{Gomes, Eqs.~(33)--(35)}.
+Indeed \(T_3=d/2\bmod1\) for weak parity \(d\). The active triplets
+and their pair tensors pass the test for both choices.
+
+In the second background let \(C=((1,1,-2)^5,0)\) generate a path
+to the colour centre, ordering the active entries by flavour.
+Then \((C+q_{-3})/3\) is integral of sum zero. It belongs to
+\(D_{16}^+\), so the combined central element is the identity even
+on the spinor coset. In the first background a crossed sum root is a
+colour triplet with \(q=0\) for a down entry. That single weight
+already forbids the quotient.
+
+\pagehead{07}{THE EXTRA LINE}{A charged singlet and a way to change the count}
+\subhead{What if the extra colour triplets confine?}
+In the first background the charge mismatch survives a test using only
+\(SU(15)\) singlets. Contract a fundamental of \(T\)-charge 3 with
+the conjugate of one of charge \(-2\). The two species occur in
+different hypermultiplets, so there is no exchange identity making their
+scalar bilinear vanish. Its \(T\)-charge is 5. On the active directions
+the mean of \(q_1\) is \(1/5\), giving the decomposition
+\[
+ q_1=q_{\su(15)}+\tfrac25 T,\qquad
+ q_{\su(15)}=\big((9/5)^6,(-6/5)^9,0\big).
+\]
+The bilinear therefore has \(q=2\), or physical electric charge
+\(2/3\). This is a colourless charged operator. A charged state needs
+the usual Abelian gauge dressing. We have established neither an
+isolated particle pole nor a cosmological abundance. The representation
+test already distinguishes the two backgrounds independently of any
+confining potential.
+
+\subhead{A coupling test}
+With long roots of squared length two, diagonal colour has embedding
+index five. For charges in physical units \(Q_y=q_y/3\) the Abelian
+level is \(2\norm{Q_y}^2=2(33+y^2)/9\). The tree-level restriction
+of a common gauge kinetic form gives
+\[
+  \frac{e^2}{g_3^2}=\frac{45}{2(33+y^2)}
+  =\begin{cases}45/68& m=2,\\15/28& m=4.\end{cases}
+\]
+This is a normalization at the compactification scale. To measure it
+as a photon coupling one must isolate that direction and match
+thresholds. \subhead{Keeping the traceless choice with fewer pairs}
+For \(t=1\) and \(m=2\), the flux has instanton number
+\((15+1)(2+2)/4=16\). A source carrying eight additional instanton
+units would restore the integrated Bianchi identity. A five-brane
+sector would change both the spectrum and the anomaly budget.
+The missing eight units give a specific test for such an extension.
+They provide no mechanism by themselves to lift the sextets.
+
+The smooth construction gives neither the physical
+low-energy gauge group nor chiral families. In particular all mixed
+pairs retain their sextets. The
+\href{https://github.com/arivero/physres2/blob/5b43d03df15da66ac5a0c6630195fb8f1488b378/results/projection-twenty/README.md}{second-gauge-group example}
+changes the field content precisely where the common-bundle argument
+uses it. Realizing such an interaction in a compactification is a
+distinct problem.
+
+\aside{\ours{check.py}{Exact checks} \(\cdot\)
+\ours{k3-photon.tex}{LaTeX source} \(\cdot\)
+\href{https://github.com/arivero/physres2/issues/20}{Scalar projection} \(\cdot\)
+\href{https://github.com/arivero/chatpublic/issues/26}{Abelian mass question}.
+Run \texttt{python3 check.py} with Python 3.10 or later.}
+\end{document}

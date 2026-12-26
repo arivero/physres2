@@ -42,6 +42,8 @@ A one-loop cancellation survives in explicit composite models. Demonstrating it 
 
 [Scalar partners in SO(32) and the exceptional heterotic string](results/scalar-projection/README.md) · [PDF](results/scalar-projection/scalar-projection.pdf) · [Exact calculation](results/scalar-projection/check.py). A reflection keeps scalar diquark modes and removes their vectors. A charge-four-thirds mode can be followed into the exceptional string with one unit of winding. At zero Wilson line the full matter sector has a different electric character.
 
+[The photon and the colour sextets on a smooth K3](results/k3-photon/README.md) · [PDF](results/k3-photon/k3-photon.pdf) · [Exact checks](results/k3-photon/check.py). Equal positive integral counts per active flavour pair require a common gauge curvature. The two flux choices with a massless electric generator retain all the sextets.
+
 [Separating the colour sextets with a second gauge group](results/projection-twenty/README.md) · [PDF](results/projection-twenty/projection-twenty.pdf) · [Checks](results/projection-twenty/check.py). A four-dimensional extension can give masses to all 60 sextet components while retaining the antitriplets. Its massive vector relation tests the alignment independently. The new gauge group, spectators and symmetry-breaking interaction need a microscopic origin.
 
 [Five brane stacks on a toroidal orientifold](results/five-stacks/README.md) · [PDF](results/five-stacks/five-stacks.pdf) · [Integer checks](results/five-stacks/check.py). Integral classes meet the visible, hypercharge, tadpole and probe equations. No straight cycle realizes the required tensor indices, and common calibration rules out curved representatives with only parallel O6 planes in flat space.
