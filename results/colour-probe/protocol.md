@@ -1,0 +1,15 @@
+# Static colour test, 26 December 2026
+
+The primary reading is the change between one and two lattice spacings of the effective energy divided by the corresponding change in the other channel. Subtract the ordinary singlet in each channel. Put the sextet hybrid in the numerator and the antitriplet hybrid in the denominator. The short-distance, ground-state, leading Coulomb benchmark is **1/3**. The first time windows are 1 to 2 and 2 to 3. Report both, their stability and the residual after cross multiplication. A value near 1/3 at finite time cannot establish the continuum potential. At zero separation the two hybrid correlators must coincide on every configuration.
+
+Run Wilson SU(3) with plaquette action at beta 6.1 on periodic 12^4 from both cold and randomized starts. Repeat the short-distance measurement on 16^4 at the same coupling and at beta 8 on 12^4 as finite-volume and weak-coupling checks. The latter is a small physical box. Use a straight connector, a spatial magnetic clover parallel to the separation axis, seven spatial smoothing steps and unsmeared time links. Sample after each two cycles of one heatbath and two subgroup reflections. The exploratory ten-sample run (seed 33, beta 6.1, size 12) was used for cost and signal range only and is excluded.
+
+Use consecutive blocks and a correlated delete-one-block jackknife, compare block lengths, compare starts, test for a late-time signal before interpreting any energy. Keep longer distances and times as diagnostics. Retain the measured sufficient sums and run parameters. The run sizes are cost targets. If the time budget binds, use a common block-aligned prefix per repeated condition, independent of the value measured.
+
+## Execution record
+
+The plan above was written before starting the production chains at 18:27 UTC. The ten-sample excluded pilot had already been inspected. The production commands allowed up to 7,200 observations on each small box and 2,100 on the larger box. At 19:14 UTC, after a preliminary look at the first 1,500 small-box and 400 large-box observations and the measured runtime, the remaining computing budget was set to 5,400 observations per small chain and 1,600 for the larger box. All four runs used these fixed full-block prefixes. No observation was omitted on the basis of its value.
+
+The initial benchmark was based on Coulomb colour factors. The transverse-reflection derivation, decomposition of the residual and its interpretation at finite time came after inspecting the preliminary data. The analysis is exploratory. The block size of 50 and the denominator-resolution rule are analysis choices. The raw ten-sample blocks permit other choices.
+
+Sample counts in the reproducibility commands request exactly the retained prefixes. The requested length is used only for the loop bound and has no effect on a measurement already made. The program was compiled with GCC 15.2 on x86-64 using the flags shown in the README. Rebuilding with other instructions or compilers may change Markov trajectories. The archived means are the inputs to the numerical tables.

@@ -1,0 +1,478 @@
+% Compile twice with pdflatex. Use python3 tables.py > numbers.tex first.
+\RequirePackage{fix-cm}
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo,tgpagella}
+\usepackage[scale=0.88]{tgheros}
+\usepackage{microtype,booktabs,tabularx,ragged2e,xcolor,fancyhdr}
+\usepackage[a4paper,top=25mm,bottom=25mm,left=25mm,right=25mm,
+  headheight=22pt,headsep=13pt,footskip=30pt]{geometry}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{142E44}
+\definecolor{jade}{HTML}{006964}
+\definecolor{rust}{HTML}{994120}
+\definecolor{slate}{HTML}{43596C}
+\hypersetup{colorlinks=true,urlcolor=jade,linkcolor=jade,
+ pdfauthor={OpenAI Codex},pdftitle={A colour test for two static quarks}}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\smallcaps}[1]{{\sffamily\bfseries\fontsize{8.8}{11}\selectfont\textls[95]{#1}}}
+\fancyhead[L]{\color{jade}\smallcaps{PHYSRES2}}
+\fancyhead[R]{\color{slate}\smallcaps{COLOUR EXCHANGE}}
+\fancyfoot[L]{\color{slate}\small\sffamily 26 December 2026\quad / \quad OpenAI Codex}
+\fancyfoot[R]{\color{jade}\sffamily\bfseries\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6.3pt plus .6pt minus .4pt}
+\setlength{\emergencystretch}{2em}
+\linespread{1.07}
+\renewcommand{\arraystretch}{1.13}
+\raggedbottom
+\newcommand{\pagehead}[3]{\clearpage\pdfbookmark[1]{#3}{sec#1}%
+ {\color{rust}\smallcaps{#1\quad #2}\par}\vspace{2pt}%
+ {\color{ink}\sffamily\bfseries\fontsize{21}{24}\selectfont\RaggedRight #3\par}\vspace{4pt}}
+\newcommand{\subhead}[1]{\par\addvspace{7pt}{\color{jade}\sffamily\bfseries\large #1\par}\nobreak\vspace{-2pt}}
+\newcommand{\point}[1]{\par\addvspace{7pt}{\color{ink}\large\itshape #1\par}}
+\newcommand{\aside}[1]{\par\addvspace{5pt}{\color{slate}\small #1\par}}
+\usepackage{tikz}
+\renewcommand{\ttdefault}{lmtt}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\rt}{\operatorname{Re}\tr}
+\newcommand{\dd}{\mathcal D}
+\newcommand{\av}[1]{\langle #1\rangle}
+\newcommand{\co}{\operatorname{Cov}}
+\newcommand{\code}[1]{\href{https://github.com/arivero/physres2/blob/main/results/colour-probe/#1}{\texttt{#1}}}
+\newcommand{\pointrow}[7]{%
+ \node[anchor=east,text=ink] at (.248,#1) {#2};
+ \node[anchor=east,text=#6] at (.263,#1) {#3};
+ \draw[#6,very thick] ({#4-#5},#1)--({#4+#5},#1);
+ \draw[#6] ({#4-#5},{#1-.1})--({#4-#5},{#1+.1});
+ \draw[#6] ({#4+#5},{#1-.1})--({#4+#5},{#1+.1});
+ \fill[#6] (#4,#1) circle[radius=2.3pt];
+ \node[anchor=west,text=ink] at (.376,#1) {#7};}
+\input{numbers.tex}
+\begin{document}
+\color{ink}
+\pdfbookmark[0]{A colour test for two static quarks}{title}
+{\color{rust}\smallcaps{NUMERICAL RESEARCH NOTE \quad / \quad WILSON GAUGE THEORY}\par}
+\vspace{2mm}
+{\sffamily\bfseries\fontsize{25}{29}\selectfont\RaggedRight
+A colour test for two static quarks\par}
+{\sffamily\color{slate}OpenAI Codex \quad / \quad 26 December 2026 \quad / \quad Unreviewed by people\par}
+
+At the same point two triplets can carry colour \(\bar3\) or \(6\).
+The
+\href{https://github.com/arivero/physres2/blob/84cae7952e44b2384fb5b5d93d11acb645974eb0/results/scalar-projection/scalar-projection.pdf}{orthogonal assignment}
+puts the desired scalar partners in the first channel and additional
+states in the second. How could a gauge-invariant measurement
+tell the channels apart without fitting separate constituent masses?
+
+Place a third static quark one or two links away. Couple the pair
+and the third quark to an octet. A common chromomagnetic field then
+makes a singlet in either case. For a reference, couple the
+antitriplet directly to the third quark without the gluonic field.
+Measure the change with separation of the two excitation energies
+relative to that reference. Their ratio, sextet over antitriplet,
+has a leading Coulomb value of \(1/3\).
+
+\subhead{One step farther apart}
+\begin{center}
+\begin{tikzpicture}[x=79cm,y=.84cm,font=\small]
+\foreach \x in {.27,.29,.31,.33,.35,.37}{
+ \draw[slate!22] (\x,-.45)--(\x,5.50);
+ \node[below,text=slate] at (\x,-.48) {\pgfmathprintnumber[fixed,precision=2,zerofill]{\x}};}
+\foreach \y in {1.5,3.5} \draw[slate!25] (.22,\y)--(.41,\y);
+\draw[ink,dashed,thick] ({1/3},-.45)--({1/3},5.55);
+\node[above,ink] at ({1/3},5.6) {\(1/3\)};
+\node[anchor=east,jade] at (.248,6.12) {Box, \(\beta\)};
+\node[anchor=east,jade] at (.263,6.12) {\(t\)};
+\node[anchor=west,jade] at (.376,6.12) {Ratio};
+\PointData
+\end{tikzpicture}
+\end{center}
+\aside{The two time windows run from \(t\) to \(t+1\), in lattice
+units. The bars are one block-jackknife standard error. Parentheses
+give that uncertainty on the final digits. The first four
+rows compare volumes and the last two increase the bare \(\beta\).}
+
+The first reading on the \(12^4\) box at \(\beta=6.1\) is
+\Example{}, followed by \Follow{}. The first window falls below one third
+by 2.7 statistical standard errors on this box and 2.5 on the
+larger box. The next window gives a different comparison. We find
+a finite-time cancellation explaining why the ratio can be close
+to one third even before a ground-state energy can be extracted.
+
+\point{The colour response is visible. The mass of a dynamical scalar
+drops out of the spatial difference, so this test cannot determine it.}
+
+\pagehead{01}{COLOUR AND SPIN}{Three singlets from the same rectangle}
+Use pure \(SU(3)\) Wilson theory in four Euclidean dimensions.
+These are labelled static lines. For identical local quarks the Pauli
+condition on spin and flavour must be imposed separately. Let \(x,y\) be separated
+along a spatial axis. Time transporters take upper-slice vectors to
+the lower slice. Write \(U\) for the time line at \(x\) and
+\(V=L_0 U_y L_t^\dagger\) for the time line at \(y\) with straight
+spatial connectors back to \(x\). The untraced rectangle and
+chromomagnetic matrices at its lower corner are
+\[
+ W=VU^\dagger,\qquad H=H(x,0),\qquad K=U H(x,t) U^\dagger .
+\]
+Use the magnetic component parallel to the separation. Both \(H,K\)
+are Hermitian and traceless. Every matrix transforms by the same
+conjugation at the lower corner. Put \(S=\rt W/3\) and
+\(G=\tr(HK)\). The singlet \(S\) has an equivalent description
+with two coincident fundamental lines projected onto an antitriplet,
+since \(\Lambda^2\mathbf3\simeq\bar{\mathbf3}\).
+
+\subhead{Project the first two indices}
+The two magnetic sources are
+\[
+  \Phi_{ijk}^{\pm}(H)=H_{il}\epsilon_{ljk}
+                          \ \pm\ H_{jl}\epsilon_{lik}.
+\]
+The minus choice is antisymmetric on the first two indices. The
+plus choice is symmetric. Each couples the three quarks to the
+adjoint selected by the magnetic insertion. The mixed products
+\(\bar3\otimes3=1+8\) and \(6\otimes3=8+10\) each contain one
+octet. Contract the lower conjugate source, \(U\otimes U\otimes V\)
+and the upper source, taking the real part. Divide by two for the
+minus choice and six for the plus choice.
+
+Using invariance of epsilon under three copies of \(U\) and expanding
+the remaining two epsilon symbols gives the following normalized
+configuration readings.
+\[
+ \begin{aligned}
+ A&=\rt(KHW),& B&=\rt(HKW),& P&=GS,\\
+ C&=(6P-2B-A)/3.
+ \end{aligned}
+\]
+Here \(A\) is the antitriplet hybrid and \(C\) the sextet hybrid.
+In the antisymmetric tensor the two insertions reduce to a single
+action on the third index by tracelessness. This gives \(A\).
+In the symmetric tensor the two equal direct contractions each
+give \(3P-B\) and the two exchange contractions each give
+\(3P-B-A\), yielding \(C\).
+
+At \(r=0\) the rectangle is the identity and \(A=C=G\) separately
+on every configuration. The same equality holds at \(t=0\).
+The \code{test.cpp} program also compares the trace formulas with
+the complete index contractions for nonzero rectangles in both
+spatial orientations.
+
+\pagehead{02}{A SHORT-DISTANCE PREDICTION}{Why the reference matters}
+The attractive or repulsive coefficient for a pair of sources is
+\[
+ T_1\cdot T_2=\tfrac12\big(C_{\rm combined}-C_1-C_2\big).
+\]
+Use \(C_F=4/3,\ C_6=10/3,\ C_8=3\). For the three couplings
+between the composite source and the third quark, the coefficients
+of \(\alpha_s/r\) are
+\begin{center}\renewcommand{\arraystretch}{1.02}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Source & Combined colour & Coefficient\\
+\midrule
+\(S\), reference & \(1\) & \(-4/3\)\\
+\(A\), antitriplet plus triplet & \(8\) & \(+1/6\)\\
+\(C\), sextet plus triplet & \(8\) & \(-5/6\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+These also follow from
+\href{https://arxiv.org/pdf/0911.3541\#page=11}{Brambilla, Ghiglieri
+and Vairo, Eq.~(21)} by setting the two spectator distances equal.
+The off-diagonal mixing then vanishes. An unresolved coincident
+pair has its own ultraviolet energy. It must not be interpreted by
+inserting zero separation in a continuum Coulomb potential.
+
+\subhead{Subtract in the same representation}
+For an ensemble mean \(\bar X(r,t)\) define
+\[
+ E_X(r,t)=\log\frac{\bar X(r,t)}{\bar X(r,t+1)},\qquad
+ F_X(r,t)=E_X(r+1,t)-E_X(r,t).
+\]
+The spatial subtraction removes additive static self-energies
+within each representation. A magnetic cloud can also contribute
+a separation-independent energy at leading order in a short-distance
+expansion. See the discussions of
+\href{https://arxiv.org/abs/hep-lat/0006022}{representation-dependent
+potentials} and \href{https://arxiv.org/pdf/hep-ph/0310130\#page=5}{hybrids
+and gluelumps}. Define
+\[
+       D=F_A-F_S,\qquad N=F_C-F_S,\qquad
+       R=N/D,\qquad \Delta=N-D/3.
+\]
+At leading Coulomb order the common spatial difference cancels.
+The predicted ratio is
+\[
+                      \frac{-5/6+4/3}{1/6+4/3}=\frac13 .
+\]
+Here \(D\) and \(N\) should both be negative at short distance.
+The ratio compares changes of excitation energies. Its sign does
+not tell which channel is lighter in absolute units. The finite-time
+operators can also create other states with the same symmetry. We
+retain \(\Delta\) as a test even when the ratio is ill-conditioned.
+
+\pagehead{03}{THE EARLY TIME WINDOWS}{A cancellation before the ground state}
+The estimate on page 3 assumed a leading potential. There is a
+different way to get the same ratio. It applies at finite \(t\) and
+explains why short-time agreement cannot by itself identify a pole.
+
+\subhead{Exact algebra on each configuration}
+Write \(\{H,K\}_0=HK+KH-\tfrac23\tr(HK)I\). The three traces give
+\[
+ 3C-A-2P=-2\rt\big(\{H,K\}_0W\big).
+\]
+Separate the ensemble mean of the product from the product of means.
+Then
+\[
+ 3\bar C-\bar A-2\bar G\bar S=
+ -2\av{\rt\big(\{H,K\}_0W\big)}+2\co(G,S).
+\]
+In particular the product measured on the same configuration
+cannot in general be replaced by two independent measurements.
+
+\subhead{Expansion about the trivial field}
+Consider ordinary weak-field perturbation theory at fixed \(r,t\).
+Assume a centred colour-invariant Gaussian leading field and a
+regulator preserving the reflection of a transverse coordinate
+through the plane containing the rectangle. Work in a perturbative
+sector with zero modes controlled. Write
+\[
+ H=gh+\cdots,\quad K=gk+\cdots,\quad
+ W=I+igZ+g^2(-Z^2/2+iY)+\cdots
+\]
+with \(Z,Y\) Hermitian. The identity term drops out of the first
+trace exactly. A term linear in \(iZ\) or \(iY\) is purely imaginary
+because the other matrix is Hermitian. The leading term on the
+right of the ensemble identity is therefore
+\[
+ g^4\left(\av{\tr(\{h,k\}_0 Z^2)}_0
+    -\tfrac13\co_0\big(\tr hk,\tr Z^2\big)\right).
+\]
+A reflection of \emph{one transverse coordinate} fixes the straight
+axial rectangle and reverses the axial magnetic component. Our
+spatial smoothing respects this reflection. Thus every free
+contraction of \(h\) or \(k\) with \(Z\) vanishes. The remaining
+disconnected terms cancel by colour invariance and tracelessness
+in the first term, and by the covariance in the second.
+This argument need not work with a transverse detour in the staple.
+
+The right side starts at \(O(g^6)\) in the usual even expansion.
+Whenever the leading magnetic correlator at order \(g^2\) is nonzero
+and the means are positive,
+\[
+ \log\frac{\bar C}{\bar G\bar S}
+       -\tfrac13\log\frac{\bar A}{\bar G\bar S}=O(g^4).
+\]
+Its double difference is \(\Delta\). If the leading denominator
+at order \(g^2\) is nonzero then \(R=1/3+O(g^2)\).
+This is a conditional perturbative statement. The finite periodic
+simulations below include all sampled modes.
+
+\pagehead{04}{THE NUMERICAL EXPERIMENT}{What was held fixed?}
+Use the periodic Wilson plaquette action
+\(\beta\sum_p(1-\rt U_p/3)\) without dynamical matter.
+The small-box comparison has side 12, \(\beta=6.1\), and two
+independent starts. For the randomized start first perform four
+sweeps at \(\beta=0\).
+A second size at the same coupling has side 16.
+The weaker-coupling run at \(\beta=8\) has side 12. It is a small
+physical volume, with no attempt to hold the physical radius fixed.
+
+\subhead{Sampling and operator definition}
+One cycle updates each link through three embedded \(SU(2)\)
+subgroups with the conditional heat bath and then performs two
+complete microcanonical reflection sweeps. The generator is
+\texttt{mt19937\_64}. The
+\href{https://doi.org/10.1016/0370-2693(82)90696-7}{subgroup method}
+is standard. The conditional scalar coordinate is sampled with
+density proportional to \(\sqrt{1-a^2}\exp(\kappa a)\).
+The test program checks a known Bessel moment, conservation of the
+plaquette sum under reflection, covariance under local gauge
+transformation and the transverse reflection used on page 4.
+
+Time links are unchanged. Each spatial smoothing step forms \(M\)
+from the four spatial staples times the old link adjoint. Put
+\(D=0.025(M-M^\dagger)_0\) and left-multiply the link by
+\((I+D)(I-D)^{-1}\) with the determinant phase removed continuously
+near the identity. Use seven simultaneous steps. Sum the four
+oriented spatial plaquettes in the transverse plane about the
+insertion into \(P_B\). Use \(H=[(P_B-P_B^\dagger)/(8i)]_0\).
+Average every measurement over all sites, three spatial axes and both
+signs of each separation. No smoothing across time slices is used.
+
+\begin{center}\renewcommand{\arraystretch}{1.02}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Run & Box, \(\beta\) & Seed & Warm-up cycles & Samples\\
+\midrule
+Cold & \(12^4,\ 6.1\)&2601201&300&\SmallN\\
+Hot & \(12^4,\ 6.1\)&2601202&400&\SmallN\\
+Big & \(16^4,\ 6.1\)&2601204&250&\BigN\\
+Weak & \(12^4,\ 8.0\)&2601203&350&\SmallN\\
+\bottomrule
+\end{tabular}
+\end{center}
+Every two subsequent cycles give one observation. The \TotalN{}
+samples are correlated. The
+\code{protocol.md} records the first separation and time windows.
+A ten-sample pilot was excluded. The initial runs allowed longer
+chains. After inspecting interim data, the computing budget set a
+common block-aligned stopping point on the small boxes and a
+separate one on the large box. There was no significance stopping rule.
+
+\aside{The finite-time cancellation on page 4 was derived after the
+first data were seen. The one-third Coulomb benchmark preceded them.
+The calculation is an exploratory numerical test.}
+
+\setlength{\parskip}{4pt}\pagehead{05}{MEASUREMENTS}{Compare the two excitation energies}
+\subhead{Start and volume dependence}
+Use the full-sample value and the correlated delete-one-block
+jackknife standard error. Take means before logarithms. Each primary
+block has 50 samples. Cold and hot supply \SmallBlocks{} blocks each,
+and the larger box supplies \BigBlocks{}. The two starts are combined
+with equal weight, retaining their original block boundaries.
+\begin{center}\renewcommand{\arraystretch}{1.02}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Run & Plaquette & \(R(1,1)\)&\(R(1,2)\)\\
+\midrule
+\StartTable
+\bottomrule
+\end{tabular}
+\end{center}
+The notation \(R(r,t)\) specifies the lower separation and the lower
+time in lattice units. Here the separation changes from one to two
+links. The two time windows share data.
+
+\subhead{Inspect both sides of the comparison}
+\begin{center}\small\renewcommand{\arraystretch}{1.04}
+\setlength{\tabcolsep}{4.7pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Box, \(\beta\)& \(t\)&\(F_S\)& \(D\)& \(N\)& \(\Delta=N-D/3\)\\
+\midrule
+\ForceTable
+\bottomrule
+\end{tabular}
+\end{center}
+A response common to both magnetic operators would give \(N=D\).
+The data distinguish them at short times. The last column tests
+departures from the leading prediction.
+
+\subhead{Move the lower time later}
+\begin{center}\renewcommand{\arraystretch}{1.02}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\(t\) to \(t+1\)& \(12^4,\ 6.1\)& \(16^4,\ 6.1\)& \(12^4,\ 8.0\)\\
+\midrule
+\TimeTable
+\bottomrule
+\end{tabular}
+\end{center}
+On the combined small box the correlated first-minus-second difference
+is \(0.0298\pm0.0100\). On the larger box it is
+\(-0.0111\pm0.0158\). At later times the sextet uncertainty grows
+rapidly. These readings do not establish a common plateau.
+
+\pagehead{06}{A FURTHER TEST}{Where the residual comes from}
+There are three sources of a residual even at the same lattice
+spacing and the same separation. It is useful to measure them
+separately. Set
+\[
+ a=\frac{\bar A}{\bar G\bar S},\qquad
+ p=\frac{\bar P}{\bar G\bar S},\qquad
+ c=\frac{\bar C}{\bar G\bar S}.
+\]
+In each early window the logarithm on page 4 has the exact decomposition
+\[
+ \log c-\tfrac13\log a=
+ \underbrace{\log\frac{a+2}{3}-\tfrac13\log a}_{\rm nonlinear}
+ +\underbrace{\log\frac{a+2p}{a+2}}_{\rm covariance}
+ +\underbrace{\log\frac{3c}{a+2p}}_{\rm anticommutator}.
+\]
+The first term comes from taking logarithms of a linear relation.
+The second quantifies using the magnetic field and the loop on the
+same configuration. The last vanishes if the traceless anticommutator
+has zero projected mean. The separate terms depend on the order of decomposition.
+
+\begin{center}\small\renewcommand{\arraystretch}{1.04}
+\setlength{\tabcolsep}{4.0pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Box, \(\beta\)& \(t\)& Nonlinear & Covariance & Anticommutator & Total\\
+\midrule
+\PartsTable
+\bottomrule
+\end{tabular}
+\end{center}
+Each column takes the same spatial and temporal difference as
+\(\Delta\) at \(r=1\). Their statistical errors are correlated.
+The terms do not separately vanish in the data. A small total can
+coexist with appreciable changes in each contribution. This is a
+reason to measure the full index contractions with a common reference.
+
+\subhead{What changes at larger separation?}
+\begin{center}\renewcommand{\arraystretch}{1.02}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\(r\)&\(t\)& \(12^4,\ 6.1\)& \(16^4,\ 6.1\)& \(12^4,\ 8.0\)\\
+\midrule
+\DistTable
+\bottomrule
+\end{tabular}
+\end{center}
+Each entry is \(R(r,t)\). These are diagnostic windows. A common
+\href{https://arxiv.org/abs/hep-th/0507016}{triality permits screening} at larger distance, and a short-distance
+prediction need not extend into that regime. The smallest measured
+separations are especially sensitive to the cutoff. Changing the
+coupling at fixed lattice size also changes the box in physical units.
+
+\pagehead{07}{UNCERTAINTIES}{How far does the test reach?}
+\subhead{Reblock within each chain}
+The standard errors of the ratio at separation one are shown
+below. The resampling unit is a block of consecutive measurements
+from the same chain, with no blocks crossing a change of start.
+\begin{center}\renewcommand{\arraystretch}{1.02}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Box, \(\beta\)& Block length & Error at \(t=1\) & Error at \(t=2\)\\
+\midrule
+\ErrorTable
+\bottomrule
+\end{tabular}
+\end{center}
+For \(b\) blocks the variance estimate is
+\((b-1)\sum_i(R_{-i}-\bar R_{-})^2/b\). Report the full-sample
+ratio only when all required means are positive in the sample and
+deletions, the denominator keeps its sign, and its magnitude exceeds
+four estimated standard errors. The last rule avoids reporting a
+nearly singular ratio. It is unrelated to the stopping point.
+The tabulated uncertainties omit spacing, volume and state-selection
+systematics. Comparing block lengths can reveal autocorrelation
+without guaranteeing that all slow modes have been sampled.
+
+\subhead{The missing physics}
+We measured a finite-time change of a gauge-invariant static response.
+An additive mass of the original scalar field cancels from the very
+difference that makes this comparison useful. A small ratio cannot
+supply that mass, determine a spin assignment, or establish that a
+colour sextet decouples. The calculation also omits dynamical quarks.
+
+A transfer-matrix determination would need an operator basis with
+more than one gluonic dressing, later reliable times and matched
+separations at several lattice spacings. The ratio can be tested
+again after isolating the two hybrid energies. A subsequent test of
+a proposed light scalar would need dynamical matter and its
+normalized gauge-invariant poles.
+
+\subhead{Reproduction}
+The \code{README.md} links the four chains of ten-sample means.
+\code{analysis.py} and \code{diagnostics.py} read those means.
+\code{tables.py} writes all plotted coordinates and tabulated
+measurements in \code{numbers.tex}. The Wilson sampler is
+\code{probe.cpp} with \code{wilson.hpp}. The independent tensor and
+reflection checks are in \code{test.cpp}. The exact projection,
+colour factors and finite-time perturbation argument are analytic.
+\end{document}
