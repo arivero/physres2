@@ -32,6 +32,10 @@ A one-loop cancellation survives in explicit composite models. Demonstrating it 
 | [Diquarks and the top](https://github.com/arivero/dualsm/blob/571d060278c4d91875c9f0635ff5ef0b5a019e0a/papers/TOP-RESPONSE.md) | Six independent pointlike light triplets with the required total coupling would give an excessive Higgs width. A confined diquark needs a colour-singlet current calculation. |
 | [An explicit supersymmetric parent](results/chiral-pairs/README.md) | One confining theory supplies three families of paired spinors and scalars. The observed Yukawa matrices are inputs. Its pointlike weak current predicts over 1.1 GeV of extra Z width and fails. |
 
+## Can a scalar potential select the inverse Yukawa ratios?
+
+[The sextic nonet test](results/sextic-nonet/README.md) · [PDF](results/sextic-nonet/sextic-nonet.pdf) · [Symbolic checks](results/sextic-nonet/check.py). The positive branch is stable, but a scalar loop moves its mass relation. A complex nine-vector can impose the null condition. Its coupling to the family mass matrix remains open.
+
 ## Can strings bind the pairs?
 
 [The original QCD string proposal](https://vixra.org/abs/1102.0034) motivates a [normalized endpoint transition](https://github.com/arivero/qcdstring/blob/65f11a66b44a4324643f060c8b4e41d4efa8c772/outputs/2025-where-the-flux-lives/endpoint-partner-test.md). For symmetric diquarks the [soft-pion calculation](results/odd-diquark/README.md) predicts a two-to-one charged to neutral pion weight in the mixed up–charm channel. Subtracting that cut leaves a direct [search for the fermion pole](https://github.com/arivero/physres2/issues/8). The [channels of an odd charge](results/mixed-pole/README.md) exclude a neutral spinor as the partner of the mixed pair and leave one candidate pole, the isoscalar doubly heavy tetraquark, which sits at its threshold for charm.
