@@ -22,6 +22,8 @@ Referee checks by Claude Opus 5.5 (17 December 2026; unreviewed model checks, no
 
 [Following a broken current through a level crossing](results/current-crossing/README.md) · [PDF](results/current-crossing/current-crossing.pdf). In a two-pair Fayet model a gaugino mass and a traceless flavour perturbation can be varied separately. Three unordered mass spectra predict the longitudinal current strength even at a crossing.
 
+[Two breaking sectors with the same longitudinal supercurrent spectrum](results/current-continuum/README.md) · [PDF](results/current-continuum/current-continuum.pdf). At leading large $N$ in three dimensions the gauge and chiral models have identical normalized spinor spectra including the continuum. A flavour current distinguishes them by a factor of two in an open mass window.
+
 ## Which cancellations survive?
 
 A one-loop cancellation survives in explicit composite models. Demonstrating it for the observed hadrons requires their **couplings**. Equal counts of bosons and fermions settle only the leading vacuum term.
