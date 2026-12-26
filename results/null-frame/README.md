@@ -262,3 +262,5 @@ $$
 $$
 
 Multiply each block resolvent by its characteristic polynomial and match the first three moments at infinity. Coincident residues add. Together with the scalar condition these tests suffice for the stated mass and inclusive current data by the phase construction of §4. Complex conjugation leaves these data unchanged.
+
+[How much spectral weight can hide between three neutral poles?](spectral-resolution.md) · [PDF](spectral-resolution.pdf). An inclusive measurement tests whether the three assumed unit-weight poles suffice. A sharp bound quantifies what finite precision can miss.
