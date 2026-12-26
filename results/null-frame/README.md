@@ -22,7 +22,7 @@ $$
  K_P=\frac{\sum_i P_i}{(\sum_i\sqrt{P_i})^2}=\frac23 .
 $$
 
-The products include **both** charged partners, even at strong mixing. The mass factors in each product are the singular values in one common family block. Order the families by increasing $P_i$, with all three distinct. The charged and neutral spectra of the first two families then predict all four masses of the third. The neutral masses alone order the families the same way.
+The products include **both** charged partners, even at strong mixing. The mass factors in each product are the singular values in one common family block. Order the families by increasing $P_i$, with all three distinct. The charged and neutral spectra of the first two families then predict all four masses of the third. The neutral masses alone order the families the same way. Section 7 gives a second test with no prior assignment of the charged states to families.
 
 There is also a test with an independent normalization. Divide the left-handed weak charged current by $g_2/\sqrt2$ and let $W_{ik}$ be its amplitude from the light neutral state to the charged state $k$. With $\beta=(G_2-G_1)/(P_2-P_1)$ the model requires
 
@@ -30,7 +30,7 @@ $$
  \sum_k |W_{ik}|^2 m_{ik}^2=\frac{P_i}{\beta N_i^2}.
 $$
 
-If the massless neutrinos are rotated, sum the weights over them. This tests a current even in a family whose masses were used to determine $\beta$. It needs no singlet or octet coupling as an additional input.
+If the massless neutrinos are rotated, sum the weights over them. For coincident charged poles from different families use the inclusive measure of §7. This tests a current even in a family whose masses were used to determine $\beta$. It needs no singlet or octet coupling as an additional input.
 
 The following construction is a classical extension with global family symmetries. It has flat directions, including one free shape parameter. It does not derive a supersymmetric completion or fix the pole masses of the three known leptons.
 
@@ -207,4 +207,58 @@ $$
 
 For $F=f$, $\lambda_U=\lambda_X=1$ and $|g|/M_C=0.1$, the quotient becomes $80597/119991=0.67169204\ldots$. The family symmetry permits the shift. Protecting the original value would require a reason to suppress this portal and competing terms. The mass and current tests of §4 remain available independently.
 
-Run `python3 check.py` with NumPy and SymPy. The script checks the complex characteristic polynomial, the frame in rotated bases, the threshold, the reconstruction and the weak current. The [build script](build.sh) regenerates this note.
+Run `python3 check.py` with NumPy and SymPy. The script checks the complex characteristic polynomial, the frame in rotated bases, the threshold, the family reconstruction and the weak current of §§1–5. The [build script](build.sh) regenerates this note.
+
+<!-- page -->
+
+## 7. A test with unlabelled spectral measures
+
+Take the three squared neutral masses $n_i=N_i^2>0$ and nine charged masses $m_a>0$ with multiplicities, without assigning families. Take the left-handed weak vertex divided by $g_2/\sqrt2$. Sum its squared moduli over the three light neutral states for $L$ and over the three massive ones for $H$,
+
+$$
+ d\nu_X(s)=\sum_{a=1}^9\sum_{r\in X} |W_{ra}|^2\delta_{m_a^2}(ds),
+ \qquad X_k=\int s^k\,d\nu_X(s),\qquad X=L,H .
+$$
+
+These are vertex weights after removing kinematic factors. Each measure has total weight three. Tracing over coincident eigenspaces removes the basis ambiguity.
+
+**Scalar test.** Put $t_i=n_i-D$. The light and heavy rows on the charged left-handed fields are $(d,-ab_i,0)/N_i$ and $(a^* b_i,d^*,0)/N_i$. Multiplying by $M_i$ gives first moments $q_{Li}=Ut_i/n_i$ and $q_{Hi}=n_i+DU/n_i$. Hence
+
+$$
+ U=\frac{L_1+H_1-\sum_i n_i}{3},\qquad
+ D=\frac{H_1-\sum_i n_i}{U\sum_i 1/n_i},\qquad
+ K_P=\frac{\sum_i t_i}{(\sum_i\sqrt{t_i})^2}.
+$$
+
+Require $U>0$ and $0<D<\min n_i$. The two inclusive moments now test $2/3$ without imposing it.
+
+Order $n_1\le n_2\le n_3$. The neutral spectrum alone admits $K_P=2/3$ exactly when
+$$
+ \frac{\sum_i n_i}{(\sum_i\sqrt{n_i})^2}<\frac23,\qquad
+ n_3-n_1>(2+\sqrt3)^2(n_2-n_1).
+$$
+Indeed for unequal $n_i$ the quotient increases strictly with $D$ by $(\sum t_i)(\sum 1/\sqrt{t_i})>3\sum\sqrt{t_i}$ from Cauchy. The bounds follow at $D=0$ and $D\uparrow n_1$. Equality of all three gives $1/3$.
+
+**Reconstruction.** Squared norms after multiplication by $M_iM_i^\dagger$ give second moments
+
+$$
+ q'_{Li}=B_0 q_{Li},\quad q'_{Hi}=n_i^2+n_iV+2DU+DUB_0/n_i+R,\quad
+ B_0=U+E,\quad R=2\operatorname{Re}(de\overline{uv}).
+$$
+
+Thus $B_0=L_2/L_1$. Two more symmetric measurements give
+
+$$
+ \lambda=\left(\frac{\prod_a m_a}{\prod_i t_i}\right)^{1/3},\qquad
+ r=\frac{\lambda^2}{U}=\frac CA,\qquad
+ V=\frac{\sum_a m_a^2-\sum_i(n_i+r t_i)}{3}-B_0 .
+$$
+
+Solve $\sum_i q'_{Hi}=H_2$ for $R$. Require $E=B_0-U>0$, $V\ge0$, $R^2\le4DEUV$. Section 4 now fixes each cubic $p_i(z)$ by $P_i=\lambda t_i$, $\alpha=1/\lambda$, $\beta=r/\lambda$ and $j_0=DE+UV-R$. Compare $\prod_i p_i(z)$ to $\prod_a(z-m_a^2)$. The complete current prediction is
+
+$$
+ \int\frac{d\nu_X(s)}{z-s}=\sum_i
+ \frac{z^2+(q_{Xi}-T_i)z+J_i-T_iq_{Xi}+q'_{Xi}}{p_i(z)} .
+$$
+
+Multiply each block resolvent by its characteristic polynomial and match the first three moments at infinity. Coincident residues add. Together with the scalar condition these tests suffice for the stated mass and inclusive current data by the phase construction of §4. Complex conjugation leaves these data unchanged.
