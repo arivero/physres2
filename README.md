@@ -34,7 +34,9 @@ A one-loop cancellation survives in explicit composite models. Demonstrating it 
 
 ## Can a scalar potential select the inverse Yukawa ratios?
 
-[The sextic nonet test](results/sextic-nonet/README.md) · [PDF](results/sextic-nonet/sextic-nonet.pdf) · [Symbolic checks](results/sextic-nonet/check.py). The positive branch is stable, but a scalar loop moves its mass relation. A complex nine-vector can impose the null condition. Its coupling to the family mass matrix remains open.
+[The sextic nonet test](results/sextic-nonet/README.md) · [PDF](results/sextic-nonet/sextic-nonet.pdf) · [Symbolic checks](results/sextic-nonet/check.py). The positive branch is stable, but a scalar loop moves its mass relation. A complex nine-vector can impose the null condition. The physical coupling to the family mass matrix needs a mechanism.
+
+[A null vector and the charged partner spectrum](results/null-frame/README.md) · [PDF](results/null-frame/null-frame.pdf) · [Checks](results/null-frame/check.py). In a tree model with a scalar frame, two family spectra predict the third and a weak-current moment. A permitted scalar interaction shifts the product relation while leaving the current test intact.
 
 ## Can strings bind the pairs?
 
