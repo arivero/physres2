@@ -20,6 +20,8 @@ Referee checks by Claude Opus 5.5 (17 December 2026; unreviewed model checks, no
 
 [Detecting an isolated spinor in a thermal box](results/thermal-spinor/README.md) · [PDF](results/thermal-spinor/thermal-spinor.pdf) · [Independent fourth reading](results/thermal-spinor/fourth_time.py). Extending both Euclidean intervals protects a subthreshold measurement against small energy differences between heavy states. Three synthetic readings in the pion channel force a shared spinor pole where every pair permits separate levels.
 
+[Following a broken current through a level crossing](results/current-crossing/README.md) · [PDF](results/current-crossing/current-crossing.pdf). In a two-pair Fayet model a gaugino mass and a traceless flavour perturbation can be varied separately. Three unordered mass spectra predict the longitudinal current strength even at a crossing.
+
 ## Which cancellations survive?
 
 A one-loop cancellation survives in explicit composite models. Demonstrating it for the observed hadrons requires their **couplings**. Equal counts of bosons and fermions settle only the leading vacuum term.
