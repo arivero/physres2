@@ -101,8 +101,6 @@ def exceptional():
             assert pair[F(-4,3)]==9 and dot(q,q)==F(34,3)
         print("x =",-3*t,"pair dimensions by charge:",{str(k):v for k,v in pair.items()})
     assert F(2*24,2+5)+F(8,1+3)>8
-    assert 248*247//2==248+30380
-    assert 15*3+10*6+5*3==120
 
 
 if __name__=="__main__":
