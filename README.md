@@ -42,6 +42,8 @@ A one-loop cancellation survives in explicit composite models. Demonstrating it 
 
 ## Can a scalar potential select the inverse Yukawa ratios?
 
+[Charged-lepton gaps and a flavour-changing weak current from two quark mass maps](results/quark-lepton-maps/README.md) · [PDF](results/quark-lepton-maps/quark-lepton-maps.pdf) · [TeX](results/quark-lepton-maps/quark-lepton-maps.tex) · [C++ calculation](results/quark-lepton-maps/quark-lepton-maps.cpp). Two models use the quark masses, quark mixing and the electron and tau Yukawas to predict the middle Yukawa and the ratio of the two flavour-changing $Z$ widths involving the tau at tree level. A heavy Higgs threshold in the supersymmetric model and an allowed scalar mass in the one-Higgs model can shift the predictions while preserving the inputs.
+
 [The sextic nonet test](results/sextic-nonet/README.md) · [PDF](results/sextic-nonet/sextic-nonet.pdf) · [Symbolic checks](results/sextic-nonet/check.py). The positive branch is stable, but a scalar loop moves its mass relation. A complex nine-vector can impose the null condition. The physical coupling to the family mass matrix needs a mechanism.
 
 [A null vector and the charged partner spectrum](results/null-frame/README.md) · [PDF](results/null-frame/null-frame.pdf) · [Checks](results/null-frame/check.py). In a tree model with a scalar frame, two family spectra predict the third and a weak-current moment. A permitted scalar interaction shifts the product relation while leaving the current test intact.
