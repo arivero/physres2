@@ -43,6 +43,8 @@ A one-loop cancellation survives in explicit composite models. Demonstrating it 
 
 ## Can a scalar potential select the inverse Yukawa ratios?
 
+[A gauge vacuum that fixes the ten metric and an endpoint prediction](results/family-current/README.md) · [PDF](results/family-current/family-current.pdf) · [TeX](results/family-current/family-current.tex). Using the electron and tau inputs, the selected $k=4$ branch misses the running muon Yukawa benchmark by **+10.229%** at tree level. Its independent prediction for the magnitude of the normalized right-handed tau coupling to either neutral family vector is **0.264669**. That current remains unmeasured in this comparison. Fitting a second coupling to the muon spends the mass prediction.
+
 [Charged-lepton gaps and a flavour-changing weak current from two quark mass maps](results/quark-lepton-maps/README.md) · [PDF](results/quark-lepton-maps/quark-lepton-maps.pdf) · [TeX](results/quark-lepton-maps/quark-lepton-maps.tex) · [C++ calculation](results/quark-lepton-maps/quark-lepton-maps.cpp). Two models use the quark masses, quark mixing and the electron and tau Yukawas to predict the middle Yukawa and the ratio of the two flavour-changing $Z$ widths involving the tau at tree level. A heavy Higgs threshold in the supersymmetric model and an allowed scalar mass in the one-Higgs model can shift the predictions while preserving the inputs.
 
 [The sextic nonet test](results/sextic-nonet/README.md) · [PDF](results/sextic-nonet/sextic-nonet.pdf) · [Symbolic checks](results/sextic-nonet/check.py). The positive branch is stable, but a scalar loop moves its mass relation. A complex nine-vector can impose the null condition. The physical coupling to the family mass matrix needs a mechanism.
