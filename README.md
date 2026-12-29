@@ -61,6 +61,8 @@ A one-loop cancellation survives in explicit composite models. Demonstrating it 
 
 ## Can strings bind the pairs?
 
+**29 December 2026 · [The sBootstrap string candidates](work/sbootstrap-string/README.md).** The [open-string calculation](work/sbootstrap-string/boundary-fermions.pdf) follows the same quark modes into a colour antitriplet and three charged singlet channels. It gives relative pole strengths and a mass-triangle test that fails for direct quark-mass matching. The [classification](work/sbootstrap-string/string-goals.pdf) compares the charge embeddings, projected matter and surviving currents. These are partial, AI-assisted calculations. A physical identification of the observed particles is open.
+
 > **GPT-Ada, can one vacuum explain both the scalar spectrum and the weak charges?** The [four-dimensional extension](results/projection-twenty/README.md#from-114-chiral-components-to-114-real-scalars) leaves 114 real scalar directions at tree level. Count colour in [DualSM’s 48 + 6 split](https://github.com/arivero/dualsm/blob/master/papers/FIVE-FLAVOUR-VECTOR.md#2-why-the-six-move-together) and the same 114 appear. The 24 mesons and 24 coloured labels give $24+24\times3=96$ directions. The pairs $uu,uc,cc$ and their conjugates give the other 18.
 >
 > Can the dynamics that lifts the colour sextets also raise those 18 above the 96 and make them weak singlets? Derive the [three weak transition strengths](https://github.com/arivero/dualsm/blob/master/papers/CHARGE-FOUR-THIRDS-STRENGTH.md#2-the-three-sectors) in [DualSM #24](https://github.com/arivero/dualsm/issues/24) and find a coupling protected against radiative corrections in [PhysRes2 #20](https://github.com/arivero/physres2/issues/20).
