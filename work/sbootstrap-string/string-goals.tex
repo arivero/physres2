@@ -1,0 +1,987 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  10pt,
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmainfont[]{DejaVu Serif}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={The sBootstrap string candidates},
+  colorlinks=true,
+  linkcolor={Maroon},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{The sBootstrap string candidates}
+\author{}
+\date{29 December 2026}
+
+\begin{document}
+\maketitle
+
+{
+\hypersetup{linkcolor=}
+\setcounter{tocdepth}{3}
+\tableofcontents
+\clearpage
+\raggedbottom
+}
+\section{What can the sBootstrap strings realize?}\label{classification}
+
+\textbf{Research classification · 29 December 2026 · OpenAI Codex with
+the repository specialists.} Each row says what a particular theory
+produces and what would distinguish it by a further calculation. The
+mathematical classifications below have explicit assumptions.
+
+\subsection{1. Four independent
+questions}\label{four-independent-questions}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{What becomes colour and electric charge?} Start with full
+  gauge weights. Track the subgroup through colour--flavour locking or a
+  geometric reduction. A spectrum of low charges need not specify the
+  generator on heavy states.
+\item
+  \textbf{How many copies survive?} Count the actual spinor and scalar
+  modes, including conjugation, the extra polarizations and the chiral
+  index. A family of vectorlike charges is weaker than a chiral
+  electroweak family.
+\item
+  \textbf{Which currents remain long range?} Test the matrix of spin-one
+  exchange residues after averaging over colour. One photon gives rank
+  one on the charged sources. One chosen generator of a larger group can
+  give the correct charges while additional forces survive.
+\item
+  \textbf{Who is the partner?} A worldsheet vertex can establish an
+  intermediate spinor. To identify a constituent fermion, measure the
+  residue of an independently normalized endpoint operator at that same
+  pole. The test must use the same vacuum, projection and supercharge.
+\end{enumerate}
+
+\subsubsection{What changes when the construction
+changes}\label{what-changes-when-the-construction-changes}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Construction
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+What it produces
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+What still distinguishes it
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\hyperref[overview]{Reflected heterotic string and Type I} & A Ramond
+partner with the same gauge weight as a scalar. The charge-four-thirds
+amplitude can be followed through winding. & The first massive
+antitriplet to sextet residue ratio at right angles is \(2/3\) on the
+sphere and zero on the disk, in the respective perturbative limits. \\
+Geometry and colour--flavour locking (see technical note
+\texttt{nine-dim.md}) & A volume form pairs two colours with the
+remaining colour and a determinant line. & A subgroup projector alone
+gives no mass hierarchy. The geometric comparison uses four spacetime
+and five internal dimensions. \\
+\hyperref[reduction]{Freely acting shift} & One balanced vectorlike
+family in the active matter sector, without extra visibly charged gauge
+vectors. & The down--lepton Abelian residue determinant is \(5/3\).
+Additional massless currents remain. \\
+\hyperref[visible-current]{Smooth K3 flux} & The same electric generator
+and a single visible photon at leading order. & The charged matter
+multiplicities change. Some choices retain exotic charges in linked
+groups. \\
+Confinement on branes (see technical note \texttt{endpoint-dynamics.md})
+& A gauge-invariant two-constituent meson field with a possible mixed
+fermion pole. & In the rigid 32-endpoint example, 360 of 496 meson
+directions pair with other fields. \\
+Moving string (see technical note \texttt{worldsheet.md}) & A local
+constrained current can transport the spinor profile. & Finite response
+time produces leakage into an excited mode. The action and rest offset
+still need a microscopic origin. \\
+\end{longtable}
+
+\subsection{2. A classification by visible
+charges}\label{a-classification-by-visible-charges}
+
+Here is a necessary result for a specific six-dimensional class. Use
+\((1,0)\) supersymmetry, a single visible \(U(3)\) from a regular
+level-one colour embedding in one \(E_8\), a primitive electric
+generator \(q=3Q\) in its lattice, and only colour fundamentals and
+singlets among the charged hypermultiplets. Assume the Green--Schwarz
+coefficient vectors satisfy \(b_{qq}=\kappa b_3\) with \(\kappa=q^2\) in
+long-root-length-squared-two units, as for the restriction of one
+invariant form in the smooth examples. Extra simple factors or tensors
+may be present if these assumptions continue to hold. The result does
+not apply to a four-dimensional spectrum after a projection.
+
+Orient each full coloured hypermultiplet as a triplet, so its integer
+charge \(x\) is \(-1\bmod3\). Singlet charges are \(3j\) up to sign.
+Count a representation and its conjugate together. Let \(d=b_3^2\) be
+integral. Write \(a\) for the gravitational anomaly coefficient. Since
+\((q+H_c)/3\) belongs to the even lattice with \(H_c^2=6\) and
+\(H_c\cdot q=0\),
+
+\[
+\kappa=12+18m,\qquad m\in\mathbb Z_{\ge0}.
+\]
+
+With \(N_3\) triplets and with multiplicities in all sums, the
+\href{https://arxiv.org/pdf/1110.5916\#page=10}{local anomaly equations}
+read \[
+N_3=6d+18,\quad a\cdot b_3=-d-2,\quad
+\sum x=0,\quad\sum x^2=\kappa d ,
+\] \[
+\sum (3j)^2=3\kappa(d+4),\qquad
+3\sum x^4+\sum (3j)^4=3\kappa^2d.
+\] The first line uses \(A_{\rm adj}=6\), \(C_{\rm adj}=9\),
+\(A_{\bf3}=1\), \(C_{\bf3}=1/2\). Integrality is an additional physical
+condition on the \href{https://arxiv.org/abs/1711.04777}{charge
+lattice}.
+
+\subsubsection{Two counting identities}\label{two-counting-identities}
+
+Define \(P(x)=(x+1)(x-2)/18\). For \(x=3k-1\), this is \(k(k-1)/2\ge0\).
+The quadratic equations give \[
+\sum P(x)=md-2.
+\] Thus the norm-12 generator of the round geometric example cannot give
+this six-dimensional spectrum. For the quartic equation use \[
+(x+1)(x-2)(x+4)(x-3)=x^4-15x^2+10x+24 .
+\] Substituting the sums eliminates \(d\) except in \(m(md-2)\). The
+result is \[
+\sum\frac{j^2(j^2-1)}{12}
+=\sum P(x)\left[m-\frac{(x+4)(x-3)}{18}\right].
+\]
+
+For charges of magnitude at most two in physical units, let \(c,r,s\)
+count the exotic coloured \(x=-4\), coloured \(x=5\), and singlet
+\(|3j|=6\) hypermultiplets, respectively. Then \[
+\boxed{md=2+c+r,\qquad s=mc+(m-1)r.}
+\] In particular a colour antitriplet of charge \(+4/3\) cannot be the
+only exotic species in this class. For \(\kappa=30\) the number of
+charge-two singlets equals the number of charge-four-thirds multiplets.
+For \(\kappa=48\) each such multiplet costs two singlets and each
+charge-five-thirds multiplet costs one more. Larger charges use the full
+identity.
+
+The remaining charged counts are fixed by \[
+n_u=2d+6+c-2r,\quad n_d=4d+12-2c+r,\quad
+n_e=\kappa(d+4)/3-4s .
+\] Here \(n_e\) counts full singlet hypermultiplets of unit charge.
+These conditions address the visible anomaly equations. Nonnegative
+integer solutions still need a gravitational and hidden sector, a gauge
+bundle or another microscopic realization, and a consistent global
+group.
+
+\subsection{3. Which possibilities are
+realized?}\label{which-possibilities-are-realized}
+
+With no exotic states, \(md=2\) leaves two cases. Only one survives the
+smooth-bundle test below. Allowing the paired exotics gives more
+options. The table counts six-dimensional full hypermultiplets in each
+representation. It gives no four-dimensional chiral index.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.13}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.11}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.19}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.14}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.43}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\(\kappa\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\((d,m)\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\((n_u,n_d,n_e)\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\((c,r,s)\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Status
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+30 & \((2,1)\) & \((10,20,60)\) & \((0,0,0)\) &
+\hyperref[visible-current]{Smooth K3 bundle} \\
+48 & \((1,2)\) & \((8,16,80)\) & \((0,0,0)\) & Local anomaly solution
+excluded for the indicated smooth bundle \\
+30 & \((5,1)\) & \((19,26,78)\) & \((3,0,3)\) & Smooth K3 example
+below \\
+48 & \((4,2)\) & \((20,16,80)\) & \((6,0,12)\) & Smooth K3 bundle with
+the minimum exotic multiplicities (see technical note
+\texttt{k3-48.md}) \\
+\end{longtable}
+
+\subsubsection{A construction with exactly three charge-four-thirds
+multiplets}\label{a-construction-with-exactly-three-charge-four-thirds-multiplets}
+
+In the \hyperref[visible-current]{norm-30 bundle} let the second Chern
+numbers of the rank-five and rank-two factors be \(10+A\) and \(4+B\).
+With neither extra charged vectors nor sections of the charged bundles,
+Riemann--Roch gives \[
+(n_u,n_d,n_e)=(10+3A,\ 20+2A+5B,\ 60+6A+10B),
+\qquad (c,r,s)=(A,B,A).
+\] The rank-five bundle occurs twice in the branching of \((10,5)\),
+once at each of the exotic charges \(4/3\) and \(-2\) with the matching
+orientation. This gives a second explanation of the first companion
+rule.
+
+Start from the negative of the five-vertex complete graph Laplacian for
+the line classes and add a triangle of extra unit edges on the first
+three vertices before taking the negative. The new positive degrees are
+\(6,6,6,4,4\). The even lattice has rank four, no vectors of square
+\(-2\) in its negative form, and line sum zero. Its half trace gives
+\(c_2=13\). The rank-two factor still costs four. Complete the instanton
+condition with three hidden lines of classes \(a,b,-a-b\), with
+\(a^2=b^2=-4\) and \(a\cdot b=1\). They cost seven. Take the three flux
+lattices orthogonal. Their direct sum with a positive polarization
+admits a primitive K3 embedding by the
+\href{https://www.mathnet.ru/eng/im1677}{indefinite lattice embedding
+criterion}. Its rank is eight and its discriminant length at most eight,
+below the available corank minus two. As in the first example, choose
+the ample chamber perpendicular to the fluxes.
+
+The hidden group left by this split \(SU(3)\) bundle is \(E_6\) after
+the two extra Abelian vectors acquire mass. There is one hidden \(27\)
+and 15 hidden bundle singlets. The visible bundle has \(45+6\) neutral
+modes. With \(20-7\) geometric modes and 225 visible charged dimensions
+this gives \(H=331\) and \(V=87\). The difference is 244. The resulting
+three exotic hypermultiplets include independent conjugate fields. They
+cannot be counted as three chiral Weyl fermions of the same sign.
+
+\subsubsection{The second norm}\label{the-second-norm}
+
+At norm 48 one Weyl orbit (see technical note
+\texttt{embedding-classes.md}) doubles a smaller generator. The
+primitive orbit has a useful obstruction. In the indicated smooth
+reduction let \(E\) be the five-dimensional bundle seen by the exotic
+triplet of charge magnitude \(5/3\), and \(L=\det E\). The other exotic
+triplet sees \(E\otimes L^{-1}\) in the same orientation conventions.
+Write \(\ell=c_1(L)\). The absence of extra charged vectors excludes the
+trivial determinant line. On this slope-zero branch a line bundle of
+square \(-2\) is also impossible by Riemann--Roch. Thus \(\ell^2\le-4\).
+
+The two Euler characteristics differ by \(3\ell^2/2\). Consequently
+\(c-r=-3\ell^2/2\ge6\). This excludes the exotic-free row even though
+its local anomaly equations balance. The explicit polystable example
+(see technical note \texttt{k3-48.md}) attains the lower bound. Its five
+line classes have square \(-4\), mutual intersection one except for two
+disjoint pairs of intersection zero, and determinant square \(-4\). In
+this case \(c=6\), \(r=0\) and \(s=12\).
+
+\subsection{4. Which choices change the family
+count?}\label{which-choices-change-the-family-count}
+
+Three different freedoms can be separated.
+
+\textbf{Change the generator.} A visible charge table can be realized by
+several integral cocharacters. In one free-shift background (see
+technical note \texttt{charge-classes.md}) two have norm 30 and one has
+norm 48. Their action on heavy states distinguishes them. The canonical
+projected coupling ratios at level one are \(3/20\) and \(3/32\). With
+multiple massless Abelian currents, neither is a prediction of the
+low-energy electric coupling.
+
+\textbf{Change the projection.} In the active \(E_7\times SU(2)\) sector
+(see technical note \texttt{family-classes.md}) with the specified
+colour embedding, the order-three construction can retain one or two
+balanced sets of up, down and charged-lepton weights. Two require extra
+neutral gauge factors. Three cannot be isolated by that set of toral
+phases with the extra charged vectors excluded. This statement concerns
+the active untwisted charged spectrum. A further sector can change it.
+
+\textbf{Change the topology.} In the smooth examples, K3 flux gives a
+unique visible Abelian current. The representations then obey the
+six-dimensional constraints above. The
+\hyperref[visible-current]{ordinary Wilson-line test} on the first split
+example shows why a product circle with the mixed three-form periods
+held fixed cannot select the few desired copies.
+
+\subsection{5. The next comparison}\label{the-next-comparison}
+
+The first choice is now physical. A model aimed at the three
+charge-four-thirds multiplets should explain the fate of the associated
+doubly charged singlets and determine whether any of their pole
+strengths survive. A model aimed at three ordinary families needs a
+reduction that distinguishes the cohomology spaces for the up, down and
+lepton fields. A geometric action on K3, with its fixed-point states
+included, could do this where a constant Wilson line cannot.
+
+Use the same checks for either choice. Derive the global
+colour--electric group and the full rank of the massless exchange.
+Follow a normalized fermion pole through the projection. Then establish
+whether its external states can act as the actual endpoints of the next
+string. A balanced count by itself does not establish that last step.
+
+\textbf{Evidence and scope.} The \hyperref[overview]{working notes} link
+the source papers and separate the string frames and vacua. These are
+analytical proposals and checks by the coordinator and repository
+specialists. The new counting identities are deductions from the anomaly
+equations under the hypotheses in section 2. A complete worldsheet
+construction connecting the exceptional, brane and hadronic descriptions
+remains open.
+
+\newpage
+
+\section{Can the endpoints provide the fermions?}\label{overview}
+
+Start with the \hyperref[classification]{classification and
+charge-counting identities} for a comparison of the constructions. The
+technical notes below supply the inputs for the comparison.
+
+\textbf{Working notes for the sBootstrap programme · 29 December 2026 ·
+OpenAI Codex with the repository specialists.} These are analytical
+calculations and model comparisons. The full physical identification
+remains open.
+
+The \href{https://arxiv.org/abs/0710.1526}{early proposal} asks for
+elementary fermions in the same supersymmetry representations as
+composite strings. \href{https://arxiv.org/abs/2407.05397}{The later
+letter} organizes scalar charges in the orthogonal adjoint. The question
+separating the two proposals is whether an endpoint fermion has a
+normalized overlap with the actual partner of a two-end scalar.
+
+\subsection{Read the gauge weights before naming the
+particles}\label{read-the-gauge-weights-before-naming-the-particles}
+
+The
+\href{https://github.com/arivero/conneskk/blob/13a635e/STRATEGY.md\#L43-L49}{ConnesKK
+nine-dimensional endpoint} means four spacetime dimensions and
+\textbf{five} internal directions with a vectorlike colour and
+electromagnetic sector. In the
+\href{https://github.com/arivero/conneskk/blob/13a635e/results/issues/01.md\#L300-L314}{round-sphere
+construction} a twisted Dirac kernel is the exterior algebra of
+\(K=\mathbf3_{-1/3}\oplus\mathbf1_{+1}\). Its degree-two part pairs two
+down colours with the remaining colour tensored by the determinant line.
+The charge assignment can follow a reduction of the symmetry. A label
+used as flavour in the reduced theory may have participated in a larger
+gauge group.
+
+The heterotic construction first reduces ten dimensions on a circle.
+Five further directions are available for the reduction to four. The
+orbifold in these notes has a gauge bundle and discrete identifications.
+It does not derive the round five-sphere metric, the spinor twist or its
+Kaluza--Klein dynamics. The two constructions have a common
+representation test.
+
+\subsection{Three checks}\label{three-checks}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Is the proposed pole a spacetime fermion?} Heterotic sphere
+  (see technical note \texttt{heterotic.md}), lattice phases (see
+  technical note \texttt{lattice-vertices.md}), Type I disk (see
+  technical note \texttt{type-i.md}) and boundary vertices (see
+  technical note \texttt{junction.md}). At the original reflected point
+  the Ramond partner and the scalar have identical left gauge labels.
+  The two paths into the exotic channel agree at the massless pole. With
+  a fixed colour-singlet flavour probe, let \(B\) denote the
+  symmetric-flavour antitriplet and \(D\) the antisymmetric-flavour
+  sextet. At the first massive level the ratio of their elastic
+  amplitude residues at a right angle is \(2/3\) on the heterotic sphere
+  and zero on the disk. These statements compare tree approximations at
+  their respective string scales. They do not compare exact amplitudes
+  at dual couplings. The single-trace relation uses the
+  \href{https://arxiv.org/abs/1401.1218}{established single-valued map}.
+  The heterotic double-trace term matters for the individual residues.
+\item
+  \textbf{Which charges actually survive?} Read \hyperref[reduction]{the
+  reduction} first, then exceptional coordinates (see technical note
+  \texttt{junction-lattice.md}), root transitions (see technical note
+  \texttt{junction-pole.md}), the geometric comparison (see technical
+  note \texttt{nine-dim.md}) and the free shift (see technical note
+  \texttt{free-shift.md}). A circle enhancement puts the junction inside
+  the first \(E_8\). A different choice of colour places an entire
+  vectorlike family in the projected matter, and distinguishes current
+  assignments that have identical light charges. The perturbative vacuum
+  has additional gauge currents.
+\item
+  \textbf{Which objects are the constituents?} Type I brane geometry
+  (see technical note \texttt{brane-check.md}) and confinement (see
+  technical note \texttt{endpoint-dynamics.md}) use different vacua from
+  the pole comparison. In one rigid-curve model the 32 endpoint fields
+  give 496 meson coordinates before the 99 couplings. Multiplication on
+  the curve removes 360 directions by pairing them with other fields.
+  This is a concrete impediment to keeping the full meson spectrum. The
+  moving string calculation (see technical note \texttt{worldsheet.md})
+  tests transport of a bound fermion in a separate auxiliary system. A
+  static zero mode alone cannot determine a moving string's current.
+\end{enumerate}
+
+\subsection{A second way to obtain colour and a single
+photon}\label{a-second-way-to-obtain-colour-and-a-single-photon}
+
+The \hyperref[visible-current]{smooth K3 alternative} takes the same
+electric generator into a conventional subgroup by an explicit Weyl
+reflection. Flux makes the other visible Abelian currents massive. This
+gains the required current rank at a substantial price. The
+six-dimensional charged matter includes 10 up, 20 down and 60
+charged-lepton hypermultiplets, with no exotic charged representations
+in that sector. The anomaly equations explain these numbers and delimit
+what must change for a physical spectrum. The bundle vacuum is different
+from the one-family orbifold. Combining their successful properties
+remains a research goal.
+
+\subsection{Two independent
+measurements}\label{two-independent-measurements}
+
+Measure the spin-one exchange between a down triplet averaged over its
+colours and a charged lepton, with both currents normalized on the same
+states. Under a single photon the electric residue matrix has rank one.
+In the proposed free shift its tree-level rank is two. This tests the
+physical content of the five-dimensional internal reduction even when
+the light charge labels agree exactly.
+
+Separately, fix the gauge and lepton currents before locating the
+fermions. A pole in the product of two endpoint operators must have the
+normalization and supercharge Ward identities of the single-fermion
+pole.
+\href{https://github.com/arivero/dualsm/blob/c3f800a/papers/ONE-CURRENT-TWO-PROBES.md\#L89-L129}{DualSM}
+exhibits a case in which very little of the strength reaches the light
+state.
+\href{https://github.com/arivero/qcdstring/blob/e44416c/outputs/2025-where-the-flux-lives/endpoint-rows.md\#L24-L52}{QCDString}
+shows why the location of the ends matters. The exact string pole has
+yet to meet this test with ordinary quarks and leptons.
+
+\subsection{Status}\label{status}
+
+The immediate target is to remove the other long-range currents while
+preserving the matter and a measurable matrix element between the two
+descriptions of a partner. A complete model must also produce three
+families, explain the top and the fate of the exotics, and predict a
+quantity left out of the construction. The sketches in this folder are
+working material for those questions. They have been compared among the
+project agents and have not undergone external review.
+
+\newpage
+
+\section{A colour and electromagnetic sector from an exceptional circle
+enhancement}\label{reduction}
+
+Research calculation for the sBootstrap programme. The first target is
+the vectorlike charge content that
+\href{https://github.com/arivero/conneskk/blob/13a635e/STRATEGY.md\#L22-L45}{ConnesKK
+assigns to nine dimensions}. The construction below reaches that
+representation in a specified perturbative massless sector. A second
+calculation detects extra massless currents. The colour embedding and
+electromagnetic generator are choices to be tested.
+
+\subsection{1. Before assigning charge}\label{before-assigning-charge}
+
+Start with the heterotic circle lattice \(U\oplus D_{16}^+\) and norm
+\(2wn+\lambda^2\). Choose seven of the sixteen coordinates, including
+the extra line \(h\), set \(A=-\mathbf1_7/2\) on them and zero
+elsewhere, and take \(R^2=1/8\) in the convention
+\(p_R\propto n-A\cdot\lambda-w(R^2+A^2/2)\). This is the known
+\href{https://arxiv.org/pdf/2007.10358\#page=21}{\(E_8\oplus D_9\)
+circle enhancement}. For a massless root, \(s\) the sum on the seven
+gives \(n=w-s/2\). Integrality forces \(s\) even and excludes
+half-integral spinor labels. The active coordinates become
+
+\[
+z=(\lambda_1-w/2,\ldots,\lambda_7-w/2,-w/2).
+\]
+
+They fill \(E_8\), with an orthogonal \(D_9\) on the other coordinates.
+At winding zero the active roots are the 84 of \(D_7\). Winding \(\pm1\)
+gives 64 per sign and \(\pm2\) gives 14 per sign. The result is 156
+extra roots. The larger value in
+\href{https://arxiv.org/pdf/1805.11128\#page=25}{Eq. (3.16)} appears to
+include \((1^7,\pm1,0^8)\) and its images. They have \(|n|=3/2\) for
+\(|w|=2\) and fail the paper's
+\href{https://arxiv.org/pdf/1805.11128\#page=18}{integer-momentum
+condition}. This check concerns the count. The enhancement itself was
+already known.
+
+\subsubsection{The orbifold grading}\label{the-orbifold-grading}
+
+Reflect \(T^4\) and act by the character \(V=(1^{15},-3)/4\), with the
+exceptional entry on \(h\). The massless active algebra splits as
+\(E_7\oplus A_1\) and its odd \((56,2)\). Put \(\theta=\mathbf1_8/2\).
+Relative to \(SU(8)\) the even roots are differences, four-index roots
+\(\sum_{i\in I}e_i-\theta\) for \(|I|=4\), and \(\pm\theta\). The odd
+roots are
+
+\[
+e_i+e_j,\quad e_i+e_j-\theta,\quad\text{and their negatives},\qquad i<j.
+\]
+
+These give the two weights of the \(A_1\) doublet for each pair. The
+other factor has even algebra \(\mathfrak u(9)\) and odd
+\(\Lambda^2\mathbf9\) and conjugate. See the full circle map (see
+technical note \texttt{junction-lattice.md}) for the lattice outside the
+root system. The nine labels of this last factor count neither spacetime
+dimensions nor internal coordinates.
+
+\subsection{2. Two readings of the same kind of
+junction}\label{two-readings-of-the-same-kind-of-junction}
+
+First, take two triples \(U,D\) and two lines \(h,l\) inside the eight.
+A four-index coupling in \(U\otimes\Lambda^2D\otimes h\) proportional to
+the alternating tensor is invariant precisely when
+\(U=(\det D\,z_h)^{-1}D\) in the chosen bases. Here \(z_h\) is the phase
+on \(h\) and the determinant of the eight sets \(z_l=\det D\,z_h^2\).
+Thus \(\Lambda^2D\) and \((U\otimes h)^*\) have the same transformation
+law \textbf{before} assigning any electric unit. In another embedding, a
+down block can be \(\bar3\otimes\bar3\) of two initially independent
+groups. On their diagonal it is \(3+\bar6\). Electric charge alone
+cannot distinguish it from three triplets. The charged current into a
+remaining triplet has no singlet on the \(\bar6\) part. See the
+colour--flavour test (see technical note \texttt{junction-lattice.md}).
+
+\subsubsection{A different reduction}\label{a-different-reduction}
+
+Now keep colour on just three entries \(d_i\) and put
+\(K=(d_1,d_2,d_3,h)\) and \(P=(p,p_2,p_3,p_4)\), with \(p_4\) the eighth
+circle coordinate. Initially take \(q=3Q=(-1,-1,-1,3;0,0,0,0)\). Thus
+the remaining triplet of labels can serve as flavour. In these
+coordinates the even root
+
+\[
+\Gamma=e_{d_1}+e_{d_2}+e_{d_3}+e_h-\theta
+\]
+
+is neutral and commutes with colour. Set \(\alpha=e_{d_a}+e_{d_b}\) and
+\(\beta=e_{d_c}+e_h-\theta\) for distinct colours. Then
+\(\alpha+\beta=\Gamma\) and \(\alpha\cdot\beta=-1\). The root operator
+for \(-\Gamma\) takes \(\alpha\) to \(-\beta\) with unit modulus in a
+unit-root basis. This is the volume pairing on \(\Lambda^2 K\). The
+first state has two down indices, the other has one colour index and the
+determinant line. They have the same residual charge. The sphere of unit
+vectors in the real six of this exterior square is \(SU(4)/USp(4)=S^5\).
+Its existence as a homogeneous space doesn't establish a metric
+compactification. See the nine-dimensional comparison (see technical
+note \texttt{nine-dim.md}).
+
+A preserved supercharge keeps each gauge root. The root rotation is an
+additional current, and a Wilson line can select linear combinations of
+its two inputs. A gauge rotation by itself gives no physical mixing
+probability between separately identifiable particles. This limitation
+also applies to the first junction and its Weyl transforms (see
+technical note \texttt{junction-pole.md}).
+
+\subsection{3. Remove the unwanted charged
+vectors}\label{remove-the-unwanted-charged-vectors}
+
+Gauge holonomy alone encounters a sharp problem. The up triplet or its
+conjugate has the pair labels \(dh\) or \(dd\), and a down triplet has
+\(dp_i\). If their \(\theta\) signs agree, choose a shared colour index.
+The difference is an even charged root. If their signs differ, choose
+disjoint colours. The sum is then an even charged four-index root. A
+toral projection retaining both also keeps a charged vector. Small
+departures obey the corresponding bound on its mass by the triangle
+inequality for shifted momenta.
+
+For a concrete alternative, on two hexagonal two-tori add rotations by
+\(+2\pi/3,-2\pi/3\) and a translation by a third of the other spectator
+circle. Use an inactive root \(\rho=e_i-e_j\) divided by three for the
+gauge shift. The rotation and gauge shift both have norm squared
+\(2/9\). With the order-two shift the order-six test gives
+\(6[(3/2+2/9)-2(5/6)^2]=2\). The translation is null as a lattice shift.
+Use the commuting lifts with no discrete torsion. See the full
+conditions and massive sectors (see technical note
+\texttt{free-shift.md}).
+
+Set \(r=1/3\), take irrational \(b\), and put \(Y=a+t\theta\), where in
+the displayed order of \(K,P\)
+
+\[
+a=(b,b,b,b+2r,\ b-2r,b+1/6,b-1/6,-7b),\qquad t=2b-r.
+\]
+
+These are phases on the quotient circle. Use \(3Y\) on the cover. The
+new rotation gives the internal polarizations phases \(\pm r\) absent
+from the spacetime vector. Even roots survive only for integral pairing
+with \(Y\). Among differences only the colour roots survive. Every
+four-index sum has irrational part \(\pm4b\) and the remaining \(A_1\)
+roots have phase \(\pm 2t\).
+
+\subsubsection{Surviving matter}\label{surviving-matter}
+
+The odd roots have phases \(a_i+a_j\pm t\). For pairs without \(p_4\)
+only the minus sign can cancel the irrational part, and for pairs
+including \(p_4\) neither sign can do so. Among the first seven entries
+the offsets in sixths are \((0,0,0,4,-4,1,-1)\). Their sum for a pair
+plus two must be \(\pm2\) modulo six. This leaves the following weights
+\(P_{ij}=e_i+e_j-\theta\) and their conjugates.
+
+\begin{longtable}[]{@{}lrlrr@{}}
+\toprule\noalign{}
+Pair & Gauge phase mod 1 & Colour & \(Q\) & Number \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(dd\) & \(+1/3\) & \(\bar3\) & \(-2/3\) & 3 \\
+\(dp\) & \(-1/3\) & \(3\) & \(-1/3\) & 3 \\
+\(hp\) & \(+1/3\) & \(1\) & \(1\) & 1 \\
+\(p_2p_3\) & \(+1/3\) & \(1\) & \(0\) & 1 \\
+\end{longtable}
+
+Counting one hypermultiplet per weight pair gives eight quaternionic
+dimensions. The two Weyl fermions of each have opposite charges. This
+realizes the colour and electric character of one Dirac family including
+a neutral lepton in this sector. The choice of triplet and holonomy is
+an input. Additional neutral states and gauge fields are present. The
+original \(\Gamma\) has phase \(4b+2r\) and is removed from the massless
+spectrum. It would be inconsistent to keep its massless transition in
+this vacuum.
+
+\subsubsection{Global charge matters}\label{global-charge-matters}
+
+Locally \(q=3Q\) gives the table. On the freely translated winding
+sectors the purely left generator with this active weight has a problem.
+With \(H_c=(1,1,-2)\) acting on the three colours,
+\((q+H_c)/3=e_h-e_{d_3}\) is precisely an unwanted charged gauge root.
+The test for an honest \(U(3)\) quotient on the translated coset would
+keep it. In fact \(Y\cdot q=2\), so the centre test fails by \(2/3\).
+
+There is a repair using only the active \(E_8\). Write
+\(k=e_{p_2}-e_{p_3}\) and use
+
+\[
+q'=q+3k,\qquad k\cdot Y=1/3,\qquad q'\cdot Y=3.
+\]
+
+All four rows have zero pairing with \(k\). On the covering circle the
+purely left lift is shifted by nine units of momentum. Now
+\((q'+H_c)/3\) pairs integrally with the translated sectors and the
+original reflection shift. The shift of the heavy charges is real. At
+one left-moving level, \(q'^2=30\) gives the projected ratio
+\(e^2/g_3^2=(1/2)/(30/9)=3/20\). This uses the norm of the chosen line.
+A measurement involving all massless fields has a different answer.
+
+\subsection{4. An observable that tests the missing
+step}\label{an-observable-that-tests-the-missing-step}
+
+Average each triplet over colour and denote the four resulting weights
+by \(v_U,v_D,v_L,v_N\) in table order. With \(D=\sum_i e_{d_i}\) they
+are
+
+\[
+v_U=2D/3-\theta,\quad v_D=D/3+e_p-\theta,\quad
+v_L=e_h+e_p-\theta,\quad v_N=e_{p_2}+e_{p_3}-\theta .
+\]
+
+Since \(P_{ij}\cdot P_{kl}\) is the number of common indices, the
+reduced Abelian spin-one pole in this basis is
+
+\[
+G=\begin{pmatrix}
+4/3&2/3&0&0\\
+2/3&4/3&1&0\\
+0&1&2&0\\
+0&0&0&2
+\end{pmatrix}.
+\]
+
+The determinant of the down--lepton block is \(5/3\). With only one
+photon it would vanish for every choice of charge normalization. With
+all four rows the determinant is \(8/3\). For example, the projected
+photon contributes \(-1/5\) to the up--lepton entry and the other
+exchanges cancel it at this order. The rank test is insensitive to an
+invertible redefinition of the Abelian gauge fields.
+
+One problematic current is \(X=3v_D+v_L\). It has \(X^2=20\), is
+orthogonal to \(q'\) and acts on the four rows with charges
+\((2,5,5,0)\). The one visible-neutral active hypermultiplet cannot
+break it. Nor can that hypermultiplet condense by itself in the zero
+Fayet--Iliopoulos vacuum. The moment maps require \(|z|^2=|\tilde z|^2\)
+and \(z\tilde z=0\). The two fields must both vanish.
+
+There is a useful restriction on nearby tunings. For the unmodified
+charge \(Q=v_L-v_D\), any colourless neutral odd root pairs equally with
+\(dp\) and \(hp\). If this common product is \(+1\), one difference is
+an even root of zero phase, because the two required phases are
+opposite. For \(-1\) use the sum instead. Either case brings back an
+electrically charged vector. Therefore keeping those phases and
+excluding such vectors forces this class of potential Higgs roots to
+commute with \(X\). For the modified \(q'\) the equality must be
+rechecked whenever a new state has nonzero \(k\) weight. The explicit
+spectrum above is sufficient at the stated point.
+
+\subsection{What to try next}\label{what-to-try-next}
+
+An alternative with a single communicating Abelian generator exists at
+the level of a smooth K3 compactification. It preserves the same colour
+and electromagnetic embedding and changes the matter multiplicities. See
+\hyperref[visible-current]{the flux and anomaly calculation}.
+
+A candidate decoupling mechanism has to lower the rank of the massless
+exchange to one, retain the photon charge lattice, and keep the fermion
+transition with its normalized strength. Give the additional axion or
+Higgs charges explicitly and compute the kernel of their gauge mass
+matrix. A different possibility is a vectorlike boundary with a smaller
+current algebra. Both routes require their own consistency and spectrum
+tests. No weak chirality, dynamical identification of the top, or QCD
+confinement follows from this one-family construction.
+
+\newpage
+
+\section{Can only colour and electromagnetism remain
+visible?}\label{visible-current}
+
+This is a second compactification. It identifies the same
+electromagnetic generator in an exceptional lattice and removes the
+extra visible Abelian currents using bundle flux. The six-dimensional
+anomaly then constrains the light charged multiplicities. This is a
+calculation of the massless representation and currents at large volume,
+before any subsequent family selection.
+
+\subsection{An exact comparison of
+embeddings}\label{an-exact-comparison-of-embeddings}
+
+In the \hyperref[reduction]{free-shift example} put the active
+coordinates in the order \((d_1,d_2,d_3,h,p,p_2,p_3,p_4)\). Its
+corrected cocharacter is \(q'=(-1,-1,-1,3,0,3,-3,0)\) in units of three
+times the electric charge. Reflect in the even root
+
+\[
+r=\tfrac12(-1,-1,-1,1,1,1,-1,1).
+\]
+
+Since \(q'\cdot r=6\), the reflection gives \((2,2,2,0,-3,0,0,-3)\). It
+fixes all colour differences. After relabelling the two entries of
+charge \(-3\), this is precisely
+
+\[
+q=(2,2,2,-3,-3)
+\]
+
+on the defining five of \(SU(5)_a\) in
+\(E_8\supset (SU(5)_a\times SU(5)_b)/\mathbb Z_5\). Here the first
+factor is generated by differences on the five selected coordinates. In
+particular \((q+H_c)/3\) belongs to its root lattice for
+\(H_c=(1,1,-2,0,0)\). A triplet of charge \(-1\) in these units
+witnesses the faithful colour--electric quotient. The spectator
+correction to the original charge is what allows this embedding. The
+comparison fixes a gauge generator. A map identifying the full vacua
+would require transporting the bundles and the physical operators as
+well.
+
+\subsection{A flux choice on K3}\label{a-flux-choice-on-k3}
+
+Use a primitive sublattice of the K3 cohomology lattice with classes
+\(\ell_1,\ldots,\ell_5,m,m'\) satisfying
+
+\[
+\ell_i\cdot\ell_j=1-5\delta_{ij},\qquad \sum_i\ell_i=0,\qquad
+m^2=-4,\quad {m'}^2=-10,
+\]
+
+with the two last classes orthogonal to one another and to all
+\(\ell_i\). For an explicit construction take
+\(\ell_i=(e_i-e_{i+1},e'_i-e'_{i+2})\) in the two negative \(E_8\)
+summands of \(H^2(K3,\mathbb Z)\) with cyclic indices modulo five. The
+two cycles use all edges of the complete graph on five vertices, giving
+the displayed Gram matrix. Primitivity follows from projection onto the
+primitive \(A_4\) of the first factor. In the three hyperbolic planes
+take \(m=u_1-2v_1\), \(m'=u_2-5v_2\), \(t=u_3+d v_3\) for \(d>0\)
+integral and \(u_i\cdot v_i=1\). The lattice generated by the fluxes is
+negative definite without a vector of square \(-2\). In particular
+\(-\lvert\sum a_i\ell_i\rvert^2_{\rm intersection}=\sum_{i<j}(a_i-a_j)^2\)
+is at least four for unequal integer coefficients. Take a marked
+projective K3 with the primitive lattice including \(t\) as its
+Néron--Severi group and choose the chamber where \(t\) is ample. The
+fluxes have zero slope at that polarization. The lattice used in this
+argument describes the base geometry, separately from the gauge lattice.
+
+Write \(L_i,M,M'\) for the corresponding line bundles. In \(SU(5)_b\)
+take \(E=\bigoplus_i L_i\). In the last two entries of \(SU(5)_a\) take
+\(B=M\oplus M^{-1}\). In the other \(E_8\) use \(M'\oplus {M'}^{-1}\) in
+a root \(SU(2)\). The bundles are polystable on this locus. The
+embeddings have index one. Their second Chern numbers are \(10,4,10\),
+summing to the required 24 without five-branes.
+
+By the \href{https://arxiv.org/pdf/hep-th/0602101\#page=21}{K3
+Stückelberg mechanism}, a Cartan direction gauges the two-form periods
+in proportion to its trace pairing with the background flux. The six
+independent line directions make six Abelian vectors massive. In the
+visible gauge factor the remaining Lie algebra is
+\(\mathfrak{su}(3)\oplus\mathfrak u(1)_Q\). The other factor retains
+\(\mathfrak e_7\). On a further ordinary torus the extra gravitational
+and torus vectors are neutral on the zero-momentum, zero-winding matter
+under discussion.
+
+One can track the unwanted current \(X\) directly. The reflection fixes
+the \(SU(2)\) root \(e_5-e_8\). Since \(X\cdot(e_5-e_8)=4\), the axion
+shift of the transported current has a component \(4m\) that no
+\(\ell_i\) can cancel. The colour and electromagnetic currents are
+orthogonal to the fluxes. At tree level with a single invariant gauge
+norm, \(\operatorname{tr}_5 Q^2=10/3\) and
+\(\operatorname{tr}_5 T_c^2=1/2\) give \(e^2/g_3^2=3/20\) before running
+and thresholds. This ratio now refers to the sole visible Abelian line.
+
+\subsection{The charged matter}\label{the-charged-matter}
+
+Use the \(E_8\) branching \((24,1)+(1,24)+(10,5)+(5,\overline{10})\)
+with the conjugates of the last two terms. Each nontrivial line of zero
+slope has no sections in either orientation, so the K3 index gives
+\(h^1=-2-c_1^2/2\). Count full hypermultiplets, with charge conjugation
+implicit.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3000}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.4000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\(SU(3)\) and \(q\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Bundle giving the modes, up to conjugation
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Full hypermultiplets
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(3_{2}\) & \(\Lambda^2 E\) & 10 \\
+\(3_{-1}\) & \(E\otimes B\) & 20 \\
+\(1_{-3}\) & \(\Lambda^2 E\otimes B\) & 60 \\
+\(\bar3_{4},1_{-6}\) & \(E\) & 0 \\
+\(3_{5}\) & \(B\) & 0 \\
+\end{longtable}
+
+For instance each \(\ell_i+\ell_j\) has square \(-6\). Adding \(\pm m\)
+changes this to \(-10\). Thus each two-index line gives one mode in the
+first row and three per sign in the third. The hidden sector has three
+full \(56\) hypermultiplets. The neutral count is \(30+6+18\) from
+differences of line weights and \(20-6\) from the K3 sector. This gives
+\[
+H=150+168+54+14=386,\qquad V=9+133=142,\qquad H-V=244 .
+\]
+
+\subsection{Why the multiplicities are
+constrained}\label{why-the-multiplicities-are-constrained}
+
+Use the \href{https://arxiv.org/pdf/1110.5916\#page=10}{six-dimensional
+anomaly equations} with one tensor, unit fundamental index and \(q=3Q\).
+Write \(b_3\) and \(b_{qq}\) for the Green--Schwarz coefficient vectors.
+In this level-one embedding they obey \(b_{qq}=30b_3\) because both
+arise by restriction of the same \(E_8\) quadratic form. Their indices
+are \(\mathrm{tr}_5 q^2=30\) and the ordinary fundamental trace on the
+colour block. This proportionality is material to the result.
+
+Suppose the first three rows exhaust the visible charged matter, with
+multiplicities \(n_u,n_d,n_e\). The cubic colour term times the Abelian
+field strength gives \(2n_u-n_d=0\). The mixed quadratic term and the
+reducible colour anomaly give \[
+30\,b_3^2=4n_u+n_d,\qquad
+3\,b_3^2=(n_u+n_d)/2-9.
+\] Hence \(n_u=10\), \(n_d=20\), \(b_3^2=2\). The remaining quartic
+equation \(3(30)^2b_3^2=54n_u+81n_e\) fixes \(n_e=60\). The companion
+derivation (see technical note \texttt{k3-current.md}) treats the tensor
+lattice and independent checks.
+
+A uniform compactification preserving all zero modes cannot turn this
+ratio into three identical families. Extra six-dimensional
+representations, a change of gauge embedding or a genuine
+compactification projection can change the conclusion. In particular a
+candidate projection must act differently on the three cohomology
+spaces. The next physical comparison is their equivariant character and
+the resulting normalized vertices, including states at fixed loci.
+
+\subsection{Can an ordinary Wilson line sort the
+copies?}\label{can-an-ordinary-wilson-line-sort-the-copies}
+
+Consider the split bundle on a product torus without rotation of K3.
+Compare commuting Cartan holonomies at fixed geometry and fixed
+gauge-invariant three-form \(H\) on \(\Sigma\times S^1\) for every
+two-cycle \(\Sigma\) of K3. Use the integral \(E_8\) quadratic form
+\(\frac12\langle F/(2\pi),F/(2\pi)\rangle\) in length-two root
+conventions. Interpolating a holonomy \(\exp(2\pi i A)\) along a
+cylinder gives a relative Chern--Simons period
+\(\langle A,\int_\Sigma F/(2\pi)\rangle\) modulo integers. The two cross
+terms remove the factor \(1/2\). This uses the
+\href{https://arxiv.org/pdf/hep-th/9907041\#page=10}{heterotic period
+condition} and the \href{https://arxiv.org/abs/1410.2603}{Wilson-line
+flux comparison}. It permits an integer compensation and gives a
+necessary condition even if the lift is held fixed.
+
+Write the Cartan phases in the structure groups as \(a_i\) with
+\(\sum_i a_i=0\), \((y,-y)\) and \((y',-y')\). The class
+
+\[
+\sum_i a_i\ell_i+2y m+2y'm'
+\]
+
+must be integral. Primitivity of the displayed sublattice forces
+\(a_i-a_5,2y,2y'\) integral. Thus only the centres of the structure
+groups can act this way. For the visible group write their phases as
+\(\omega=\exp(2\pi i j/5)\) and \(\epsilon=\pm1\). The three rows in
+order acquire phases \(\omega^{-2},\epsilon\omega,\epsilon\omega^{-2}\).
+These are the powers \(2,-1,-3\) of \(z=\epsilon\omega^{-1}\).
+
+Include a visible colour holonomy \(g\) and an electric phase \(w\).
+Keeping a full down triplet requires \(g=wz\,I_3\), hence \((wz)^3=1\).
+The combined action is the identity modulo the colour--electric centre.
+All three rows survive, with their full multiplicities. A nontrivial
+action on K3, a different bundle lattice or additional background flux
+requires a new calculation.
+
+\end{document}

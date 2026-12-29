@@ -4,6 +4,16 @@
 
 Read [Fermions at the ends of the sBootstrap string (PDF)](boundary-fermions.pdf) for the open-string vertices and [The sBootstrap string candidates (PDF)](string-goals.pdf) for the classification. The Markdown files in this directory contain the derivations and the sources behind each comparison.
 
+The [source and build instructions](BUILD.md) cover the [open-string TeX](boundary-fermions.tex), [classification TeX](string-goals.tex), [initial research plan](rivero-plan.pdf) and [representation and lattice checks](verify_probes.py). The plan records the questions before the later calculations. The script tests the stated algebraic data and does not compute a worldsheet amplitude.
+
+## What changed when we tried to generate the masses?
+
+The [mass and current comparison](mass-and-current.md) derives an extra-pole bound that does not depend on fitting Wilson angles. The [broken-phase amplitudes](broken-poles.md) and [matching calculation](broken-matching.md) give the pole weights and unwanted states. The [alternative mass tensor](resonant-spectrum.md) can isolate a light quark on each selected row. Its [return amplitudes](resonant-poles.md) and [vacuum assumptions](broken-geometry.md) provide independent tests.
+
+Two other mechanisms move the problem from internal momenta to wavefunctions. The [nonfactorized disk](magnetic-cubic.md) gives two independent quark couplings locally. The [compact bundle candidate](magnetic-global.md) gives a rank-two holomorphic coupling on a different geometry. The missing charged-lepton vertex and physical normalization remain open.
+
+## The original open-string calculation
+
 The open-string return vertices give ratios of 3 and 3/2 for specified polarizations. These ratios concern analytically factorized amplitudes at tree level. Extra states remain, and the simplest mass assignment contradicts the measured quark hierarchy. No single vacuum here explains the observed chiral families and their masses.
 
 Start with the [classification and charge-counting identities](classification.md) for a comparison of the constructions. The technical notes below supply the inputs for the comparison.

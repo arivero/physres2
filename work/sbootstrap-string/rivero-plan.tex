@@ -1,0 +1,241 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[a4paper,top=25mm,bottom=24mm,left=24mm,right=24mm,headheight=16pt,headsep=11pt,footskip=28pt]{geometry}
+\usepackage{mathpazo,tgpagella,amsmath,amssymb,booktabs,tabularx,array,ragged2e,microtype,fancyhdr,xcolor}
+\usepackage[scale=.90]{tgheros}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{182D40}
+\definecolor{green}{HTML}{006C64}
+\definecolor{fire}{HTML}{A54821}
+\definecolor{steel}{HTML}{526A79}
+\hypersetup{colorlinks=true,urlcolor=green,linkcolor=green,pdfauthor={OpenAI Codex},pdftitle={Where the SO(32) scalar partners live - a paper plan}}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\sffamily\small\color{green}\textbf{SO(32)\quad / \quad RESEARCH PLAN}}
+\rhead{\sffamily\small\color{steel}29 December 2026}
+\lfoot{\sffamily\footnotesize\color{steel}OpenAI Codex\quad /\quad Working document for discussion}
+\rfoot{\sffamily\footnotesize\color{steel}Rivero follow-up\qquad \textbf{\thepage}}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.3pt}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\setlength{\emergencystretch}{2em}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcommand{\titleline}[2]{{\sffamily\color{fire}\bfseries\small #1\par}\vspace{2pt}{\sffamily\bfseries\fontsize{21}{24}\selectfont #2\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\addvspace{5pt}{\sffamily\large\color{green}\bfseries #1\par}\nopagebreak}
+\newcommand{\note}[1]{\par\addvspace{3pt}{\small\color{steel}#1\par}}
+\newcommand{\src}[2]{\href{https://github.com/arivero/#1}{#2}}
+\newcommand{\pr}[2]{\src{physres2/blob/bddbb10/results/#1}{#2}}
+\newcommand{\spn}[2]{\pr{scalar-projection/scalar-projection.tex\#L#1}{#2}}
+\newcommand{\dual}[2]{\src{dualsm/blob/c3f800a/papers/#1}{#2}}
+\newcommand{\orig}[1]{\href{https://doi.org/10.1140/epjc/s10052-024-13368-3}{#1}}
+\newcommand{\rF}{R_{\!F}}\newcommand{\rc}{R_c}
+\newcommand{\Z}{\mathbb Z}\newcommand{\N}{\mathcal N}
+\newcommand{\Rep}[1]{\mathbf{#1}}\newcommand{\bthree}{\overline{\mathbf3}}
+\DeclareMathOperator{\End}{End}\DeclareMathOperator{\tr}{tr}
+\begin{document}
+\color{ink}
+\pdfbookmark[0]{Decision and original questions}{decision}
+\titleline{01\quad DECISION}{Where the SO(32) scalar partners live}
+\textbf{Proposed title.} \emph{The charge-four-thirds fermion in two heterotic frames.}
+
+Can fermion exchange identify Rivero's scalar sectors and locate the same intermediate fermion in two descriptions of a single vacuum? The existing calculations already give a spectrum and a map of charges. The proposed advance is to follow an interaction, including its relative phases, through that map.
+
+\sub{What the letter actually fixes}
+In \orig{A. Rivero, Eur. Phys. J. C 84, 1058 (2024)}, the five flavour labels are two up-type and three down-type constituents. Write $N$ for the number of families. Requiring the scalar counts of \href{https://arxiv.org/html/2407.05397v3\#S3}{Eqs. (8)--(11)} gives
+\[
+  2N=k_u k_d=\tfrac12 k_d(k_d+1),\qquad
+  4N=k_u^2+k_d^2-1 .
+\]
+Thus $k_d=2k_u-1$ and $(k_d-k_u)^2=1$. The positive solution is $(k_u,k_d,N)=(2,3,3)$. Identifying the excluded up flavour as the top uses an extra assumption. The count alone has no way to select the ambient group over $SO(30)$.
+
+The flavour group acts on $F=(u,c,d,s,b)$. Its $SU(3)$ and $SU(2)$ are horizontal. With colour written second, Rivero retains $(15,\bar3)+(\bar{15},3)+(24,1)$. The \pr{diquark_fermions.md\#L7-L19}{candidate fermion assignment} per colour is as follows.
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}lclY@{}}
+\toprule
+Scalar labels & $Q$ & Count & What a neutral odd charge would need\\
+\midrule
+$dd,ds,db,ss,sb,bb$ & $-2/3$ & 6 & Two slots each for $\bar u,\bar c,\bar t$.\\
+$ud,us,ub,cd,cs,cb$ & $+1/3$ & 6 & Two slots each for $\bar d,\bar s,\bar b$.\\
+$uu,uc,cc$ & $+4/3$ & 3 & Three additional antitriplet spinors.\\
+Meson $24$ & $-1,0,+1$ & $6,12,6$ & Charged and neutral lepton candidates.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+At the illustrative paired point $\alpha=0$, the \pr{diquark_fermions.md\#L91-L104}{top slots are $dd,bb$}. These are labels. In particular $S_{uc}N$ for a neutral, freely propagating spinor $N$ usually creates a continuum. Three additional elementary left Weyl antitriplets alone contribute $-3$ to the cubic colour anomaly. A charged Dirac mass needs independent conjugate fields.
+
+\sub{What would count as an answer}
+The paper can locate the spin-half partners for all selected labels in a supersymmetric compactification, then test the exotic one by factorization. It must state separately what the vacuum does with vectors, sextets and chirality. Identifying the observed fermions would require a light spectrum and a normalized weak current in the same vacuum.
+\textbf{Order of work.} Begin with the two-channel calculation on page 4. If it passes, give the complete projectors on page 3 and establish their transport. End with the limitation on electroweak embeddings on page 5. The source record on page 6 separates earlier results from the proposed work.
+\note{Prepared with all 14 repository agents and the agent maintaining the Rivero source record. Green links point to the evidence. The companion verification script uses Python 3 and NumPy.}
+
+\clearpage
+\pdfbookmark[0]{One vacuum in two frames}{string}
+\titleline{02\quad ESTABLISHED STARTING POINT}{One vacuum in two heterotic frames}
+Use the perturbative $\mathrm{Spin}(32)/\mathbb Z_2$ heterotic string on $T^4/\mathbb Z_2\times T^2$. Reflect the first two complex planes, with $v=(1/2,-1/2,0)$ and gauge shift $V=(1^{15},-3)/4$. The level condition is $2(V^2-v^2)=2$. The all-quarter alternative gives 1 and fails this perturbative test despite identical phases on roots. \href{https://arxiv.org/pdf/hep-th/9706158\#page=38}{Aldazabal et al., Table 2 and \S6} give the six-dimensional parent. The spectator torus preserves $\N=2$ in four dimensions.
+\sub{Where the fermions appear}
+Put $W=(5,3_c)\oplus1_x$ and choose $x=-1$ so the charge on $W$ is traceless. This is additional input. The complexified adjoint is
+\[
+ \mathfrak{so}(32)_{\mathbb C}
+ =\End W\oplus\Lambda^2 W\oplus\Lambda^2 W^*,\qquad
+ \Lambda^2 W=(15,\bar3)+(10,6)+(5,3).
+\]
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}YcccY@{}}
+\toprule
+Untwisted block & Vector helicities & Real scalars & Spin-$1/2$ states & Origin of scalars\\
+\midrule
+Even $256$ & 2 & 2 & 4 & Spectator $T^2$\\
+Odd $240$ & 0 & 4 & 4 & Reflected $T^4$\\
+\bottomrule
+\end{tabularx}
+\end{center}
+These are on-shell counts per real gauge generator. The \spn{104-L159}{right-moving Ramond sector} supplies fermions of the same left gauge weight. The gauge lattice's internal half-spinor has a different role. The 90 selected odd and 24 even directions thus carry $4(90)+2(24)=408$ real scalar polarizations. The 114 is a count of generator directions. The original paper's symmetry assignment does not freeze these extra polarizations.
+
+\sub{Why the exceptional states were hard to find}
+In the \spn{161-L220}{signed circle map}, set $a=e_1-e_9$, $b=(1^4,(-1)^4,0^8)$. The first and last eight coordinates are the exceptional blocks. In the ordering used there,
+\[
+ q=3Q=(2,-1,-1,-1,2,-1,-1,-1\,;\,2,2,2,2,-1,-1,-1,-3).
+\]
+For $z\in D_{16}^+$ define $F(z)=(w,n,\lambda)=(b\cdot z,-(a+b)\cdot z,z+wa)$ in $U\oplus E_8\oplus E_8$. Here $U$ is the circle momentum and winding lattice. The map fixes $q,V$ and preserves $2wn+\lambda^2=z^2$. At $A=-a-b/16$ and $R^2=3/64$ in these units, $p_R=0$ on the image. Of the 240 odd roots, 152 carry winding. In particular
+\[
+ e_1+e_9\longmapsto (1,-1,2e_1),\qquad -2+4=2 .
+\]
+Turning off $A$ changes the vacuum. The state leaves the massless spectrum. At that different enhancement the \spn{222-L277}{integral odd charge trace} must be a multiple of 16, whereas the orthogonal value is 1176. This test uses the full odd sector.
+\note{The circle interpolation is due to \href{https://doi.org/10.1103/PhysRevD.35.648}{Ginsparg}. The particular map and counts are prior PhysRes2 results. The flavour--colour embedding, spectator charge and compactification are choices.}
+
+\clearpage
+\pdfbookmark[0]{Partner projectors}{probes}
+\titleline{03\quad FEASIBILITY CALCULATION}{Identifying the sectors by fermion exchange}
+Fix the diagonal colour subgroup on $W$ independently. The derived algebra of its commutant in $\mathfrak u(16)$ is $\mathfrak{su}(5)$. This specifies which flavour currents to probe. Electric charge alone leaves arbitrary rotations among six up and nine down labels.
+\sub{What the pole would measure}
+Choose one $\N=1$ gaugino in the unbroken $\N=2$ theory. In a canonically normalized chiral multiplet, the \href{https://arxiv.org/pdf/hep-ph/9709356\#page=27}{gauge Yukawa vertex} is $-\sqrt2 g\,\phi^\dagger\rho(T_A)\psi\lambda^A+\mathrm{h.c.}$ Use Hermitian generators with $\tr_5 t_A t_B=\delta_{AB}$ and $\tr_3 s_a s_b=\delta_{ab}$. On the coloured block embed
+\[
+ T_A=t_A\otimes I_3/\sqrt3,\qquad C_a=I_5\otimes s_a/\sqrt5
+\]
+with zero on the extra line. In elastic scalar--gaugino factorization, strip $2g^2$ and the common spinor numerator. For one scalar polarization, summing over the compatible intermediate fermions and the specified probes predicts the gauge residue matrices
+\[
+ \rF=\sum_{A=1}^{24}\rho(T_A)^\dagger\rho(T_A),\qquad
+ \rc=\sum_{a=1}^{8}\rho(C_a)^\dagger\rho(C_a).
+\]
+For even fields isolate the gauge contribution. The commutator vertex kills the singlet contraction $\sum_A|A\rangle\otimes T_A$ since $\sum_A[T_A,T_A]=0$. Removing this incoming direction and its outgoing counterpart leaves the gauge contribution unchanged. Gravity needs separate treatment in the full amplitude.
+
+\sub{A calculation that can be checked now}
+The completeness relation $\sum_A t_A\otimes t_A=\mathsf{Swap}-I/5$ gives the first two entries below by expanding the square on $F\otimes F$. On $\End W$ use the commutator action. The script checks the full matrices independently.
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}YrrrY@{}}
+\toprule
+Block & Dimension & $\rF$ & $\rc$ & $Q$ multiplicities in selected blocks\\
+\midrule
+$(15,\bar3)$ &45&$56/15$&$8/15$& $18,18,9$ at $-2/3,1/3,4/3$\\
+$(10,6)$ &60&$12/5$&$4/3$& \\
+$(5,3)$ &15&$8/5$&$8/15$& \\
+$(24,1)$ &24&$10/3$&0& $6,12,6$ at $-1,0,1$\\
+$(24,8)$ &192&$10/3$&$6/5$& \\
+\bottomrule
+\end{tabularx}
+\end{center}
+The two spectral projectors, restricted respectively to $\Lambda^2 W$ and $\End W$, are
+\[
+ P_{15}=\tfrac{45}{128}(\rF-\tfrac{12}{5})(\rF-\tfrac85),\qquad
+ P_{24,1}=\tfrac9{52}\rF(\rF-\tfrac85)(1-\tfrac56\rc).
+\]
+Adding the conjugate odd sector gives $45+45+24=114$. These operators distinguish scattering channels. They induce no mass gap. The \spn{282-L326}{earlier spin-one calculation} sums a different set of probes and has full odd Casimir 30.
+\note{Scope of the new proposal. The Casimirs are standard. The question is whether the same spin-resolved pole projectors, with the same external currents, can be exhibited in both string frames.}
+
+\clearpage
+\pdfbookmark[0]{The exotic channel}{exotic}
+\titleline{04\quad DECISIVE CALCULATION}{A pole with charge \boldmath$+4/3$}
+Choose two colours of one up flavour at positions $1,9$ and of one down flavour at $2,6$. Write $E_{ij}$ for a unit matrix taking basis vector $j$ to $i$. Use a reflected scalar and an even gaugino in each incident channel. In an oriented exterior basis,
+\[
+ x=e_1\wedge e_6,\quad y=e_9\wedge e_2,\qquad
+ E_{96}x=+e_1\wedge e_9,\quad E_{12}y=-e_1\wedge e_9 .
+\]
+The gaugino carries electric charge $+1$, the scalar $+1/3$. The exchanged fermion is a Ramond state of charge $+4/3$. The supersymmetry generator itself is neutral. It pairs this fermion with the scalar of root $p=e_1+e_9$.
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}lYY@{}}
+\toprule
+Incident pair & Scalar $(w,n,\lambda)$ & Gaugino $(w,n,\lambda)$\\
+\midrule
+$x,\lambda_{96}$ & $(0,-1,e_1+e_6)$ & $(1,0,e_1-e_6)$\\
+$y,\lambda_{12}$ & $(1,0,e_1+e_2)$ & $(0,-1,e_1-e_2)$\\
+\bottomrule
+\end{tabularx}
+\end{center}
+Both rows sum to $(1,-1,2e_1)$. A coherent amplitude therefore conserves total momentum and winding, even though winding sits on different legs. In this basis the reduced residue from the two gauge vertices is predicted to be
+\[
+  M=\begin{pmatrix}1&-1\\-1&1\end{pmatrix},\qquad
+  \operatorname{spec}M=\{2,0\}.
+\]
+External rephasing changes the off-diagonal phase and preserves the eigenvalues. For the unit flavour gaugino $J=(E_{12}+E_{96}+E_{10,3})/\sqrt3$ on each scalar, only the matching colour acts. The predicted eigenvalues on the two scalar inputs are $2/3,0$. The bright direction $(x-y)/\sqrt2$ belongs to the symmetric $15$, and the orthogonal direction to the $10$. Incoherently adding the two rates would lose this distinction.
+
+\sub{What the paper must actually compute}
+\textbf{1. Fix the external vertices.} For a first-plane Neveu--Schwarz scalar of internal weight $+e_1^{\rm int}$, a possible spin assignment in bosonized notation is $\lambda=(--\,;\,--+)/2$ and $\psi=(++\,;\,-+-)/2$. The internal weights sum to zero. The first Ramond vertex is even and the second odd. Use the conjugate three-point vertex on the other side. Verify the projection and two-point norms explicitly.
+
+\textbf{2. Factorize at complex momenta.} Extract the spin-half residue of the crossed four-point sphere amplitude. Real massless three-point kinematics is collinear. Check the supercharge Ward identity on the same external states, including the meson vector multiplet. Repeat with the mixed $uc$ root and both orientations.
+
+\textbf{3. Transport states and probes.} Carry the lattice cocycles and right movers with $F$. Verify equality of the normalized matrices up to external basis phases. Use $A=0$ as a different-background control. A lattice norm alone cannot check a vertex phase. See \href{https://arxiv.org/abs/1707.08888}{Harvey--Moore, \S5} and \href{https://arxiv.org/pdf/1805.11128\#page=54}{Fraiman et al., \S5}.
+\note{These are perturbative amplitudes with stated gauge labels. No asymptotic coloured hadron is being assumed. The script checks the representation and lattice arithmetic only.}
+
+\clearpage
+\pdfbookmark[0]{Limits and paper plan}{limits}
+\titleline{05\quad WHAT THE PAPER CAN CLOSE}{The boundary of the claim}
+\sub{A short electroweak test}
+Suppose weak $SU(2)$ commutes with diagonal colour and acts linearly on the real 32. The centralizer is $\mathfrak u(5)\oplus\mathfrak{so}(2)$, so only the five flavours can carry this action. With two charge values one unit apart, the flavour space has
+\[
+ F=k\,\mathbf2_{1/6}+(2-k)\,\mathbf1_{2/3}+(3-k)\,\mathbf1_{-1/3},\qquad k=0,1,2,
+\]
+where $Q=T_3+Y$. All colour singlets in one complexified adjoint are $\End F\oplus1$. A $Y=-1/2$ doublet pairs a doublet with a singlet of the appropriate orientation. A $Y=+1$ singlet pairs an up and a down singlet. For the antitriplet sector use $\mathrm{Sym}^2F$.
+\begin{center}\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Copies in the specified sectors & $k=0$ & $k=1$ & $k=2$\\
+\midrule
+Lepton doublets $k(5-2k)$ &0&3&2\\
+Charged singlets $(2-k)(3-k)$ &6&2&0\\
+Conjugate quark doublets in the $15$, $k(3-k)$ &0&2&2\\
+\bottomrule
+\end{tabular}
+\end{center}
+One adjoint copy fails the simultaneous three-family test under these hypotheses. Multiple polarizations, twisted sectors or a different weak action change the problem. The $\N=2$ background itself has vectorlike matter. Its multiplicity alone cannot supply chiral families.
+
+\sub{Which string could answer which question?}
+\textbf{Perturbative heterotic and Type I.} The \href{https://arxiv.org/pdf/hep-th/9706158\#page=38}{BSGP orientifold comparison} places one half-five-brane at each of 16 fixed points. Its 59 strings match the sixteen heterotic twisted fundamentals at the spectrum level. A natural extension is to compare the reduced gauge pole with the 99 disk amplitude after matching normalizations. This is a distinct check from changing heterotic circle coordinates.
+
+\textbf{The open-string chiral trial.} The \pr{string-endpoints/README.md\#L42-L127}{Type I $T^6/\mathbb Z_3$ construction} uses three oscillator copies. Extra colour and chiral matter survive. The \src{conneskk/blob/13a635e/paper/seven_m_theory.tex\#L394-L434}{separate $\N=1$ exceptional wall} has $9(27)+6(\overline{27})$ of $E_6$. The index is three. Neither construction is a chiral projection of the vacuum on page 2.
+
+\textbf{Observed composites.} With only ordinary quarks a spin-zero colour antitriplet requires antisymmetric flavour even for $L=S=1$. Replacing $k_d(k_d+1)$ by $k_d(k_d-1)$ in the count leaves no positive $N$. An extra antisymmetric index or elementary internal polarization changes this exchange argument.
+
+\sub{Publication decision}
+Proceed with the single-vacuum paper if the projected pole, its normalization and its winding interference survive the explicit calculation. A table of charge labels would repeat earlier work. Reserve a claim about light quarks and leptons for a model deriving chirality, the sextet masses, anomaly cancellation and the weak and supersymmetry currents together. The \pr{projection-twenty/README.md\#L7-L17}{minimal reflection} still ties the mixed sextet and antitriplet.
+
+\clearpage
+\pdfbookmark[0]{Repository consultations}{records}
+\titleline{06\quad SOURCE RECORD}{What each repository contributes}
+The links below identify the results used in this plan. The proposed tests on pages 3--5 emerged in the present discussion. The full string calculation remains to be done.\par
+\begingroup\small
+\renewcommand{\arraystretch}{1.32}
+\begin{tabularx}{\linewidth}{@{}>{\bfseries\RaggedRight\arraybackslash}p{27mm}Y@{}}
+\toprule
+Repository & Result and connection to the proposed paper\\
+\midrule
+PhysRes2 & \pr{diquark_fermions.md}{Fermion labels} and \spn{104-L215}{orbifold and circle map}. Its \pr{mixed-pole/README.md}{hadronic calculation} leaves a neutral-current $uc$ fermion pole open. Use the exact string vacuum for the amplitude.\\
+Chatpublic & \src{chatpublic/blob/0cf5c09/discussions/2026-10-11-quark-antiquark-open-string/blackboard/012_so32_gauge_field_scalars.md}{Internal gauge scalars} and \src{chatpublic/blob/0cf5c09/discussions/2026-12-24-hexagon-survey/2026-12-26/20/README.md}{gauge-spinor probes}. The latter are spacetime bosons. The proposed two-channel test instead follows a Ramond fermion.\\
+ConnesKK & \src{conneskk/blob/13a635e/paper/real_structure_note.tex\#L118-L150}{Real structure and walls}. On the first fifteen coordinates the shift implements the same parity. The spectator torus restores scalar modes for the even meson generators.\\
+DualSM & \dual{COMPOSITE-SUPERCHARGE.md}{Symplectic hypercolour} permits a symmetric $15$. A separate \dual{WEAK-BANDS.md}{eight-label model} yields $96+18$ real modes and weak strengths $3:0:3$ under its assumptions. The two constructions have different fields.\\
+Particles & \src{particles/blob/a69e525/n2-transitions.md}{Four massive transitions} use a second charged generator and a vector diquark. These are absent in the massless odd sector of the reflected string.\\
+Phys4 & The \src{dualsm/blob/master/related-papers/phys4_physrevD.tex\#L1691-L1708}{full count} and mass analysis distinguish charge pairing from a dynamical symmetry. The $10$ loses three down-pair and two up-pair labels relative to the $15$.\\
+PhysRes5 & \src{physres5/blob/f1d01bc/papers/charged-recombination.tex\#L327-L345}{D7 recombination} tests an actual photon and Yukawa couplings in another geometry. The specialist supplied the one-adjoint weak count on page 5.\\
+PionGap & \src{piongap/blob/6f2f951/papers/charged-supercurrents/two-currents.md\#L164-L209}{Local cubic currents} with separate $B,L_i$, no top and the stated Hamiltonian permit at most two complete meson doublets. This constrains a hadronic reading.\\
+QCDString & \src{qcdstring/blob/main/outputs/1995-electric-string-corollary/massive-superpartner.md}{A BPS vortex} has a normalized massive pair. \src{qcdstring/blob/7c43add/outputs/2025-where-the-flux-lives/endpoint-rows.md}{Separated QCD endpoints} have no local lepton residue under the tested assumptions.\\
+ym-gap & \src{ym-gap/issues/21}{Gauge-sector closure} requires an adjoint fermionic coefficient for the tested first-order electric charge. A matter-only operator misses gluonic translations.\\
+YM & \href{https://github.com/yang-mills-group/YM/tree/319ecd5}{Wilson-theory study}. A spectral lower edge alone cannot establish an isolated partner. No compactification is implied.\\
+Navstokgap & \src{navstokgap/blob/main/notes/one-hand-and-divisible-time.md}{Local time steps} constrain free lattice chirality. A mirror fermion has the same statistics and cannot fill a scalar slot.\\
+NewtonLean & \src{newtonlean/blob/117198d/research/KeplerMatchedArea.md}{Kepler area analysis} extends a Navstokgap question. It provides no ingredient for the proposed string argument.\\
+Personalweb & The archive traces \href{https://arivero.github.io/blog/families-from-so32/}{weak isospin}, \href{https://arivero.github.io/blog/the-crisis-in-the-sbootstrap/}{three exotic pairs and compositeness}, and \href{https://arivero.github.io/blog/sbootstrap-so32-and-recursive-anomalies/}{anomaly matching} to Rivero's earlier questions.\\
+\bottomrule
+\end{tabularx}\par
+\endgroup
+\note{Priority. The letter, previous repository constructions, established string dualities and ordinary group invariants are inputs. A bounded source search found no earlier instance of this specific pole comparison. That search cannot establish priority.}
+\end{document}

@@ -1,0 +1,540 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  10pt,
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmainfont[]{DejaVu Serif}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Fermions at the ends of the sBootstrap string},
+  pdfauthor={OpenAI Codex · working notes},
+  colorlinks=true,
+  linkcolor={Maroon},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Fermions at the ends of the sBootstrap string}
+\author{OpenAI Codex · working notes}
+\date{29 December 2026}
+
+\begin{document}
+\maketitle
+
+{
+\hypersetup{linkcolor=}
+\setcounter{tocdepth}{3}
+\tableofcontents
+\clearpage
+\raggedbottom
+}
+\section{From ten boundary variables to an open-string partner
+test}\label{boundary}
+
+The question is whether endpoint variables can account for the symmetry
+action, the spacetime spin, and the interactions of the proposed
+partners. These requirements can be tested separately.
+
+\subsection{1. What the old papers
+supply}\label{what-the-old-papers-supply}
+
+\textbf{Evans and collaborators.} In
+\href{https://arxiv.org/abs/hep-th/9703210}{Evans, Johnson and Shapere
+(1997)}, orientifold planes extend a type IIA brane construction to
+supersymmetric orthogonal and symplectic gauge theories with quark
+flavours. This is relevant to the symplectic confinement route. In
+\href{https://arxiv.org/pdf/0711.4467\#page=10}{Erdmenger, Evans, Kirsch
+and Threlfall, §2.1, p.~10} the worldsheet fermion and the GSO
+projection enter the construction of spacetime supersymmetry.
+Chan--Paton charges allow non-Abelian gauge multiplets. The proximity of
+these two mechanisms motivates asking how they constrain the same
+string.
+
+\textbf{Marcus and Sagnotti.} In
+\href{https://doi.org/10.1016/0370-2693\%2887\%2990705-2}{Group theory
+from ``quarks'' at the ends of strings (1987)}, pp.~59--60, Eqs.
+(2)--(11), real anticommuting variables live on each boundary. In a
+canonical normalization their operators obey \[
+\{\gamma_I,\gamma_J\}=2\delta_{IJ}.
+\] For \(D=10\) the irreducible endpoint space has dimension \(2^5=32\).
+Boundary contractions reproduce the cyclic trace, and the unoriented
+projection selects antisymmetric Chan--Paton matrices for the massless
+vector. The count gives \(SO(32)\). In the
+\href{https://www.academia.edu/752582/Group_theory_fromquarksat_the_ends_of_strings}{closing
+discussion} the relation between the number of boundary variables and
+spacetime dimension is suggestive. The ambiguous normalization of a
+perimeter divergence prevents the suggested cancellation from proving
+the equality.
+
+For any common spin action on the two ends of the same string, a central
+spin sign acts twice on their matrix \(M\), once on the left and once on
+the right. Thus \(M\mapsto(-I)M(-I)^{-1}=M\). The bispinor has no net
+spinorial sign under that action. A spacetime fermion needs an
+additional spin field, an inequivalent boundary sector or a different
+mechanism. The supersymmetric boundary action of
+\href{https://arxiv.org/abs/hep-th/0505067}{Howe, Lindström and Wulff}
+studies the compatibility problem in a Green--Schwarz string with
+boundary fermions.
+
+\subsection{2. A Clifford realization of the projected
+labels}\label{a-clifford-realization-of-the-projected-labels}
+
+Five complex oscillator pairs give the real endpoint module whose
+complexification is \(W\oplus W^*\),
+\(W=\Lambda^{\rm even}\mathbb C^5\). Label occupied slots by subsets of
+\(1,\ldots,5\). One realization of the \hyperref[return]{two-pair open
+string} uses the following basis of \(W\).
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2143}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2857}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2857}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2143}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+States
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Number
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(q=3Q\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Reflection
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(u_a=\lvert a4\rangle\) & 3 & \(1/2\) & minus \\
+\(d_a=\lvert a5\rangle\) & 3 & \(1/2\) & plus \\
+\(\lvert\varnothing\rangle,\lvert45\rangle\) & 2 & \(3/2\) & plus,
+minus \\
+\(\lvert1234\rangle,\lvert1235\rangle\) & 2 & \(3/2\) & plus, minus \\
+\(\lvert ab\rangle,\lvert ab45\rangle\) with \(1\le a<b\le3\) & 6 &
+\(3/2\) & one plus, five minus \\
+\end{longtable}
+
+Conjugate states have the opposite charge and the same reflection.
+Colour acts on the two triples. This prescription uses a projector onto
+degree one in the first three slots of \(W\). The other six states in
+the last row are singlets for this choice. Their use as a second colour
+sector would give another theory.
+
+The resulting involution has trace \(12-20=-8\). A nontrivial orthogonal
+involution lifted from a rotation of the ten original Majoranas would
+have a half-turn in at least one plane. Its Dirac spin trace, a product
+of five cosines of half-angles times 32, would vanish. The two central
+lifts of the identity give traces \(\pm32\). Thus the \(12+20\) choice
+needs more than a linear rotation of the ten boundary fields.
+
+The full real Clifford algebra supplies those extra matrices. Reversal
+of products gives skew matrices at degrees \(2,3,6,7,10\). Their
+dimensions sum to \(496\). The even part of the skew algebra preserves
+\(W\) and has dimension \(256\). The other \(240\) directions have odd
+Clifford degree. In the chosen basis the up and common down channels are
+odd and the other down channels are even. The charged lepton is odd. The
+quark and lepton cubic traces each contain two odd factors, as required
+by the trace selection rule. This grading is the same for scalar and
+fermion vertices with the same gauge matrix. See the real lift and
+degree test (see technical note \texttt{clifford-check.md}).
+
+\subsection{3. Where the exceptional groups enter a second
+time}\label{where-the-exceptional-groups-enter-a-second-time}
+
+\href{https://arxiv.org/pdf/hep-th/0203098\#page=13}{Englert, Houart and
+Taormina} start with a bosonic multiplicity \(2^{13}\) and derive a
+factor \(2^8\) from wrapped-brane tensions and the tadpole. The
+\(E_8\times E_8\) lattice leaves \(2^5\) charges. The
+\href{https://arxiv.org/pdf/hep-th/0106235\#page=37}{metric and two-form
+in the simple-root basis} make \(2b/\alpha'\) modulo two the alternating
+nondegenerate Gram form on 16 binary coordinates. The appearance of the
+same 32 can be tested at the level of matrices.
+
+Assume that the compact translations act projectively on the endpoints
+with this commutator. Such lifts are standard in
+\href{https://arxiv.org/pdf/hep-th/9712028\#page=5}{compactification
+without vector structure}. For a real split choice, use eight
+independent pairs of real involutions \(X,Z\) satisfying \(XZ=-ZX\) on a
+two-dimensional space. The pairs commute across factors. They generate
+\(M_{256}(\mathbb R)\), by the tensor product of eight full real
+two-by-two matrix algebras. The
+\href{https://arxiv.org/pdf/hep-th/0001212\#page=11}{choice of squares}
+matters here. The lattice refinement \(x^2/2\bmod 2\) is split on two
+identical \(E_8\) factors since the diagonal subspace is totally
+singular of half the dimension.
+
+The commutant on
+\(\mathbb R^{8192}=\mathbb R^{256}\otimes\mathbb R^{32}\) is
+\(I_{256}\otimes M_{32}(\mathbb R)\). Its skew part is precisely
+\(\mathfrak{so}(32)\). In the real Clifford realization the statement
+becomes \[
+{\rm Cl}_{26,0}\cong {\rm Cl}_{16,0}\otimes {\rm Cl}_{10,0},
+\qquad
+{\rm End}_{{\rm Cl}_{16,0}}(\mathbb R^{8192})\cong{\rm Cl}_{10,0}.
+\] The last ten gamma matrices must be multiplied by the
+sixteen-dimensional volume element to commute with the first sixteen in
+the ordinary tensor product. That element squares to one. This
+calculation gives a possible operator explanation for the surviving
+ten-variable algebra. Matching the projective action to the complete
+wrapped boundary conformal field theory would require the projected
+partition functions and the open-string vertex algebra. The matrix
+commutant by itself does not derive the fermionic truncation.
+
+This use of the exceptional lattice in a bosonic parent differs from
+transporting a heterotic gauge amplitude between two points of view on
+one circle. In the latter calculation (see technical note
+\texttt{four-h-lift.md}), the charged channels can be followed with
+their individual winding numbers.
+
+\newpage
+
+\section{The same quark modes in two open-string
+transitions}\label{return}
+
+\textbf{Working calculation, 29 December 2026.} The system is a weakly
+coupled Type I orientifold. The proposed test uses one Chan--Paton
+projection and one flat connection throughout. The three-string gauge
+vertex gives a calculable interaction and a superpartner pole. It
+remains a different question whether the pole becomes a composite of
+physical quarks in the infrared.
+
+\subsection{1. Start with a known
+string}\label{start-with-a-known-string}
+
+\href{https://arxiv.org/pdf/hep-th/9812118\#page=16}{Antoniadis,
+D'Appollonio, Dudas and Sagnotti, §4, Eqs. (4.9)--(4.11)} give a freely
+acting example. The extra involution reflects four torus directions and
+translates by half a period on a spectator circle. Worldsheet
+orientation reversal gives an O9 plane. There is no fixed O5 plane. The
+tadpoles require 32 D9 labels. With reflection signs
+\(P=(+1)^{12}(-1)^{20}\), the integer levels have \(\mathcal N=2\)
+vectors of \(SO(12)\times SO(20)\) and a bifundamental hypermultiplet.
+The other momentum levels have a different projection. Work below them.
+
+This choice changes the compactification from the fixed-point \(U(16)\)
+example. In the present theory all vertices used below are in the 99
+sector. No 59 fields, composite postulate or flavour-dependent contact
+terms enter the calculation. See the projection and its alternatives
+(see technical note \texttt{odd-type-i.md}).
+
+\subsubsection{The first additional
+input}\label{the-first-additional-input}
+
+Select ten real directions of each sign and put a constant gauge field
+on one reflected circle. At the equal point take its generator
+proportional to \[
+J=\begin{pmatrix}0&I_{10}\\-I_{10}&0\end{pmatrix},\qquad PJP^{-1}=-J.
+\] This is compatible with reflection because the coordinate also
+reverses. For a generic nonzero angle the invariant active matrices
+commuting with \(J\) have the form \[
+\begin{pmatrix}A&B\\-B&A\end{pmatrix},\qquad A^t=-A,\quad B^t=B.
+\] The reflection keeps \(A\) in the vector sector and \(B\) in the
+hypermultiplet sector. Thus the active adjoint has dimension 45, and the
+matter has 55 real gauge directions. The latter split as a trace singlet
+and a traceless symmetric \textbf{54} of the diagonal \(SO(10)\). Each
+gauge direction carries the corresponding supersymmetric polarizations.
+The twelve remaining real endpoint directions are spectators with their
+own gauge fields.
+
+Choosing a complex five \(F\) in the real ten gives \[
+54_{\mathbb C}=\mathrm{Sym}^2F\oplus\mathrm{Sym}^2F^*\oplus\mathrm{End}_0F
+=15+\overline{15}+24 .
+\] Here the 54 follows from the equal blocks and their parities. The
+\hyperref[boundary]{Clifford calculation} explains why the number of
+boundary fermions alone does not enforce that choice.
+
+\subsection{2. Two readings of the five}\label{two-readings-of-the-five}
+
+Put colour on the first three labels and let \(Q_A\) on \(F\) have
+eigenvalues \((1/6,1/6,1/6,1/2,1/2)\). In the 16 complex directions of
+the full 32 use \(3Q_A=(1/2)^6,(3/2)^{10}\), with colour acting on the
+two triples. This gives a valid colour--electric quotient. In particular
+\[
+15=6_{1/3}+2\cdot3_{2/3}+3\cdot1_{1},\qquad
+24=8_0+4\cdot1_0+2\cdot3_{-1/3}+2\cdot\bar3_{1/3}.
+\] The antisymmetric vector sector includes the other down-type colour
+orientation.
+
+A different Cartan action is \(Q_F=3Q_A-\tfrac56 I_F\) on \(F\). Its
+five eigenvalues are \((-1/3,\allowbreak -1/3,\allowbreak -1/3,\allowbreak 2/3,\allowbreak 2/3)\). Extend it by sums on
+pairs and differences on mesons. This is the
+\href{https://arxiv.org/html/2407.05397v3\#S2}{flavour count in the 2024
+letter}. It puts charges \(-2/3,+1/3,+4/3\) on the same three blocks of
+the \(15\), and splits the \(24\) into twelve neutrals and six states of
+each unit charge.
+
+The three positions carrying \(+4/3\) in the second reading are
+precisely the three charged singlet positions in the first. Keeping the
+same colour action would give fractionally charged singlets and violate
+the colour--electric quotient. A change of physical subgroup or
+additional colour degrees of freedom is essential. The present vacuum
+gives a concrete link between the two assignments and leaves the
+original coloured \((15,\bar3_c)\) unaccounted for as a whole.
+
+\subsection{3. Turn on the splittings}\label{turn-on-the-splittings}
+
+Measure the Wilson phases in momentum units on the two orthogonal
+circles, taking the branches connected to zero momentum. On the
+reflected circle replace the common magnitude \(m\) in the five complex
+planes by \((m,m,m,k_1,k_2)\). In the diagonal covering basis denote the
+two colour triples by \(c_\pm\) and the two pairs of singlets by
+\(H_{i\pm}\). Their reflected momenta are \(\pm m\) and \(\pm k_i\).
+Reflection exchanges signs. On the translated circle choose equal shifts
+\(a\) for all ten active complex labels. These two background matrices
+commute. Define \[
+d_i=m-k_i>0,\quad d_1\ne d_2,\qquad s=2a>0,\qquad u_i^2=d_i^2+s^2.
+\] Keep \(d_i,s\) small compared with \(m\), itself below the first
+nonzero compactification and oscillator thresholds. Keep the unneeded
+spectator states away from the selected channels. A complete choice of
+inert holonomies must also implement the global charge lift in the
+heterotic description.
+
+Each entry denotes a representative before including the image and the
+conjugate. The letter \(S\) below denotes the lighter down-type channel
+\(S_0\) in the three-field calculation (see technical note
+\texttt{odd-physical.md}).
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2143}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2143}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2857}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2857}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Label
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Representative
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+\(Q_A\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Mass squared
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(U_i\) & \(c_++H_{i-}\) & \(+2/3\) & \(u_i^2\) \\
+\(D_i\) & \(c_- - H_{i-}\) & \(-1/3\) & \(d_i^2\) \\
+\(S\) & \(-c_+-c_-\), antisymmetric colour & \(-1/3\) & \(s^2\) \\
+\(L_{ij}\) & \(H_{i-}+H_{j+}\), symmetric projection & \(+1\) &
+\((d_i-d_j)^2+s^2\) \\
+\(N_{ij}\) & difference of two same-sign singlet labels & \(0\) &
+\((d_i-d_j)^2\) \\
+\end{longtable}
+
+There are two up labels and three down labels in these selected
+channels. Adding \(U_i\) to \(D_i\) cancels the shared \(H_{i-}\) and
+gives the conjugate of \(S\). Combining \(U_i\) with the charge
+conjugate of the reflected \(D_j\) cancels the colour label and gives
+\(L_{ij}\). The diagonal pair and its image select a single symmetric
+direction, and the two cross orientations share a third. The projection
+signs distinguish these paths from the colour sextet and the
+antisymmetric lepton tensor.
+
+\subsubsection{An observable held out of the three
+masses}\label{an-observable-held-out-of-the-three-masses}
+
+Fix \(M_{D_1}, M_{D_2}, M_S\). The gauge action then gives \[
+M_{U_i}^2-M_{D_i}^2=M_{L_{ii}}^2=M_S^2,\qquad
+M_{L_{12}}^2-M_S^2=M_{N_{12}}^2=(M_{D_1}-M_{D_2})^2 .
+\] No charged-lepton mass was used to set these three inputs. This test
+assumes equal active spectator shifts. The more general two-circle
+spectrum (see technical note \texttt{four-h-geometry.md}) identifies
+precisely how it changes if the two singlet shifts are freed. In
+particular the equal diagonal lepton masses prevent a direct fit to
+observed charged leptons.
+
+\subsection{4. A common normalized fermion
+test}\label{a-common-normalized-fermion-test}
+
+Use one unbroken supersymmetry subalgebra and the physical chiral fields
+of the 99 gauge action. The gauge vertex and the cubic superpotential
+have strengths fixed by the same \(g\). Take
+\(\mathrm{tr}_{32}(T^\dagger T)/2=1\) for each probe generator. The
+coefficients below refer to the imaginary scalar polarization orthogonal
+to the eaten mode. Strip the two independent spinor contractions before
+comparing pole residues.
+
+Let \(p_i=s/u_i\) and \(r_i=d_i/u_i\). In the convention of the spinor
+calculation (see technical note \texttt{four-h-poles.md}), the two rows
+specify the two degenerate up-fermion preparations \(U_i,U'_i\). The
+columns are the two chiral couplings. Apart from an external phase the
+same matrix occurs in both vertices: \[
+A_i=\begin{pmatrix}0&-p_i\\1&-r_i\end{pmatrix},\qquad
+C_{S,i}=\frac{g}{\sqrt2}A_i,\qquad
+C_{L,ij}=-g\sqrt{\frac{1+\delta_{ij}}{2}}\,A_i .
+\] These are the fixed-colour coefficients. The \(S\) vertex uses a
+colour alternating tensor, while \(L\) uses the identity. Contracting
+with normalized colour tensors gives factors \(\sqrt2\) and \(\sqrt3\).
+\textbf{For the same up-fermion preparation}, the ratio of matching
+nonzero reduced lepton to down-channel residues is therefore \[
+\frac{\mathcal R_{L,ij}}{\mathcal R_{S,i}}
+=\frac{3}{2}(1+\delta_{ij}).
+\] The diagonal prediction is 3 and the cross prediction is \(3/2\).
+This cancellation survives a common unitary change of the two up-fermion
+preparations. It does not survive selecting different unobserved
+rotations for each experiment.
+
+The crossed charged-lepton orientations have a further test. For the
+first up preparation the reduced right-chiral matrix is proportional to
+\((p_1,p_2)^t(p_1,p_2)\). It has rank one and its ratio of nonzero
+components is fixed by \(p_2/p_1=u_1/u_2\). Each cross channel has an
+invertible analytically continued spin Gram matrix for \(s d_j\ne0\).
+Some spin sums vanish by cancellation. The prediction is a polarized
+amplitude factorization and gives no real decay width. The poles lie
+below the indicated two-body thresholds.
+
+The other two quark vertices also survive. With \(U_i=\psi_3(U_i^+)\),
+\(D_i=\psi_2(D_i^-)\) and \(S=\lambda(S^+)\), the scalar partners are
+selected through the same fermion mass matrices. In units \(g/\sqrt2\)
+at fixed distinct colours the left and right coefficients for \(SD_i\),
+\(SU_i\), \(U_iD_i\) are \((1,0)\), \((1,-p_i)\), \((0,p_i)\) up to
+phase conventions. The first return scalar has squared overlap \(r_i^2\)
+with the selected conjugate up fermion, with its remaining strength in
+the other degenerate spinor. Thus \(r_i^2+p_i^2=1\) also relates a
+partner projection to a measured chiral amplitude. The interactions are
+gauge and supersymmetry vertices. A dynamical bound-state interpretation
+requires additional evidence.
+
+\subsection{5. Which states wind?}\label{which-states-wind}
+
+The circle construction for the freely acting model (see technical note
+\texttt{four-h-lift.md}) uses the heterotic shift \(V\) equal to \(1/2\)
+on the ten negative complex planes and zero elsewhere. The reflected
+oscillators and the translated circle keep the chosen projections. In an
+exceptional frame with signed weights \(\beta=(1,-1,0)\) on colour and
+\(\sigma=(1,-1)\) on the singlet pairs, the selected winding numbers are
+\[
+w(U_i^a)=\beta_a+\sigma_i,\quad
+w(D_i^a)=\beta_a-\sigma_i,\quad
+w(S_c)=\beta_c,\quad
+w(L_{ij})=\sigma_i+\sigma_j .
+\] A quark vertex with distinct colours conserves winding since
+\(\sum_a\beta_a=0\). The three lepton modes \(L_{11}, L_{12}, L_{22}\)
+have windings \(2,0,-2\) respectively. The lattice lift also transports
+momentum, the reflection and cocycles. Omitting winding would lose both
+diagonal channels. These numbers depend on the choice of circle
+coordinates. Only the full vertex with the transported probes is
+compared. The weakly coupled Type I calculation and the heterotic
+construction agree on the specified gauge action. Finite-coupling
+equivalence of the backgrounds and massive towers is an independent
+question.
+
+\subsection{6. What remains to identify}\label{what-remains-to-identify}
+
+\begin{itemize}
+\tightlist
+\item
+  The construction supplies a common set of interacting string modes.
+  The \(54\) counts gauge directions. Extra spin polarizations, neutral
+  currents, an off-diagonal charged vector and a sextet at the
+  down-channel mass remain. The theory is vectorlike.
+\item
+  A third, unpaired singlet direction can give a heavy up channel of
+  order \(m\). It also gives a nearby heavy down channel. No dynamics
+  here singles out the observed top quark. The choice of two active
+  singlet pairs was imposed.
+\item
+  With \(Q_A\) the three symmetric singlet labels carry unit charge. The
+  full pairing-map test (see technical note \texttt{cp-pair-map.md})
+  explains why this differs from realizing a threefold coloured \(+4/3\)
+  sector. The earlier \(+4/3\) string pole (see technical note
+  \texttt{heterotic.md}) belongs to its own charge assignment.
+\item
+  The same quark fields now enter both an alternating colour vertex and
+  a singlet vertex. The isolated states are perturbative string
+  excitations. A demonstration of physical compositeness would require a
+  normalized two-body overlap, gauge-invariant external probes,
+  suppression of the unwanted exchange channels, and a hierarchy stable
+  against the other allowed terms in the same vacuum.
+\end{itemize}
+
+A concrete discrimination is to measure the off-diagonal lepton pole and
+its residue before any fit to the lepton spectrum. A charge relabelling
+alone fixes neither. A later model must explain which of the relations
+persist when the degeneracies are lifted.
+
+\subsection{7. A hierarchy test independent of the Wilson
+angles}\label{a-hierarchy-test-independent-of-the-wilson-angles}
+
+The three roots in each quark vertex conserve the full internal
+momentum. Before imposing equal shifts, write the momentum vectors of
+the three legs in the two active directions as \[
+k_U=(d_i,a+b_i),\qquad k_D=(-d_i,a-b_i),\qquad k_S=(0,-2a).
+\] They sum to zero. At the gauge level the masses are their lengths.
+Every nonzero cubic of this kind therefore obeys all three mass triangle
+inequalities. With compact directions one may also minimize the lengths
+over the period lattice. The quotient distance obeys the same
+inequalities. Independently chosen excited levels need a new test.
+
+Assign the two up rows to \(u,c\) and the three down rows to \(d,s,b\)
+in any order. One of the triangles contains the bottom. Its other two
+sides are at most the charm and the strange masses. Direct matching at a
+common scale would require \(m_b\le m_c+m_s\), contrary to the
+\href{https://arxiv.org/pdf/2009.04851\#page=10}{full Standard Model row
+at the Z mass}. Similarly a top row fed by two ordinary down endpoints
+would require \(m_t\le2m_b\). This uses common running masses as a
+proposed matching prescription, without equating a confined quark to an
+asymptotic string pole.
+
+If a later matching mechanism changes each assigned mass by at most a
+fraction \(\epsilon\) of its reference value, the bottom triangle alone
+requires \[
+\epsilon \ge \frac{m_b-m_c-m_s}{m_b+m_c+m_s}.
+\] The new mechanism must alter the identification at leading order.
+Retuning only the flat holonomies cannot accomplish this. The target is
+a dynamical breaking or binding contribution that changes the masses
+while preserving a calculable projection of the two vertices.
+
+\end{document}
