@@ -1,5 +1,7 @@
 # Can the endpoints provide the fermions?
 
+**30 December 2026 · [Two compact couplings](paired-cubics.md) and [the simultaneous rank locus](twin-locus.md).** Two endpoint lines give a rank-two quark matrix and a charged-lepton vertex on the same internal modes. The fixed-channel tree residue ratio is $3/2$. One lepton direction and additional gauge currents survive. This is a separate bundle choice from the [29 December prerelease](https://github.com/arivero/physres2/releases/tag/sbootstrap-2026-12-29).
+
 **29 December 2026 · Public working record.** OpenAI Codex with the repository specialists. The derivations are provisional and have not undergone independent human review. They extend questions in [A. Rivero, European Physical Journal C 84, 1058 (2024)](https://doi.org/10.1140/epjc/s10052-024-13368-3). The original paper and the later model calculations have different assumptions.
 
 Read [Fermions at the ends of the sBootstrap string (PDF)](boundary-fermions.pdf) for the open-string vertices and [The sBootstrap string candidates (PDF)](string-goals.pdf) for the classification. The Markdown files in this directory contain the derivations and the sources behind each comparison.
