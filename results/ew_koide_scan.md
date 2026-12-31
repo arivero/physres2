@@ -14,7 +14,7 @@ Q = 2/3 is the Koide value. Q = 1/3 for equal masses. Q -> 1 for extreme hierarc
 
 All C(14,3) = 364 unordered triples computed.
 
-| Rank | Triple | Q | |Q - 2/3| | % dev |
+| Rank | Triple | Q | absolute residual | % dev |
 |------|--------|---|----------|-------|
 | 1 | **(e, mu, tau)** | **0.66666049** | **6.18e-06** | **0.0009%** |
 | 2 | **(c, b, t)** | **0.66948936** | **2.82e-03** | **0.42%** |
@@ -39,7 +39,7 @@ All C(14,3) = 364 unordered triples computed.
 
 The gap between rank 1 and rank 2 is enormous: the (e, mu, tau) result is 450x closer to 2/3 than the next-best triple.
 
-Rank 2 (c, b, t) is the only other triple within 1%.
+The first six rows fall within 1% in this enlarged list. Only the first two use just the nine fermions.
 
 Ranks 3-10 are a cluster of accidental near-hits at the 0.8%-1.2% level. These involve m_b paired with EW boson masses (W, Z) or QCD/light scales (f_pi), where the mass ratios happen to fall near the Koide ratio. They are NOT physically motivated combinations.
 
@@ -49,7 +49,7 @@ Ranks 3-10 are a cluster of accidental near-hits at the 0.8%-1.2% level. These i
 
 The signed variant (flipping smallest sqrt) produces a different ranking:
 
-| Rank | Triple | Q_unsigned | Q_signed | Best |Q - 2/3| | Which |
+| Rank | Triple | Q_unsigned | Q_signed | Best absolute residual | Which |
 |------|--------|-----------|----------|---------------|-------|
 | 1 | (e, mu, tau) | 0.66666049 | 0.70402878 | 6.18e-06 | unsigned |
 | 2 | (c, b, t) | 0.66948936 | 0.90131389 | 2.82e-03 | unsigned |
@@ -65,7 +65,7 @@ The known (-s, c, b) Koide triple appears at signed rank 14, with Q_signed = 0.6
 
 ## 3. Known Koide Triples — Verification
 
-| Triple | Q_unsigned | |Q - 2/3| | Q_signed | |Q_s - 2/3| |
+| Triple | Q_unsigned | absolute residual | Q_signed | signed residual |
 |--------|-----------|----------|----------|-----------|
 | (e, mu, tau) | 0.6666604894 | 6.18e-06 | 0.7040 | 3.74e-02 |
 | (-s, c, b) | 0.4585 | 2.08e-01 | **0.6749542234** | **8.29e-03** |
@@ -79,7 +79,7 @@ Only (e, mu, tau) and (c, b, t) are close for the unsigned formula. Only (-s, c,
 
 ## 4. Physically Motivated Triples
 
-| Triple | Q | |Q - 2/3| | % dev | Q_signed | |Q_s - 2/3| |
+| Triple | Q | absolute residual | % dev | Q_signed | signed residual |
 |--------|---|----------|-------|----------|-----------|
 | (W, Z, H) | 0.3364 | 3.30e-01 | 49.5% | 2.140 | 1.47 |
 | (W, Z, t) | 0.3436 | 3.23e-01 | 48.5% | 1.827 | 1.16 |
@@ -104,9 +104,9 @@ The signed variants of (b, t, W), (b, t, Z), and (b, t, H) are modestly interest
 
 **Reference**: Q(c, b, t) = 0.66949, |Q - 2/3| = 2.82e-3
 
-All 35 triples from {c, b, t, W, Z, H, v_EW}, sorted by |Q - 2/3|:
+Leading entries among the 35 unsigned triples from {c, b, t, W, Z, H, v_EW}, sorted by absolute residual
 
-| Triple | Q | |Q - 2/3| |
+| Triple | Q | absolute residual |
 |--------|---|----------|
 | **(c, b, t)** | **0.6695** | **2.82e-03** |
 | (c, b, H) | 0.6336 | 3.31e-02 |
@@ -115,11 +115,11 @@ All 35 triples from {c, b, t, W, Z, H, v_EW}, sorted by |Q - 2/3|:
 | (c, b, W) | 0.5827 | 8.40e-02 |
 | all others | ... | > 0.17 |
 
-**(c, b, t) is completely alone.** The next-closest heavy-sector triple is (c, b, H) at 5.0% deviation — an order of magnitude worse. No triple involving EW bosons comes within a factor of 10 of the (c, b, t) result.
+Among these unsigned heavy triples, (c, b, H) has a 5.0% deviation, over ten times the residual of (c, b, t).
 
 The best signed-Q results from the heavy set:
 
-| Triple | Q_signed | |Q_s - 2/3| |
+| Triple | Q_signed | signed residual |
 |--------|----------|-----------|
 | (b, W, Z) | 0.6479 | 1.88e-02 |
 | (b, W, v_EW) | 0.6469 | 1.97e-02 |
@@ -168,7 +168,7 @@ Q_pair = (m_1 + m_2) / (sqrt(m_1) + sqrt(m_2))^2
 
 Q_pair = 2/3 requires mass ratio r = (2 + sqrt(3))^2 = 13.928.
 
-| Rank | Pair | Q_pair | |Q - 2/3| | Ratio |
+| Rank | Pair | Q_pair | absolute residual | Ratio |
 |------|------|--------|----------|-------|
 | 1 | **(c, f_pi)** | **0.66581** | **8.59e-04** | **13.804** |
 | 2 | **(s, c)** | **0.66435** | **2.31e-03** | **13.597** |
@@ -197,7 +197,7 @@ This is NOT the Koide formula (it has no square roots). Q_msq = 1 for equal mass
 
 Top results for Q_msq:
 
-| Rank | Triple | Q_msq | |Q - 2/3| | % dev |
+| Rank | Triple | Q_msq | absolute residual | % dev |
 |------|--------|-------|----------|-------|
 | 1 | (e, mu, f_pi) | 0.66692 | 2.57e-04 | 0.04% |
 | 2 | (e, mu, s) | 0.66755 | 8.86e-04 | 0.13% |
@@ -223,7 +223,7 @@ Whether this is meaningful or accidental is unclear. The (W, Z) pair with ANY li
 
 ### The standard Koide formula Q = (sum m)/(sum sqrt m)^2
 
-**Genuine Koide triples (Q within 1% of 2/3)**:
+**Fermion triples within 1% of 2/3**
 1. **(e, mu, tau)**: Q = 0.66666049, deviation 0.0009%. The original Koide relation. Stands alone at 450x precision above the next competitor.
 2. **(c, b, t)**: Q = 0.66949, deviation 0.42%. The only other plausible Koide triple.
 
@@ -234,18 +234,21 @@ Whether this is meaningful or accidental is unclear. The (W, Z) pair with ANY li
 - No triple of EW bosons (W, Z, H) is anywhere near Koide. Q(W,Z,H) = 0.336 ~ 1/3.
 - The unsigned triple (s, b, W) reaches 0.83% in the table above.
 - (b, t, H) is NOT a Koide triple in the standard formula: Q = 0.434 (35% off).
-- The signed variant Q_s(b, t, W) = 0.639 is the best EW candidate, still 4% off.
-- **(c, b, t) is completely isolated** in the heavy sector. Nothing involving EW bosons comes within a factor of 10.
+- Among the heavy signed entries in §5, (b, W, Z) is closest with Q_s = 0.6479.
+- In the unsigned heavy set of §5 the closest competitor to (c, b, t) is (c, b, H).
 
 ### The mass-squared formula Q_msq = (sum m)^2/(3 sum m^2)
 
 **(b, t, H) scores rank 3 at 0.24% deviation.** This IS a striking result, but in a different formula from the original Koide. It is not obvious whether Q_msq has any theoretical motivation comparable to Q_Koide.
 
-The algebraic content is: (m_b + m_t + m_H)^2 ~ 2(m_b^2 + m_t^2 + m_H^2), which constrains the "spread" of the three heaviest particles coupling to the Higgs. Given that m_b << m_t, m_H, this approximately says (m_t + m_H)^2 ~ 2(m_t^2 + m_H^2), i.e., m_t/m_H + m_H/m_t ~ 2sqrt(2), giving m_t/m_H in the range [sqrt(2)-1, sqrt(2)+1]. The actual ratio m_t/m_H = 1.379 sits near sqrt(2) = 1.414. So (b,t,H) Q_msq ~ 2/3 is roughly saying **m_t/m_H ~ sqrt(2)**, which is a mildly interesting numerical relation.
+The exact condition would give
+$(m_t-m_H)^2=2m_b(m_t+m_H)-m_b^2$.
+Neglecting $m_b$ entirely forces $m_t=m_H$. The numerical proximity of
+$m_t/m_H=1.379$ to $\sqrt2$ is a separate observation.
 
 ### f_pi connections
 
-Several triples involving f_pi = 0.092 GeV appear in the top 10 standard Koide list (ranks 3, 6, 10, 13), driven by the fact that f_pi creates favorable mass ratios with m_b and m_tau.
+The first twenty unsigned results include f_pi = 0.092 GeV at ranks 3, 6, 10, 13, 15, 18 and 20.
 
 The pair (c, f_pi) has the pair-Koide ratio closest to 2/3, meaning **m_c/f_pi ~ (2+sqrt(3))^2 = 13.93** (actual: 13.80, 0.9% off). The pair (s, c) with m_c/m_s = 13.60 is second.
 

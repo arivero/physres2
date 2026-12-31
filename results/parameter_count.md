@@ -43,8 +43,7 @@ in the Koide formula.
 
 Note on scheme: R1 and R2 use MS-bar masses (m\_s at 2 GeV; m\_c at m\_c; m\_b
 at m\_b). R4 uses a mixed scheme (MS-bar for c,b; pole for t). The Q(c,b,t)
-evaluated at PDG values is 0.6693, which is 0.40% from 2/3. This is the known
-precision of the (c,b,t) Koide relation.
+evaluated at PDG values is 0.6693, which is 0.40% from 2/3. The comparison changes at a common scale. See the [running analysis](../paper_lagrangian.tex).
 
 ### Lepton masses (3 SM parameters)
 

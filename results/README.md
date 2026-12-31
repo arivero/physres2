@@ -141,3 +141,23 @@ their output paths before running them.
 
 The [charge-block generator](../calculations/supertrace_by_charge.py)
 writes its tracked file only with `--write`.
+
+### Where the earlier calculations belong
+
+The scripts remain at their original paths. A link identifies the
+calculation behind a note. Use the note for corrections and limitations.
+Older plotting scripts can also contain absolute image paths.
+
+| Result | Calculations |
+|---|---|
+| [Mass scans](ew_koide_scan.md) and [sampling](r2c_statistics.md) | [Signs](../sources/koide_scan.py), [electroweak list](../calculations/ew_koide_scan.py), [mass errors](../sources/r2a_errorprop.py), [fractions](../sources/r2c_statistics_v2.py), [pseudoscalars](../calculations/meson_koide_scan.py) |
+| [Iteration and grid](r2b_extended_chain.md) | [Chain](../sources/r2b_extended_chain.py), [reflection search](../sources/triplet_final.py), [grid catalogue](../sources/triplet_catalog.py) |
+| [Inversion](dual_koide.md) and [doubling](v0_doubling.md) | [Inverse fit](seesaw_mechanism.py), [staged seeds](staged_koide.py), [algebra](../calculations/v0_doubling_derivation.py) |
+| [Angle](bloom_dynamics.md) and [harmonics](cos9delta_derivation.md) | [Rotations](bloom_delta.py), [Yukawa coordinates](yukawa_koide.py), [Cartan](../calculations/cartan_koide_verification.py), [frozen signs](bloom_bion_potential.py), [equilibrium](../calculations/bloom_equilibrium.py), [determinant](../calculations/cos9delta_derivation.py), [phase residual](../calculations/z9_analysis_v2.py) |
+| [Pair labels](flavour_colour_matching.md) and [branching](so32_decomposition.md) | [Pauli test](../calculations/pauli_15_10bar.py), [Miyazawa](../calculations/miyazawa_q_operator.py), [six flavours](su6_branching.py), [orientifold](../calculations/orientifold_15vs10.py) |
+| [Pseudomodulus](pseudomodulus_cw.md) and [Kähler metric](complete_kahler.md) | [Corrected loop](pseudomodulus_cw.py), [precision values](../calculations/cw_refinements.py), [fixed-slice scan](pseudomodulus_vev.py), [earlier pole calculation](kahler_pole_potential.py), [monopoles](../calculations/monopole_kahler.py), [metric](../calculations/complete_kahler.py) |
+| [Mass chain](or_mass_relations.md) and [count](parameter_count.md) | [Charge table](layered_spectrum.py), [Cartan basis](../calculations/cartan_charge_fit.py) |
+| [Vacua and old spectra](combined_vacuum.md) | [Seesaw](vacuum_structure.py), [dynamical case](vacuum_stabilization.py), [fixed Yukawas](full_spectrum.py), [shifted point](nmssm_spectrum.py), [μ term](mu_term_analysis.py) |
+| [Mixing](ckm_perturbative.md) and [textures](cabibbo_oakes.md) | [Hessian](ckm_perturbative.py), [condensates](ckm_analytic.py), [fixed Higgs](ckm_full_min.py), [overlap](koide_ckm.py), [Cabibbo](cabibbo_oakes.py), [Fritzsch](../calculations/fritzsch_final.py) |
+| [Historical lepton and mesino comparisons](#pending-questions) | [Lepton sector](../calculations/lepton_sector_calc.py), [central block](../calculations/lepton_yukawa_calc.py), [single Yukawa](sqcd_yukawa_spectrum.py) |
+| [Pion-to-charm transfer](goldstino-pairs/README.md#one-sector-helicity-test) | [Single sector](../calculations/goldstino_width_transfer.py), [two sectors](goldstino-pairs/widths.py) |

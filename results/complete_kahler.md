@@ -319,7 +319,7 @@ K = \underbrace{\operatorname{Tr}(M^\dagger M) + |X|^2 + |B|^2 + |\bar{B}|^2 + |
 | |X|^2 | Canonical kinetic | Lagrange multiplier for det M |
 | |B|^2 + |B-bar|^2 | Canonical kinetic | Baryonic moduli |
 | |H|^2 | Canonical kinetic | Higgs field (EW sector) |
-| (zeta^2/Lambda^2) |sum s_k sqrt(M_k)|^2 | **NEW: bion correction** | Monopole-instanton pairs |
+| (zeta^2/Lambda^2) abs(sum s_k sqrt(M_k))^2 | **NEW: bion correction** | Monopole-instanton pairs |
 
 ### Properties of K_bion
 
