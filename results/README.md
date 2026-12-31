@@ -18,6 +18,7 @@ unless a later comparison says otherwise.
 | Which pair defines the seed? | [Charge doubling](v0_doubling.md), [Cartan rotation and sign choices](bloom_dynamics.md), [determinant harmonics](cos9delta_derivation.md). The physical angular potential is open in [#30](https://github.com/arivero/physres2/issues/30). |
 | What do the numerical comparisons establish? | [Audit of the March numbers](numerical_audit.md), [Casimir equation and 582 alternatives](casimir_analysis.md), [cone and Casimir comparison](#closed-routes). The sub-percent uniqueness claim conflicts with the scan's own two alternatives. |
 | Can a symmetry protect the relation? | [Sextic potential](sextic-nonet/README.md), [exchange symmetry and threshold sign](exchange-readout/README.md), [scalar frame and weak-current moment](null-frame/README.md), [spectral resolution](null-frame/spectral-resolution.md). |
+| What distinguishes equal reflected spectra? | [Integer root counts, kinetic normalization and light-mode weight](flavour_colour_matching.md#endpoint-multiplicities-and-the-physical-metric), [charged-current interference after removing the CKM phase](flavour_colour_matching.md#closing-the-charged-current-rectangle). The microscopic matching is open in [#21](https://github.com/arivero/physres2/issues/21). |
 | Which shifts preserve the spectrum? | [Soft breaking and signed exceptions](koide-review/README.md), [rank-two baryonic vacuum](nonet_baryon_branch.md), [local operators in a fold](fold-response/paper.md). |
 | Which assumptions came from the original proposal? | [Unfolding input](unfolding_input.md), [coordination notes](../coordination2.md), [March authorship and decisions](../notes.md#origin-of-the-march-sections). |
 
@@ -81,6 +82,7 @@ and [strings](porter-review/checks/strings.md).
 |---|---|---|
 | CKM angles from the rotation between the Koide triples (−s,c,b) and (c,b,t) | With the March masses the rotation is 33.28° and gives \|V_us\| = \|V_cb\| = 0.262 and \|V_ub\| = 0.371, against 0.224, 0.042 and 0.0039. The roots √(m_s/m_b) = 0.149 and √(m_d/m_b) = 0.033 also miss. | [koide_ckm.md](https://github.com/arivero/physres2/blob/cee6c0c2f8be3c098d5b985accf89460e85ba373/results/koide_ckm.md#L80-L153) |
 | A common geometry for the Koide cone and the Casimir equation | The roots at s = 1/2, 1, 3/2 are 0.5687, 0.7321 and 0.8205. They miss 2/3 for every choice of signs, taken as masses or as square roots. The fields are Q(√3) and Q(√3,√19). | [r3e_geometric.md](https://github.com/arivero/physres2/blob/cee6c0c2f8be3c098d5b985accf89460e85ba373/results/r3e_geometric.md) |
+| Obtaining the three-row Gram pair directly from the endpoint tree or the inverse exchange branch | Identifying the u and c coordinates with four equal kinetic terms and unit edge weights gives metric diag(1,2,1) and quotient 49/81. The rank-two link is singular, while nonzero inverse matching requires both exchange links invertible. | [Metric and branch calculation](https://github.com/arivero/physres2/blob/04aa1c1cde48d23e3b8505b84aed1ff632656adf/results/flavour_colour_matching.md#L98-L130) |
 
 ## Pending questions
 
