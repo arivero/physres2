@@ -6,6 +6,7 @@ question of how many free parameters remain after all Koide + Oakes
 constraints are imposed.
 """
 
+from pathlib import Path
 import numpy as np
 
 # ── PDG masses (MeV) ──────────────────────────────────────────────────────────
@@ -699,7 +700,9 @@ md(f"   are mixed (up+down type), suggesting the Koide structure is fundamentall
 md(f"   with CKM mixing.")
 
 report = "\n".join(lines)
-with open("/home/codexssh/phys3/results/cabibbo_oakes.md", "w") as f:
+report_path = Path(__file__).resolve().parents[1] / "tmp" / "reports" / "cabibbo_oakes.md"
+report_path.parent.mkdir(parents=True, exist_ok=True)
+with report_path.open("w", encoding="utf-8") as f:
     f.write(report)
 
-print(f"\n\nMarkdown report written to /home/codexssh/phys3/results/cabibbo_oakes.md")
+print(f"\n\nMarkdown report written to {report_path}")

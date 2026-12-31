@@ -20,6 +20,7 @@ This script computes:
 5. Numerical verification of the Koide condition on Yukawa couplings
 """
 
+from pathlib import Path
 import numpy as np
 
 # ---------------------------------------------------------------------------
@@ -781,7 +782,9 @@ md(f"   which is O(1) as expected. The full range spans y_e = {results[0]['y'][0
 md(f"   to y_t = {results[2]['y'][2]:.4f}, a hierarchy of {results[2]['y'][2]/results[0]['y'][0]:.0e}.")
 
 report = "\n".join(lines)
-with open("/home/codexssh/phys3/results/yukawa_koide.md", "w") as f:
+report_path = Path(__file__).resolve().parents[1] / "tmp" / "reports" / "yukawa_koide.md"
+report_path.parent.mkdir(parents=True, exist_ok=True)
+with report_path.open("w", encoding="utf-8") as f:
     f.write(report)
 
-print("\n\nMarkdown report written to /home/codexssh/phys3/results/yukawa_koide.md")
+print(f"\n\nMarkdown report written to {report_path}")

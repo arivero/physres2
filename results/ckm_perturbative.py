@@ -20,6 +20,7 @@ F_X ~ epsilon^2 is itself quadratic. This creates a subtle contribution
 to the Hessian via the term 2 F_X * d^2 F_X / (d eps d eps').
 """
 
+from pathlib import Path
 import numpy as np
 from scipy.optimize import minimize
 from scipy.linalg import svd
@@ -927,11 +928,13 @@ md(f"6. The Oakes relation |V_us| = sqrt(m_d/m_s) = {oakes:.4f} (PDG: 0.2243)")
 md("   connects quark mass ratios to the Cabibbo angle without off-diagonal VEVs.")
 
 report = "\n".join(lines)
-with open("/home/codexssh/phys3/results/ckm_perturbative.md", "w") as f:
+report_path = Path(__file__).resolve().parents[1] / "tmp" / "reports" / "ckm_perturbative.md"
+report_path.parent.mkdir(parents=True, exist_ok=True)
+with report_path.open("w", encoding="utf-8") as f:
     f.write(report)
 
 print()
 print("=" * 70)
-print("Markdown report written to /home/codexssh/phys3/results/ckm_perturbative.md")
-print("Script: /home/codexssh/phys3/results/ckm_perturbative.py")
+print(f"Markdown report written to {report_path}")
+print(f"Script: {__file__}")
 print("=" * 70)

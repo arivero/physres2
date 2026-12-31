@@ -12,6 +12,7 @@ Under SU(3)_color × SU(2)_L, the 5 of SU(5) → (3,1) ⊕ (1,2).
 But here SU(5) is FLAVOR, not GUT. All five quarks are color triplets.
 """
 
+from pathlib import Path
 import itertools
 from collections import defaultdict
 
@@ -611,7 +612,7 @@ representation constraint arises differently.
 
 output = """# Pauli Exclusion and the 15 vs 10-bar of SU(5) Flavor
 
-**Historical calculation.** The [charge and Pauli matching note](flavour_colour_matching.md#which-scalar-pair-can-pass-the-generation-count) corrects the flavour convention and the mixed-flavour discussion below. For fundamental quarks the antisymmetric pair is a $\\mathbf{10}$. Its local operator obeys $O_{ij}=-O_{ji}$ for different flavours as well.
+**Historical calculation.** The [charge and Pauli matching note](../../results/flavour_colour_matching.md#which-scalar-pair-can-pass-the-generation-count) corrects the flavour convention and the mixed-flavour discussion below. For fundamental quarks the antisymmetric pair is a $\\mathbf{10}$. Its local operator obeys $O_{ij}=-O_{ji}$ for different flavours as well.
 
 ## Setup
 
@@ -735,9 +736,11 @@ subgroup, or in a theory where the "composites" are fundamental fields of a dual
 description that are not subject to the same antisymmetrization).
 """
 
-with open("/home/codexssh/phys3/results/pauli_15_10bar.md", "w") as f:
+report_path = Path(__file__).resolve().parents[1] / "tmp" / "reports" / "pauli_15_10bar.md"
+report_path.parent.mkdir(parents=True, exist_ok=True)
+with report_path.open("w", encoding="utf-8") as f:
     f.write(output)
 
 print("\n" + "=" * 70)
-print("Results written to results/pauli_15_10bar.md")
+print(f"Results written to {report_path}")
 print("=" * 70)

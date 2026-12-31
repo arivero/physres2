@@ -17,6 +17,7 @@ and off-diagonal meson alternative.
 Pure linear algebra / superpotential eigenvalue computation.
 """
 
+from pathlib import Path
 import numpy as np
 from numpy.linalg import eigh, eigvalsh, eigvals, det, inv
 
@@ -802,7 +803,8 @@ md.append("   the down-type quarks (d, s, b), not the light quarks (u, d, s).")
 md.append("")
 
 md_text = "\n".join(md) + "\n"
-md_path = "/home/codexssh/phys3/results/lepton_yukawa.md"
-with open(md_path, "w") as f:
+md_path = Path(__file__).resolve().parents[1] / "tmp" / "reports" / "lepton_yukawa.md"
+md_path.parent.mkdir(parents=True, exist_ok=True)
+with md_path.open("w", encoding="utf-8") as f:
     f.write(md_text)
 p(f"\n[Markdown summary written to {md_path}]")

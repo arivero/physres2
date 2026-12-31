@@ -10,6 +10,7 @@ GST/Weinberg-Oakes relation for the Cabibbo angle.
 All numerical results verified to machine precision.
 """
 
+from pathlib import Path
 import numpy as np
 from scipy.optimize import brentq
 from scipy.linalg import svd
@@ -726,12 +727,14 @@ md("7. GST requires left-right asymmetric condensate (M^d_s != M^s_d),")
 md(f"   specifically beta/alpha ~ {beta_gst:.4f}, disfavored by potential minimization.")
 
 report = "\n".join(lines)
-with open("/home/codexssh/phys3/results/ckm_analytic.md", "w") as f:
+report_path = Path(__file__).resolve().parents[1] / "tmp" / "reports" / "ckm_analytic.md"
+report_path.parent.mkdir(parents=True, exist_ok=True)
+with report_path.open("w", encoding="utf-8") as f:
     f.write(report)
 
 print()
 print("=" * 80)
 print("  Output files:")
-print("    Script: /home/codexssh/phys3/results/ckm_analytic.py")
-print("    Report: /home/codexssh/phys3/results/ckm_analytic.md")
+print(f"    Script: {__file__}")
+print(f"    Report: {report_path}")
 print("=" * 80)

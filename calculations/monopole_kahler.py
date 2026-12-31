@@ -11,6 +11,7 @@ D) Effective potential stationarity analysis
 E) Monopole action and fugacity at confinement scale
 """
 
+from pathlib import Path
 import numpy as np
 from scipy.optimize import fsolve
 
@@ -308,7 +309,9 @@ out("   the coupling lambda_3 = -4*lambda_2 that enforces v_0-doubling at the mi
 out()
 
 # Write to file
-with open("/home/codexssh/phys3/results/monopole_kahler.md", "w") as f:
+report_path = Path(__file__).resolve().parents[1] / "tmp" / "reports" / "monopole_kahler.md"
+report_path.parent.mkdir(parents=True, exist_ok=True)
+with report_path.open("w", encoding="utf-8") as f:
     f.write("\n".join(output_lines) + "\n")
 
-print("\n--- Output saved to results/monopole_kahler.md ---")
+print(f"\n--- Output saved to {report_path} ---")

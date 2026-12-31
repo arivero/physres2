@@ -8,10 +8,10 @@ Q = (m1 + m2 + m3) / (s1*sqrt(m1) + s2*sqrt(m2) + s3*sqrt(m3))^2
 PDG 2024 pseudoscalar meson masses in MeV.
 """
 
+from pathlib import Path
 import itertools
 import math
 import random
-import os
 
 # PDG 2024 pseudoscalar meson masses (MeV)
 MESONS = {
@@ -289,9 +289,9 @@ def main():
     L.append("")
 
     # Write
-    outpath = "/home/codexssh/phys3/results/meson_koide_scan.md"
-    os.makedirs(os.path.dirname(outpath), exist_ok=True)
-    with open(outpath, 'w') as f:
+    outpath = Path(__file__).resolve().parents[1] / "tmp" / "reports" / "meson_koide_lookaround.md"
+    outpath.parent.mkdir(parents=True, exist_ok=True)
+    with outpath.open("w", encoding="utf-8") as f:
         f.write('\n'.join(L) + '\n')
 
     print(f"Report written to {outpath}")

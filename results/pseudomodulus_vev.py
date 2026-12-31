@@ -7,6 +7,7 @@ and its deformations for the O'Raifeartaigh superpotential.
 W = f*Phi0 + m*Phi1*Phi2 + g*Phi0*Phi1^2
 """
 
+from pathlib import Path
 import numpy as np
 from scipy import optimize
 import warnings
@@ -1468,7 +1469,8 @@ if __name__ == "__main__":
     print("\nGenerating markdown report...")
     report = generate_markdown_report(results)
 
-    md_path = "/home/codexssh/phys3/results/pseudomodulus_vev.md"
-    with open(md_path, "w") as f:
+    md_path = Path(__file__).resolve().parents[1] / "tmp" / "reports" / "pseudomodulus_vev.md"
+    md_path.parent.mkdir(parents=True, exist_ok=True)
+    with md_path.open("w", encoding="utf-8") as f:
         f.write(report)
     print(f"Report written to {md_path}")

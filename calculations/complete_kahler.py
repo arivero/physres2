@@ -11,6 +11,7 @@ Computes:
 5. LaTeX-ready form of the full Kahler potential
 """
 
+from pathlib import Path
 import numpy as np
 from numpy.linalg import inv
 
@@ -728,7 +729,9 @@ out()
 # Write output
 # ═══════════════════════════════════════════════════════════════════
 
-with open("/home/codexssh/phys3/results/complete_kahler.md", "w") as f:
+report_path = Path(__file__).resolve().parents[1] / "tmp" / "reports" / "complete_kahler.md"
+report_path.parent.mkdir(parents=True, exist_ok=True)
+with report_path.open("w", encoding="utf-8") as f:
     f.write("\n".join(output_lines) + "\n")
 
-print("\n--- Output saved to results/complete_kahler.md ---")
+print(f"\n--- Output saved to {report_path} ---")

@@ -3,6 +3,7 @@ Mixing matrix from overlapping Koide mass triples.
 Pure computation — no theory labels.
 """
 
+from pathlib import Path
 import numpy as np
 from scipy.optimize import minimize_scalar
 import itertools
@@ -535,7 +536,9 @@ md("   No construction based solely on Koide phase parameters reproduces")
 md("   |V_cb| or |V_ub| at the correct magnitude.")
 
 report = "\n".join(lines)
-with open("/home/codexssh/phys3/results/koide_ckm.md", "w") as f:
+report_path = Path(__file__).resolve().parents[1] / "tmp" / "reports" / "koide_ckm.md"
+report_path.parent.mkdir(parents=True, exist_ok=True)
+with report_path.open("w", encoding="utf-8") as f:
     f.write(report)
 
-print("\n\nMarkdown report written to /home/codexssh/phys3/results/koide_ckm.md")
+print(f"\n\nMarkdown report written to {report_path}")

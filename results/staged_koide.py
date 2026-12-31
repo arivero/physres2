@@ -34,6 +34,7 @@ v0-doubling (per v0_doubling.md):
     Ratio v0(full)/v0(seed) — reported as ~2 for the quark bloom.
 """
 
+from pathlib import Path
 import numpy as np
 from scipy.optimize import brentq, minimize_scalar
 from itertools import permutations as _perms
@@ -710,8 +711,9 @@ def main():
         p(f"  k={k}: {frac} pi  (5/4 - {k}*2/3 mod 1 = {frac:.10f})")
 
     text = "".join(out)
-    md_path = "/home/codexssh/phys3/results/staged_koide.md"
-    with open(md_path, "w") as fh:
+    md_path = Path(__file__).resolve().parents[1] / "tmp" / "reports" / "staged_koide.md"
+    md_path.parent.mkdir(parents=True, exist_ok=True)
+    with md_path.open("w", encoding="utf-8") as fh:
         fh.write(text)
     print(f"\n[Written to {md_path}]")
 

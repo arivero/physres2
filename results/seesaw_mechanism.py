@@ -18,6 +18,7 @@ This script investigates:
   7. Compatibility test: dual Koide vs v0-doubling predictions for m_b
 """
 
+from pathlib import Path
 import numpy as np
 from scipy.optimize import brentq, minimize_scalar
 
@@ -946,8 +947,9 @@ md_lines.append("   for the dual Koide: if SQCD confines with N_f = 3 down-type 
 md_lines.append("   the meson VEVs automatically produce the inverted spectrum.")
 
 md_text = "\n".join(md_lines) + "\n"
-md_path = "/home/codexssh/phys3/results/seesaw_mechanism.md"
-with open(md_path, "w") as f:
+md_path = Path(__file__).resolve().parents[1] / "tmp" / "reports" / "seesaw_mechanism.md"
+md_path.parent.mkdir(parents=True, exist_ok=True)
+with md_path.open("w", encoding="utf-8") as f:
     f.write(md_text)
 
 print(f"\n[Markdown summary written to {md_path}]")

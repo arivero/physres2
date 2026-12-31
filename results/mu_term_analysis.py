@@ -17,6 +17,7 @@ This script computes:
   7. Summary of physical (in)dependence on the field redefinition
 """
 
+from pathlib import Path
 import numpy as np
 
 # =========================================================================
@@ -758,8 +759,9 @@ md.append(f"| y_b | {y_b:.10f} |")
 md.append("")
 
 md_text = "\n".join(md) + "\n"
-md_path = "/home/codexssh/phys3/results/mu_term_analysis.md"
-with open(md_path, "w") as f:
+md_path = Path(__file__).resolve().parents[1] / "tmp" / "reports" / "mu_term_analysis.md"
+md_path.parent.mkdir(parents=True, exist_ok=True)
+with md_path.open("w", encoding="utf-8") as f:
     f.write(md_text)
 
 print(f"\n[Markdown written to {md_path}]")

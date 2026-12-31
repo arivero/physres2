@@ -7,6 +7,7 @@ Part 3: Dimension checks
 Part 4: Interesting features
 """
 
+from pathlib import Path
 from itertools import combinations
 from collections import defaultdict
 
@@ -608,7 +609,9 @@ output = "\n".join(md_lines)
 print(output)
 
 # Save
-with open("/home/codexssh/phys3/results/su6_branching.md", "w") as f:
+report_path = Path(__file__).resolve().parents[1] / "tmp" / "reports" / "su6_branching.md"
+report_path.parent.mkdir(parents=True, exist_ok=True)
+with report_path.open("w", encoding="utf-8") as f:
     f.write(output)
 
-print("\n\n[Script complete. Results written to su6_branching.md]")
+print(f"\n\n[Script complete. Results written to {report_path}]")
