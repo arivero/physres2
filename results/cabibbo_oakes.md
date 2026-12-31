@@ -71,8 +71,9 @@ Given sin(theta_C) = 0.2257, what m_d/m_s does Oakes predict?
 | (m_c, m_b, m_t) | 0.669489 | +0.002823 | +0.423% |
 
 **Observation**: None of the light-quark triples (u,d,s) come close to Q = 2/3.
-The best is Q(m_u, m_d, m_s) = 0.5670 (unsigned), -14.9% off.
-For comparison, the established triples deviate by <1%.
+The unsigned $(u,d,s)$ gives $Q=0.5670$, 14.9% low.
+The signed $(-u,s,c)$ in the wider table is closer at 6.617% high.
+The reference $(-s,c,b)$ differs by 1.243%.
 
 ## Part 4: Koide Predicts m_u from (u, c, t) Triple
 
@@ -144,7 +145,7 @@ So this last constraint is hypothetical, not empirical.
 
 ## Part 7: Alternative Oakes Relations
 
-| Relation | Formula | Value | theta_C (deg) | |V_us| | Dev from PDG |
+| Relation | Formula | Value | theta_C (deg) | Magnitude of V_us | Dev from PDG |
 |----------|---------|-------|---------------|--------|-------------|
 | Weinberg-Oakes | tan(tC) = sqrt(m_d/m_s) | 0.223607 | 12.6044 | 0.218218 | -3.315% |
 | Gatto-Sartori-Tonin | sin(tC) = sqrt(m_d/m_s) | 0.223607 | 12.9210 | 0.223607 | -0.927% |
@@ -204,3 +205,50 @@ So this last constraint is hypothetical, not empirical.
    relations. This is consistent with the observation that ALL Koide triples near Q = 2/3
    are mixed (up+down type), suggesting the Koide structure is fundamentally intertwined
    with CKM mixing.
+
+## What the March comparison tests
+
+The [phase calculation](../calculations/fritzsch_final.py) uses the
+leading expression
+$$
+ |V_{us}|^2=a^2+b^2-2ab\cos\phi,\qquad
+ a=\sqrt{m_d/m_s},\quad b=\sqrt{m_u/m_c}.
+$$
+With $a=0.2236,b=0.0412$ the **modulus** ranges from 0.1824 to 0.2648.
+The separate benchmark 0.2243 gives $\phi\simeq86^\circ$. At
+$\phi=\pi/2$ it gives 0.2274. See the [complete diagonalization](fritzsch_seesaw.md).
+
+At leading chiral order $m_\pi^2=2\hat m B_0$ and
+$m_K^2=(\hat m+m_s)B_0$. With exact isospin, replace $m_d$ by
+$\hat m=(m_u+m_d)/2$. The sine estimate becomes
+$m_\pi/\sqrt{2m_K^2-m_\pi^2}\simeq0.204$ for 139.57 and 493.68 MeV.
+This uses a light-quark average in place of the individual down mass.
+
+On a hypothetical exact down-sector cone put $\delta=3\pi/4+\epsilon$.
+The ratio of absolute roots is
+$$
+ \frac{|1+\sqrt2\cos\delta|}{|1+\sqrt2\cos(\delta+2\pi/3)|}
+ =\frac{3+\sqrt3}{3}|\epsilon|+O(\epsilon^2).
+$$
+Near the seed the full ratio 0.224 is reached on two sides, near
+$+0.259$ and $-0.106$ radians. The measured-input down triple in this
+note has $Q=0.731$, so this is a geometric illustration.
+
+### Dated test and trial count
+
+The [4 March 2026 proposal](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/brainstorm_r13.md#L149-L155)
+inverted the sine form with 0.2257 and $m_s=93.4$ MeV to get
+$m_d\simeq4.76$ MeV (recorded as 4.759). A separate lattice mass ratio
+can test $m_d/m_s=\sin^2\theta_C$. Feeding in the angle uses it as an
+input. The competing dual inference is tracked in
+[issue 34](https://github.com/arivero/physres2/issues/34).
+
+The [exploratory look-elsewhere calculation](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/brainstorm_r15.md#L72-L116)
+used the three ratios of $u,d,s$, their square and cube roots and
+additional mixed products, estimating 15 candidates. The five targets
+were the moduli of $V_{us},V_{cb},V_{ub}$, the weak mixing parameter
+and $J$. Taking 75 independent trials with a per-trial chance of
+0.01 or 0.02 gives $1-(1-p)^{75}=0.529$ or 0.780. This is a sensitivity
+example. The candidate count, the null distribution and independence
+were assumed. It cannot assign an accidental-match probability to the
+historical GST relation of 1968.

@@ -2,16 +2,18 @@
 
 ## Framework relations
 
-Five algebraic relations derived from the SUSY Lagrangian (O'Raifeartaigh
-superpotential + bion Kahler + Yukawa eigenvalue constraint + Oakes texture):
+This is the March five-relation **conditional** count. It counts
+coordinates left after imposing constraints on the charged observables.
+A mechanism that derives those constraints would need its own input
+budget. The original measurements below keep their March values.
 
-| Label | Relation | Origin in Lagrangian |
+| Label | Relation | Assumption |
 |-------|----------|---------------------|
-| R1 | m\_c / m\_s = (2+sqrt3)^2 = 13.928 | O'Raifeartaigh seed (quark SU(3) sector), metastable vacuum gv/m = sqrt3 |
-| R2 | sqrt(m\_b) = 3 sqrt(m\_s) + sqrt(m\_c) | Bion Kahler correction (v\_0-doubling) |
-| R3 | (m\_e + m\_mu + m\_tau) / (sqrt(m\_e) + sqrt(m\_mu) + sqrt(m\_tau))^2 = 2/3 | O'Raifeartaigh seed + bloom (lepton SU(2) sector) |
+| R1 | m\_c / m\_s = (2+sqrt3)^2 = 13.928 | O'Raifeartaigh seed (quark SU(3) sector), imposed gv/m = sqrt3 |
+| R2 | sqrt(m\_b) = 3 sqrt(m\_s) + sqrt(m\_c) | Assume charge doubling |
+| R3 | (m\_e + m\_mu + m\_tau) / (sqrt(m\_e) + sqrt(m\_mu) + sqrt(m\_tau))^2 = 2/3 | Assume the charged-lepton cone |
 | R4 | (m\_c + m\_b + m\_t) / (sqrt(m\_c) + sqrt(m\_b) + sqrt(m\_t))^2 = 2/3 | Yukawa eigenvalue constraint at tan beta = 1 |
-| R5 | sin theta\_12 = sqrt(m\_d / m\_s) | Oakes/GST relation from Fritzsch texture |
+| R5 | sin theta\_12 = sqrt(m\_d / m\_s) | Assume GST in its sine form |
 
 Independence: R1 introduces m\_c; R2 introduces m\_b; R4 introduces m\_t; R3
 involves only lepton masses; R5 introduces theta\_12. Each equation brings
@@ -124,20 +126,46 @@ In this framework, the Lagrangian parameters are:
 | Lambda\_q | Confining scale of quark SU(3) sector |
 | Lambda\_l | Confining scale of lepton SU(2) sector |
 | m (quark sector) | O'Raifeartaigh mass parameter |
-| g (quark sector) | O'Raifeartaigh coupling (gv/m = sqrt3 at metastable vacuum) |
+| g (quark sector) | O'Raifeartaigh coupling (gv/m = sqrt3 imposed) |
 | m (lepton sector) | O'Raifeartaigh mass parameter |
 | g (lepton sector) | O'Raifeartaigh coupling |
 | c\_bion | Bion Kahler coefficient |
 | tan beta | Ratio of MSSM Higgs vevs (= 1 if constrained) |
 
-The ratio gv/m = sqrt3 is NOT a tuned parameter -- it is the location of the
-metastable vacuum of the O'Raifeartaigh model. The Koide relation Q = 2/3
-follows algebraically from this vacuum. The v\_0-doubling coefficient (3 in
-sqrt(m\_b) = 3 sqrt(m\_s) + sqrt(m\_c)) follows from the bion Kahler correction
-with specific coefficient.
+The [one-loop calculation](pseudomodulus_cw.md) places the
+minimum at zero in the minimal model. The [doubling potential](complete_kahler.md)
+requires a specified ratio of coefficients. The parameter list here
+alone supplies no map from eight Lagrangian inputs to the eight
+remaining observables.
 
-The point: 5 of the 13 SM parameters are not free parameters in this framework.
-They are algebraic consequences of the Lagrangian structure.
+## Comparing the counts
+
+| Scope | Inputs retained | Assumptions |
+|---|---:|---|
+| Quarks and CKM, ten observables | 7 | R1, R2 and R5. The top mass remains free. |
+| Same scope with model inputs | 9 | Count an independent $\Lambda$ and fitted $c=-1/12$ as well. If the scale is supplied by QCD, this gives 8. |
+| Charged fermions and CKM, thirteen observables | 8 | All five relations above, including the heavy-quark and lepton triples. |
+| [Seven-relation budget](../paper_lagrangian.tex) | 6 | Add the approximate isospin seed and inverse down relation as exact constraints on a selected branch. The two light inputs $m_d,m_s$ must then be solved together. |
+
+The [round 17 comparison](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/brainstorm_r17.md#L266-L302)
+also ranged from 9 to 13 by adding one to three lepton inputs and one
+to three extra assumptions ($\Lambda,c,\tan\beta$) to the seven.
+Its lower end assumes an independently fixed lepton phase.
+The [working record](../notes.md#origin-of-the-march-sections) explains
+the choice made in that round. The counts neither establish a vacuum
+nor measure the number of experimentally confirmed predictions.
+
+### Diagonal charge fit
+
+The [Cartan fit](../calculations/cartan_charge_fit.py) expands five
+signed mass roots in four independent traceless diagonal generators
+and the identity. Five basis coefficients can fit any five entries.
+For positive signs the reported coefficients were
+$(-21.24,-41.79,-54.85,-41.93,22.72)$ in the March convention.
+The two extra abelian charges $U(1)_A,U(1)_C$ are constant within
+one fundamental. With only $H_3,H_4$ and the constant, the best
+reported signs $(-u,-d,+s,+c,-b)$ gave RMS $2.28\sqrt{\rm MeV}$.
+The coincident heavy residuals depend on the basis choice.
 
 
 ## Observed but not yet derived (potential further reductions)
@@ -145,7 +173,7 @@ They are algebraic consequences of the Lagrangian structure.
 | Relation | Status | If derived, saves |
 |----------|--------|-------------------|
 | Dual Koide: Q(1/m\_d, 1/m\_s, 1/m\_b) = 2/3 | 0.22% from exact; predicts m\_d = 4.60 MeV (PDG: 4.67, 1.4% off) | 1 parameter (m\_d) |
-| delta\_0 mod 2pi/3 = 2/9 | 35 ppm; 3.1 sigma with look-elsewhere | 1 parameter (connects delta to rational) |
+| delta\_0 mod 2pi/3 = 2/9 | 33.3 ppm with the March inputs, 3.1 sigma for the specified fraction search | 1 parameter (connects delta to rational) |
 
 If the dual Koide is derived from a Seiberg-dual seesaw in the down sector,
 the free parameter count drops to 7. The m\_d -> m\_s -> m\_c -> m\_b -> m\_t
@@ -172,7 +200,7 @@ Let x = sqrt(m\_t), A = sqrt(m\_c) + sqrt(m\_b) = 35.707 + 64.653 = 100.360.
 
 (The negative root gives x = -9.2, rejected.)
 
-Cross-check: Q(1275, 4180, 168628) = 178083/267084 = 2/3. Exact.
+The positive root enforces $Q=2/3$ before rounding.
 
 **Result: m\_t = 168628 MeV from PDG (m\_c, m\_b). Deviation from PDG m\_t(pole) = -2.4%.**
 

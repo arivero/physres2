@@ -64,49 +64,47 @@ Comparing directly:
 
     **lambda_NMSSM = lambda_hat = lambda_0 / Lambda^4**
 
-The tree-level Higgs mass at tan beta = 1 is:
+## Part (d). Size of the discrepancy
 
-    m_h^2 = lambda_NMSSM^2 v^2 = lambda_hat^2 v^2
+With $v=246220$ MeV and $\tan\beta=1$ the tree relation used in the
+[Higgs calculation](higgs_potential.md) is $m_h^2=\lambda_S^2v^2/2$.
+Thus $m_h=125400$ MeV requires $\lambda_S\simeq0.72$.
+The [positive diagonal branch](combined_vacuum.md) instead requires
+$\hat\lambda<2\Lambda^2/v^2=2.97\times10^{-6}$ for a positive coupling
+and the stated sign of the Higgs product. Identifying the two needs a
+factor $2.4\times10^5$. The competing root-paper convention is tracked
+in [issue 34](https://github.com/arivero/physres2/issues/34).
 
+### Independent check from the effective μ term
 
-## Part (d): Numerical evaluation
+On the unshifted branch $C=\Lambda^2(m_um_dm_s)^{1/3}$,
+$X_0=-C/\Lambda^6$ and
+$$
+ X_c=\Lambda^4 X_0=-C/\Lambda^2=-(m_um_dm_s)^{1/3}=-9.803305\ {\rm MeV}.
+$$
+With $\Lambda=300$ MeV the linear term in $W$ is $-90000 X_c$ in
+MeV units. Coupling this value to the Higgs with strength 0.72
+would give $\mu_{\rm eff}=-7.058379$ MeV, about four orders of
+magnitude below 100 GeV. This [size check](mu_term_analysis.py)
+does not assume that the unshifted point solves the coupled system.
 
-**Step 1: lambda_NMSSM from the Higgs mass.**
+Possible changes are a very large coupling, a separate source of $\mu$,
+an independent singlet or a different SQCD phase. Even allowing the
+hypothetical $|F_{X_c}|=\lambda v^2/2=2.18\times10^{10}$ MeV$^2$ as
+the sole source in a Giudice–Masiero estimate, $|\mu|=\kappa|F_{X_c}|/M$
+at $M=1.22\times10^{22}$ MeV requires $\kappa\simeq5.6\times10^{16}$
+for 100 GeV. The multiplier has no such independent auxiliary source.
 
-    m_h = lambda_NMSSM . v . |sin(2 beta)|
-
-At tan beta = 1, sin(2 beta) = 1, so:
-
-    lambda_NMSSM = m_h / v = 125400 / 246220 = 0.5093
-
-**Step 2: lambda_hat.**
-
-    lambda_hat = lambda_NMSSM = 0.5093
-
-This is just a restatement: lambda_hat IS lambda_NMSSM.
-
-**Step 3: Consistency check.**
-
-The constraint for positive meson VEVs requires lambda_hat < 2.97 x 10^{-6}.
-
-We need lambda_hat = 0.5093.
-
-    **0.5093 >> 2.97 x 10^{-6} by a factor of 1.7 x 10^5**
-
-This is a spectacular failure: the Higgs mass demands a coupling that is five orders of magnitude larger than what the meson vacuum can tolerate.
-
-
-## Part (e): The conflict
-
-The required lambda_hat ~ 0.5 versus the constraint lambda_hat < 3 x 10^{-6} means the naive identification X_c = S (NMSSM singlet) cannot simultaneously give the correct Higgs mass and maintain a healthy meson vacuum. Let us assess the three options.
+## Part (e). Alternatives
 
 ### Option 1: X is not the NMSSM singlet
 
-This is the cleanest resolution. One introduces a separate elementary singlet S with a standard NMSSM coupling lambda_NMSSM S H_u H_d, while X remains a non-dynamical Lagrange multiplier enforcing the Seiberg constraint. The Higgs mass comes from the NMSSM mechanism with lambda_NMSSM ~ 0.5, and X has either no coupling to the Higgs sector or a tiny coupling lambda_hat ~ 10^{-6} consistent with positive meson VEVs.
-
-Cost: one additional elementary field S and its coupling lambda_NMSSM as a free parameter. The Seiberg-confined sector decouples from EWSB at tree level.
-
-Assessment: m_h = 125 GeV is straightforwardly obtained. This is the standard NMSSM with an added confined sector.
+Use $W_S=\lambda_S S H_u\cdot H_d+\kappa S^3/3$ and keep the
+constraint multiplier separate. Then $\mu=\lambda_S\langle S\rangle$
+depends on the singlet potential. With canonical kinetic terms the
+March count introduces $\lambda_S,\kappa,m_S^2,A_\lambda,A_\kappa$
+and removes $\lambda_0$, a net four in that bookkeeping. Fixing
+$\lambda_S$ from the Higgs mass uses a measured input.
 
 ### Option 2: X acquires a kinetic term
 
@@ -114,13 +112,14 @@ Radiative corrections or Kahler potential terms (e.g., K superset c X^dagger X w
 
     lambda_eff = lambda_0 / sqrt(Z_X)
 
-For this to give lambda_eff ~ 0.5 with lambda_0 = lambda_hat . Lambda^4 and lambda_hat << 10^{-6}, one needs Z_X to be enormously large, which is unnatural.
-
-Alternatively, if Z_X is of order Lambda^8 (which is what dimensional analysis for a composite kinetic term would suggest), then X_c ~ X . Lambda^4 as before, and we recover the same problem.
-
-Cost: adds a Kahler potential parameter and makes the constraint only approximate (F_X != 0). The meson vacuum shifts, potentially destabilizing the theory.
-
-Assessment: does not resolve the conflict unless Z_X takes an unnaturally large value.
+For $K=Z_X|X|^2$ write $Z_X=\Lambda^8 z_X$. Then
+$\lambda_{\rm eff}=\hat\lambda/\sqrt{z_X}$. Natural $z_X$ of order
+one reproduces the same problem. At fixed small $\hat\lambda$,
+enhancement would require **small** $z_X$. The [earlier estimate](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/brainstorm_r15.md#L180-L190)
+of $1.2\times10^4$ from $(408471/300)^2/(16\pi^2)$ mixed a meson
+of dimension two with a scale of dimension one. It gives no reliable
+wavefunction factor. Promoting the multiplier to a field also changes
+the constraint, as in Part (f).
 
 ### Option 3: Higgs mass from radiative corrections (MSSM-like)
 
@@ -132,11 +131,9 @@ The full 125 GeV must come from radiative corrections, primarily the top-stop lo
 
     Delta m_h^2 ~ (3 y_t^4 v^2) / (8 pi^2) ln(m_stop^2 / m_t^2)
 
-This requires m_stop ~ 1-10 TeV depending on mixing, with no direct connection to the Seiberg sector.
-
-Cost: heavy stops (fine-tuning), and the Seiberg sector contributes nothing to the Higgs mass. The coupling lambda_0 X H_u H_d can then be dropped entirely (lambda_hat = 0) or kept tiny, preserving the meson vacuum.
-
-Assessment: m_h = 125 GeV is obtained via the standard MSSM mechanism. This decouples the confined SQCD sector from EWSB entirely. Predictivity from the Seiberg sector regarding the Higgs is lost.
+A stop-mass inference requires consistent Yukawa conventions and
+running. The leading log alone supplies no precise threshold here.
+In this option the Higgs mass is independent of the confined sector.
 
 ### Summary
 
@@ -169,36 +166,25 @@ If lambda_0 = 0 (or is negligible), the constraint reduces to:
 
     det M = Lambda^6 + BB_tilde
 
-Setting B = B_tilde = 0, the meson vacuum satisfies det M = Lambda^6 with meson VEVs M^i_i = Lambda^2 (for diagonal M).
+At $B=\tilde B=0$ the diagonal F-flat solution is $M_i=C/m_i$.
+Only the equal-mass case has all three entries equal to $\Lambda^2$
+on the positive branch.
 
 If lambda_0 != 0, the constraint becomes det M = Lambda^6 - lambda_0 <H_u . H_d> (setting B = 0). With <H_u . H_d> = v^2/2, this shifts the meson VEVs. For the meson VEVs to remain positive, we need:
 
-    lambda_0 v^2/2 << Lambda^6, i.e., lambda_hat << 2 Lambda^2 / v^2 ~ 3 x 10^{-6}
+    lambda_0 v^2/2 < Lambda^6, i.e., lambda_hat < 2 Lambda^2 / v^2 ~ 3 x 10^{-6}
 
 which is precisely the bound stated in the problem.
 
-### Case 2: X has a canonical Kahler potential K superset X^dagger X
+### Case 2. A propagating field with kinetic coefficient $Z_X$
 
-Now X is a dynamical field with a propagating degree of freedom. The scalar potential includes:
-
-    V superset |F_X|^2 = |dW/dX|^2 = |det M - BB_tilde - Lambda^6 + lambda_0 H_u . H_d|^2
-
-The constraint is no longer enforced exactly. Instead, the potential has a minimum where F_X is minimized but generically nonzero:
-
-    F_X = det M - Lambda^6 + lambda_0 H_u . H_d (setting B = 0)
-
-At the electroweak vacuum with <H_u . H_d> = v^2/2:
-
-    F_X = det M - Lambda^6 + lambda_0 v^2/2
-
-For F_X = 0, we would need det M = Lambda^6 - lambda_0 v^2/2, but the other F-term conditions (from dW/dM^i_j) also constrain the meson VEVs. In general, all F-terms cannot vanish simultaneously, and:
-
-    **F_X != 0 generically. SUSY is broken by the meson-Higgs coupling.**
-
-The physical implications are:
-- The meson VEVs deviate from det M = Lambda^6.
-- F_X != 0 breaks SUSY, generating soft masses proportional to F_X / M_Pl (if gravity-mediated) or through gauge mediation if the mesons are charged.
-- The |F_X|^2 term in the potential creates a runaway direction unless stabilized by other terms (e.g., the meson mass terms m_i M^i_i).
-- With lambda_hat ~ 0.5, the F_X contribution would be of order Lambda^6, completely destabilizing the meson vacuum.
-
-This reinforces the conclusion from Part (e): the Seiberg Lagrange multiplier X should not be promoted to a dynamical NMSSM singlet.
+The contribution for a dynamical $X$ is $|W_X|^2/Z_X$ in the
+diagonal metric convention. At $B=\tilde B=0$,
+$$
+ W_X=\det M-\Lambda^6+\lambda_0 v^2/2.
+$$
+This expression tests a proposed background. With $\hat\lambda=0.72$
+the shift exceeds $\Lambda^6$ by the factor in Part (d). Whether the
+full system has a different stationary point requires the other field
+equations. Evaluating $W_X$ on an unshifted background cannot establish
+spontaneous breaking.

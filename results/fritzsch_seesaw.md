@@ -102,7 +102,7 @@ If m_q = U diag(m_k) V^dag, then:
 
     Phi = alpha * (V diag(1/m_k) U^dag)^T = alpha * U* diag(1/m_k) V^T
 
-For real symmetric Fritzsch (U = V):
+For a real symmetric Fritzsch matrix, use an orthogonal eigendecomposition and signed eigenvalues $m_k$ in the next expression.
 
     Phi = U diag(alpha/m_k) U^T
 
@@ -111,16 +111,24 @@ For real symmetric Fritzsch (U = V):
 This is simply the statement that the matrix inverse shares eigenvectors with the original matrix, with inverted eigenvalues.
 
 
-## Part (d): Numerical Meson VEV Matrix (Down Sector)
+## Part (d). Down-sector comparison using absolute eigenvalues
 
-Scale: alpha = Lambda^2 (m_d m_s m_b)^{1/3} = 1.099 x 10^7 MeV^2
+The table below uses $|m_k|$ in the eigenbasis and displays the
+historical numerical convention. The actual inverse of the matrix
+in part (a) has $(M^{-1})_{22}=0$ by its cofactor. Thus the ratios
+below describe an absolute-eigenvalue reconstruction. The [script](fritzsch_seesaw.py)
+also computes the signed inverse with $\alpha^3=\Lambda^6\det M$.
+For dimension-one quark masses $[\alpha]=\text{mass}^3$ and
+$[\Phi]=\text{mass}^2$ before canonical normalization.
+
+Scale: alpha = Lambda^2 (m_d m_s m_b)^{1/3} = 1.099 x 10^7 MeV^3
 
 Meson eigenvalues:
-- alpha/m_d = 2,354,357 MeV (lightest quark -> largest meson VEV)
-- alpha/m_s = 117,718 MeV
-- alpha/m_b = 2,630 MeV (heaviest quark -> smallest meson VEV)
+- alpha/m_d = 2,354,357 MeV² (lightest quark -> largest meson VEV)
+- alpha/m_s = 117,718 MeV²
+- alpha/m_b = 2,630 MeV² (heaviest quark -> smallest meson VEV)
 
-Meson VEV matrix in flavor basis (MeV):
+Meson VEV matrix in flavor basis (MeV²):
 
 ```
          d              s              b
@@ -137,7 +145,7 @@ b      -70,306      -31,954         7,338
 | Phi_sb / Phi_ss | -0.146 | sqrt(m_s/m_b) = 0.149 |
 | Phi_db / Phi_dd | -0.031 | sqrt(m_d/m_b) = 0.033 |
 
-The off-diagonal meson VEV ratios are close to (but not identical with) the Cabibbo-like mass ratios. This is expected: the off-diagonal structure of Phi inherits the mixing pattern of the Fritzsch texture.
+The nonzero second diagonal entry belongs only to the absolute-eigenvalue comparison.
 
 
 ## Part (e): Determinant Consistency
@@ -195,3 +203,16 @@ The off-diagonal meson VEVs from the Fritzsch texture are fully consistent with 
 3. **theta_13 from full diagonalization** (0.18 deg) agrees with PDG (0.20 deg) to 11%, but this is somewhat accidental in the Fritzsch texture. The approximate formula fails badly for theta_13.
 
 4. The GST/Oakes relation sin theta_C = sqrt(m_d/m_s) encodes the core physics: the Cabibbo angle is dominated by the down-sector mass hierarchy, with the up-sector contribution (sqrt(m_u/m_c) = 0.041) being a small correction that actually *worsens* the fit when included.
+
+## Scope of the phase test
+
+For the real comparison in part (b), setting the relative phase to
+zero suppresses the first angle. A phase can improve it
+([phase interval](cabibbo_oakes.md)). The analogous leading
+two-term estimate for $|V_{cb}|$ is bounded below by the absolute
+difference of its two magnitudes. The March [six-zero test](../calculations/fritzsch_ckm.py)
+reported a floor near 0.059 with its own inputs. Its suggestion of a
+five-zero Roberts–Ross texture was not tested. With 2.16 and 172760 MeV,
+$\sqrt{m_u/m_t}=0.00354$ lies within about 7% of the historical
+$|V_{ub}|=0.00382$. The same shortcut gives
+$\sqrt{m_s/m_b}=0.1495$ for $|V_{cb}|$, versus 0.0413.

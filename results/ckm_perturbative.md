@@ -1,121 +1,160 @@
-# Perturbative CKM Mixing from Off-Diagonal Meson VEVs
+# What mixing can a diagonal meson background generate?
 
-**Date:** 2026-03-04
+## The off-diagonal Hessian
 
-## Setup
+The [March calculation](ckm_perturbative.py) used $B=\tilde B=0$,
+$H_u=H_d=0$, a diagonal mass matrix and
+$$
+ W=\sum_i m_i M^i_i+X(\det M-\Lambda^6)+
+ y_c H_u M^d_d+y_b H_d M^s_s+\lambda XH_uH_d.
+$$
+The last coupling belongs to a [retired identification](lambda_normalization.md).
+The input masses were $(2.16,4.67,93.4)$ MeV,
+$\Lambda=300$ MeV, $f_\pi=92$ MeV, $y_c=0.010316$,
+$y_b=0.033953$ and $\lambda=0.72$ in the trial normalization.
 
-Superpotential with B = B̃ = 0 enforced:
+At $M_i=C/m_i$, $C=\Lambda^2(m_um_dm_s)^{1/3}$ and
+$X_0=-C/\Lambda^6$, the three $W_{M_i}$ and $W_X$ vanish.
+The diagonal entries are $(408471,188929,9446)$ MeV$^2$ and
+$X_0=-1.2103\times10^{-9}$ MeV$^{-3}$. For a single pair
+$a=M^i_j$, $b=M^j_i$, with spectator $k$,
+$$
+ \det M=\prod M_i-M_k ab,\quad W_a=-X_0 M_k b,
+ \quad W_b=-X_0 M_k a,\quad \Delta W_{M_k}=-X_0ab .
+$$
+Thus the bilinear pieces in $W_{M_k}$ and $W_X$ have no constant
+term with which to interfere. The Higgs derivatives at fixed diagonal
+entries are independent of $a,b$. With $M=Z\Phi$ and
+$t=f_\pi^2$ multiplying the canonical complex norm, the two real
+components of each off-diagonal field have the same curvature.
+Differentiating $W$ twice with respect to the canonical entries
+multiplies $-X_0 M_k$ by $Z^2$. The curvature at the specified
+background is therefore
+$$
+ t+|X_0|^2 Z^4 |M_k|^2
+ =t+|X_{c,0}|^2 |\Phi_k|^2/Z^2,\qquad X_{c,0}=Z^4 X_0.
+$$
+This is the convention of the [canonical calculation](cw_offdiag_meson.md)
+with the Higgs couplings switched off there.
 
-    W = sum_i m_i M^i_i + X(det M - Lambda^6)
-        + y_c H_u M^d_d + y_b H_d M^s_s + lambda X H_u H_d
+In the old $Z=1$ MeV convention the three positive corrections to
+8464 MeV$^2$ are about $1.31\times10^{-10}$, $5.23\times10^{-8}$
+and $2.44\times10^{-7}$ MeV$^2$ for $ud,us,ds$. The
+[March table](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/ckm_perturbative.md#L41-L56)
+counted the two equal entries together. The [normalization
+question](https://github.com/arivero/physres2/issues/26) is open.
 
-Soft breaking: V_soft = f_pi^2 Tr(M†M).  H_u = H_d = 0.
+In a dynamical-$X$ test the term $|M_k ab|^2$ can contaminate a
+one-sided mixed difference by $M_k^2h^2$ in those numerical units.
+At $h=92$ and $k=d$ this is about $3\times10^{14}$. A symmetric
+mixed difference cancels an even quartic. The original small-step
+check used $10^{-4}$. The 100-start restricted search reported
+$1.7151\times10^{15}$ at the diagonal point. Neither that search
+nor positive transverse curvature proves a minimum. The diagonal
+soft gradient is nonzero. The [baryon branch with free Higgs
+fields](offdiag_vacuum.md) also tests different hypotheses.
 
-Parameters: m_u = 2.16, m_d = 4.67, m_s = 93.4 MeV; Lambda = 300 MeV;
-f_pi = 92 MeV; y_c = 1.0316e-02, y_b = 3.3953e-02, lambda = 0.72.
+## Why the Cabibbo construction was withdrawn
 
-**Seesaw vacuum**: M_i = C/m_i, C = Lambda^2(m_u m_d m_s)^{1/3}.
+For a real symmetric block with diagonal entries $M_D,M_S$ and
+off-diagonal $\epsilon$, $\tan2\theta=2\epsilon/(M_D-M_S)$.
+At $\epsilon=\sqrt{M_D M_S}$ this gives
+$\tan\theta=\sqrt{m_d/m_s}$. It also makes that block singular,
+which violates $\det M=\Lambda^6$ with a decoupled spectator and zero
+baryons. The sine is then 0.218218, versus 0.223607 if GST is
+imposed directly. The asymmetric [trial fit](ckm_analytic.py)
+needed $\beta/\alpha\simeq1.027$ for the latter.
 
-  M_u = 408471.03 MeV,  M_d = 188928.78 MeV,  M_s = 9446.44 MeV
-  X_vev = -1.2103e-09 MeV^(-4)
+The retired ansatz $\epsilon_{ij}^2=|F_X|/M_k$ gave
+$(\epsilon_{ds},\epsilon_{us},\epsilon_{ud})=(231.15,339.88,1519.99)$
+in the March mass units. Its ratio $\epsilon_{us}/\epsilon_{ud}$
+is exactly $\sqrt{m_d/m_s}$, but the $ds$ entry was about **183**
+times smaller than the required 42246 in the same convention
+([round 12](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/assembly_round12.md#L70-L81)).
+Those are trial numbers, with no consistent physical normalization
+established. In the real three-flavour ansatz $\epsilon_{ij}=\eta M_k$,
+$\eta=0.357364$ fits $13.0399^\circ$ but gives $28.5120^\circ$,
+$6.7531^\circ$ and $J=0$.
 
-At this vacuum: F_{M^i_i} = m_i + X M_j M_k = 0 (all i), F_X = det M - Lambda^6 = 0.
+| Withdrawn inference | What remains |
+|---|---|
+| Identify $X$ with $S$ and obtain the Higgs mass and $\mu=-7$ MeV | The [separate singlet](lambda_normalization.md) supplies its own parameters. |
+| Use $F_X=-\lambda v^2/2$ to produce eight tachyons | The [multiplier constraint](combined_vacuum.md) removes this independent source. With $X$ decoupled from the Higgs, repeating the shift cannot restore it. |
+| Derive mixing and GST from the condensate | The mass ratio survives as a texture choice. Mixing needs relative left rotations of two Yukawa matrices. |
 
-## Analytic Hessian for Off-Diagonal Meson Entries
+## Fixed-Higgs search in the discarded model
 
-Write M^i_j = delta^i_j M_i + epsilon^i_j and expand V to second order.
+The [search](ckm_full_min.py) held $H_u^0=H_d^0=v/\sqrt2=174104$ MeV,
+$B=\tilde B=0$, with a kinetic term for $X$, $y_{c,b}=2m_{c,b}/v$,
+$m_{c,b}=1270,4180$ MeV and the parameters above. It varied 20 real
+variables in $\sum|F|^2+f_\pi^2\operatorname{Tr}M^\dagger M$.
+The reported best value was $4.219\times10^{14}$ in the original
+units. The entry magnitudes and singular values were
 
-For off-diagonal pair (a,b), let k = third(a,b). The key F-terms are:
+|       |    u     |    d      |    s     |
+|-------|----------|-----------|----------|
+| **u** |  76054   |  45070    |  68846   |
+| **d** |  19842   | 182424    |  24510   |
+| **s** |  54296   |   3622    |   7742   |
 
-- F_{M^a_b} = X * cof(M)^b_a ~ X_vev * M_k * epsilon^a_b  [linear in epsilon^a_b]
-- F_{M^k_k} = -X_vev * epsilon^a_b * epsilon^b_a + O(epsilon^4)  [bilinear, but zero at eps=0]
-- F_X = -M_k * epsilon^a_b * epsilon^b_a + (other pairs)  [quadratic in epsilon, zero at eps=0]
+$\sigma=(190455,111330,34380)$. For one matrix $U_L^\dagger V_R$
+is a rotation diagnostic only. Its angles were $(18.9,21.0,9.08)$
+degrees and $J=0.0061$. The numerical Hessian reported nine negative
+directions, excluding a minimum under that diagnostic.
 
-All contributions to the Hessian cross-terms vanish at the seesaw vacuum because:
-1. F_{M^k_k} = 0 at epsilon = 0, so its contribution 2 F_{M^k_k} * d^2 F_{M^k_k} = 0.
-2. d F_{M^k_k}/d epsilon^a_b = -X_vev * epsilon^b_a = 0 at epsilon = 0.
-3. Same logic for |F_X|^2.
+| Mode | m^2 (MeV^2) | Status |
+|------|-------------|--------|
+| 1 | -7.33e21 | **tachyonic** (X direction) |
+| 2 | -2.29e10 | **tachyonic** (M^s_s, M^s_u) |
+| 3 | -1.31e10 | **tachyonic** (M^u_s, M^s_d) |
+| 4 | -7.09e9 | **tachyonic** (M^u_u, M^s_d) |
+| 5 | -6.15e9 | **tachyonic** (M^s_d, M^d_s) |
+| 6 | -5.18e9 | **tachyonic** (M^u_u, M^d_s) |
+| 7 | -1.69e9 | **tachyonic** (M^u_d, M^d_u) |
+| 8 | -1.42e9 | **tachyonic** (M^d_u, M^u_d) |
+| 9 | -1.06e9 | **tachyonic** (M^d_d, Im M^d_d) |
+| 10-17 | +1.2e9 to +1.4e10 | positive |
+| 18-20 | ~1.3e21 | positive (stiff X/Higgs) |
 
-The analytic 6x6 mass matrix is **diagonal**:
+The catalogue of 73 candidates gave no CKM hierarchy. Entry 14
+matched only the first angle. The [saved log](ckm_full_min_output.txt)
+is from an earlier interrupted search with 32 variables. The table
+below comes from the [20-variable record](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/ckm_full_min.md#L146-L161).
 
-    m^2_(a,b) = f_pi^2 + 2 X_vev^2 M_k^2
+| # | V (MeV^2) | theta_12 | theta_23 | theta_13 | off/diag |
+|---|-----------|----------|----------|----------|----------|
+| 1 | 5.00e14 | 19.5 | 18.0 | 6.3 | 0.84 |
+| 2 | 5.04e14 | 18.6 | 52.0 | 8.7 | 0.80 |
+| 3 | 5.21e14 | 20.5 | 43.5 | 7.8 | 0.81 |
+| 4 | 5.35e14 | 20.1 | 46.9 | 8.6 | 0.83 |
+| 5 | 5.36e14 | 20.2 | 46.1 | 8.5 | 0.83 |
+| 6 | 5.38e14 | 20.0 | 46.1 | 8.7 | 0.82 |
+| 14 | 6.16e14 | **13.0** | 32.4 | 12.2 | 0.69 |
 
-### Mass eigenvalues
+## Seven possible sources
 
-| Sector | k | M_k (MeV) | f_pi^2 (MeV^2) | 2X^2 M_k^2 (MeV^2) | m^2_eff | Status |
-|--------|---|-----------|----------------|---------------------|---------|--------|
-| ud | s | 9446.44 | 8.4640e+03 | 2.6142e-10 | 8.4640e+03 | stable |
-| us | d | 188928.78 | 8.4640e+03 | 1.0457e-07 | 8.4640e+03 | stable |
-| du | s | 9446.44 | 8.4640e+03 | 2.6142e-10 | 8.4640e+03 | stable |
-| ds | u | 408471.03 | 8.4640e+03 | 4.8880e-07 | 8.4640e+03 | stable |
-| su | d | 188928.78 | 8.4640e+03 | 1.0457e-07 | 8.4640e+03 | stable |
-| sd | u | 408471.03 | 8.4640e+03 | 4.8880e-07 | 8.4640e+03 | stable |
+Assume a diagonal background with unbroken vector flavour charges and
+no additional flavour-breaking couplings. An off-diagonal field has
+charge $e_i-e_j$. A neutral quadratic term can connect only matching
+charges or their conjugates. The [one-loop calculation](cw_offdiag_meson.md)
+makes this selection rule explicit.
 
-X_vev = -1.2103e-09 MeV^(-4) is tiny: 2 X_vev^2 M_k^2 << f_pi^2 = 8464.0 MeV^2.
+| Proposed source | Consequence under those assumptions |
+|---|---|
+| Fritzsch texture | Supplies ultraviolet orientations. The [exact fit](fritzsch_seesaw.md) tests the other angles. |
+| Off-diagonal Kähler metric | Cannot connect inequivalent pair charges. Neutral fields may mix among themselves. |
+| Charm and bottom thresholds | Can split pairs. A neutral $M^d_sM^s_d$ term stays within one pair. The estimate $\Lambda^2/(16\pi^2m_b)\sim0.14$ MeV is a mass. |
+| Multi-instantons | Vector charges survive. A determinant cycle with three off-diagonal entries is cubic about the diagonal point, so it supplies no cross-pair Hessian. The illustrative $e^{-4\pi}\sim3\times10^{-6}$ is secondary. |
+| UV Yukawa misalignment | $V=U_{uL}^\dagger U_{dL}$ is independent of the mass-only Koide quotients. The seesaw can transmit the imposed alignment. |
+| Running | Products of diagonal Yukawas and flavour-blind gauge terms remain diagonal. A term proportional to $y_t^2 V_{ti}^*V_{tj}\log(M_{\rm UV}/m_t)/(16\pi^2)$ requires pre-existing mixing for $i\ne j$. |
+| Extra singlet coupling | A general matrix is an additional flavour input. |
 
-**All off-diagonal modes are stable at the seesaw vacuum.**
-
-## Numerical Verification
-
-The numerical Hessian computed at small step h = 1e-4 MeV (true quadratic regime)
-confirms the analytic result. The apparent tachyonic eigenvalues seen at large
-step h ~ f_pi MeV are artifacts of the quartic potential dominating:
-
-The quartic |F_X|^2 ~ M_k^2 * epsilon^2_{ab} * epsilon^2_{ba} generates an effective
-cross-term in the finite-difference formula H^{num}_{(ab),(ba)}(h) ~ M_k^2 * h^2.
-At h ~ f_pi ~ 10^2 MeV, this quartic contribution ~ M_k^2 * h^2 ~ M_k^2 * f_pi^2
-which for k = d gives 188929^2 * 92^2 ~ 3.0e+14.
-This dominates the true Hessian f_pi^2 ~ 8500, explaining the spurious tachyons.
-
-## Global Minimum Search
-
-Multi-start minimization (100 random starts) confirms that
-V_seesaw = 1.7151e+15 MeV^2 is the global minimum in the off-diagonal sector.
-No off-diagonal VEVs are generated: the CKM matrix is the identity.
-
-## Physical Interpretation
-
-The seesaw vacuum M_i = C/m_i is a stable critical point because:
-
-1. The soft term f_pi^2 Tr(M†M) = f_pi^2 (sum M_i^2 + sum eps^2) contributes
-   a positive mass f_pi^2 = 8464.0 MeV^2 to every off-diagonal mode.
-
-2. The off-diagonal F-terms F_{M^a_b} = X_vev * M_k * epsilon^a_b add
-   2 X_vev^2 M_k^2 ≈ 2.6e-10 MeV^2 (negligible) to the mass.
-
-3. The W_{IJK} F_I mechanism (Yukawa-induced mass splitting) requires nonzero
-   background F-terms. At the exact seesaw vacuum, all F_{M^i_i} = 0,
-   so this mechanism is switched off.
-
-For CKM mixing to emerge from off-diagonal meson VEVs, one needs either:
-- A softer SUSY-breaking scale (f_pi << m_quark masses, not 92 MeV >> 2 MeV),
-- Displacement from the seesaw vacuum so that some F-terms become nonzero.
-
-## Oakes Relation as Residual Connection
-
-Despite the absence of off-diagonal VEVs, the Oakes relation
-    |V_us| ~ sqrt(m_d/m_s) = 0.22361  (PDG: 0.2243, deviation -0.3%)
-provides a geometric link between the quark mass hierarchy and the Cabibbo angle.
-This connection does not require off-diagonal meson VEVs; it is a property of the
-dual Koide structure under the Seiberg seesaw M_j ~ 1/m_j.
-
-## Conclusions
-
-1. The 6x6 off-diagonal meson mass matrix is diagonal at the seesaw vacuum.
-   All eigenvalues equal 2 f_pi^2 = 16928.0 MeV^2 > 0 (stable).
-
-2. No tachyonic off-diagonal meson modes exist at the exact seesaw vacuum
-   with B = B̃ = 0 enforced.
-
-3. The CKM mixing matrix at this vacuum is the identity (zero mixing angles).
-
-4. Tachyonic modes require nonzero F-term backgrounds, which are absent
-   at the seesaw point by construction. The problem statement's claim that
-   'tachyonic eigenvalues arise from W_{IJK} F_I terms' is mechanistically
-   correct but cannot be realized at the exact seesaw vacuum.
-
-5. A perturbative treatment valid near the seesaw vacuum predicts zero CKM angles.
-   Nonzero CKM mixing must arise from a different mechanism.
-
-6. The Oakes relation |V_us| = sqrt(m_d/m_s) = 0.2236 (PDG: 0.2243)
-   connects quark mass ratios to the Cabibbo angle without off-diagonal VEVs.
+In the last case $S\xi^{ij}M^i_j$ changes the equations to
+$m_i\delta_{ij}+X\,\mathrm{cof}_{ij}(M)+S\xi^{ij}=0$. A diagonal
+$\xi$ preserves the obstruction. A generic off-diagonal one changes
+the singular values as well as the axes. Preserving $Q$ would require
+further restrictions. The resulting flavour-changing coupling must
+also be tested. A $d\bar s$ meson in the aligned basis has no automatic
+CKM suppression in its own channel. Whether the state already
+represents the physical kaon and which interactions add to its mixing
+are tracked in [issue 31](https://github.com/arivero/physres2/issues/31).
