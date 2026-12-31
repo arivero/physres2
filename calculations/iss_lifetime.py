@@ -12,6 +12,8 @@ References:
   - Intriligator, Seiberg, Shih, hep-ph/0602239 (for phenomenological aspects)
 """
 
+from pathlib import Path
+
 import numpy as np
 
 # ============================================================
@@ -423,7 +425,7 @@ print(f"  Even m_c = 1270 MeV > mu_crit, but m_c is not the controlling mass.")
 
 
 # ============================================================
-# Write output to results/iss_lifetime.md
+# Prepare the historical lifetime report
 # ============================================================
 
 output = []
@@ -538,9 +540,11 @@ output.append("   $N_f - N_c = 1$ gives exactly one Goldstino direction, appropr
 output.append("   single-scale SUSY breaking.")
 output.append("")
 
-with open("/home/codexssh/phys3/results/iss_lifetime.md", "w") as f:
+report_path = Path(__file__).resolve().parents[1] / "tmp" / "reports" / "iss_lifetime.md"
+report_path.parent.mkdir(parents=True, exist_ok=True)
+with report_path.open("w", encoding="utf-8") as f:
     f.write("\n".join(output))
 
 print("\n" + "=" * 72)
-print("Output saved to results/iss_lifetime.md")
+print(f"Output saved to {report_path}")
 print("=" * 72)

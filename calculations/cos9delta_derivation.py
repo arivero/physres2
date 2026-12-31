@@ -6,6 +6,8 @@ Mass parametrization:
   M_k = z_0^2 [1 + sqrt(2) cos(delta + 2 pi k/3)]^2
 """
 
+from pathlib import Path
+
 import numpy as np
 from numpy import pi, sqrt, cos, sin
 from numpy.fft import fft
@@ -376,5 +378,7 @@ ax.set_title(r'Harmonic amplitudes of $[f(\delta)]^6$ (red = $\cos 9\delta$)')
 ax.grid(True, alpha=0.3, axis='y')
 
 plt.tight_layout()
-plt.savefig('/home/codexssh/phys3/results/cos9delta_decomposition.png', dpi=150, bbox_inches='tight')
-print("\nPlot saved to results/cos9delta_decomposition.png")
+plot_dir = Path(__file__).resolve().parents[1] / "tmp" / "figures" / Path(__file__).stem
+plot_dir.mkdir(parents=True, exist_ok=True)
+plt.savefig(plot_dir / "cos9delta_decomposition.png", dpi=150, bbox_inches='tight')
+print(f"\nPlot saved to {plot_dir / 'cos9delta_decomposition.png'}")

@@ -8,6 +8,8 @@ Kähler: K = |Φ₀|² + c|Φ₀|⁴/Λ² + |Φ₁|² + |Φ₂|²
 Units: m = 1. Parameters: t = gv/m, y = gf/m².
 """
 
+from pathlib import Path
+
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy.optimize import minimize_scalar, brentq
@@ -180,9 +182,11 @@ ax.legend(fontsize=11)
 ax.grid(True, alpha=0.3)
 
 plt.tight_layout()
-plt.savefig('/home/codexssh/phys3/results/kahler_pole_CW_part1.png', dpi=150)
+plot_dir = Path(__file__).resolve().parents[1] / "tmp" / "figures" / Path(__file__).stem
+plot_dir.mkdir(parents=True, exist_ok=True)
+plt.savefig(plot_dir / "kahler_pole_CW_part1.png", dpi=150)
 plt.close()
-print("  Plot saved: results/kahler_pole_CW_part1.png")
+print(f"  Plot saved: {plot_dir / 'kahler_pole_CW_part1.png'}")
 
 # ============================================================
 # PART 2: Total effective potential = tree + CW
@@ -283,9 +287,9 @@ for idx, yy in enumerate(y_values):
 
 plt.suptitle('Total effective potential V_tree + V_CW', fontsize=15, y=1.01)
 plt.tight_layout()
-plt.savefig('/home/codexssh/phys3/results/kahler_pole_CW_part2.png', dpi=150)
+plt.savefig(plot_dir / "kahler_pole_CW_part2.png", dpi=150)
 plt.close()
-print("  Plot saved: results/kahler_pole_CW_part2.png")
+print(f"  Plot saved: {plot_dir / 'kahler_pole_CW_part2.png'}")
 
 # Scan over y to find if minimum ever reaches √3
 print("\n  Scanning y to find when minimum → √3:")
@@ -305,9 +309,9 @@ ax.set_title('Position of V_eff minimum vs y', fontsize=14)
 ax.legend(fontsize=12)
 ax.grid(True, alpha=0.3)
 plt.tight_layout()
-plt.savefig('/home/codexssh/phys3/results/kahler_pole_CW_tmin_vs_y.png', dpi=150)
+plt.savefig(plot_dir / "kahler_pole_CW_tmin_vs_y.png", dpi=150)
 plt.close()
-print("  Plot saved: results/kahler_pole_CW_tmin_vs_y.png")
+print(f"  Plot saved: {plot_dir / 'kahler_pole_CW_tmin_vs_y.png'}")
 
 # ============================================================
 # PART 3: Kähler-dressed CW potential
@@ -422,9 +426,9 @@ for idx, yy in enumerate([0.1, 0.5]):
 
 plt.suptitle('Dressed vs undressed CW in total V_eff', fontsize=14)
 plt.tight_layout()
-plt.savefig('/home/codexssh/phys3/results/kahler_pole_CW_part3.png', dpi=150)
+plt.savefig(plot_dir / "kahler_pole_CW_part3.png", dpi=150)
 plt.close()
-print("  Plot saved: results/kahler_pole_CW_part3.png")
+print(f"  Plot saved: {plot_dir / 'kahler_pole_CW_part3.png'}")
 
 # ============================================================
 # PART 4: Analysis near the pole
@@ -530,9 +534,9 @@ ax.legend(fontsize=11)
 ax.grid(True, alpha=0.3)
 
 plt.tight_layout()
-plt.savefig('/home/codexssh/phys3/results/kahler_pole_CW_part4.png', dpi=150)
+plt.savefig(plot_dir / "kahler_pole_CW_part4.png", dpi=150)
 plt.close()
-print("  Plot saved: results/kahler_pole_CW_part4.png")
+print(f"  Plot saved: {plot_dir / 'kahler_pole_CW_part4.png'}")
 
 # ============================================================
 # Check with the STANDARD CW result for O'Raifeartaigh

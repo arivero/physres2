@@ -5,6 +5,8 @@ in the O'Raifeartaigh model: W = f*X + m*phi*phit + g*X*phi^2
 Computes tree-level spectrum, one-loop CW potential, and minimum.
 """
 
+from pathlib import Path
+
 import numpy as np
 from scipy.optimize import minimize_scalar
 import matplotlib
@@ -313,9 +315,11 @@ for idx, y in enumerate(y_vals):
 
 plt.suptitle("Coleman-Weinberg Potential for O'Raifeartaigh Pseudomodulus", fontsize=14)
 plt.tight_layout()
-plt.savefig('/home/codexssh/phys3/results/pseudomodulus_cw_potential.png', dpi=150, bbox_inches='tight')
+plot_dir = Path(__file__).resolve().parents[1] / "tmp" / "figures" / Path(__file__).stem
+plot_dir.mkdir(parents=True, exist_ok=True)
+plt.savefig(plot_dir / "pseudomodulus_cw_potential.png", dpi=150, bbox_inches='tight')
 plt.close()
-print("Saved: pseudomodulus_cw_potential.png")
+print(f"Saved: {plot_dir / 'pseudomodulus_cw_potential.png'}")
 print()
 
 # Summary table
@@ -376,9 +380,9 @@ ax2.grid(True, alpha=0.3)
 
 plt.suptitle("Location of CW Minimum", fontsize=14)
 plt.tight_layout()
-plt.savefig('/home/codexssh/phys3/results/pseudomodulus_xmin_vs_y.png', dpi=150, bbox_inches='tight')
+plt.savefig(plot_dir / "pseudomodulus_xmin_vs_y.png", dpi=150, bbox_inches='tight')
 plt.close()
-print("Saved: pseudomodulus_xmin_vs_y.png")
+print(f"Saved: {plot_dir / 'pseudomodulus_xmin_vs_y.png'}")
 print()
 
 # Part 6: Koide ratio at the CW minimum
@@ -461,9 +465,9 @@ ax.legend(fontsize=11)
 ax.grid(True, alpha=0.3)
 ax.set_ylim(0.3, 1.0)
 plt.tight_layout()
-plt.savefig('/home/codexssh/phys3/results/pseudomodulus_koide.png', dpi=150, bbox_inches='tight')
+plt.savefig(plot_dir / "pseudomodulus_koide.png", dpi=150, bbox_inches='tight')
 plt.close()
-print("Saved: pseudomodulus_koide.png")
+print(f"Saved: {plot_dir / 'pseudomodulus_koide.png'}")
 print()
 
 # Detailed analysis at the O'Raifeartaigh-Koide point x = sqrt(3)

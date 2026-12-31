@@ -329,7 +329,7 @@ $$
  \phi_3/\phi_2=z(x)=
  \left[2(1+\sqrt x)+\sqrt{3(1+4\sqrt x+x)}\right]^{-2}.
 $$
-The [calculation](check.py) diagonalizes the full $28\times27$ doublet matrix at $\mu=M$. Set $x=0.0054$, $|\alpha|\phi_1/M=0.15$, $|\beta|\phi_1/M=1$, $|y|=1.75$. The one-loop changes in $K$ for $|\gamma|\phi_1/M=0,1,3$ are respectively $-0.00023119$, $+0.00006533$ and $+0.00102314$. Each starts at the same tree quotient.
+The [calculation](check.py) diagonalizes the full $28\times27$ doublet matrix at $\mu=M$. Set $x=0.0054$, $|\alpha|\phi_1/M=0.15$, $|\beta|\phi_1/M=1$, $|y|=1.75$. The one-loop changes in $K$, linearized in the fractional shifts, for $|\gamma|\phi_1/M=0,1,3$ are respectively $-0.00023119$, $+0.00006533$ and $+0.00102314$. Each starts at the same tree quotient.
 
 ### Can this size of correction matter?
 
@@ -383,9 +383,9 @@ Here $v_d=\langle H_d^0\rangle$. The three diagonal entries of the matrices give
 Take real positive heavy masses, $a=|g_D/M_D|^2$, $b=|g_S/M_S|^2$, $S_i=\phi_j^2+\phi_k^2$. The orthogonal light directions have normalization factors $\sqrt{1+a S_i}$ and $\sqrt{1+b S_i}$. Thus at first order in $v_d$,
 $$
  m_i=\frac{2|u|\sqrt{ab}\,\phi_j\phi_k}
- {\sqrt{(1+aS_i)(1+bS_i)}} .                                          \tag{6}
+ {\sqrt{(1+aS_i)(1+bS_i)}} .                                          \tag{A1}
 $$
-After removing a common factor the first correction is $+(a+b)\phi_i^2/2$. This gives the coefficient $c/\Lambda^2=(a+b)/2$ in the convention of [the inverse Yukawa note, §3](../inverse-yukawa/README.md). Measuring the heavy doublet masses at zero weak breaking gives three squared shifts $|g_D|^2 S_i$ from $M_D^2$ and six unshifted copies. The heavy singlet shifts are proportional. Each set determines the corresponding denominator in (6).
+After removing a common factor the first correction is $+(a+b)\phi_i^2/2$. This gives the coefficient $c/\Lambda^2=(a+b)/2$ in the convention of [the inverse Yukawa note, §3](../inverse-yukawa/README.md). Measuring the heavy doublet masses at zero weak breaking gives three squared shifts $|g_D|^2 S_i$ from $M_D^2$ and six unshifted copies. The heavy singlet shifts are proportional. Each set determines the corresponding denominator in (A1).
 
 <!-- page -->
 
@@ -394,7 +394,7 @@ After removing a common factor the first correction is $+(a+b)\phi_i^2/2$. This 
 Set $r=m_1/m_2<1$, $x=\phi_2/\phi_1$, $z=z(x)$ as in §8. Then
 $$
  x<r,\qquad z(r)<z(x)<\frac{m_2}{m_3}\le 2z(x),\qquad
- \frac{m_3}{|u|}\le\frac{r}{1+\sqrt{1-r^2}} .                        \tag{7}
+ \frac{m_3}{|u|}\le\frac{r}{1+\sqrt{1-r^2}} .                        \tag{A2}
 $$
 For the first two statements use $S_1<S_2<S_3$, $S_3/S_2\le2$ and the strict decrease of $z$. The bounds $z(1)<m_2/m_3<2z(0)$ apply independently of $r$. In the numerical box of §8 only the muon-to-tau pair has a ratio in this interval, fixing the label assignment.
 
@@ -403,9 +403,9 @@ $$
  \frac{a\phi_1^2}{1+a S_3}\le \frac{1-1/h_a}{1-x^2}.
 $$
 Use the same inequality for $b$ and
-$\sqrt{(1-1/h_a)(1-1/h_b)}\le1-1/\sqrt{h_a h_b}$. Equation (6) gives $m_3/|u|\le2x(1-x/r)/(1-x^2)$. Maximizing over $0<x<r$ gives (7).
+$\sqrt{(1-1/h_a)(1-1/h_b)}\le1-1/\sqrt{h_a h_b}$. Equation (A1) gives $m_3/|u|\le2x(1-x/r)/(1-x^2)$. Maximizing over $0<x<r$ gives (A2).
 
-Under the illustrative direct tree matching in §8, the independent one-error intervals give $r\le0.00477888$, so $\mu_\ell/\tau_\ell>0.05952198$. The upper end from the intervals is $0.05927233$ rounded up. Even ignoring the latter conflict, a projection $|v_d|/v_{\rm SM}\le1$ requires $|y|>4.02$ from the tau alone. These are bounds under the stated matching, with no joint confidence level. The Higgs chain in §4 avoids the denominator in (6) by mixing before the lepton vertex.
+Under the illustrative direct tree matching in §8, the independent one-error intervals give $r\le0.00477888$, so $\mu_\ell/\tau_\ell>0.05952198$. The upper end from the intervals is $0.05927233$ rounded up. Even ignoring the latter conflict, a projection $|v_d|/v_{\rm SM}\le1$ requires $|y|>4.02$ from the tau alone. These are bounds under the stated matching, with no joint confidence level. The Higgs chain in §4 avoids the denominator in (A1) by mixing before the lepton vertex.
 
 ### A response independent of the heavy mass calibration
 
@@ -416,7 +416,7 @@ $$
        \left(1-f_i+\frac{f_i}{(1+e_i)^2}\right),\\
  \eta_{Ri}&=\frac{|u|^2}{M_D^2}\frac{e_i}{1+e_i}
        \left(1-f_i+\frac{f_i}{(1+d_i)^2}\right).
-\end{aligned}                                                       \tag{8}
+\end{aligned}                                                       \tag{A3}
 $$
 Indeed the two internal unit vectors have squared overlap $f_i$. In the parallel direction the heavy singlet projection and its inverse mass each supply $1/\sqrt{1+e_i}$ in the left amplitude. The orthogonal direction has mass $M_S$. Interchange the two legs for the right response.
 
@@ -424,7 +424,7 @@ Indeed the two internal unit vectors have squared overlap $f_i$. In the parallel
 
 ### The shapes of the two currents determine the two mass ratios locally
 
-Keep the leading weak orders in (6) and (8). Suppose the family-resolved probabilities are measured independently of the masses. Write $T=\sum\phi_i^2$, $r_i=\phi_i^2/T$, $s_i=1-r_i$, $R_2=\sum r_i^2$, $\lambda=aT$, $\rho=bT$. We prove local reconstruction for sufficiently small positive $\lambda,\rho$ at any fixed distinct shape, assuming the scalar equation in §1.
+Keep the leading weak orders in (A1) and (A3). Suppose the family-resolved probabilities are measured independently of the masses. Write $T=\sum\phi_i^2$, $r_i=\phi_i^2/T$, $s_i=1-r_i$, $R_2=\sum r_i^2$, $\lambda=aT$, $\rho=bT$. We prove local reconstruction for sufficiently small positive $\lambda,\rho$ at any fixed distinct shape, assuming the scalar equation in §1.
 
 Define $v_i=1-2\sqrt{\eta_{Li}\eta_{Ri}}/\sum_j\sqrt{\eta_{Lj}\eta_{Rj}}$. After removing the common small factors the normalized shapes have smooth extensions to $\lambda=\rho=0$. Expansion gives
 $$
@@ -444,7 +444,7 @@ $$
  =\frac{r_j-r_3}{4}
    \left[\frac{5(1-R_2)}{r_3r_j}-18\right]>0.
 $$
-Indeed $1-R_2\ge2r_1r_2$ and $r_2/r_3\ge(2+\sqrt3)^4$. Subtracting $k_3/r_3$ inside the derivative shows it is strictly negative. The two independent $v_i$ therefore recover the shape and the sum of mixings, and a difference of log ratios recovers the asymmetry. The inverse function theorem applies to these three coordinates. Equation (6) then predicts both mass ratios. This local result gives no uniform precision near hierarchical or coincident endpoints.
+Indeed $1-R_2\ge2r_1r_2$ and $r_2/r_3\ge(2+\sqrt3)^4$. Subtracting $k_3/r_3$ inside the derivative shows it is strictly negative. The two independent $v_i$ therefore recover the shape and the sum of mixings, and a difference of log ratios recovers the asymmetry. The inverse function theorem applies to these three coordinates. Equation (A1) then predicts both mass ratios. This local result gives no uniform precision near hierarchical or coincident endpoints.
 
 **A one-loop photon check.** Let $P_L,P_R$ project onto the two chiral doublet spaces in the charged blocks. The forward Higgs coupling gives $v_d\partial_{v_d}\mathcal M=P_L\mathcal M-\mathcal M P_R$. Taking a singular-vector matrix element gives $\partial\log m_i/\partial\log v_d=1-\eta_{Li}-\eta_{Ri}$ exactly for a simple light mass. The trace over all states is three. Thus the sum of heavy logarithmic derivatives equals $\sum_i(\eta_{Li}+\eta_{Ri})$. In the [zero-momentum low-energy theorem](https://arxiv.org/abs/hep-ph/9505225) the heavy Dirac contribution to the photon amplitude is this sum times $4/3$ in unit-charge beta-function units. Including two degenerate complex scalars per Dirac fermion with the same mass response gives $2$ times the heavy log-derivative sum, or $3/2$ times the Dirac contribution. Scalar splitting, other charged fields and a finite external momentum require separate matching.
 

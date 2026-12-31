@@ -14,6 +14,8 @@ Dimensionless variables:
 All masses in units of m. CW potential in units of m^4/(64 pi^2).
 """
 
+from pathlib import Path
+
 import numpy as np
 from scipy.optimize import minimize_scalar, brentq
 import matplotlib
@@ -408,10 +410,12 @@ ax.legend(fontsize=11)
 ax.grid(True, alpha=0.3)
 
 plt.tight_layout()
-plt.savefig('/home/codexssh/phys3/results/kahler_pole_potential_physics.png',
+plot_dir = Path(__file__).resolve().parents[1] / "tmp" / "figures" / Path(__file__).stem
+plot_dir.mkdir(parents=True, exist_ok=True)
+plt.savefig(plot_dir / "kahler_pole_potential_physics.png",
             dpi=150, bbox_inches='tight')
 plt.close()
-print("Saved: kahler_pole_potential_physics.png")
+print(f"Saved: {plot_dir / 'kahler_pole_potential_physics.png'}")
 print()
 
 
@@ -456,10 +460,10 @@ for idx, g_val in enumerate(g_list):
 
 plt.suptitle(f'V_eff for various g values (y = {y_plot})', fontsize=14)
 plt.tight_layout()
-plt.savefig('/home/codexssh/phys3/results/kahler_pole_potential_comparison.png',
+plt.savefig(plot_dir / "kahler_pole_potential_comparison.png",
             dpi=150, bbox_inches='tight')
 plt.close()
-print("Saved: kahler_pole_potential_comparison.png")
+print(f"Saved: {plot_dir / 'kahler_pole_potential_comparison.png'}")
 print()
 
 

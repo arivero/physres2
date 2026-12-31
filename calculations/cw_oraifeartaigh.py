@@ -8,6 +8,8 @@ t = gv/m, y = gf/m^2
 All masses in units of m^2.
 """
 
+from pathlib import Path
+
 import numpy as np
 from mpmath import mp, mpf, sqrt, log, diff, taylor, pi, plot as mpplot
 import matplotlib
@@ -89,9 +91,11 @@ plt.grid(True, alpha=0.3)
 plt.axvline(x=float(sqrt(mpf(3))), color='r', linestyle='--', alpha=0.5, label=r'$t = \sqrt{3}$')
 plt.legend(fontsize=12)
 plt.tight_layout()
-plt.savefig('/home/codexssh/phys3/results/cw_potential_y025.png', dpi=150)
+plot_dir = Path(__file__).resolve().parents[1] / "tmp" / "figures" / Path(__file__).stem
+plot_dir.mkdir(parents=True, exist_ok=True)
+plt.savefig(plot_dir / "cw_potential_y025.png", dpi=150)
 plt.close()
-print("Plot saved to results/cw_potential_y025.png")
+print(f"Plot saved to {plot_dir / 'cw_potential_y025.png'}")
 
 # Check monotonicity
 diffs = np.diff(v_values)
@@ -290,9 +294,9 @@ plt.axvline(x=float(sqrt(mpf(3))), color='gray', linestyle='--', alpha=0.5, labe
 plt.legend(fontsize=11)
 plt.grid(True, alpha=0.3)
 plt.tight_layout()
-plt.savefig('/home/codexssh/phys3/results/cw_potential_various_y.png', dpi=150)
+plt.savefig(plot_dir / "cw_potential_various_y.png", dpi=150)
 plt.close()
-print("\nPlot saved to results/cw_potential_various_y.png")
+print(f"\nPlot saved to {plot_dir / 'cw_potential_various_y.png'}")
 
 # ============================================================
 # Task 6: CW mass of pseudo-modulus

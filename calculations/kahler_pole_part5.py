@@ -4,6 +4,8 @@ Part 4 (refined) and Part 5: Near-pole analysis and competition
 between V_tree and V_CW_dressed.
 """
 
+from pathlib import Path
+
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy.optimize import minimize_scalar, brentq
@@ -240,7 +242,9 @@ for idx, yy in enumerate([0.05, 0.1, 0.5]):
 
 plt.suptitle('O\'Raifeartaigh + Kahler pole: potential comparison', fontsize=15)
 plt.tight_layout()
-plt.savefig('/home/codexssh/phys3/results/kahler_pole_potential_comparison.png', dpi=150)
+plot_dir = Path(__file__).resolve().parents[1] / "tmp" / "figures" / Path(__file__).stem
+plot_dir.mkdir(parents=True, exist_ok=True)
+plt.savefig(plot_dir / "kahler_pole_potential_comparison.png", dpi=150)
 plt.close()
 print("  Comparison plot saved.")
 
@@ -412,7 +416,7 @@ ax.legend(fontsize=10)
 ax.grid(True, alpha=0.3)
 
 plt.tight_layout()
-plt.savefig('/home/codexssh/phys3/results/kahler_pole_potential_physics.png', dpi=150)
+plt.savefig(plot_dir / "kahler_pole_potential_physics.png", dpi=150)
 plt.close()
-print("Final physics plot saved: results/kahler_pole_potential_physics.png")
+print(f"Final physics plot saved: {plot_dir / 'kahler_pole_potential_physics.png'}")
 

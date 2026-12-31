@@ -23,6 +23,8 @@ We explore multiple powers p for V_3inst since the exact F-term structure
 gives different effective powers depending on the field content.
 """
 
+from pathlib import Path
+
 import numpy as np
 import matplotlib
 matplotlib.use('Agg')
@@ -470,8 +472,10 @@ ax.set_ylim(130, 185)
 ax.grid(True, alpha=0.3)
 
 plt.tight_layout()
-plt.savefig('/home/codexssh/phys3/calculations/bloom_equilibrium.png', dpi=150, bbox_inches='tight')
-print("  Saved: bloom_equilibrium.png")
+plot_dir = Path(__file__).resolve().parents[1] / "tmp" / "figures" / Path(__file__).stem
+plot_dir.mkdir(parents=True, exist_ok=True)
+plt.savefig(plot_dir / "bloom_equilibrium.png", dpi=150, bbox_inches='tight')
+print(f"  Saved: {plot_dir / 'bloom_equilibrium.png'}")
 
 # ============================================================
 # 12. FINAL SUMMARY

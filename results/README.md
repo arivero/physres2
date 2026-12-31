@@ -133,15 +133,15 @@ the PDF, run `bash build.sh --tex > /tmp/note.tex`. For the Porter review
 run `python3 -B render.py --check` and `python3 -B verify.py` from
 `porter-review/`.
 
-Legacy numerical output can differ from corrected text. Seventeen March
-generators now write Markdown to the ignored `tmp/reports/` at the
-checkout root. In particular [the small meson scan](../calculations/meson_koide_scan.py)
-has its own report, separate from the 30-mass table. Four generators
-retained for active issues still write to absolute Markdown paths in
-`/home/codexssh/phys3/results/`, even from another checkout. Inspect
-their output paths before running them.
+The March report generators write Markdown under `tmp/reports/` in
+the checkout that contains the script. In particular [the small meson
+scan](../calculations/meson_koide_scan.py) has its own report, separate
+from the 30-mass table. Legacy plots go to `tmp/figures/<script stem>/`
+so that different calculations using the same plot name stay separate.
+Git ignores both directories. Historical outputs can differ from corrected
+notes. Check the following assumptions before using their numbers.
 
-| Issue | Generator | Output at risk |
+| Issue | Generator | Generated report |
 |---|---|---|
 | [#26](https://github.com/arivero/physres2/issues/26) | [Particle spectrum](particle_spectrum.py) | `particle_spectrum.md` |
 | [#28](https://github.com/arivero/physres2/issues/28) | [ISS lifetime](../calculations/iss_lifetime.py) | `iss_lifetime.md` |
@@ -155,7 +155,6 @@ writes its tracked file only with `--write`.
 
 The scripts remain at their original paths. A link identifies the
 calculation behind a note. Use the note for corrections and limitations.
-Older plotting scripts can also contain absolute image paths.
 
 | Result | Calculations |
 |---|---|

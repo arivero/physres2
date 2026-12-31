@@ -9,6 +9,8 @@ Tasks:
 7: Representation-theoretic interpretation
 """
 
+from pathlib import Path
+
 import numpy as np
 from fractions import Fraction
 from itertools import product
@@ -707,7 +709,9 @@ output_lines.append("positive roots at these two spins gives the weak mixing ang
 output_lines.append("deep connection between the spin content of electroweak matter and the")
 output_lines.append("mixing parameters of the gauge sector.")
 
-with open("/home/codexssh/phys3/results/casimir_analysis.md", "w") as f:
+report_path = Path(__file__).resolve().parents[1] / "tmp" / "reports" / "casimir_analysis.md"
+report_path.parent.mkdir(parents=True, exist_ok=True)
+with report_path.open("w", encoding="utf-8") as f:
     f.write("\n".join(output_lines))
 
-print("\nResults saved to /home/codexssh/phys3/results/casimir_analysis.md")
+print(f"\nResults saved to {report_path}")

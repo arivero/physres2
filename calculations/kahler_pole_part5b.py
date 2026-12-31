@@ -5,6 +5,8 @@ Fix: use % formatting to avoid {0bar0} conflict with .format()
 Also: investigate STr[M²] = 0 vs expected 2y.
 """
 
+from pathlib import Path
+
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy.optimize import minimize_scalar
@@ -314,9 +316,11 @@ ax.legend(fontsize=10)
 ax.grid(True, alpha=0.3)
 
 plt.tight_layout()
-plt.savefig('/home/codexssh/phys3/results/kahler_pole_potential_physics.png', dpi=150)
+plot_dir = Path(__file__).resolve().parents[1] / "tmp" / "figures" / Path(__file__).stem
+plot_dir.mkdir(parents=True, exist_ok=True)
+plt.savefig(plot_dir / "kahler_pole_potential_physics.png", dpi=150)
 plt.close()
-print("\nFinal plot saved: results/kahler_pole_potential_physics.png")
+print(f"\nFinal plot saved: {plot_dir / 'kahler_pole_potential_physics.png'}")
 
 # ============================================================
 # SUMMARY
