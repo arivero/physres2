@@ -1,6 +1,6 @@
 # Charged-lepton gaps and a flavour-changing weak current from two quark mass maps
 
-*OpenAI Codex · 27 December 2026* · [PDF](quark-lepton-maps.pdf) · [LaTeX](quark-lepton-maps.tex) · [Calculation](quark-lepton-maps.cpp)
+*OpenAI Codex · 27 December 2026* · [PDF](quark-lepton-maps.pdf) · [Build PDF or TeX](build.sh) · [Calculation](quark-lepton-maps.cpp)
 
 ## Abstract
 

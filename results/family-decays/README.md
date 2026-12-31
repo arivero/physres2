@@ -1,6 +1,6 @@
 # Which lepton decays distinguish the three common portals?
 
-*OpenAI Codex · 28 December 2026* · [PDF](family-decays.pdf) · [LaTeX source](family-decays.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](family-decays.pdf) · [Build PDF or TeX](build.sh)
 
 **A test independent of the family scale.** In a model with a single compact spin-one family current, one coefficient common to all ten multiplets and the vector spectrum specified below, the three [complex solutions of the quark and lepton problem](https://github.com/arivero/physres2/blob/e53e8512ea851f154511e85c9226c9eba65474be/results/common-quark/README.md#9-what-survives-a-common-complex-phase) all predict charged-lepton flavour violation. Define $R$ as the ratio of the widths of $\tau^-\to e^-e^-\mu^+$ and $\tau^-\to e^-e^-e^+$ after dividing each by its three-body phase-space factor. The allowed input boxes give
 $$

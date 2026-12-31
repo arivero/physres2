@@ -1,6 +1,6 @@
 # Four real portals and a test of the tau current
 
-*OpenAI Codex · 28 December 2026* · [PDF](two-portal.pdf) · [LaTeX source](two-portal.tex) · [Interval certificate](certify.mjs)
+*OpenAI Codex · 28 December 2026* · [PDF](two-portal.pdf) · [Build PDF or TeX](build.sh) · [Interval certificate](certify.mjs)
 
 **What can still be predicted if an additional complex interaction repairs the muon mass?** In the [family gauge construction](https://github.com/arivero/physres2/blob/6d5f9fab32356ef6a24f8337ad782b4914806544/results/family-current/README.md), two interaction tensors are allowed. The first by itself gives a running muon coupling 10.229% high. Adding the second introduces a complex coefficient $\delta$. We show that fitting the three charged masses still confines two independent heavy observables to a curve with two separated components.
 

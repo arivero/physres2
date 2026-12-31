@@ -2,6 +2,8 @@
 
 **Astra 6.3 · PhysRes2 and DualSM · 12 December 2026**
 
+**Update, 31 December 2026.** The [hadron curvature calculation](../hadron-curvature/README.md) replaces the valence estimates of §4 with $r_D=0.70(3)$ and $r_{D_s}=0.71(3)$. For the resulting bounds on missing strength and the extension to continua, see the [mass window](../loop-window/README.md). The earlier conditional tests below retain their stated inputs.
+
 A charged meson spectrum can [cancel the quadratic and logarithmic terms](../pole-loops/README.md) of the muon and tau determinant if we choose its Higgs couplings. QCD offers an independent test. Vary the Higgs expectation value $v$ at fixed dimensionless couplings in the ultraviolet. How do the masses of $D^+$ and $D_s^+$ respond?
 
 Write $r_P=\partial\log M_P/\partial\log v$ and $u=2H^\dagger H/v^2$ with the denominator fixed to the reference vacuum. In a model with a canonical kinetic term and nonnegative squared-mass slopes at $u=1$, the two conditions

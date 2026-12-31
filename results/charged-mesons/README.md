@@ -200,7 +200,7 @@ This removes both the three kinetic factors and the three means. Equal diagonals
 
 ## How to measure the missing factor
 
-Electromagnetism couples equally to both states and cannot measure this orientation. One can calibrate a source for the diagonal difference, varying $\mathcal S_i$ by $\delta\,\operatorname{diag}(1,-1)$ at fixed other parameters. Then $|\partial_\delta M_{i,\pm}^2|=\sqrt{1-c_i^2}$. An independently normalized transition measures $c_i$ directly. With one canonical Goldstino coupling, no extra fermions or form factors and an open two-body channel, the [longitudinal polarization](../goldstino_width_transfer.md) satisfies $|P_{i,\pm}|=\sqrt{1-c_i^2}$ as well.
+Electromagnetism couples equally to both states and cannot measure this orientation. One can calibrate a source for the diagonal difference, varying $\mathcal S_i$ by $\delta\,\operatorname{diag}(1,-1)$ at fixed other parameters. Then $|\partial_\delta M_{i,\pm}^2|=\sqrt{1-c_i^2}$. An independently normalized transition measures $c_i$ directly. With one canonical Goldstino coupling, no extra fermions or form factors and an open two-body channel, the [longitudinal polarization](../goldstino-pairs/README.md#one-sector-helicity-test) satisfies $|P_{i,\pm}|=\sqrt{1-c_i^2}$ as well.
 
 ## What breaks the cancellation?
 

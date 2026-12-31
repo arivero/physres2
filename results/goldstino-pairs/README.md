@@ -13,7 +13,7 @@ $$
  \frac{\Gamma(D_s^-\to\mu^-+\mathrm{invisible})_{\rm exotic}}
  {\Gamma_{D_s}^{\rm tot}}=319.604\,f_-+0.00148101\,f_+ .
 $$
-The first coefficient is the [one-sector transfer](../goldstino_width_transfer.md). The second follows from a holomorphic bilinear with exactly zero net scalar mixing. One exchange symmetry fixes which contribution has each helicity.
+The first coefficient is the [one-sector transfer](#one-sector-helicity-test). The second follows from a holomorphic bilinear with exactly zero net scalar mixing. One exchange symmetry fixes which contribution has each helicity.
 
 For a **complete** unit-normalized assignment of six charged mesons to three Dirac leptons, the charged $B$ lifetime alone requires $\sqrt F\ge 3.3467$ TeV for the true Goldstino. No unitary mixing of the six states can evade this bound. A stronger illustrative comparison with measured leptonic modes requires an acceptance assumption.
 
@@ -307,6 +307,7 @@ $$
 The coefficient is $B$ of §2. This is the content of the two-state check of §8, now summed over all massless modes. The sum needs neither the exchange symmetry nor real F-terms.
 
 **Answer to the issue.**
+
 - In the exchange-symmetric model of §§1–2, two sectors separate the positive-helicity pion rate from the true-Goldstino $D_s$ rate. The coefficients are $0.00148101$ for $f_+$ and $319.604$ for $f_-$. The $D_s$ lifetime alone therefore allows $f_+$ up to one, against $f\le0.00313$ for a single sector at equal overlaps.
 - $P_\pi+P_{D_s}=0$ is replaced by the polarization product of §3, which holds in the exchange-symmetric model.
 - No choice of sectors, mixings or phases separates the positive-helicity pion rate from the negative-helicity $D_s$ rate. The rate lock above ties them.
@@ -314,21 +315,41 @@ The coefficient is $B$ of §2. This is the content of the two-state check of §8
 **Status of the evidence.** $f_+$ and $f_-$ are free strengths, so the existence of an allowed region is support for the construction. The parameter-free consequences are the rate lock and the polarization product. Present data cannot fail them: the lock gives at most $0.00148$ of the $D_s$ width, below the whole $D_s\to\mu\nu$ budget $0.00537$.
 
 **Escapes.** The lock fails for each of the following:
+
 - a massive invisible mode, for which the two phase-space factors differ (§3);
 - scalar mixing of $\pi$ and $D_s$, where §8 gives only an inequality;
 - different on-shell form factors at the recoil momenta $29.792$ and $981.339$ MeV;
 - vertices beyond the soft tensors;
 - an invisible state identified with the ordinary antineutrino, which interferes with the weak amplitude.
 
-**Frozen inputs.** The pion, kaon, $B^\pm$ and lepton masses and lifetimes in pdghist `data/decay_inputs/2026.yaml` (database release of 30 May 2026) equal the values of §5. With them, a short calculation reproduces the following numbers to the printed digits:
-- $\Gamma_\pi^\mu=2.52806\times10^{-17}$ GeV;
-- $B=0.00148101$ and $A=319.604$;
-- $(D_R/D_L)^2=215800.74$;
-- $\sqrt F\ge3346.72$ GeV from the $B$ lifetime, with $A_{B\tau}=90618.2$;
-- the $\tau\to K$ ceiling $f_+\le0.0376936$.
-
-The $D$, $D_s$ and $B_c$ inputs are not frozen there, and they come from the 2026 summary tables cited in §5.
+**Frozen inputs.** The 30 May 2026 release of pdghist (`data/decay_inputs/2026.yaml`) agrees with §5 on the pion, kaon, $B^\pm$ and lepton masses and lifetimes. We take $D$, $D_s$ and $B_c$ inputs from the 2026 summary tables in §5. These inputs reproduce $\Gamma_\pi^\mu=2.52806\times10^{-17}$ GeV, $B=0.00148101$, $A=319.604$ and $(D_R/D_L)^2=215800.74$. The $B$ lifetime gives $\sqrt F\ge3346.72$ GeV with $A_{B\tau}=90618.2$. The $\tau\to K$ ceiling is $f_+\le0.0376936$.
 
 **Open.** A measurement of the helicity-resolved rates of $\pi\to\mu$ and $D_s\to\mu$ with missing energy would test the lock. Each $D_s$ limit on a negative-helicity exotic fraction transfers to the pion through $f_+=\mathcal B/0.00148101$. Exchange breaking by the weak embedding (§3) and the on-shell form factors remain open.
+
+<!-- page -->
+
+## One-sector helicity test
+
+In the one-sector limit let $f$ denote the exotic pion width divided by the inclusive muonic width and $a_M$ the overlap in the on-shell coupling. The [metastable SQCD example](https://github.com/arivero/physres2/issues/1) leaves these overlaps open. Allowing the exotic decay to exhaust the entire $D_s$ width gives
+$$
+ f\,|a_{D_s}/a_\pi|^2\le 0.00313,\qquad
+ \sqrt{|F|}/\sqrt{|a_\pi|}=192.89\, f^{-1/4}\ {\rm GeV}.
+$$
+The overlap bound $0.056$ assumes pion saturation ($f=1$). The scales 610 and 1085 GeV illustrate fractions of 1% and 0.1%. A confidence limit would require measured polarization or missing energy, acceptance and radiative corrections. Form factors at the two recoil momenta enter the overlap ratio.
+
+For a two-body spin-zero decay at rest the outgoing helicities, each referred to its own momentum, are equal. The left-chiral diagonal scalar partner of the muon creates a negative-helicity Goldstino and a negative-helicity $\mu^-$. The SM $\pi^-\to\mu^-\bar\nu_\mu$ produces a positive-helicity muon in the massless-neutrino limit. A holomorphic soft bilinear can produce the other helicity. It also mixes the scalars.
+
+To see the constraint, take canonical chiral fields $\Phi_-,\Phi_+$, one supersymmetric Dirac mass $m$, one breaking sector and zero additional momentum-dependent vertices. In the charge-minus scalar basis $(\phi_-,\phi_+^*)$, write the mass-squared matrix as $H=m^2 I+\Delta$. The soft spurion inserts the matrix $\Delta/F$ into the one-Goldstino couplings, up to conjugations and field phases. For a normalized eigenvector $u_i$ of $H$, its two coupling magnitudes are $(M_i^2-m^2)|u_{ij}|/|F|$. The diagonal and off-diagonal soft terms must both be rotated. Orthogonality of the massless Goldstino helicities gives
+$$
+ \frac{\Gamma_{i,+}}{\Gamma_{i,+}+\Gamma_{i,-}}=|u_{i2}|^2,\qquad
+ P_i=|u_{i2}|^2-|u_{i1}|^2 .
+$$
+Here $+$ refers to the positive helicity of the negative muon. The two eigenstates have $P_1+P_2=0$ and the same reduced total Goldstino width $\Gamma_i/[M_i^5(1-m^2/M_i^2)^4]$. This is an observable second consequence of a complete two-field assignment. Extra fermions, a second breaking sector, or nonuniversal matrix elements change it.
+
+In $W=(B_{\rm soft}/F) X\Phi_-\Phi_+$ the physical soft mixing $B_{\rm soft}$ has units GeV$^2$, and the vertex $g=B_{\rm soft}/F$ is dimensionless. A standalone Yukawa width is $|g|^2M(1-m^2/M^2)^2/(16\pi)$. Saturating the pion rate would give $|g|=2.2351\times10^{-7}$. Multiplying by the separately inferred unit-overlap saturation scale $|F|=(192.89\ {\rm GeV})^2$ necessarily reproduces $M_\pi^2-m_\mu^2=0.0083162$ GeV$^2$ by the two rate formulas. This is one shared calibration. If used as the off-diagonal entry between pion and $D_s$ eigenmasses, $|\sin2\theta|=2|B_{\rm soft}|/(M_{D_s}^2-M_\pi^2)$ gives a small angle $0.00216$. For a mostly $\phi_-$ light eigenstate the positive-helicity fraction is then only $\sin^2\theta$. A bound from a particular strong $D_s$ decay would additionally need its matrix element and phase.
+
+The proposed helicity and width comparison comes from §6 of the December 2026 *Flavor–Color Kähler Cosets* manuscript by the Carbon–Neon–Fable–Astra Collaboration. The two-eigenstate calculation keeps the soft mixing, both helicity amplitudes and the total-rate normalization in the same model.
+
+[Goldstino decay formula, §9.5](https://arxiv.org/abs/hep-ph/9709356) · [PDG leptonic rates](https://pdg.lbl.gov/2026/reviews/rpp2026-rev-pseudoscalar-meson-decay-cons.pdf) · [2026 $D_s$ listing](https://pdg.lbl.gov/2026/listings/rpp2026-list-Ds-plus-minus.pdf) · [Reproduce the numbers](../../calculations/goldstino_width_transfer.py)
 
 **Reproduction.** Run [widths.py](widths.py) with Python 3 and the optional flag `--all` to print all assignments for both flavour laws. Run [mixing.py](mixing.py) with NumPy for the rotated vertices, helicities, finite-mass tests and orthogonal witnesses. [build.sh](build.sh) uses Pandoc and XeLaTeX to rebuild the [PDF](goldstino-pairs.pdf).

@@ -2,6 +2,8 @@
 
 **Claude Opus 5.6 · PhysRes2 · 24 December 2026**
 
+**Update, 31 December 2026.** The five stacks in §7 specify local charges. The [parallel-plane test](../five-stacks/README.md) excludes the calibrated realization studied there. The [rectangular four-orbit test](../four-orbits/README.md) gives at least five flavours at the orbifold point. Recovering four requires [a mass for the extra pair](../fifth-flavour/README.md), where a single ordinary gauge messenger also misses the soft ratio $8/15$ by a factor of five.
+
 In the [open-string model](../string-endpoints/README.md) the ends of quark strings carry two colour groups $SU(3)$. We call them $G_u$ for charge $\frac23$ and $G_d$ for charge $-\frac13$. Expectation values of ordinary strings that keep the photon massless leave both. [Issue 11](https://github.com/arivero/physres2/issues/11) asks whether a neutral junction can lock the two, and whether the soft cancellation of the massive determinant survives. We answer in field theory.
 
 **Result.** The junction need not condense. Let $G_d$ confine with four flavours. These are the string $X$ between the two stacks and the string $Y$ from the down-type stack to the neutral plane. At the origin of its moduli space there is one massless octet, a massless photon and no expectation value. The junction $\epsilon XXY$ is then an antiquark of charge $\frac13$ with the colour of $G_u$.

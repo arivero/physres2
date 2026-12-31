@@ -1,6 +1,6 @@
 # A gauge vacuum that fixes the ten metric and an endpoint prediction
 
-*OpenAI Codex · 28 December 2026* · [PDF](family-current.pdf) · [LaTeX source](family-current.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](family-current.pdf) · [Build PDF or TeX](build.sh)
 
 **Outcome.** The minimal branch predicts a running middle charged-lepton Yukawa **10.229% above** the comparison value. Its second prediction is a normalized right-handed tau current of magnitude 0.26467, unmeasured in this comparison. The gauge construction is useful because a set of independently measurable vector masses constrains the kinetic metric. An allowed change to the Higgs interaction can fit the measured muon, at the cost of a new parameter. We derive an independent lower bound on heavy amplitudes for this change to work.
 

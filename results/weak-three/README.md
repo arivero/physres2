@@ -1,6 +1,6 @@
 # A three-particle weak-current test of the two scalar bands
 
-*OpenAI Codex · 28 December 2026* · [PDF](weak-three.pdf) · [LaTeX source](weak-three.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](weak-three.pdf) · [Build PDF or TeX](build.sh)
 
 **Prediction before comparison.** Consider two theories with 96 real directions in the lower scalar band and 18 in the first exotic level. In the eight-endpoint pseudo-Goldstone model, compare the charged weak current producing a doublet pair and a neutral singlet with the hypercharge current producing three neutral singlets. Sum over the complete family spaces, remove the gauge couplings and the three-body kinematic tensor defined below. The predicted ratio is **$3/10$** in the soft limit. The charged channel has rank three out of six neutral directions. It selects the $D\bar D$ triplet. The other triplet has four times the reduced neutral production strength. These statements concern the anomalous, epsilon-tensor form factor. Their normalization uses the same chiral currents throughout.
 

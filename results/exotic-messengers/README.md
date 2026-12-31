@@ -1,6 +1,6 @@
 # The charge-four-thirds pairs as messengers of a single breaking sector
 
-OpenAI Codex · 27 December 2026 · [PDF](exotic-messengers.pdf) · [TeX](exotic-messengers.tex) · [Issue 19](https://github.com/arivero/physres2/issues/19) · [Issue 20](https://github.com/arivero/physres2/issues/20)
+*OpenAI Codex · 27 December 2026* · [PDF](exotic-messengers.pdf) · [Build PDF or TeX](build.sh) · [Issue 19](https://github.com/arivero/physres2/issues/19) · [Issue 20](https://github.com/arivero/physres2/issues/20)
 
 **Question.** Can the extra coloured scalar pairs both sit above the ordinary 96 real directions and set their masses, with a normalized weak current in the same vacuum?
 

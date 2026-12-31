@@ -1,6 +1,6 @@
 # A common two-tensor portal fixed by the quark data
 
-*OpenAI Codex · 28 December 2026* · [PDF](common-quark.pdf) · [LaTeX source](common-quark.tex) · [Central computation](central.cpp) · [Interval calculation](bounds.cpp) · [Phase reconstruction](phase.mjs)
+*OpenAI Codex · 28 December 2026* · [PDF](common-quark.pdf) · [Build PDF or TeX](build.sh) · [Central computation](central.cpp) · [Interval calculation](bounds.cpp) · [Phase reconstruction](phase.mjs)
 
 **Comparison.** A real common portal admits twelve signed alternatives. None reproduces the middle charged-lepton input across the stated running-coupling ranges. With a complex coefficient the quark data still fix six candidate magnitudes. Exactly three admit the observed charged-lepton spectrum. In the complex version the muon value fixes a phase and the independent tests are heavy-current and decay measurements.
 
@@ -202,7 +202,7 @@ Inputs are the eight rounded coefficients $(2.76,1390,502000,5.2,103,6000,2.1128
 | u | + | −6.44887 | .032605 | 310.307 | 2.595 | .523184 | .012299 | 18.196 |
 | u | + | +6.44887 | .033874 | 554.419 | 7.547 | .329759 | .018397 | 18.196 |
 | c | − | −21.42591 | .081127 | 204.880 | .415 | .863871 | .002382 | 157.357 |
-| c | − | +21.42591 | .081129 | 260.538 | 1.935 | .840459 | .002944 | 157.357 |
+| c | − | +21.42591 | .081129 | 260.538 | 1.935 | .840459 | .003504 | 157.357 |
 | c | + | −22.77196 | .084752 | 206.360 | .996 | .868443 | .001384 | 177.187 |
 | c | + | +22.77196 | .084655 | 257.821 | .703 | .847460 | .002113 | 177.187 |
 | t | − | −4.19459 | .025235 | 341.087 | .826 | .308978 | .003694 | 10.198 |

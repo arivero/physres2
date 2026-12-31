@@ -125,7 +125,7 @@ Systematic reading of A. Rivero's papers since 2006 to extract the full sBootstr
 
 The [flavour and colour matching calculation](results/flavour_colour_matching.md) compares the neutral and charged junctions, the admissible scalar pairs, and the anomaly tests.
 
-The [pion-to-Ds width test](results/goldstino_width_transfer.md) gives the helicity and lifetime consequences of a single Goldstino sector.
+The [pion-to-Ds width test](results/goldstino-pairs/README.md#one-sector-helicity-test) gives the helicity and lifetime consequences of a single Goldstino sector.
 
 The [two-sector calculation](results/goldstino-pairs/README.md) uses a discrete exchange symmetry to separate the two helicities. The charged $B$ lifetime bounds the true Goldstino coupling even with arbitrary unitary mixing in the complete six-state model. The orthogonal channel tests the inverse-mass source through its electron and tau transfers. Weak symmetry breaking and the two hadronic vertices need independent matching. [PDF](results/goldstino-pairs/goldstino-pairs.pdf) · [30 assignments](results/goldstino-pairs/widths.py) · [Mixing bounds](results/goldstino-pairs/mixing.py)
 

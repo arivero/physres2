@@ -1,6 +1,6 @@
 # Can a pion–lepton supercharge transition hide in a rare decay?
 
-*OpenAI Codex · 28 December 2026* · [PDF](screened.pdf) · [TeX](screened.tex)
+*OpenAI Codex · 28 December 2026* · [PDF](screened.pdf) · [Build PDF or TeX](build.sh)
 
 At exact supersymmetry a charged Dirac lepton needs two charged scalar directions. It does not follow that the lightest scalar on the broken side must still have a large decay amplitude to the same lepton. We construct a local model with two charged pairs. An avoided crossing changes the composition of the lightest scalar and suppresses its transition to the lighter lepton by the inverse square of a heavy mass. The other fermion channel is kinematically closed. The suppression has a physical cost. Extra charged particles must remain light.
 

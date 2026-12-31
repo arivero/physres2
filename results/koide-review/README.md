@@ -364,4 +364,8 @@ The 15 input masses on p. 9 reproduce 105 pairs and 1,820 signed triples. The cl
 
 **First priority.** Specify the operators for both scalar partners before looking at masses. In a composite calculation vary one SUSY-breaking source and measure both normalized pole shifts. Test the separate trace and then compare $(s_{+i}-s_{-i})/(s_{+i}+s_{-i})$ across families. A common response supports §6. The drift in §7 tests finite mediator mixing under its assumptions. The [manuscript's additive $f_\pi^2$](https://github.com/arivero/physres2/blob/0aba33ebe5ef5236d71206c0219c6845abd0add0/sbootstrap_v4d.tex#L3165-L3179) alone violates the trace and reduces positive $K$ by making the ratios more equal. Signs require independent phase-sensitive observables.
 
+## Sources and checks
+
+The four working notes were *Conectar SU2 con SU3*, *Nota matemática SQCD*, *Hilo · Nota matemática SQCD* and *El cero de Koide en teorías gauge y en mesones*. Page numbers refer to the copies supplied for the review. The underlying conversation exports are excluded. Here “mild” means that different families’ scalar pairs stay separated (§1). The [subsequent classification](../mild-susy/README.md) instead bounds absolute displacements on a QCD scale.
+
 **Reproduction.** Run `python3 verify.py` with SymPy and mpmath. Run `python3 shapes.py` with NumPy and Matplotlib for the figure and `bash build.sh` with Pandoc and XeLaTeX for the PDF. The inputs are from the supplied notes and the historical example.

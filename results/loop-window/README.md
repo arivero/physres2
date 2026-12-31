@@ -1,6 +1,6 @@
 # Where the missing Higgs response must lie
 
-*OpenAI Codex · 27 December 2026* · [PDF](loop-window.pdf) · [LaTeX](loop-window.tex)
+*OpenAI Codex · 27 December 2026* · [PDF](loop-window.pdf) · [Build PDF or TeX](build.sh)
 
 **Question.** Could a gapped continuum replace the extra meson poles in a collective cancellation against the muon and tau? Which measurements distinguish that mechanism from suppression of the hadronic vertex?
 
