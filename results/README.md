@@ -6,7 +6,7 @@ index identifies the source to edit for each result. A reference note can
 describe a failed route. March examples use their original mass inputs
 unless a later comparison says otherwise.
 
-[Mass relations](#mass-relations) · [Multiplets and symmetry breaking](#multiplets-and-symmetry-breaking) · [Flavour and electroweak tests](#flavour-and-electroweak-tests) · [Colour and strings](#colour-and-strings) · [Porter](#porter-review) · [Pending questions](#pending-questions) · [Builds](#reproduction)
+[Mass relations](#mass-relations) · [Multiplets and symmetry breaking](#multiplets-and-symmetry-breaking) · [Flavour and electroweak tests](#flavour-and-electroweak-tests) · [Colour and strings](#colour-and-strings) · [Porter](#porter-review) · [Closed routes](#closed-routes) · [Pending questions](#pending-questions) · [Builds](#reproduction)
 
 ## Mass relations
 
@@ -16,7 +16,7 @@ unless a later comparison says otherwise.
 | How does the iteration end? | [Branches, echoes and failed second rescaling](r2b_extended_chain.md), [eight simultaneous triples and displacement bounds](mild-susy/README.md). |
 | What changes on inversion? | [Inversion identity](dual_koide.md), [registered down-quark test](inverse-down-registration/README.md), [half-angle test](porter-inverse/README.md). |
 | Which pair defines the seed? | [Charge doubling](v0_doubling.md), [Cartan rotation and sign choices](bloom_dynamics.md), [determinant harmonics](cos9delta_derivation.md). The physical angular potential is open in [#30](https://github.com/arivero/physres2/issues/30). |
-| What do the numerical comparisons establish? | [Audit of the March numbers](numerical_audit.md), [Casimir equation and 582 alternatives](casimir_analysis.md), [cone and Casimir comparison](r3e_geometric.md). The sub-percent uniqueness claim conflicts with the scan's own two alternatives. |
+| What do the numerical comparisons establish? | [Audit of the March numbers](numerical_audit.md), [Casimir equation and 582 alternatives](casimir_analysis.md), [cone and Casimir comparison](#closed-routes). The sub-percent uniqueness claim conflicts with the scan's own two alternatives. |
 | Can a symmetry protect the relation? | [Sextic potential](sextic-nonet/README.md), [exchange symmetry and threshold sign](exchange-readout/README.md), [scalar frame and weak-current moment](null-frame/README.md), [spectral resolution](null-frame/spectral-resolution.md). |
 | Which shifts preserve the spectrum? | [Soft breaking and signed exceptions](koide-review/README.md), [rank-two baryonic vacuum](nonet_baryon_branch.md), [local operators in a fold](fold-response/paper.md). |
 | Which assumptions came from the original proposal? | [Unfolding input](unfolding_input.md), [coordination notes](../coordination2.md), [March authorship and decisions](../notes.md#origin-of-the-march-sections). |
@@ -40,7 +40,7 @@ unless a later comparison says otherwise.
 | Question | Reference and companion material |
 |---|---|
 | Which inputs remain free? | [Conditional parameter counts and charge fits](parameter_count.md), [Higgs potential](higgs_potential.md), [normalization of the multiplier, singlet and μ term](lambda_normalization.md). |
-| What can give CKM mixing? | [Diagonal obstruction and retired mechanisms](ckm_perturbative.md), [Cabibbo comparisons](cabibbo_oakes.md), [Fritzsch texture and inversion](fritzsch_seesaw.md), [Cartan overlap](koide_ckm.md). |
+| What can give CKM mixing? | [Diagonal obstruction and retired mechanisms](ckm_perturbative.md), [Cabibbo comparisons](cabibbo_oakes.md), [Fritzsch texture and inversion](fritzsch_seesaw.md), [Cartan overlap](#closed-routes). |
 | Where do Yukawa couplings come from? | [Top source](top-source/README.md), [inverse Yukawa law](inverse-yukawa/README.md), [two quark to lepton maps](quark-lepton-maps/README.md). |
 | How can family currents be tested? | [Gauge vacuum and endpoint test](family-current/README.md), [two portals](two-portal/README.md), [shared quark portal](common-quark/README.md), [rare lepton decays](family-decays/README.md). |
 | What distinguishes the scalar bands? | [Charge-four-thirds messengers](exotic-messengers/README.md) and [three-scalar weak currents](weak-three/README.md). |
@@ -74,6 +74,13 @@ and [strings](porter-review/checks/strings.md).
   [resolved colour](porter-colour/README.md), [prebaryons](porter-prebaryons/README.md),
   [the signed strange root](porter-sign/README.md) and
   [the two strange channels](porter-strange/README.md).
+
+## Closed routes
+
+| Route | What closes it | Proof |
+|---|---|---|
+| CKM angles from the rotation between the Koide triples (−s,c,b) and (c,b,t) | With the March masses the rotation is 33.28° and gives \|V_us\| = \|V_cb\| = 0.262 and \|V_ub\| = 0.371, against 0.224, 0.042 and 0.0039. The roots √(m_s/m_b) = 0.149 and √(m_d/m_b) = 0.033 also miss. | [koide_ckm.md](https://github.com/arivero/physres2/blob/cee6c0c2f8be3c098d5b985accf89460e85ba373/results/koide_ckm.md#L80-L153) |
+| A common geometry for the Koide cone and the Casimir equation | The roots at s = 1/2, 1, 3/2 are 0.5687, 0.7321 and 0.8205. They miss 2/3 for every choice of signs, taken as masses or as square roots. The fields are Q(√3) and Q(√3,√19). | [r3e_geometric.md](https://github.com/arivero/physres2/blob/cee6c0c2f8be3c098d5b985accf89460e85ba373/results/r3e_geometric.md) |
 
 ## Pending questions
 
