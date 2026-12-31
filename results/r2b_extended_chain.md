@@ -1,8 +1,13 @@
 # Extended Mass Chain — Results
 
-## Task 1: Full Ranked Table (All 84 Triplets)
+These March 2026 calculations use the reciprocal convention
+$Q=(\sum s_i\sqrt{m_i})^2/\sum m_i$ with target $3/2$. The ascending
+fit and the descending recursion have different inputs.
+[Chain calculation](../sources/chain_calc.py) · [Branch calculation](../sources/r2b_extended_chain.py)
 
-| Rank | Triplet | Signs | Q | |Q−3/2| |
+## Selected ranks among 84 triplets
+
+| Rank | Triplet | Signs | Q | Absolute residual |
 |------|---------|-------|---|--------|
 | 1 | (e, μ, τ) | +++ | 1.5000138 | 1.38e-05 |
 | 2 | (c, b, t) | +++ | 1.4937749 | 6.23e-03 |
@@ -21,6 +26,16 @@ Rank 5 is (s,c,b) with signs +−−, i.e., (√s, −√c, −√b). Note: the 
 ### Lepton fit parameters
 M₀ = 313.838 MeV, δ₀ = 2.31663 rad
 δ₀ mod 2π/3 = 0.22223 (cf. 2/9 = 0.22222)
+
+The original lepton fit used the following masses in MeV. The residual
+in the phase from the full three-mass fit is 33.3 ppm relative to $2/9$
+with these inputs ([numerical audit](numerical_audit.md)).
+
+| Particle | Fit | March reference | Deviation |
+|----------|-----------|-----|-----------|
+| e | 0.51077 MeV | 0.51100 MeV | 0.045% |
+| μ | 105.656 MeV | 105.658 MeV | 0.002% |
+| τ | 1776.863 MeV | 1776.860 MeV | 0.0001% |
 
 ### First scaling: M₁ = 3M₀, δ₁ = 3δ₀ → (s, c, b) quarks
 (Assignment: k=0→b, k=1→s, k=2→c)
@@ -70,9 +85,36 @@ Q for this triplet: **1.500000000000001** (exact by construction)
 | 3 | 4180 | +−− | **Echoes m_b** (exact) |
 | 4 | 34434 | +++ | ~34 GeV |
 
-### Key findings:
+### Step 4 with the light solution and the strange mass
+
+The [descending calculation](../sources/chain_verify.py) starts at
+$m_t=172.69$ GeV and $m_b=4.18$ GeV. With the rounded inputs $0.035$
+and $92.17$ MeV the earlier branch list reports $5.33$ MeV for $(+,+)$
+(14% above the $4.67$ MeV down reference) and the $1357$ MeV charm
+echo for $(+,-)$. This branch choice supplies no selection principle.
+
+For signed roots on the cone the second root in row $j$ is
+$R_j(x)_j=4(x_k+x_l)-x_j$, with the other entries fixed. Thus $R_j^2=1$.
+Two reflections need not commute, so their product need not be an
+involution. In a grid with two split rows the mixed corners require an
+additional consistency test. The [classification](mild-susy/README.md)
+gives all four spectra. See also the [early grid search](../sources/triplet_catalog.py).
+
+### Key findings
 - **Stall value confirmed**: 0.03465 MeV
 - **m_b echo at Step 3**: the chain remembers its starting point (cyclic structure)
 - **Branch 2 of Step 1**: 60.28 GeV is intriguingly close to M_W
 - **τ echo**: 1962 MeV from Step 3 branch 2 (10% from m_τ)
 - Every chain step produces an exact echo of an input mass, confirming algebraic consistency
+
+## Grid scale check
+
+In the [early grid study](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/agent3_grid.md#L77-L91)
+the starting column was a theoretical example. Projecting it to the
+cone and reflecting a single row gave the following scales.
+
+| Row reflected | a (GeV) | b (GeV) | ratio b/a |
+|:---:|:---:|:---:|:---:|
+| Row 1 (lightest) | 0.122 | 156.2 | 1280 |
+| Row 2 (middle) | 1.700 | 59.7 | 35.1 |
+| Row 3 (heaviest) | 3.640 | 22.1 | 6.08 |

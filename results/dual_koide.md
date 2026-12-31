@@ -156,3 +156,16 @@ The formula matches the numerical result to machine precision when all sv_k > 0,
 5. **The dual Koide observation is independent** of the direct Koide Q(-s, c, b) ~ 2/3. They involve different quarks and no seesaw mapping connects them.
 
 6. **Achievability:** Q_dual = 2/3 on the Koide manifold requires cos(3 delta) = 5 sqrt(2)/8 = 0.8839, which gives delta = 9.30 degrees (and five other solutions mod 60 degrees). None of the physical triples sits at these special delta values.
+
+## Inverting the down-sector inputs
+
+For the March values $(4.67,93.4,4180)$ MeV, the symmetric polynomials
+of the positive direct roots give $p_1p_3/p_2^2=0.16739506$, 0.437% above
+$1/6$. Retaining only $\sqrt{m_d/m_s}=0.2236$ would miss the target by
+34%. All three masses matter. The [inverse fit](seesaw_mechanism.py)
+gave $M'_0=0.037595258732\ {\rm MeV}^{-1}$, $\delta'=130.7021^\circ$,
+$\cos(3\delta')=0.84706239$ and $Q'=0.66520987$. The value
+$5\sqrt{2}/8=0.88388348$ would require both triples to be exactly on
+the cone. Here the direct triple has $Q=0.73142765$.
+The [dated prediction](inverse-down-registration/README.md) specifies
+the scale and the held-out comparison separately.

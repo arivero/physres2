@@ -249,11 +249,11 @@ Total projected out: 192 + 1 + 15 + 15 + 1 + 60 + 15 + 60 + 15 = **374** ✓  (4
 
 ### 5.1 Structure of the unwanted states
 
-The 374 states group into three categories:
+The 374 states group into four categories:
 
-**(A) The (24,8) block — 192 states.** This is the largest unwanted piece. It lives at q_A = q_B = 0 (same as the target (24,1) and (1,8)), so it cannot be projected by U(1) charges alone. It represents the coset generators of SU(15)/[SU(5)×SU(3)×U(1)_B]. In a string-theoretic context, these would need to gain mass through the compactification or an orbifold projection.
+**(A) The (24,8) block — 192 states.** This is the largest unwanted piece. It lives at q_A = q_B = 0 (same as the target (24,1) and (1,8)), so it cannot be projected by U(1) charges alone. It represents the complement of the SU(5) and SU(3) generators in the SU(15) adjoint. In a string-theoretic context, these would need to gain mass through the compactification or an orbifold projection.
 
-**(B) The (10, 6) ⊕ (10-bar, 6-bar) block — 120 states.** These carry the same U(1) charges as the target diquarks (q_A = ±2, q_B = ±2) but sit in the wrong SU(3) representation: color-6 instead of color-3-bar. They are distinguished from the target by their SU(3)_c quantum numbers. A color-sensitive projection (e.g., an orientifold that acts nontrivially on color indices) can separate them.
+**(B) The (10, 6) ⊕ (10-bar, 6-bar) block — 120 states.** These carry the same U(1) charges as the target diquarks (q_A = ±2, q_B = ±2) but sit in the wrong SU(3) representation: color-6 instead of color-3-bar. They are distinguished from the target by their SU(3)_c quantum numbers. A projection would have to act differently on the two summands.
 
 **(C) The (5,3) ⊕ (5-bar, 3-bar) "quark-like" states — 60 states total (four copies of 15).** These transform in the fundamental of SU(5) and fundamental of SU(3), resembling quarks rather than composites. Two pairs sit at q_A = 0 with q_B = ±16 (distinguishable by U(1)_B), and two pairs at q_A = ±2 with q_B = ∓14 (distinguishable by both U(1) charges). All are separated from the target by their U(1)_B charges.
 
@@ -271,7 +271,10 @@ The projection to the target spectrum requires removing 374 out of 496 states. T
 | (15, 3-bar) | (5, 3) | NO: different q_B | — |
 | (15-bar, 3) | (10-bar, 6-bar) | YES: (-2, -2) | YES: 3 vs 6-bar |
 
-The critical separation is always by SU(3)_c representation (3-bar vs 6 for diquarks; 1 vs 8 for mesons). This is precisely the kind of projection provided by **orientifold planes** in Type I string theory: the worldsheet parity Ω acts on the Chan-Paton factors and can select symmetric vs antisymmetric color channels.
+Distinguishing the two colour representations in the table does not
+give a projection. An operation commuting with both factors on the
+irreducible $(5,3)$ acts by a scalar and therefore acts equally on the
+two summands of its exterior square. See the [projection test](orientifold_projection.md).
 
 ---
 
@@ -419,6 +422,67 @@ In the standard $SU(5) \times SU(5)$ branching the adjoint of $E_8$ gives
 Neither factor contains a 15 here. The earlier inference from this example to every representation was incorrect. The [level-one bound and explicit higher representations](exceptional_lift.md) separate the statements. With commuting flavour and colour the joint target is absent in the two uncompactified adjoints. The 30380 of one factor and the first massive product (248,248) under a diagonal subgroup both contain it. Compactification also admits an explicit winding realization of the enhanced orthogonal currents.
 
 ---
+
+### Size and chirality tests
+
+The $(24,8)$ and the two conjugate 45-dimensional pieces would alone
+cost $192+90=282>248$ dimensions in one adjoint. A different question
+is whether chiral families can occur. The chain
+$$
+ E_8\supset E_6\times SU(3),\quad
+ 248=(78,1)+(1,8)+(27,3)+(\overline{27},\bar3),\qquad
+ 27\to16+10+1,\quad16\to10+\bar5+1
+$$
+uses $SO(10)$ and then $SU(5)$. In the standard embedding with net count
+$|\chi|/2$, three families require $|\chi|=6$. This argument supplies
+no open-string endpoint labels. The observation about Regge trajectories
+in the [comparison of the two pictures](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/e8_chirality.md#L31-L40)
+also has limited scope. Masses of different generations with fixed spin
+test a different relation from varying the spin at fixed flavour.
+
+The [two-factor comparison](so16xso16.md) is separate. Its extension
+from the adjoint to higher exterior powers is under review in
+[issue 35](https://github.com/arivero/physres2/issues/35).
+
+### Six flavours and the top
+
+The tables below use the conventions of the [six-flavour calculation](su6_branching.py), with integer charges
+from $(1,1,1,1,1,-5)$ and $(1,1,1,-1,-1,-1)$ respectively.
+Charges are listed as a set for each row. Under conjugation both
+triplets in the second table must be conjugated, correcting the historical script output.
+
+#### SU(6) → SU(5) × U(1)
+
+| SU(6) rep | SU(5) reps present | Contains singlet? | U(1) charge spectrum |
+|-----------|-------------------|-------------------|----------------------|
+| 6 | 1, 5 | yes, q = [-5] | [-5, 1] |
+| 6̄ | 5̄, 1 | yes, q = [5] | [-1, 5] |
+| 15 | 5, 10 | no | [-4, 2] |
+| 20 | 10, 10̄ | no | [-3, 3] |
+| 21 | 15, 5, 1 | yes, q = [-10] | [-10, -4, 2] |
+| 35 | 24, 1, 5, 5̄ | yes, q = [0] | [-6, 0, 6] |
+| 56 | 35(SU5), 15(SU5), 5, 1 | yes, q = [-15] | [-15, -9, -3, 3] |
+
+#### SU(6) → SU(3)_A × SU(3)_B × U(1)
+
+| SU(6) rep | (A,B) reps present | Contains (1,1) singlet? | U(1) charge spectrum |
+|-----------|-------------------|------------------------|----------------------|
+| 6 | (1,3), (3,1) | no | [-1, 1] |
+| 6̄ | (1,3̄), (3̄,1) | no | [-1, 1] |
+| 15 | (1,3̄), (3,3), (3̄,1) | no | [-2, 0, 2] |
+| 20 | (1,1), (3,3̄), (3̄,3), (1,1) | yes, q = [-3, 3] | [-3, -1, 1, 3] |
+| 21 | (6,1), (3,3), (1,6) | no | [-2, 0, 2] |
+| 35 | (8,1), (1,8), (1,1), (3,3̄), (3̄,3) | yes, q = [0] | [-2, 0, 2] |
+| 56 | (10,1), (6,3), (3,6), (1,10) | no | [-3, -1, 1, 3] |
+
+The [fourth round](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/assembly_round4.md#L59-L82)
+combines $35+21+\overline{21}=77$ states. Under $SU(5)$ this leaves
+$24+15+\overline{15}=54$ and $3\cdot1+2\cdot5+2\cdot\bar5=23$.
+If the sixth label is top, the extra directions are the diagonal
+generator, the $tt$ pair and its conjugate, plus the mixed meson and
+diquark channels and their conjugates. Their decoupling is a dynamical
+assumption. The symmetric flavour 15 comes from the 21, whereas
+the antisymmetric 10 comes from the exterior 15.
 
 ## 10. Dimension Cross-Checks
 

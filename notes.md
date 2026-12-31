@@ -346,3 +346,34 @@ From all papers, the bottleneck problems for agent attack:
 
 **Output**: Unified mass-generation model with SO(32) gauge origin and 3-fold uniqueness.
 
+## Origin of the March sections
+
+The [4 March working record](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/round3_status.md#L7-L24)
+attributes the sections of that draft of `sbootstrap_v4d.tex` as follows.
+The numbering belongs to the 35-page draft and does not track later revisions.
+
+| # | Section | Source | Pages |
+|---|---------|--------|-------|
+| 1 | Introduction | User | 1 |
+| 2 | The Koide Formula as Energy Balance | User | 2 |
+| 3 | Seed Triples | User | 3 |
+| 4 | A Tale of Two Tuples | User | 3 |
+| 5 | The Meson Koide Triple | User | 1 |
+| 6 | The Third Tuple (c,b,t) | User | 2 |
+| 7 | Mass Relations and Iterative Chains | Agent (phenomenologist) | 5 |
+| 8 | Composite Scalar Counting | Agent (theorem prover) | 5 |
+| 9 | The Diquark Sector and SU(5) Flavor | User + agent | 2 |
+| 10 | Two Algebraic Structures (SO(32) + Casimir) | Agent (string geometer) | 5 |
+| 11 | SUSY Breaking: From Seeds to Spectrum | User | 6 |
+| 12-14 | Electron Mass / Symmetry Restoration / Chirality | User | 2 |
+| 15 | Open Problems | User + agent fixes | 1 |
+| 16 | Conclusions | User + agent additions | 1 |
+
+The [round 11 record](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/assembly_round11.md#L38-L43)
+credits Alejandro Rivero with proposing that the off-diagonal strange
+mesons were the kaons themselves. The implications for additional
+flavour-changing interactions remain [open](https://github.com/arivero/physres2/issues/31).
+The [round 17 record](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/assembly_round17.md#L126)
+attributes the choice of seven inputs versus ten, in place of nine
+versus ten, to Rivero. Those counts used a different scope from the
+[charged-fermion table](results/parameter_count.md).

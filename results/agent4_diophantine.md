@@ -58,3 +58,13 @@ Solutions with 2n_f < 33: (N=3, n_f=5) and (N=14, n_f=11).
 ## Self-Check
 
 Algebraic and brute-force methods **agree** on all systems. No discrepancies found.
+
+## Which states are counted?
+
+In [the flavour assignment](../sources/bootstrap_charges.md) the six
+symmetric down pairs give the six states of charge $-2/3$. In the
+unification census the sextet accounts for six of **nine** such states.
+The comparison of the two assignments is open in
+[issue 27](https://github.com/arivero/physres2/issues/27). The first
+trial table with 16 neutral entries used a third convention
+($Y+T_3/3$) and cannot substitute for either 12-neutral table.

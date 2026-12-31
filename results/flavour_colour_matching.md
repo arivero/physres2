@@ -6,7 +6,7 @@ The neutral extra direction in the $SO(32)$ classification and the charged extra
 
 For $r$ down flavours, $s$ up flavours and $n$ generations, matching the charged and neutral traceless mesons to Dirac charged leptons and Dirac neutrinos gives $rs=2n$ and $r^2+s^2-1=4n$. Thus $|r-s|=1$. The symmetric down-pair count $r(r+1)/2=rs$ selects $(r,s,n)=(3,2,3)$. Replacing the Dirac neutrino by a single Weyl state per generation gives $(r-s)^2+rs=1$, whose only positive flavour pair would require $n=1/2$. These are counts of labels with a specified neutral content. [Earlier integer analysis](agent4_diophantine.md)
 
-For a local spin-singlet two-quark operator the spin contraction is symmetric in the combined colour and flavour indices. Contracting colour with $\epsilon_{abc}$ therefore gives $O_{ij}=-O_{ji}$, also when the quark masses differ. In the convention that a quark is a flavour $\mathbf5$, $\Lambda^2\mathbf5=\mathbf{10}$ and $\Lambda^2\overline{\mathbf5}=\overline{\mathbf{10}}$. The ten antisymmetric off-diagonal combinations form the whole irreducible $\mathbf{10}$. Using this channel in the count would require $r(r-1)/2=rs$, or $r-s=s+1\ge2$. This contradicts the meson equations for every positive $r,s$. It also corrects the mixed-flavour loophole and conjugation convention in the [earlier Pauli calculation](pauli_15_10bar.md). An additional antisymmetric hypercolour contraction supplies another exchange sign and realizes the symmetric flavour channel in a different microscopic system. [Explicit symplectic parent](https://github.com/arivero/dualsm/blob/f741d71ed7366bf2fec69609ac924daec75f50a7/papers/COMPOSITE-SUPERCHARGE.md#2-a-confining-parent-with-all-fifteen-antitriplets)
+For a local spin-singlet two-quark operator the spin contraction is symmetric in the combined colour and flavour indices. Contracting colour with $\epsilon_{abc}$ therefore gives $O_{ij}=-O_{ji}$, also when the quark masses differ. In the convention that a quark is a flavour $\mathbf5$, $\Lambda^2\mathbf5=\mathbf{10}$ and $\Lambda^2\overline{\mathbf5}=\overline{\mathbf{10}}$. The ten antisymmetric off-diagonal combinations form the whole irreducible $\mathbf{10}$. Using this channel in the count would require $r(r-1)/2=rs$, or $r-s=s+1\ge2$. This contradicts the meson equations for every positive $r,s$. An additional antisymmetric hypercolour contraction supplies another exchange sign and realizes the symmetric flavour channel in a different microscopic system. [Explicit symplectic parent](https://github.com/arivero/dualsm/blob/f741d71ed7366bf2fec69609ac924daec75f50a7/papers/COMPOSITE-SUPERCHARGE.md#2-a-confining-parent-with-all-fifteen-antitriplets)
 
 ## Two electric generators
 
@@ -65,7 +65,7 @@ For real composite overlaps $\eta_e,\eta_\mu$ of canonical left-handed mass eige
 
 ## A signed mass tuple has a second observable
 
-For the rank-two seed, $Q=(1+x)/(1+\sqrt{x})^2$ with $x=m_{\rm heavy}/m_{\rm light}\ge1$. The ordered root at $Q=2/3$ is $x=(2+\sqrt3)^2$ and $dQ/dx=(1-1/\sqrt{x})/(1+\sqrt{x})^3=0.00691$ there. A tolerance of $10^{-3}$ in $Q$ thus allows about one percent in the mass ratio. An apparent numerical match can be tested with the normalization $M_0=(\sum_i\epsilon_i\sqrt{m_i})^2/9$ when the model fixes it independently. With the illustrative masses in MeV $(134.9768,1968.35,2984.1)$ for $(\pi^0,D_s,\eta_c)$ and $(139.57039,1968.35,5279.41)$ for $(\pi^+,D_s,B^+)$, the signs $(-,+,+)$ give $(Q,M_0)=(0.66638,848.3\ {\rm MeV})$ and $(0.66736,1229.9\ {\rm MeV})$. The positive charged-lepton tuple gives $M_0\simeq313.85$ MeV. A common charged-lepton normalization fails for these assignments. Both meson combinations already appear in the [existing sign scan](meson_statistics.md). A significance for the selected tuples would require fixing the tested list, correlated flavour multiplets, signs and null distribution.
+For the rank-two seed, $Q=(1+x)/(1+\sqrt{x})^2$ with $x=m_{\rm heavy}/m_{\rm light}\ge1$. The ordered root at $Q=2/3$ is $x=(2+\sqrt3)^2$ and $dQ/dx=(1-1/\sqrt{x})/(1+\sqrt{x})^3=0.00691$ there. A tolerance of $10^{-3}$ in $Q$ thus allows about one percent in the mass ratio. An apparent numerical match can be tested with the normalization $M_0=(\sum_i\epsilon_i\sqrt{m_i})^2/9$ when the model fixes it independently. With the illustrative masses in MeV $(134.9768,1968.35,2984.1)$ for $(\pi^0,D_s,\eta_c)$ and $(139.57039,1968.35,5279.41)$ for $(\pi^+,D_s,B^+)$, the signs $(-,+,+)$ give $(Q,M_0)=(0.66638,848.3\ {\rm MeV})$ and $(0.66736,1229.9\ {\rm MeV})$. The positive charged-lepton tuple gives $M_0\simeq313.85$ MeV. A common charged-lepton normalization fails for these assignments. Both meson combinations already appear in the [existing sign scan](r2c_statistics.md#fifteen-mesons). A significance for the selected tuples would require fixing the tested list, correlated flavour multiplets, signs and null distribution.
 
 Mass conventions also matter. The illustrative signed quark tuple $(93.4,1270,4180)$ MeV gives $Q(-\sqrt{m_s},\sqrt{m_c},\sqrt{m_b})=0.67495$ using the listed values. With $m_s$ at 2 GeV and $m_c,m_b$ at their respective masses it compares three scales. For charged leptons, define $T=\sum\sqrt{m_i}$ and $w_i=m_i/T^2-(\sum m_j)\sqrt{m_i}/T^3$. Homogeneity gives $\sum w_i=0$. In the one-loop pure-QED conversion from pole to common-scale $\overline{\rm MS}$ masses the universal term therefore cancels, leaving
 $$
@@ -73,3 +73,46 @@ $$
   =\frac{3\alpha}{2\pi}\sum_i w_i\log(m_i/m_*)+O(\alpha^2).
 $$
 The reference $m_*$ cancels. Using $\alpha(0)^{-1}=137.036$ and pole inputs $(0.51099895,105.6583755,1776.93)$ MeV gives $+0.00115$ at this order. Once all three leptons are active in a common mass-independent pure-QED scheme, their common anomalous dimension drops out of $Q$. Assigning a difference between two tabulations to running from $m_\tau$ to $M_Z$ needs their matching, thresholds and other interactions. [Sumino, one-loop pole-mass logarithm](https://arxiv.org/abs/0812.2103)
+
+## Partial waves and two uses of a supercharge
+
+For two spin-half quarks in the colour antitriplet, the orbital factor
+is $(-1)^L$ and the spin exchange factor is $(-1)^{S+1}$. The flavour
+wavefunction has the same exchange sign as their product.
+
+| L | S | J values | L+S | Flavor symmetry | Representation |
+|---|---|----------|-----|-----------------|----------------|
+| 0 | 0 | 0        | 0   | antisymmetric   | 10         |
+| 0 | 1 | 1        | 1   | symmetric       | 15             |
+| 1 | 0 | 1        | 1   | symmetric       | 15             |
+| 1 | 1 | 0,1,2    | 2   | antisymmetric   | 10         |
+| 2 | 0 | 2        | 2   | antisymmetric   | 10         |
+| 2 | 1 | 1,2,3    | 3   | symmetric       | 15             |
+
+Angular momentum zero requires $L=S$. Thus every such two-quark scalar
+is antisymmetric in flavour under these assumptions. The symmetric 15
+remains possible at nonzero $J$. For commuting chiral superfields the
+same antisymmetry of $B^{ab}=\epsilon_{ij}Q^{ia}Q^{jb}$ and
+$B^{abc}=\epsilon_{ijk}Q^{ia}Q^{jb}Q^{kc}$ follows directly from the
+colour tensor. The [partial-wave calculation](../calculations/pauli_15_10bar.py)
+uses the conjugate name for the ten in its historical output.
+
+| Property | Ordinary $\mathcal N=1$ charge | Proposed hadronic transition |
+|---|---|---|
+| Flavour | Singlet | $\overline{\mathbf{10}}$ in the meson to baryon direction |
+| Change in baryon number | Zero | One, reversed by conjugation |
+| Action | A field and its superpartner | Meson and baryon labels |
+| Mass implication | Degenerate in an unbroken multiplet | An approximate spectral assignment allows splitting |
+
+The singlet charge takes $M$ to $\psi_M$ and $B$ to $\psi_B$.
+At $N_f=N_c$ the term $X(\det M-B\tilde B-\Lambda^{2N_c})$ has
+$W_{XB}=-\tilde B$ and $W_{X\tilde B}=-B$. At $B=\tilde B=0$ those
+entries vanish. Elsewhere the constraint can mix the sectors in the
+mass matrix without providing a charge that carries baryon number.
+
+The flavour product $\overline{10}\otimes(1\oplus24)$ contains two
+copies of $\overline{10}$. One comes from the singlet. For the other,
+$10\otimes\overline{10}=1\oplus24\oplus75$ contains the adjoint
+once. This counts allowed intertwiners only. Neither the matrix
+elements nor an exact symmetry of the scattering matrix follow.
+[Operator construction](../calculations/miyazawa_q_operator.py) · [Original representation test](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/miyazawa_supercharge.md#L573-L587)

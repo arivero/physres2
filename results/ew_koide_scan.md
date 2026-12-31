@@ -10,7 +10,7 @@ Q = 2/3 is the Koide value. Q = 1/3 for equal masses. Q -> 1 for extreme hierarc
 
 ---
 
-## 1. Top 30 Triples (Unsigned Q)
+## 1. Top 20 Triples (Unsigned Q)
 
 All C(14,3) = 364 unordered triples computed.
 
@@ -232,7 +232,7 @@ Whether this is meaningful or accidental is unclear. The (W, Z) pair with ANY li
 
 **EW sector results for standard Koide**:
 - No triple of EW bosons (W, Z, H) is anywhere near Koide. Q(W,Z,H) = 0.336 ~ 1/3.
-- No mixed quark-boson triple reaches 1%.
+- The unsigned triple (s, b, W) reaches 0.83% in the table above.
 - (b, t, H) is NOT a Koide triple in the standard formula: Q = 0.434 (35% off).
 - The signed variant Q_s(b, t, W) = 0.639 is the best EW candidate, still 4% off.
 - **(c, b, t) is completely isolated** in the heavy sector. Nothing involving EW bosons comes within a factor of 10.
@@ -252,3 +252,12 @@ The pair (c, f_pi) has the pair-Koide ratio closest to 2/3, meaning **m_c/f_pi ~
 ### Hierarchy of significance
 
 For any formula, the question is: what fraction of random triples would score as well? Q_Koide ranges from 1/3 to 1, so a deviation of 6e-6 on a range of 2/3 represents a 9 ppm coincidence (for e, mu, tau). The (c, b, t) deviation of 2.8e-3 is 0.4% — notable but 450x less precise. The (b, t, H) result in Q_msq at 0.24% is comparable in precision to (c, b, t) in the standard formula, but in a formula with no established theoretical interpretation.
+
+## Nine-fermion control
+
+The [March scan](../sources/koide_scan.py) uses the **reciprocal**
+$R=(\sum s_i\sqrt{m_i})^2/\sum m_i$ and counts all eight signs, including
+a global sign reversal. Among $84\times8=672$ assignments it reported
+2, 4 and 26 with $|R-3/2|$ below 0.001, 0.01 and 0.05 respectively.
+The first two entries are the same lepton triple with opposite overall
+signs. See [the error budget and trial sets](r2c_statistics.md).
