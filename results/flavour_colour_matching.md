@@ -74,6 +74,106 @@ $$
 $$
 The reference $m_*$ cancels. Using $\alpha(0)^{-1}=137.036$ and pole inputs $(0.51099895,105.6583755,1776.93)$ MeV gives $+0.00115$ at this order. Once all three leptons are active in a common mass-independent pure-QED scheme, their common anomalous dimension drops out of $Q$. Assigning a difference between two tabulations to running from $m_\tau$ to $M_Z$ needs their matching, thresholds and other interactions. [Sumino, one-loop pole-mass logarithm](https://arxiv.org/abs/0812.2103)
 
+## Endpoint multiplicities and the physical metric
+
+A rank-two Gram amplitude on the Koide cone fixes the **reflected mass ratios**. Those ratios alone leave the row multiplicities and the current couplings undetermined. This test extends [the integral matrix question](https://github.com/arivero/physres2/issues/21). Work in units of one common amplitude and assume masses proportional to squared eigenvalues.
+
+Write $a=e_1-e_2$, $b=e_2-e_3$. Restrict the rows to the six shortest vectors of $A_2$. Their three unoriented lines have representatives $a,b,a+b$. In orthonormal coordinates let $x,y,z$ count the rows on those lines with unit weight. More generally they give their total weights for a diagonal row metric. Set $S=x+y+z>0$, $P=xy+yz+zx$ and
+$$
+ L=xaa^T+ybb^T+z(a+b)(a+b)^T,\qquad
+ R=\frac{2\operatorname{tr}L}{3}I-L .
+$$
+Each row has squared length two and any two different lines have squared inner product one. Thus $L\mathbf1=0$, $\operatorname{tr}L=2S$ and $\operatorname{tr}(L^2)=4S^2-6P$. Reflection preserves both traces. Consequently
+$$
+ \det(\lambda I-L)=\lambda(\lambda^2-2S\lambda+3P),\qquad
+ \frac{\operatorname{tr}(L^2)}{(\operatorname{tr}L)^2}=\frac23
+ \quad\Longleftrightarrow\quad 9P=2S^2 .
+$$
+On this locus the two nonzero eigenvalues are $S(3\pm\sqrt3)/3$. This part needs only rank two, positive trace and the trace relation. The same quadratic follows from the first two traces of any such real symmetric matrix.
+
+**Integer multiplicities.** With $z=0$ the condition factors as $(2x-y)(x-2y)=0$. With exactly three equally weighted root rows, $S=3$ and $P=2$ force $(2,1,0)$ up to permutation. With all three lines present, $(15,4,2)$ gives $S=21$, $P=98$ and $9P=882=2S^2$. Dividing this second $L$ by seven gives the first spectrum and the same reflected spectrum.
+
+In fact 21 is the **smallest** row count with all three lines present. For integer counts $3\mid S$. Put $n=S/3$, $X=x-n$, $Y=y-n$. The equation becomes $X^2+XY+Y^2=n^2$. If $2$ or $5$ divides $n$, reduction modulo that prime forces both $X,Y$ to vanish modulo it, since $t^2+t+1$ has no root there. If $3\mid n$, first $X\equiv Y\bmod 3$, then substitution modulo nine gives $3\mid Y$. In each case all three counts have a common divisor. Every $1<n<7$ reduces to $n=1$. At $n=7$ order $x\ge y\ge z>0$. Then $yz=(x-7)(x-14)$ forces $x\ge15$, and $x\ge16$ would give $yz\ge18$ with $y+z\le5$. Hence $x=15$ and $\{y,z\}=\{4,2\}$.
+
+### A metric test on the tree
+
+Take neutral endpoint coordinates $q_i$ and differences $q_i-q_j$ on $us,cs,ub$. Four independent coordinates give the incidence matrix of the path $c,s,u,b$, of rank three. **One way to get the repeated row** is to constrain $q_u=q_c=h$. In coordinates $(q_s,h,q_b)$, $us,cs$ now give $-a$ and $ub$ gives $b$. Up to row order and orientations this is
+$$
+ B=\begin{pmatrix}0&1&-1\\1&-1&0\\1&-1&0\end{pmatrix},\qquad
+ L=B^TB=\begin{pmatrix}2&-2&0\\-2&3&-1\\0&-1&1\end{pmatrix}.
+$$
+This identifies collective coordinates only. The quark fields remain distinct. Identifying $q_s=q_b$ instead repeats $us,ub$. Neither identification follows from the electric charges. In particular, assigning the rows of $B$ in the order $us,cs,ub$ would repeat two disjoint edges, which neither identification does. Including $cb$ as a fourth equally weighted row in the first construction would give $(2,2,0)$ and quotient $5/8$ in the unit metric. Below it serves as an independent current probe.
+
+For family kinetic metric $G$ and row inner product $W$ the normalized map is $W^{1/2}BG^{-1/2}$. Its Gram amplitude is
+$$
+ L_{\mathrm{can}}=G^{-1/2}B^T W B G^{-1/2}.
+$$
+Even with $W=I$, equal kinetic terms for the **four** original coordinates restrict to $G=\operatorname{diag}(1,2,1)$ because both derivatives of $h$ contribute. More generally $G=\operatorname{diag}(1,g,1)$, $g>0$, respects the interchange of $u,c$. The trace is $3(1+1/g)$ and the sum of principal minors of order two is $2(1+2/g)$. Hence
+$$
+ Q(L_{\mathrm{can}})=\frac59+\frac{4}{9(g+1)^2}.
+$$
+The inherited value is $49/81$. Only $g=1$ gives $2/3$ in this family. Rescaling to trace six cannot repair the discrepancy. One can instead keep $g=2$ and vary the two total row weights $x,y$. The trace becomes $3(x+y)/2$ and the product of nonzero eigenvalues becomes $2xy$. Koide then requires $16xy=3(x+y)^2$, or a **three-to-one** weight ratio in either order. For $x=3y$ each repeated row must carry $3/2$ times the single row's weight.
+
+Even at fixed trace and quotient there is freedom if the rows can mix. In the displayed orientation of $B$ take $0\le t\le1/5$ and
+$$
+ (x,y,z)=\frac{(2-t,(1-t)(1-2t),t(1+t))}{1-t+t^2},\qquad
+ W=\operatorname{diag}(y,x/2,x/2)+zdd^T,\quad d=(1,1/2,1/2)^T .
+$$
+Here $W>0$ preserves the swap of the two copies and $B^Td=a+b$. With $G=I$ the resulting $B^TWB$ has $S=3,P=2$ throughout, from the unit metric to $(15,4,2)/7$. For instance $L_{13}=-z$ moves from zero to $-2/7$. This deformation applies to rows with compatible quantum numbers. The diagonal kinetic example works even when distinct row charges forbid mixing.
+
+### The exchange branch and the negative mode
+
+The [exchange equations (1)–(3)](exchange-readout/README.md#2-a-holomorphic-reflection) give $Y_-^T=Y_+-2\operatorname{tr}(Y_+)I/3$. Thus $Y_+=L$ would give $Y_-^T=-R$. On the inverse branch $P_\pm^T Z_\pm=M_Z\tau I$ with $M_Z\tau\ne0$ makes both links invertible. Putting $R$ first would make the other link singular too. The physical branch also requires $Y_+>0$. At trace six its allowed eigenvalues include
+$$
+ 2+2\sqrt2\cos(\theta+2\pi k/3),\qquad k=0,1,2,\qquad 0<\theta<\pi/12 .
+$$
+Their sum of squares is 24. They approach the spectrum of $L$ at $\theta=\pi/12$, precisely where the inverse fails. The signed reflection therefore needs a separate mass coupling.
+
+For the proposed rows with $G=W=I$,
+$$
+ \operatorname{spec}(4I-L)=(4,1+\sqrt3,1-\sqrt3),\qquad
+ \operatorname{spec}((4I-L)^2)=2(8,2+\sqrt3,2-\sqrt3).
+$$
+The [original fold](../sources/folding_pattern.tex#L24-L72) assigns a minus sign to the strange root on the $b,c,s$ link. The spectral connection to that assignment is exact. In a common eigenbasis the ordered entries of $L/\sqrt3$ are $(0,\sqrt3-1,\sqrt3+1)$, while those of $R$ in the **same directions** are $(4,1+\sqrt3,1-\sqrt3)$. Matching the two nonzero magnitudes across the windows requires exchanging their directions and choosing the relative normalization. The fold groups $ud,us$ together, $cd,cs$ together and $ub,cb$ together. It supplies no choice between the two currents within a pair.
+
+With trace positive the negative eigenvalue is on the lightest squared mode. Its unit vector and its projection onto the rows are
+$$
+ v_-=\frac{(2,-1-\sqrt3,\sqrt3-1)^T}{\sqrt{12}},\qquad
+ Bv_-=\left(-1,\frac{1+\sqrt3}{2},\frac{1+\sqrt3}{2}\right)^T .
+$$
+An independently normalized source $j$ coupled directly in family space measures weight $|j^\dagger v_-|^2$. The three coordinate weights are $(1/3,(2+\sqrt3)/6,(2-\sqrt3)/6)$. All are nonzero. A single such measurement can distinguish the two count patterns in a fixed frame. Along the fixed-spectrum deformation the projector is
+$$
+ P_-=\frac{L-(3-\sqrt3)(I-\mathbf1\mathbf1^T/3)}{2\sqrt3},\qquad
+ (P_-)_{11}=\frac13+\frac{x+z-2}{2\sqrt3}.
+$$
+The first weight increases from $1/3$ to $1/3+\sqrt3/14$ at $t=1/5$. Row order and individual row reversals leave $B^TB$ unchanged. Even the displayed $(-,+,+)$ of $Bv_-$ therefore supplies no flavour assignment. Attaching the negative root to $us$ requires a matched source or an independently identified mass eigenstate. Turning its sign into a current sign requires an interaction linear in the signed amplitude.
+
+## Closing the charged-current rectangle
+
+The three edges $us,cs,ub$ form a tree. For a single matrix of couplings all three phases can be absorbed into the four endpoint phases modulo their common phase. Adding $cb$ leaves one cycle. Take a second charged-current coefficient $C_{ij}$ with the same quark rephasing law as the CKM matrix $V$, so both matrices transform as $A_{ij}\mapsto e^{i(\phi_i-\psi_j)}A_{ij}$. Use nonzero coefficients in one convention after matching the hadronic factors and any final-state phases. Define
+$$
+ F(A)=A_{us}A_{cb}A_{ub}^*A_{cs}^*,\qquad
+ \mathcal W=\frac{F(C)F(V)^*}{|F(C)F(V)|}
+ =\frac{F(r)}{|F(r)|},\qquad r_{ij}=C_{ij}/V_{ij}.
+$$
+Every row and column phase cancels. In this orientation $\operatorname{Im} F(V)=+J$ by the [PDG definition of the Jarlskog invariant](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-ckm-matrix.pdf#page=2). Removing the full CKM phase is necessary. A relative phase between the two currents on one edge already has meaning once both amplitudes interfere.
+
+**Common endpoint signs.** Suppose $r_{ij}=\rho_{ij}\eta_{ij}$ with $\rho_{ij}>0$ and $\eta_{ij}=\alpha_i\beta_j$, $\alpha_i,\beta_j\in\{\pm1\}$. Then $\mathcal W=+1$. Conversely a positive product of the four signs is sufficient, since one can choose $\alpha_u=1$, determine both $\beta$'s and then $\alpha_c$ on the tree. Thus
+$$
+ (\eta_{us},\eta_{cs},\eta_{ub})=(-,+,+)
+ \quad\Longrightarrow\quad \eta_{cb}=-1 .
+$$
+Reality alone allows either sign. In particular, if the **reduced coefficients themselves** are real additive differences $r_{ij}=p_i-q_j$ on four independent endpoints, they obey $r_{cb}=r_{cs}+r_{ub}-r_{us}>0$ for the same three signs. This predicts $\mathcal W=-1$. For example, assigning the oriented rows $(b,a,a)$ to $(us,cs,ub)$ would complete the additive rectangle by $2a-b=(2,-3,1)$, of squared length 14, outside the three root lines. Its projection on $v_-$ is $2+\sqrt3$. The two laws for the current can thus be distinguished without predicting its magnitude. The [neutral two-probe quartet](porter-sign/README.md) involves different operators.
+
+**Interference test.** For calibrated coherent sources with amplitudes $A_W,A_X$ on the same final state, the intensity difference for $A_W\pm e^{i\phi}A_X$ is $4\operatorname{Re}(e^{i\phi}A_X A_W^*)$. Two phases $0,\pi/2$ recover the complex mixed product. The common external-state phase drops out. Four such products, with the same current definitions and known matrix elements, give the phase above. Masses and separate squared moduli cannot supply it.
+
+For a concrete weak-decay test, assume the only additional operator is a **right-handed quark current** with coefficient $C_{ij}$ and the same left-handed lepton current as the Standard Model. The vector and axial strengths after division by phase space, form factors or decay constants and radiative factors are $D_V=|V_{ij}+C_{ij}|^2$ and $D_A=|V_{ij}-C_{ij}|^2$. Hence
+$$
+ \mathcal A_{ij}=\frac{D_V-D_A}{D_V+D_A}
+ =\frac{2\operatorname{Re}r_{ij}}{1+|r_{ij}|^2}.
+$$
+For real ratios the sign of $\mathcal A_{us}\mathcal A_{cb}\mathcal A_{ub}\mathcal A_{cs}$ tests the common sector. With the three stipulated signs it predicts **$\mathcal A_{cb}<0$**. Use $B\to D\ell\nu$ for the vector and the longitudinal $B\to D^*\ell\nu$ angular coefficient $J_{1c}$ for the axial strength in the light-lepton limit [Huang et al., Eq. (41)](https://arxiv.org/pdf/2106.13855#page=6). The other vector and axial pairs can be obtained from $K\to\pi$ and $K_{\ell2}$, $D\to K$ and $D_s\to\ell\nu$, $B\to\pi$ and $B\to\ell\nu$, with semileptonic vector transitions and independently calibrated hadronic inputs [kaon example, §3](https://arxiv.org/pdf/2208.11707#page=4). Other operators can change the inference. Complex ratios need phase information beyond this asymmetry. Neither the endpoint counts nor the exchange equations supply the second current.
+
 ## Partial waves and two uses of a supercharge
 
 For two spin-half quarks in the colour antitriplet, the orbital factor
