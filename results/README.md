@@ -86,7 +86,7 @@ and [strings](porter-review/checks/strings.md).
 
 ## Pending questions
 
-These links record the disposition on 31 December 2026. Preserve the
+The December triage tracks the following outstanding checks. Preserve the
 underlying calculations while the corresponding physical question remains
 open. Earlier notes can contain inconsistent numbers or conventions.
 
@@ -96,20 +96,23 @@ open. Earlier notes can contain inconsistent numbers or conventions.
 | [#24](https://github.com/arivero/physres2/issues/24) | Count each Dirac pair once and test the scale bound | [Kähler scan](kahler_leptons.md), [six-field comparison](lepton_yukawa.md) |
 | [#25](https://github.com/arivero/physres2/issues/25) | Match anomaly mediation across confinement | [Soft spectrum](amsb_spectrum.md) |
 | [#26](https://github.com/arivero/physres2/issues/26) | Normalize the meson metric and resolve the light levels | [Spectrum](particle_spectrum.md), [projected spectrum](particle_spectrum_opus.md), [single-Yukawa scan](sqcd_yukawa_spectrum.md). The last scan also needs a stable diagonalization. |
-| [#27](https://github.com/arivero/physres2/issues/27) | Separate the flavour and unification charges | [Counting equations](agent4_diophantine.md#which-states-are-counted) |
 | [#28](https://github.com/arivero/physres2/issues/28) | Lifetime, dimensions and link fields | [Lifetime](iss_lifetime.md), [other exponent explicitly named in the issue](fterm_breaking.md), [CW transmission](iss_cw_koide.md), [quartic](iss_kahler_oneloop.md) |
 | [#29](https://github.com/arivero/physres2/issues/29) | Normalize the radial slope and specify the map from the determinant | [Three-instanton balance](stabilization_analysis.tex) |
 | [#30](https://github.com/arivero/physres2/issues/30) | Choose a potential and check its sign and curvature | [Harmonics](cos9delta_derivation.md), [angular fits](bloom_dynamics.md) and [bion coefficient](bion_kahler.md) |
 | [#31](https://github.com/arivero/physres2/issues/31) | Check the operator and units before using the kaon bound | [FCNC calculation](fcnc_constraints.md) |
 | [#32](https://github.com/arivero/physres2/issues/32) | Which trial sets and normalization enter the tests? | [Casimir scan](casimir_analysis.md), [quadratic family](r2f_quartic_uniqueness.md), [30 masses](meson_koide_scan.md), [FI convention in the pion comparison](dterm_fi.md) |
-| [#33](https://github.com/arivero/physres2/issues/33) | Match the portal and radial hypotheses to later results | [Scale test](porter-review/checks/scales.md#the-coloured-portal), [strange channels](porter-strange/README.md) |
-| [#34](https://github.com/arivero/physres2/issues/34) | Check the remaining root-paper errata and quotations | [Manuscript questions](open_problems_brainstorm.md#manuscript-checks) |
 | [#35](https://github.com/arivero/physres2/issues/35) | Check exterior powers of the complexified vector and the tensor charges | [SO(16) × SO(16)](so16xso16.md) |
 
 The [historical PDF transcriptions](pdf_scan_round16.md) have no tracked
 copies of the three source articles. Preserve them until the equations
-can be checked. [Issue 36](https://github.com/arivero/physres2/issues/36) lists the eight short remarks retained
-when their source files were consolidated.
+can be checked.
+
+### Resolved checks
+
+* [#27](https://github.com/arivero/physres2/issues/27) · The [flavour charge](agent4_diophantine.md#which-states-are-counted) includes a central term. The unification table is a comparison.
+* [#33](https://github.com/arivero/physres2/issues/33) · [Charged partner of the portal](porter-review/checks/scales.md#the-coloured-portal) and [radial copies](porter-review/checks/strings.md#the-strange-comparison).
+* [#34](https://github.com/arivero/physres2/issues/34) · The [manuscript corrections](open_problems_brainstorm.md#manuscript-checks) separate measured and propagated masses, the GST input and the source of the quotations.
+* [#36](https://github.com/arivero/physres2/issues/36) · The [eight passages](https://github.com/arivero/physres2/issues/36#issuecomment-8268223578) are preserved with their calculations.
 
 ### Older names in preserved calculations
 

@@ -61,10 +61,24 @@ Algebraic and brute-force methods **agree** on all systems. No discrepancies fou
 
 ## Which states are counted?
 
-In [the flavour assignment](../sources/bootstrap_charges.md) the six
-symmetric down pairs give the six states of charge $-2/3$. In the
-unification census the sextet accounts for six of **nine** such states.
-The comparison of the two assignments is open in
-[issue 27](https://github.com/arivero/physres2/issues/27). The first
-trial table with 16 neutral entries used a third convention
-($Y+T_3/3$) and cannot substitute for either 12-neutral table.
+The [constituent table](../sources/bootstrap_charges.md) uses three
+down and two up flavours. In that order the generator is
+
+$$
+Q_f=\tfrac1{15}I+\tfrac15\operatorname{diag}(-2,-2,-2,3,3).
+$$
+
+The trace is $1/3$. The central term drops out of $q_i-q_j$ on the
+traceless mesons and contributes $2/15$ to $q_i+q_j$ on the symmetric
+diquarks. Per colour, $rs$ counts mixed pairs at $+1/3$ and
+$r(r+1)/2$ counts down pairs at $-2/3$. The remaining $s(s+1)/2$
+up pairs have $+4/3$. Subtracting the meson trace leaves $r^2+s^2-1$
+neutral labels. The charged mesons give another $rs$ per sign at unit
+charge. Conjugate diquarks carry the other signs.
+
+The [comparison in issue 27](https://github.com/arivero/physres2/issues/27)
+uses $(-1/3,-1/3,-1/3,1,0)$ for the unification fundamental. The same
+sum rule then adds three labels per sign at $|Q|=2/3$ and gives a pair
+of charge magnitude two. Only the flavour assignment counts the endpoints
+in System A. An early trial with 16 neutral labels used a third convention
+($Y+T_3/3$).

@@ -22,7 +22,10 @@ Universal $\ell_i$ drops out even for a signed triple. Mixed charges generally l
 
 ## The coloured portal
 
-**Update, 31 December 2026.** [ConnesKK, theorem 30.4](https://github.com/arivero/conneskk/blob/13a635eeaeaf8aaffc5c10bd1d05df90e883e3c9/results/issues/30.md#L92) gives a pion-decay limit below $1.4\times10^{-9}$ on the lepton mass fraction for local dimension-six tree matching with mass- and gauge-coupling-independent coefficients at leading chiral order. [Issue 33](https://github.com/arivero/physres2/issues/33) asks which hypotheses apply to this portal. The scale estimate below alone does not answer that question.
+**Matching check, 1 January 2027.** The pion test of
+[ConnesKK, theorem 30.4](https://github.com/arivero/conneskk/blob/13a635eeaeaf8aaffc5c10bd1d05df90e883e3c9/results/issues/30.md#L88-L94)
+applies to the light up-quark version of the local portal with the
+flavour assumptions below. Strong or nonlocal transfer needs its own matching.
 
 P44, P47, P126, P145, P158, P161, P185, P323 and K134–136, K143, K148 and K315 raise charge and scale questions. A nonzero coloured elementary VEV generically breaks the colour group. Instead introduce several scalar doublets $R_r\sim(3,2,7/6)$, one fixed up-type quark and the gauge-invariant couplings
 
@@ -37,6 +40,10 @@ $$
  M_\ell^{\rm cond}=\frac{|\langle\bar u u\rangle|}{4}
          A^\dagger \operatorname{diag}(M_r^{-2}) B .
 $$
+
+For a first-generation quark doublet, define $H=A^\dagger \operatorname{diag}(M_r^{-2})B$. Tree exchange produces $(\bar L^a u_R)\epsilon_{ab}(\bar Q_L^b e_R)$ up to an overall sign. A Fierz transformation gives scalar coefficient $H/2$ in magnitude and a tensor coefficient one quarter as large at the matching scale ([operator conventions and matching](https://arxiv.org/pdf/1806.05689#page=3)). The neutral chiral scalar insertion contributes another half. The charged scalar partner contains $(\bar\nu_L e_R)(\bar d_L u_R)$. Its pseudoscalar part couples to the pion, whereas the tensor has zero vacuum-to-pion matrix element.
+
+In the aligned case, neglecting running and taking the doublet partner as $d_L$, a diagonal mass fraction $x_\ell$ gives an extra amplitude of magnitude $|x_\ell|v^2/(|V_{ud}| f_\pi^2)$ relative to the weak amplitude at leading chiral order, with $v=246$ GeV and $f_\pi\simeq92$ MeV. A one-percent **amplitude** cut thus corresponds to $|x_\ell|\lesssim1.4\times10^{-9}$. This estimate presumes no cancellation. The pion directly tests open channels. Transferring a muon bound to the tau requires universality or a separate decay measurement. A heavy up-type quark or a different flavour rotation also changes the test. See [the scope check](https://github.com/arivero/physres2/issues/33#issuecomment-8268312254).
 
 Here the condensate includes the colour and Dirac traces, with the factor four coming from the spinor identity. This is the tree coefficient times a leading condensate insertion in one scheme. Scale evolution, short-distance mass contributions, competing operators and the ordinary Yukawa counterterm must be specified. $A=B$ and equal mediator masses give a positive square. Rank three already requires at least three independent rows in the one-quark example.
 

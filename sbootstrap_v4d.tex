@@ -21,7 +21,7 @@ and SUSY Breaking in the sBootstrap}
 
 \author{A.~Rivero\thanks{Manuscript prepared with AI assistance (Claude/Anthropic). 
 Continues the program of \cite{Rivero2005,Rivero2012}.}}
-\date{March 2026}
+\date{March 2026\\[2pt]\small Revised 1 January 2027}
 
 \setlength{\emergencystretch}{2em}
 \begin{document}
@@ -103,7 +103,7 @@ the NMSSM singlet~$S$ to be a separate field from~$X$
 ($\lambda_{\text{Higgs}} / \lambda_{\text{max}} \sim 10^5$).
 The Gatto--Sartori--Tonin relation
 $\sin\theta_C = \sqrt{m_d/m_s}$ is a structural property of the
-seesaw-inverted mass hierarchy rather than a derived prediction.
+assumed quark texture. The seesaw by itself leaves mixing undetermined.
 The isospin-summed mass $m_u + m_d$ satisfies $Q(0,\,m_u{+}m_d,\,m_s) = 0.665$ ($0.27\%$ from $2/3$), extending the Koide chain to the first generation.
 A separate $SU(2)$ confining sector (s-confining, $N_f = 3$) with an
 O'Raifeartaigh deformation generates the lepton Koide seed
@@ -941,7 +941,7 @@ $\langle z_k^2\rangle = z_0^2$ operates within a limited domain.
 
 The sBootstrap rests on a single postulate: every scalar of the
 Supersymmetric Standard Model is a composite of two quarks (diquark,
-color triplet) or of a quark--antiquark pair (meson, color singlet),
+color antitriplet) or of a quark--antiquark pair (meson, color singlet),
 with the electric charge given by the sum of the constituents' charges.
 We now show that matching the number of such composites to the
 fermionic degrees of freedom of $N$ generations uniquely forces
@@ -952,23 +952,22 @@ Let there be $N$ generations, each containing quarks of two types:
 \emph{down} (charge $-1/3$) and \emph{up} (charge $+2/3$).  Not
 every quark need participate as a string endpoint; we allow
 $r$ light down-type quarks and $s$ light up-type quarks that form
-composites.  The Standard Model with right-handed neutrinos has
-$4N$ real (Weyl) fermionic degrees of freedom per charge sector in
-each color channel.  Matching composites to fermions, charge sector
-by charge sector, yields the following system.
+composites.  Count the charged partners as complex scalar labels
+at a fixed sign, per color, and the neutral partners as real
+components. With a right-handed neutrino in each generation the
+matching postulate gives the following equations.
 
 \begin{enumerate}
-\item \textbf{Charge $+1/3$ composites} (one up $\times$ one down,
-analogous to charged sleptons): $rs$ complex scalars must match
-$2N$ real fermionic d.o.f., giving
+\item \textbf{Charge $+1/3$ composites.} Mixed pairs give
+$rs$ labels for the $2N$ partners of down-type antiquarks,
 \begin{equation}
 \label{eq:rs}
 rs = 2N\,.
 \end{equation}
 
-\item \textbf{Charge $-2/3$ composites} (symmetric down--down pairs,
-color sextet): $\binom{r+1}{2} = r(r+1)/2$ complex scalars must
-match $2N$ real fermionic d.o.f., giving
+\item \textbf{Charge $-2/3$ composites.} Symmetric down pairs
+give $\binom{r+1}{2}$ labels for the $2N$ partners of up-type
+antiquarks,
 \begin{equation}
 \label{eq:rr}
 \frac{r(r+1)}{2} = 2N\,.
@@ -977,7 +976,7 @@ match $2N$ real fermionic d.o.f., giving
 \item \textbf{Neutral composites} (classified by $SU(r+s)$, minus
 the overall singlet trace; includes the partner of the right-handed
 neutrino): $(r+s)^2 - 1 = r^2 + s^2 + 2rs - 1$ states, of which
-$2rs$ are charged and already counted.  The neutral count is therefore
+$2rs$ belong to the charged meson sector.  The neutral count is therefore
 $r^2 + s^2 - 1$, to be matched to $4N$ real d.o.f., giving
 \begin{equation}
 \label{eq:neutral}
@@ -1044,21 +1043,13 @@ $h_k = k(2k-1)$:
 \[
 2N = 1,\; 6,\; 15,\; 28,\; 45,\; 66,\; \ldots
 \]
-Of these, only $2N = 1$ and $2N = 6$ have $r \leq 16$ (the
-asymptotic-freedom bound $2n_f < 33$ limits $r + s \leq 16$).
-The first is inadmissible ($N = 1/2$); the second gives $N = 3$.
-
-\medskip
-\noindent\textbf{Remark} (The next hexagonal solution).
-The case $(N, r, s) = (14, 7, 4)$ with
-$r + s = 11$ light flavors and $2N = 28$ total satisfies
-\eqref{eq:rs}--\eqref{eq:rr} but fails \eqref{eq:neutral}:
-$r^2 + s^2 - 1 = 64 \neq 4 \times 14 = 56$.
-Asymptotic freedom ($b_0 > 0$ in the QCD beta function) would
-also require $2n_f < 33$, i.e.\ $n_f \leq 16$; with $N = 14$
-generations one would need $2N = 28$ flavors, which violates the
-bound decisively.  The neutral equation and the asymptotic-freedom
-bound independently single out $N = 3$.
+Put $r=2k-1$, $s=k$. Integral $N$ requires even $k$, hence
+$(r,s,N)=(4j-1,2j,j(4j-1))$ for positive integers $j$.
+The bound $2n_f<33$ with $n_f=r+s=6j-1$ admits both
+$(N,r,s)=(3,3,2)$ and $(14,7,4)$. In the second case $2N=28$
+and $n_f=11$, but the neutral equation fails since $64\ne56$.
+An ultraviolet test with \emph{all} $2N$ quark flavors active
+would also exclude 28 flavors. It uses a different particle count.
 
 \subsection{Identification with $SU(5)$ representations}
 With $r = 3$ and $s = 2$, the $r + s = 5$ light quarks form the
@@ -1082,7 +1073,7 @@ $SU(5) \supset SU(3)_d \times SU(2)_u$:
 + (\mathbf{8},\mathbf{1})\,.
 \end{equation}
 
-\paragraph{Diquarks (quark--quark, color triplet):}
+\paragraph{Diquarks (quark--quark, color antitriplet):}
 The symmetric product
 \begin{equation}
 \mathbf{5} \otimes_S \mathbf{5}
@@ -1110,72 +1101,57 @@ Under $SU(3)_d$, the symmetric product
 $\mathbf{3} \otimes_S \mathbf{3} = \mathbf{6}$ has dimension
 $r(r+1)/2 = 6$, matching equation~\eqref{eq:rr}.  The antisymmetric
 product $\mathbf{3} \otimes_A \mathbf{3} = \bar{\mathbf{3}}$ has
-dimension $r(r-1)/2 = 3 \neq 2N = 6$.  The symmetric color sextet,
+dimension $r(r-1)/2 = 3 \neq 2N = 6$.  The symmetric down-flavor sextet,
 and hence the $\mathbf{15}$, is the unique choice consistent
 with the sBootstrap counting.
 \hfill$\square$
 
 \subsection{Charge census of $\mathbf{24} \oplus \mathbf{15}
 \oplus \overline{\mathbf{15}}$}
-Treating the $SU(5)$ simultaneously as a Georgi--Glashow
-unification group \cite{Rivero2005}, one assigns standard electric
-charges via $Q_{\text{em}} = T_3 - Y/6$ to every component.
-Table~\ref{tab:census} displays the resulting charge census for
-$\mathbf{24} \oplus \mathbf{15} \oplus \overline{\mathbf{15}}$.
+The constituent postulate fixes the charge on the five endpoints,
+ordered as three down and two up flavors, to
+\[
+Q_f = \operatorname{diag}(-1/3,-1/3,-1/3,2/3,2/3)
+    = \tfrac1{15}I+\tfrac15\operatorname{diag}(-2,-2,-2,3,3).
+\]
+Its trace is $1/3$. The central term in this $U(5)$ action
+drops out of the meson charges $q_i-q_j$ but contributes $2/15$
+to every diquark charge $q_i+q_j$. Table~\ref{tab:census} counts
+flavor labels, with color multiplicities suppressed.
 
 \begin{table}[ht]
 \centering
-\begin{tabular}{lcccccc@{\qquad}c}
+\begin{tabular}{lrrrrrrr}
 \toprule
-& \multicolumn{6}{c}{Number of states at $|Q_{\text{em}}|$} & \\
-\cmidrule(lr){2-7}
-& $0$ & $\tfrac{1}{3}$ & $\tfrac{2}{3}$ & $1$
-& $\tfrac{4}{3}$ & $2$ & Dim \\
+Source & $0$ & $1/3$ & $2/3$ & $1$ & $4/3$ & $2$ & Total \\
 \midrule
-$\mathbf{24}$ & 10 & $2\!\times\!3$ & ---
-& $2\!\times\!1$ & $2\!\times\!3$ & --- & 24 \\[2pt]
-$\mathbf{15}$ & 1 & 3 & 9
-& 1 & --- & 1 & 15 \\[2pt]
-$\overline{\mathbf{15}}$ & 1 & 3 & 9
-& 1 & --- & 1 & 15 \\[2pt]
+$\mathbf{24}$ & 12 & 0 & 0 & 12 & 0 & 0 & 24 \\
+$\mathbf{15}$ & 0 & 6 & 6 & 0 & 3 & 0 & 15 \\
+$\overline{\mathbf{15}}$ & 0 & 6 & 6 & 0 & 3 & 0 & 15 \\
 \midrule
-Total & 12 & $2\!\times\!6$ & $2\!\times\!9$
-& $2\!\times\!2$ & $2\!\times\!3$ & $2\!\times\!1$ & 54 \\
+Flavor total & 12 & 12 & 12 & 12 & 6 & 0 & 54 \\
+Unification comparison & 12 & 12 & 18 & 4 & 6 & 2 & 54 \\
 \bottomrule
 \end{tabular}
-\caption{Charge census of
-$\mathbf{24} \oplus \mathbf{15} \oplus \overline{\mathbf{15}}$
-of $SU(5)$.
-Notation ``$2\!\times\!k$'' means $k$ states at $+|Q_{\text{em}}|$ and $k$
-at $-|Q_{\text{em}}|$; the $\mathbf{24}$ is self-conjugate.  In the
-$\mathbf{15}$, the 9 states at $|Q_{\text{em}}|=2/3$ split as 3 from the
-$(\mathbf{3},\mathbf{2})_{1/6}$ component at $Q_{\text{em}} = +2/3$ and 6
-from the $(\mathbf{6},\mathbf{1})_{-2/3}$ color sextet at
-$Q_{\text{em}} = -2/3$; the $\overline{\mathbf{15}}$ is the conjugate.
-Charges $\pm 4/3$ in the $\mathbf{24}$ arise from the leptoquark
-components $(\mathbf{3},\mathbf{2})_{-5/6}$ and
-$(\bar{\mathbf{3}},\mathbf{2})_{5/6}$.
-The 12 neutral states comprise $8 + 1 + 1 = 10$ from the
-$\mathbf{24}$ plus one each from $\mathbf{15}$ and
-$\overline{\mathbf{15}}$.}
+\caption{Multiplicities at each absolute electric charge. In either
+total each nonzero column splits equally between the two signs.
+The bootstrap uses the flavor total.}
 \label{tab:census}
 \end{table}
 
-\noindent
-Three cross-checks tie the census to the Diophantine system:
-\begin{itemize}
-\item \textbf{Neutral composites:} The 12 states at $Q_{\text{em}} = 0$
-match $r^2 + s^2 - 1 = 9 + 4 - 1 = 12 = 4N$.
-\item \textbf{Charge $+1/3$ composites} (one up $\times$ one
-down): $rs = 3 \times 2 = 6$ composites, matching equation
-\eqref{eq:rs} with $rs = 6 = 2N$.  These states distribute as
-3 from $(\bar{\mathbf{3}},\mathbf{2})_{5/6} \subset \mathbf{24}$
-and 3 from $\overline{\mathbf{15}}$.
-\item \textbf{Charge $-2/3$ composites} (symmetric down--down):
-$r(r+1)/2 = 6$ symmetric pairs fill the color sextet
-$(\mathbf{6},\mathbf{1})_{-2/3} \subset \mathbf{15}$, matching
-equation~\eqref{eq:rr} with $r(r+1)/2 = 6 = 2N$.
-\end{itemize}
+The traceless meson space has $r^2+s^2-1=12$ neutral entries
+and $rs=6$ entries of each unit charge. Within the symmetric
+square the six mixed pairs carry $+1/3$, the six symmetric down
+pairs carry $-2/3$, and the three symmetric up pairs
+$uu,(uc+cu)/\sqrt2,cc$ carry $+4/3$. The conjugate supplies
+the reversed signs. The sextet here belongs to $SU(3)_d$.
+
+The Georgi--Glashow fundamental has charges
+$(-1/3,-1/3,-1/3,1,0)$. Taking the same differences and sums
+puts $|Q|=4/3$ in the adjoint, gives a doubly charged pair,
+and gives nine states per sign at $|Q|=2/3$. This is a different
+assignment of the five labels and does not implement the constituent
+equations above.
 
 \subsection{Anomaly cancellation and asymptotic freedom}
 The representation $\mathbf{24} \oplus \mathbf{15} \oplus
@@ -2115,7 +2091,7 @@ f_\pi \approx 92\MeV\,, \quad f_\pi^2 \approx 8{,}500\MeV^2\,; \\
 \text{D-term (EM fine structure):} &\quad 
 \xi^{1/2} \approx 35\MeV\,, \quad \xi \approx 1{,}200\MeV^2\,; \\
 \text{Heavy sector (Koide scale):} &\quad 
-v_0^{(cbt)} \approx 172\MeV^{1/2}\,, \quad (v_0^{(cbt)})^2 \approx 29{,}600\MeV\,.
+v_0^{(cbt)} \approx 172\MeV^{1/2}\,, \quad (v_0^{(cbt)})^2 \approx 29{,}580\MeV\,.
 \end{align}
 Comparing the squared scales: $f_\pi^2 \gg \xi$ (F-term dominates 
 over D-term by a factor $\sim 7$, consistent with the D-term being 
@@ -3212,7 +3188,9 @@ within the seed triple, predicting $m_c = 1{,}301\MeV$ from $m_s$ alone
 \paragraph{Fixed by the vacuum-charge doubling.}
 The bloom from seed to full triple doubles $v_0$, giving
 $\sqrt{m_b} = 3\sqrt{m_s} + \sqrt{m_c}$ and predicting
-$m_b = 4{,}177\MeV$ (0.1$\sigma$ from PDG). This constraint
+$m_b = 4{,}177\MeV$ with the comparison input $m_c=1{,}270\MeV$.
+Feeding the unrounded seed value of $m_c$ forward gives
+$m_b=4{,}233\MeV$. This constraint
 is \emph{non-holomorphic}: it is a linear relation among square
 roots of masses, while the superpotential is holomorphic in meson
 fields whose VEVs scale as $1/m_i$. The map
@@ -3300,7 +3278,7 @@ Quantity & Predicted & PDG 2024 & Source \\
 $m_c$ & $1{,}301\MeV$ & $1{,}270 \pm 20$ ($1.6\sigma$)
   & Seed: $gv/m = \sqrt{3}$ \\
 $m_b$ & $4{,}177\MeV$ & $4{,}180 \pm 30$ ($0.1\sigma$)
-  & Bion K\"ahler \\
+  & Doubling with input $m_c$ \\
 $m_t$ & $171.3 \pm 1.5\GeV$ & $172.76 \pm 0.30$
   & $Q(c,b,t) = 2/3$ \\
 $\sin^2\theta_W$ & $0.22310$ & $0.22320 \pm 0.00026$ ($0.4\sigma$)
@@ -3727,12 +3705,13 @@ $\lambda = 0.72$ gives $m_h = 125\GeV$ at tree level.
 The Seiberg Lagrange multiplier~$X$ cannot serve as the NMSSM
 singlet: $[X] = \text{mass}^{-3}$, so the coupling
 $\lambda_0\,X\,H_u\!\cdot\!H_d$ requires
-$[\lambda_0] = \text{mass}^4$; writing
-$\lambda_0 = \hat\lambda\,\Lambda^4$, canonical normalisation
-gives $\lambda_{\text{NMSSM}} = \hat\lambda$.  The Higgs mass
-demands $\hat\lambda \approx 0.51$, but positive meson VEVs
-require $\hat\lambda < 2\Lambda^2/v^2 \approx 3\times 10^{-6}$:
-a five-order-of-magnitude conflict.  Therefore~$S$ must be a
+$[\lambda_0] = \text{mass}^4$. Writing
+$\lambda_0=\hat\lambda\Lambda^4$ and identifying $S=\Lambda^4 X$
+would give $\lambda_{\rm NMSSM}=\hat\lambda$ if $S$ had canonical
+kinetics. The tree relation requires $\hat\lambda=\sqrt2\,m_h/v
+\simeq0.72$. The positive meson branch instead requires
+$\hat\lambda<2\Lambda^2/v^2\simeq3\times10^{-6}$ in the same
+convention. The multiplier also lacks a kinetic term. We use a
 \emph{separate} elementary singlet with standard NMSSM couplings
 $\lambda_S\,S\,H_u\!\cdot\!H_d + \tfrac{\kappa}{3}\,S^3$.
 At $\tan\beta = 1$ and $\lambda_S = 0.72$, the tree-level
@@ -3774,26 +3753,16 @@ order. Breaking these charges, either explicitly or spontaneously,
 changes the argument. Absence of mixing at one point does not
 establish local or global stability.
 
-At a diagonal background the
-seesaw structure $M_i = C/m_i$ naturally embeds the
-Gatto--Sartori--Tonin relation.  If a perturbation (from any source)
-were to generate off-diagonal condensates $\epsilon_{ab}$, the
-seesaw hierarchy would ensure
-\[
-  \frac{\epsilon_{us}}{\epsilon_{ud}}
-  = \sqrt{\frac{m_d}{m_s}} = 0.2236
-  = \sin\theta_C\big|_{\text{GST}}\,,
-\]
-reproducing the Weinberg--Oakes relation \emph{algebraically}.
-The GST variant gives $\theta_C = 12.9^\circ$ (PDG:
-$13.04^\circ$, $-0.9\%$).  This is a structural property of the
-seesaw-inverted mass hierarchy, not a dynamical prediction: the
-Cabibbo angle is encoded in $m_d/m_s$ as a free parameter,
-with the seesaw providing the natural scaffolding for the Oakes
-relation.  The actual origin of CKM mixing---whether from
-non-perturbative K\"ahler corrections, physics at the UV
-completion scale, or quark mass-matrix texture---remains an
-open problem.
+At a diagonal background the seesaw $M_i=C/m_i$ supplies an
+inverse hierarchy. It leaves the orientation of the UV mass matrices
+to be specified. With a down-sector texture zero, hierarchical
+eigenvalues and negligible up-sector rotation, one obtains the Oakes
+relation $\tan\theta_C=\sqrt{m_d/m_s}$. Using the GST sine variant
+as a texture input gives $\sin\theta_C=0.2236$ for the March masses.
+The withdrawn ansatz $\epsilon_{ij}^2=|F_X|/M_k$ would give this
+ratio for $\epsilon_{us}/\epsilon_{ud}$, but the constrained
+multiplier supplies no such independent $F_X$. A general perturbation
+need not have these ratios. The origin of mixing remains open.
 
 A notable extension to the first generation:
 the Koide condition does \emph{not} hold for the triple
@@ -3959,7 +3928,7 @@ $v_0$-doubling: $v_0^{(f)}/v_0^{(s)} = 2.0005$ ($0.025\%$); $m_b$ to $0.07\%$ & 
 $\delta_\ell \bmod 2\pi/3 = 2/9$ to 33~ppm & Observed & $3.1\sigma$ after LEE \\
 Casimir $R = 0.22310$ vs $\sin^2\theta_W$ & Observed & Scheme-dependent \\
 Dual Koide $Q(1/m_d,1/m_s,1/m_b) = 0.665$ & Observed & $0.2\%$ from $2/3$; not predictive \\
-GST: $|V_{us}| = \sqrt{m_d/m_s} = 0.224$ & Derived & Tachyon ratio; $0.9\%$ from PDG~\cite{GST1968} \\
+GST: $|V_{us}|\simeq\sqrt{m_d/m_s}=0.224$ & Structural & Texture input~\cite{GST1968} \\
 $M_0 \approx \fpi^2/27$ & Observed & Numerical only, needs units \\
 $\tan\beta = 1$ & Derived & Mixed triples + $SU(5)_f$ \\
 \midrule
@@ -3977,7 +3946,6 @@ $\cos(9\delta)$ from $(\det M)^3/\Lambda^{18}$ & Derived & $\mathbb{Z}_{18}$ cha
 $\mathcal{Q}_{[ij]} \in \overline{\mathbf{10}}$ of $SU(5)_f$ & Derived & Miyazawa algebra \\
 Casimir structural constraints & Assumed & Reverse-engineered \\
 No tachyons on the constrained branch & Open & Need projected Hessian \\
-GST relation $\sin\theta_C = \sqrt{m_d/m_s}$ & Structural & Seesaw encodes Oakes; not derived \\
 $\mu = \lambda_S\langle S\rangle \sim O(v)$ & Free & Standard NMSSM ($S \neq X$) \\
 K\"ahler cannot generate $Q_\ell = 2/3$ & Derived & Rank invariance of $W_{IJ}$ \\
 FCNC: mesons = SM kaons, not extra d.o.f.\ & Noted & Extra SUSY FCNC TBD \\
@@ -4085,11 +4053,8 @@ also requires a mass unit to be dimensionally meaningful.
 A nondynamical Seiberg multiplier imposes a constraint. Stability
 and flavour mixing require the projected Hessian and the surviving
 flavour symmetries.
-The seesaw structure nevertheless embeds the Gatto--Sartori--Tonin
-relation $\sin\theta_C = \sqrt{m_d/m_s}$ algebraically,
-so the Cabibbo angle is naturally encoded in the mass hierarchy
-even though the mixing itself must originate from a mechanism
-beyond the confined-meson effective theory.
+Using $\sin\theta_C\simeq\sqrt{m_d/m_s}$ requires an additional
+texture assumption on the UV mixing.
 After Koide and $v_0$-doubling constraints,
 only $m_u$, $m_d$, and $m_s$ remain free; $m_u$ and
 $m_d$ are connected to the Cabibbo angle through the
@@ -4217,10 +4182,6 @@ arXiv:hep-ph/0602239.
 T.~Das, G.~S.~Guralnik, V.~S.~Mathur, F.~E.~Low, J.~E.~Young,
 ``Electromagnetic mass difference of pions,''
 Phys.\ Rev.\ Lett.\ \textbf{18}, 759 (1967).
-
-\bibitem{FramptonGlashow1987}
-P.~H.~Frampton and S.~L.~Glashow, ``Chiral color: an alternative
-to the standard model,'' Phys.\ Lett.\ B \textbf{190}, 157 (1987).
 
 \bibitem{Unsal2008}
 M.~\"Unsal, ``Abelian duality, confinement, and chiral symmetry

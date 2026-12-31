@@ -22,7 +22,7 @@ of an $\mathcal{N}=1$ $\mathrm{SU}(3)\times\mathrm{SU}(2)$ theory}
 \author{A.~Rivero\thanks{Universidad de Zaragoza.
 Manuscript prepared with AI assistance (Claude/Anthropic).
 Continues the program of \cite{Rivero2005}.}}
-\date{March 2026}
+\date{March 2026\\[2pt]\small Revised 1 January 2027}
 
 \setlength{\emergencystretch}{2em}
 \begin{document}
@@ -60,13 +60,13 @@ meson and baryon constraint. The lepton sector uses the $s$-confining
 $SU(2)$ theory with three flavours. The O'Raifeartaigh calculation
 at the assumed background $gv/m=\sqrt3$ gives a mass ratio
 $(2+\sqrt3)^2$ and a condition on the signed mass charges.
-With the source and matching assumptions in the text, the
-illustrative estimates are $m_c=1301\MeV$, $m_b=4233\MeV$ and
-$m_t=171250\MeV$. In this parametrization
-the dual mass-charge identity predicts $m_d$ and hence $m_u/m_d = 0.453$.
-The lepton sector predicts
-$m_\tau = 1776.97$ MeV (+0.006\%), and the GST relation predicts
-the Cabibbo angle.
+With $m_s=93.4\MeV$ as input, the conditional chain gives
+$m_c=1301\MeV$, $m_b=4233\MeV$ and $m_t=171.3\GeV$.
+Starting instead with $m_u+m_d=6.83\MeV$ and imposing the
+isospin seed gives $m_t=174.4\GeV$. With the additional inverse
+mass relation this latter chain requires $m_u/m_d=0.453$.
+The lepton mass condition gives $m_\tau = 1776.97\MeV$.
+The Cabibbo comparison assumes a GST texture.
 The number of independent inputs depends on the matching and
 on which relations can be derived. The proposed string assignment
 has both a chirality problem and a colour problem.
@@ -145,7 +145,7 @@ the eigenvalues become $(0,\; (2-\sqrt{3})\,m,\; (2+\sqrt{3})\,m)$,
 whose ratio $m_+/m_- = (2+\sqrt{3})^2 \approx 13.93$ is fixed
 once this value of $t$ is chosen. This is the
 \emph{O'Raifeartaigh mass ratio}. Applied to the quark seed with
-$m = m_s = 93.4$ MeV, it predicts $m_c = 13.93 \times m_s = 1301$ MeV,
+$m_- = m_s = 93.4$ MeV, it predicts $m_c = 13.93 \times m_s = 1301$ MeV,
 to be compared with the PDG value $1275 \pm 25$ MeV (2.0\% deviation,
 $1.0\sigma$).
 
@@ -171,13 +171,13 @@ mass-charge identity is approximately preserved:
 $\langle z_k^2 \rangle / z_0^2 = 1.018$, deviating from unity by 0.9\%.
 
 The chain extends to the top quark through the \emph{Yukawa eigenvalue
-constraint}. At $\tan\beta = 1$, the SUSY Yukawa structure requires the
+constraint}. At $\tan\beta = 1$, we require the
 heavy triple $(m_c, m_b, m_t)$ to satisfy $\langle z_k^2 \rangle = z_0^2$
 with all positive mass charges. This reduces to a quadratic equation for $\sqrt{m_t}$
 whose physical solution, using the predicted $m_c$ and $m_b$ as inputs,
 gives $m_t = 171\,250$ MeV (PDG: $172\,760 \pm 300$ MeV, 0.9\%
-deviation). With the isospin seed giving $m_s$ from $m_u + m_d$,
-the entire heavy quark spectrum descends from a single input.
+deviation). This calculation starts with $m_s=93.4\MeV$.
+Below we also propagate the separate isospin seed without resetting $m_s$.
 
 The lepton sector is governed by the same algebraic structure.
 In the sBootstrap, charged leptons are the fermionic partners of
@@ -190,16 +190,10 @@ directly predicts $m_\tau = 1776.97$ MeV
 from the inputs $m_e$ and $m_\mu$, matching the PDG value $1776.86 \pm
 0.12$ MeV to 0.006\%.
 
-Two further predictions follow from the Lagrangian. An NMSSM singlet $S$
-(separate from the Seiberg Lagrange multiplier $X$)
-generates a Higgs quartic through $\lambda_S S H_u \cdot H_d$.
-At $\tan\beta = 1$ the tree-level Higgs mass is
-$m_h = \lambda_S v/\sqrt{2}$, and
-$m_h = 125.35\GeV$ fixes $\lambda_S = 0.72$. The Cabibbo angle
-emerges from the seesaw-inverted mass hierarchy: the Fritzsch texture
-of the mass matrix $M \propto \hat{m}^{-T}$ gives the
-Gatto--Sartori--Tonin relation
-$\sin\theta_C = \sqrt{m_d/m_s} = 0.224$ (PDG: 0.224).
+For a separate NMSSM singlet $S$ and $\tan\beta=1$ the input
+$m_h=125.35\GeV$ fixes $\lambda_S\simeq0.72$ through
+$m_h=\lambda_S v/\sqrt{2}$. The further estimate
+$\sin\theta_C\simeq\sqrt{m_d/m_s}$ assumes a quark texture.
 
 The parameter budget of the theory is as follows. The Standard Model's
 charged fermion sector has thirteen free parameters: nine masses and four
@@ -210,7 +204,7 @@ and $m_c$; the Yukawa eigenvalue constraint determines $m_t$ from $m_c$
 and $m_b$; the dual mass-charge identity determines $m_d$ (hence $m_u$) from
 $m_s$ and $m_b$; the mass-charge identity determines $m_\tau$ from $m_e$
 and $m_\mu$; and the Gatto--Sartori--Tonin relation determines
-$\theta_{12}$ from $m_d$ and $m_s$. Seven parameters are eliminated. The
+$\theta_{12}$ from $m_d$ and $m_s$. Imposing all seven relations eliminates seven parameters. The
 remaining six free parameters are $m_u$, $m_e$, $m_\mu$,
 $\theta_{23}$, $\theta_{13}$, and $\delta_{\rm CP}$.
 
@@ -245,7 +239,7 @@ and Section~\ref{sec:conclusions} concludes.
 
 The sBootstrap rests on a single postulate: every scalar of the
 Supersymmetric Standard Model is a composite of two quarks (diquark,
-color triplet) or of a quark--antiquark pair (meson, color singlet),
+color antitriplet) or of a quark--antiquark pair (meson, color singlet),
 with the electric charge given by the sum of the constituents' charges.
 We now show that matching the number of such composites to the
 fermionic degrees of freedom of $N$ generations uniquely forces
@@ -256,22 +250,21 @@ Let there be $N$ generations, each containing quarks of two types:
 \emph{down} (charge $-1/3$) and \emph{up} (charge $+2/3$).  Not
 every quark need participate as a string endpoint; we allow
 $r$ light down-type quarks and $s$ light up-type quarks that form
-composites.  The Standard Model with right-handed neutrinos has
-$4N$ real (Weyl) fermionic degrees of freedom per charge sector in
-each color channel.  Matching composites to fermions, charge sector
-by charge sector, yields the following system.
+composites.  Count the charged partners as complex scalar labels
+at a fixed sign, per color, and the neutral partners as real
+components. With a right-handed neutrino in each generation the
+matching postulate gives the following equations.
 
 \begin{enumerate}
-\item \textbf{Charge $+1/3$ composites} (one up $\times$ one down,
-analogous to charged sleptons): $rs$ complex scalars must match
-$2N$ real fermionic d.o.f., giving
+\item \textbf{Charge $+1/3$ composites.} Mixed pairs give
+$rs$ labels for the $2N$ partners of down-type antiquarks,
 \begin{equation}
 rs = 2N\,.
 \end{equation}
 
-\item \textbf{Charge $-2/3$ composites} (symmetric down--down pairs,
-color sextet): $\binom{r+1}{2} = r(r+1)/2$ complex scalars must
-match $2N$ real fermionic d.o.f., giving
+\item \textbf{Charge $-2/3$ composites.} Symmetric down pairs
+give $\binom{r+1}{2}$ labels for the $2N$ partners of up-type
+antiquarks,
 \begin{equation}
 \frac{r(r+1)}{2} = 2N\,.
 \end{equation}
@@ -279,7 +272,7 @@ match $2N$ real fermionic d.o.f., giving
 \item \textbf{Neutral composites} (classified by $SU(r+s)$, minus
 the overall singlet trace; includes the partner of the right-handed
 neutrino): $(r+s)^2 - 1 = r^2 + s^2 + 2rs - 1$ states, of which
-$2rs$ are charged and already counted.  The neutral count is therefore
+$2rs$ belong to the charged meson sector.  The neutral count is therefore
 $r^2 + s^2 - 1$, to be matched to $4N$ real d.o.f., giving
 \begin{equation}
 r^2 + s^2 - 1 = 4N\,.
@@ -343,9 +336,13 @@ $h_k = k(2k-1)$:
 \[
 2N = 1,\; 6,\; 15,\; 28,\; 45,\; 66,\; \ldots
 \]
-Of these, only $2N = 1$ and $2N = 6$ have $r \leq 16$ (the
-asymptotic-freedom bound $2n_f < 33$ limits $r + s \leq 16$).
-The first is inadmissible ($N = 1/2$); the second gives $N = 3$.
+Put $r=2k-1$, $s=k$. Integral $N$ requires even $k$, hence
+$(r,s,N)=(4j-1,2j,j(4j-1))$ for positive integers $j$.
+The bound $2n_f<33$ with $n_f=r+s=6j-1$ admits both
+$(N,r,s)=(3,3,2)$ and $(14,7,4)$. In the second case $2N=28$
+and $n_f=11$, but the neutral equation fails since $64\ne56$.
+An ultraviolet test with \emph{all} $2N$ quark flavors active
+would also exclude 28 flavors. It uses a different particle count.
 
 \subsection{Identification with $SU(5)$ representations}
 With $r = 3$ and $s = 2$, the $r + s = 5$ light quarks form the
@@ -369,7 +366,7 @@ $SU(5) \supset SU(3)_d \times SU(2)_u$:
 + (\mathbf{8},\mathbf{1})\,.
 \end{equation}
 
-\paragraph{Diquarks (quark--quark, color triplet):}
+\paragraph{Diquarks (quark--quark, color antitriplet):}
 The symmetric product
 \begin{equation}
 \mathbf{5} \otimes_S \mathbf{5}
@@ -397,62 +394,57 @@ Under $SU(3)_d$, the symmetric product
 $\mathbf{3} \otimes_S \mathbf{3} = \mathbf{6}$ has dimension
 $r(r+1)/2 = 6$, matching the counting equation.  The antisymmetric
 product $\mathbf{3} \otimes_A \mathbf{3} = \bar{\mathbf{3}}$ has
-dimension $r(r-1)/2 = 3 \neq 2N = 6$.  The symmetric color sextet,
+dimension $r(r-1)/2 = 3 \neq 2N = 6$.  The symmetric down-flavor sextet,
 and hence the $\mathbf{15}$, is the unique choice consistent
 with the sBootstrap counting.
 \hfill$\square$
 
 \subsection{Charge census of $\mathbf{24} \oplus \mathbf{15}
 \oplus \overline{\mathbf{15}}$}
-Treating the $SU(5)$ simultaneously as a Georgi--Glashow
-unification group~\cite{Rivero2005}, one assigns standard electric
-charges via $Q_{\text{em}} = T_3 - Y/6$ to every component.
-Table~\ref{tab:census} displays the resulting charge census for
-$\mathbf{24} \oplus \mathbf{15} \oplus \overline{\mathbf{15}}$.
+The constituent postulate fixes the charge on the five endpoints,
+ordered as three down and two up flavors, to
+\[
+Q_f = \operatorname{diag}(-1/3,-1/3,-1/3,2/3,2/3)
+    = \tfrac1{15}I+\tfrac15\operatorname{diag}(-2,-2,-2,3,3).
+\]
+Its trace is $1/3$. The central term in this $U(5)$ action
+drops out of the meson charges $q_i-q_j$ but contributes $2/15$
+to every diquark charge $q_i+q_j$. Table~\ref{tab:census} counts
+flavor labels, with color multiplicities suppressed.
 
 \begin{table}[ht]
 \centering
-\begin{tabular}{lcccccc@{\qquad}c}
+\begin{tabular}{lrrrrrrr}
 \toprule
-& \multicolumn{6}{c}{Number of states at $|Q_{\text{em}}|$} & \\
-\cmidrule(lr){2-7}
-& $0$ & $\tfrac{1}{3}$ & $\tfrac{2}{3}$ & $1$
-& $\tfrac{4}{3}$ & $2$ & Dim \\
+Source & $0$ & $1/3$ & $2/3$ & $1$ & $4/3$ & $2$ & Total \\
 \midrule
-$\mathbf{24}$ & 10 & $2\!\times\!3$ & ---
-& $2\!\times\!1$ & $2\!\times\!3$ & --- & 24 \\[2pt]
-$\mathbf{15}$ & 1 & 3 & 9
-& 1 & --- & 1 & 15 \\[2pt]
-$\overline{\mathbf{15}}$ & 1 & 3 & 9
-& 1 & --- & 1 & 15 \\[2pt]
+$\mathbf{24}$ & 12 & 0 & 0 & 12 & 0 & 0 & 24 \\
+$\mathbf{15}$ & 0 & 6 & 6 & 0 & 3 & 0 & 15 \\
+$\overline{\mathbf{15}}$ & 0 & 6 & 6 & 0 & 3 & 0 & 15 \\
 \midrule
-Total & 12 & $2\!\times\!6$ & $2\!\times\!9$
-& $2\!\times\!2$ & $2\!\times\!3$ & $2\!\times\!1$ & 54 \\
+Flavor total & 12 & 12 & 12 & 12 & 6 & 0 & 54 \\
+Unification comparison & 12 & 12 & 18 & 4 & 6 & 2 & 54 \\
 \bottomrule
 \end{tabular}
-\caption{Charge census of
-$\mathbf{24} \oplus \mathbf{15} \oplus \overline{\mathbf{15}}$
-of $SU(5)$.
-Notation ``$2\!\times\!k$'' means $k$ states at $+|Q_{\text{em}}|$ and $k$
-at $-|Q_{\text{em}}|$; the $\mathbf{24}$ is self-conjugate.
-Charges $\pm 4/3$ in the $\mathbf{24}$ arise from the leptoquark
-components $(\mathbf{3},\mathbf{2})_{-5/6}$ and
-$(\bar{\mathbf{3}},\mathbf{2})_{5/6}$.}
+\caption{Multiplicities at each absolute electric charge. In either
+total each nonzero column splits equally between the two signs.
+The bootstrap uses the flavor total.}
 \label{tab:census}
 \end{table}
 
-\noindent
-Three cross-checks tie the census to the Diophantine system:
-\begin{itemize}
-\item \textbf{Neutral composites:} The 12 states at $Q_{\text{em}} = 0$
-match $r^2 + s^2 - 1 = 9 + 4 - 1 = 12 = 4N$.
-\item \textbf{Charge $+1/3$ composites:}
-$rs = 3 \times 2 = 6$ composites, matching
-$rs = 6 = 2N$.
-\item \textbf{Charge $-2/3$ composites:}
-$r(r+1)/2 = 6$ symmetric pairs fill the color sextet
-$(\mathbf{6},\mathbf{1})_{-2/3} \subset \mathbf{15}$.
-\end{itemize}
+The traceless meson space has $r^2+s^2-1=12$ neutral entries
+and $rs=6$ entries of each unit charge. Within the symmetric
+square the six mixed pairs carry $+1/3$, the six symmetric down
+pairs carry $-2/3$, and the three symmetric up pairs
+$uu,(uc+cu)/\sqrt2,cc$ carry $+4/3$. The conjugate supplies
+the reversed signs. The sextet here belongs to $SU(3)_d$.
+
+The Georgi--Glashow fundamental has charges
+$(-1/3,-1/3,-1/3,1,0)$. Taking the same differences and sums
+puts $|Q|=4/3$ in the adjoint, gives a doubly charged pair,
+and gives nine states per sign at $|Q|=2/3$. This is a different
+assignment of the five labels and does not implement the constituent
+equations above.
 
 \subsection{Anomaly cancellation and asymptotic freedom}
 The representation $\mathbf{24} \oplus \mathbf{15} \oplus
@@ -1181,19 +1173,11 @@ continuously connected to the large-$S^1$ confining vacuum.
 
 \subsection{The Yukawa eigenvalue constraint}
 
-The heavy quarks $(c, b, t)$ couple to the electroweak sector through
-the Yukawa superpotential. At $\tan\beta = 1$ (required by the mixed
-up/down-type structure of the mass triples), the eigenvalue sum rule of
-the $3 \times 3$ mass matrix in the $(c, b, t)$ sector imposes:
-\begin{equation}
-\boxed{\langle z_k^2 \rangle = z_0^2
-\quad\text{for}\quad
-\zch_k = \sqrt{m_k},\;\; k \in \{c, b, t\}\,.}
-\end{equation}
-
-This is the same structural identity that appears at the
-O'Raifeartaigh vacuum---an algebraic consequence of the
-superpotential, not a fitted parameter.
+At $\tan\beta=1$ the mass and Yukawa triples have the same
+quotient. We impose the additional condition
+$\langle z_k^2\rangle=z_0^2$ for the centered roots
+$z_k=\sqrt{m_k}-z_0$, $k\in\{c,b,t\}$. The Yukawa interaction
+alone leaves the eigenvalues free.
 
 \textbf{Solving for $m_t$.} Let $x = \sqrt{m_t}$,
 $A = \sqrt{m_c} + \sqrt{m_b}$, $\Sigma = m_c + m_b$. The constraint
@@ -1204,12 +1188,10 @@ $3(\Sigma + x^2) = 2(A + x)^2$ gives:
 + \sqrt{3}\,\sqrt{m_c + m_b + 4\sqrt{m_c\,m_b}}\,.
 \end{equation}
 
-\textbf{From the self-consistent chain} ($m_c = 1301$, $m_b = 4233$ MeV):
-\begin{align}
-A &= \sqrt{1301} + \sqrt{4233} = 36.07 + 65.06 = 101.13\,, \notag\\
-\sqrt{m_t} &= 2 \times 101.13 + \sqrt{44762} = 202.26 + 211.57 = 413.83\,, \notag\\
-m_t^{\mathrm{pred}} &= 171{,}250\;\mathrm{MeV}\,.
-\end{align}
+\textbf{From the strange-mass input.} Carry unrounded masses
+from $m_s=93.4\MeV$. In MeV units, $m_c=1300.894\ldots$,
+$m_b=4232.935\ldots$, $A=101.129\ldots$ and
+$\sqrt{m_t}=202.258\ldots+211.568\ldots$.
 
 \begin{center}
 \begin{tabular}{lc}
@@ -1237,92 +1219,59 @@ an $\mathcal{O}(1\GeV)$ scheme ambiguity. The prediction is
 therefore stated as $m_t = 171.3 \pm 1.5\GeV$, where the
 uncertainty reflects this scheme mismatch.
 
-\subsection{The dual mass-charge identity from the Seiberg seesaw}
+\subsection{The inverse mass condition}
 
-The Seiberg seesaw (Section~\ref{sec:lagrangian}) maps quark masses
-$m_j$ to meson VEVs $\langle M_j\rangle = C/m_j$, inverting the mass
-hierarchy. This inversion acts on the mass charges: if the direct
-charges are $\zch_k = \sqrt{m_k}$, the \emph{dual charges} are
-$\xi_k \propto 1/\sqrt{m_k}$. Defining
-$\xi_0 = \tfrac{1}{3}\sum_k\xi_k$, the dual mass-charge identity is
-\begin{equation}
-  \langle\xi_k^2\rangle = \xi_0^2\,,
-  \qquad\text{equivalently}\quad
-  \frac{\sum_k 1/m_k}{\bigl(\sum_k 1/\sqrt{m_k}\bigr)^2}
-  = \frac{2}{3}\,.
-\end{equation}
+The constrained vacuum gives $M_j=C/m_j$. For any positive
+triple of masses define $\xi_j=1/\sqrt{m_j}$ with mean $\xi_0$.
+The scale cancels in $K_{\rm inv}=\sum \xi_j^2/(\sum\xi_j)^2$.
+The extra requirement $K_{\rm inv}=2/3$ is equivalent to
+$\langle(\xi_j-\xi_0)^2\rangle=\xi_0^2$.
+Inversion alone fixes neither this variance nor the selection of
+$(d,s,b)$ as the comparison triple. Exchanging the two nonzero
+masses of a two-entry seed under inversion preserves its quotient.
+For a full triple tending to one zero mass the inverse quotient
+instead tends to one.
 
-At the O'Raifeartaigh seed, one mass vanishes:
-$(m_1,m_2,m_3) = (0,m_-,m_+)$. In this limit the direct and dual
-identities coincide: with $\zch_1 = 0$,
-\begin{equation}
-  \frac{m_- + m_+}{(\sqrt{m_-}+\sqrt{m_+})^2}
-  = \frac{1/m_- + 1/m_+}{(1/\sqrt{m_-}+1/\sqrt{m_+})^2}\,,
-\end{equation}
-since both simplify to $(m_- + m_+)/(m_- + m_+ + 2\sqrt{m_- m_+})$
-when the zero-mass entry is absent from all sums.
-At $gv/m = \sqrt{3}$ both equal $2/3$ exactly: the seed is
-\emph{self-dual}.
-
-After the bloom ($m_1 > 0$), the direct and dual ratios diverge.
-For the down-type quarks $(d,s,b)$, the direct ratio
-$\langle\zch_k^2\rangle/\zch_0^2 = 0.732$ is far from unity,
-while the dual ratio
-$\langle\xi_k^2\rangle/\xi_0^2 = 0.665/0.667 = 0.997$
-deviates by only $0.22\%$.
-The seesaw preserves the mass-charge identity much better than
-the direct masses do, because it maps the bloomed spectrum back
-toward the seed hierarchy $m_{\rm light} \ll m_{\rm heavy}$.
-
-Setting $\langle\xi_k^2\rangle = \xi_0^2$ exactly on $(d,s,b)$,
-and taking $m_s$ and $m_b$ as inputs, determines $m_d$:
-\begin{equation}
-  m_d^{\rm pred} = 4.605\MeV
-  \qquad(\text{PDG:}\; 4.67 \pm 0.48\MeV,\;\; -0.13\sigma)\,.
-\end{equation}
-
-This prediction is a direct consequence of the Lagrangian:
-the seesaw $\langle M_j\rangle = C/m_j$ follows from the
-$F$-term equations $\partial W/\partial M_j = 0$
-of the superpotential
-$W = \mathrm{Tr}(\hat m\,M) + X(\det M - \Lambda^6)$.
-The dual mass-charge identity is therefore not an independent
-assumption but an algebraic property of the seesaw vacuum.
+For $m_d,m_s,m_b=4.67,93.4,4180$ in MeV the direct and inverse
+quotients are about $0.732$ and $0.66521$. Holding the latter two
+masses fixed and imposing $K_{\rm inv}=2/3$ gives
+$m_d=4.605\MeV$ on the light branch. Independently, the GST
+sine ansatz gives $m_d=m_s|V_{us}|^2=4.758\MeV$ for
+$|V_{us}|=0.2257$ or $4.728\MeV$ for $0.2250$. These constraints
+test each other. Inverting one to calibrate the mass leaves the
+other as a test.
 
 \subsection{The complete mass chain}
+\label{sec:twochains}
 
-Five quark masses from one input:
-\begin{equation}
-\boxed{
-\begin{aligned}
-m_u + m_d &= 6.83\;\mathrm{MeV} \quad\text{(input)}\\[4pt]
-&\xrightarrow{\;\langle z_k^2\rangle \approx z_0^2\text{ on }(0,m_u{+}m_d,m_s)\;}
-m_s = 95.1\;\mathrm{MeV} \quad[+1.8\%]\\[4pt]
-&\xrightarrow{\;R_{\mathrm{OR}} = 7 + 4\sqrt{3}\;}
-m_c = 1301\;\mathrm{MeV} \quad[+2.0\%]\\[4pt]
-&\xrightarrow{\;\sqrt{m_b} = 3\sqrt{m_s} + \sqrt{m_c}\;}
-m_b = 4233\;\mathrm{MeV} \quad[+1.3\%]\\[4pt]
-&\xrightarrow{\;\langle z_k^2\rangle = z_0^2\text{ on }(c,b,t)\;}
-m_t = 171{,}250\;\mathrm{MeV} \quad[-0.9\%]\\[4pt]
-&\xrightarrow{\;\langle\xi_k^2\rangle \approx \xi_0^2\text{ on }(d,s,b)\;}
-m_d = 4.6\;\mathrm{MeV} \quad[-1.5\%]
-\end{aligned}
-}
-\end{equation}
-
-The chain spans a factor of $2.5 \times 10^4$ in mass
-(from $m_u + m_d$ to $m_t$),
-controlled by four structural constants of the Lagrangian: the
-isospin seed ratio, the
-O'Raifeartaigh mass ratio $R_{\mathrm{OR}}$, the bion doubling
-(with coefficient $N_c = 3$), and the eigenvalue sum rule
-$\langle z_k^2\rangle = z_0^2$; plus the dual mass-charge identity from
-the Seiberg seesaw. None of these is fitted; each is an algebraic
-consequence of the superpotential at its stabilised vacuum.
-The isospin and dual mass-charge identity are approximate
-($\langle z_k^2\rangle/z_0^2 \approx 1$, bloomed from the exact
-seed); the remaining three are exact.
-
+Let $R=7+4\sqrt3$. From a given $m_s$ impose $m_c=Rm_s$,
+$m_b=(3+\sqrt R)^2m_s$ and the positive large-root solution
+for $m_t$ above. The additional inverse condition gives
+$m_d=1/F(1/m_s,1/m_b)$, where
+\[
+ F(a,b)=\left[2(\sqrt a+\sqrt b)+\sqrt{3(a+b+4\sqrt{ab})}\right]^2,
+ \qquad m_t=F(m_c,m_b).
+\]
+The following alternatives use the original mixed-scale convention
+and carry the unrounded values through every step.
+\begin{center}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Input (MeV) & $m_s$ & $m_c$ & $m_b$ & $m_t$ (GeV) & $m_d$ \\
+\midrule
+$m_s=93.4$ & 93.400 & 1300.89 & 4232.94 & 171.252 & 4.6143 \\
+$m_u+m_d=6.83$ & 95.130 & 1324.98 & 4311.32 & 174.423 & 4.6997 \\
+\bottomrule
+\end{tabular}
+\end{center}
+All entries except $m_t$ are in MeV. The second row starts with
+$m_s=R(m_u+m_d)$ and yields $m_u/m_d=0.45328$.
+Rounding $m_s$ first to $95.1\MeV$ would give $m_b=4309.98\MeV$.
+Homogeneity fixes all ratios between columns within the same chain.
+For instance both rows would give $|V_{us}|=0.22227$ if GST were
+also imposed. Separate comparisons using a measured $m_b$ or
+$m_d$ do not propagate this chain.
 
 %======================================================================
 \section{The lepton sector}
@@ -1370,7 +1319,9 @@ The K\"ahler potential has the same pole structure:
 K_{\text{lepton}} = |X_L|^2\!\left(1 - \frac{|X_L|^2}{3\mu_K^2}\right)
   + |L_1|^2 + |L_2|^2 + |L_3|^2\,,
 \end{equation}
-with $\mu_K = \sqrt{2}\,m/g$.
+with metric $1-4|X_L|^2/(3\mu_K^2)$. Placing its zero at
+$g|X_L|/m=\sqrt3$ requires $\mu_K=2m/g$ for this coefficient.
+The zero is a boundary, so an interior vacuum needs additional dynamics.
 The spectrum is precisely the SU(3) O'Raifeartaigh spectrum of
 Section~\ref{sec:lagrangian}, plus one extra massless
 chiral multiplet ($L_2$), which is a pseudo-modulus stabilised by the
@@ -1506,11 +1457,13 @@ $\lambda_S = 0.72$ gives $m_h = 125\GeV$ at tree level.
 The Seiberg Lagrange multiplier~$X$ cannot serve as the NMSSM
 singlet: $[X] = \text{mass}^{-3}$, so the coupling
 $\lambda_0\,X\,H_u\!\cdot\!H_d$ requires
-$[\lambda_0] = \text{mass}^4$. Dimensional analysis gives
-$\lambda_{\text{NMSSM}} = \hat\lambda$ with
-$\hat\lambda \approx 0.51$, but positive meson VEVs
-require $\hat\lambda < 2\Lambda^2/v^2 \approx 3\times 10^{-6}$:
-a five-order-of-magnitude conflict. Therefore~$S$ must be a
+$[\lambda_0] = \text{mass}^4$. Writing
+$\lambda_0=\hat\lambda\Lambda^4$ and identifying $S=\Lambda^4 X$
+would give $\lambda_{\rm NMSSM}=\hat\lambda$ if $S$ had canonical
+kinetics. The tree relation requires $\hat\lambda=\sqrt2\,m_h/v
+\simeq0.72$. The positive meson branch instead requires
+$\hat\lambda<2\Lambda^2/v^2\simeq3\times10^{-6}$ in the same
+convention. The multiplier also lacks a kinetic term. We use a
 \emph{separate} elementary singlet.
 
 \begin{center}
@@ -1532,23 +1485,18 @@ by Gatto, Sartori and Tonin~\cite{GST1968} shortly after the
 Cabibbo hypothesis, was one of the original motivations for quark
 compositeness --- the idea that if the Cabibbo angle is a ratio of
 constituent masses, the quarks themselves may have substructure.
-In the sBootstrap the substructure is not preons but the SQCD
-seesaw: the Fritzsch texture emerges from the inverse mass hierarchy
-$\langle M_j\rangle \propto 1/m_j$, and the Cabibbo angle becomes
-a derived quantity of the Lagrangian.
-
-The UV quark mass matrix has a nearest-neighbour (Fritzsch) texture
+Inversion transmits a choice of flavor axes. Diagonal input remains
+diagonal. For illustration assume the nearest-neighbour texture
 \begin{equation}\label{eq:fritzsch}
 M = \begin{pmatrix} 0 & A & 0 \\ A^* & 0 & B \\ 0 & B^* & C \end{pmatrix}\,,
 \end{equation}
-a structural property of the seesaw vacuum $M \propto \hat{m}^{-T}$
-that inverts the mass hierarchy while preserving eigenvectors.
+as a condition on the ultraviolet mass matrix.
 In the hierarchy $|A| \ll |B| \ll C$, the eigenvalues are
 $m_1 \approx |A|^2 C/|B|^2$, $m_2 \approx |B|^2/C$, $m_3 \approx C$,
-and the $1$--$2$ mixing angle satisfies the
-Gatto--Sartori--Tonin relation~\cite{GST1968}:
+and, neglecting the up-sector rotation, the leading $1$--$2$
+angle gives the GST estimate~\cite{GST1968}
 \begin{equation}
-\sin\theta_C = \sqrt{\frac{m_d}{m_s}}
+\sin\theta_C \simeq \sqrt{\frac{m_d}{m_s}}
 = \sqrt{\frac{4.67}{93.4}}
 = 0.2236\,.
 \end{equation}
@@ -1598,10 +1546,8 @@ is thus controlled entirely by~$\delta$: it measures how far
 the down-type charge configuration has bloomed from the massless
 seed.  The scale parameter $z_0$ remains separate.
 
-This is not an independent prediction of the superpotential
-but a structural property of the seesaw-inverted mass hierarchy.
-The free parameters $m_u$ and $m_d$ sit outside the mass chain;
-the GST relation connects them to the CKM matrix.
+This interpretation assumes both a point on the down-type cone and
+the GST ansatz. Away from the cone the radial amplitude also enters.
 The ISS model with $N_f = 4$ confines four flavors $(u,d,s,c)$.
 The CKM matrix is determined by off-diagonal entries in the UV mass
 matrix $\hat\mu$ \emph{within} each electroweak sector: cross-block
@@ -1883,10 +1829,10 @@ Relation & Predicts & From \\
 Isospin seed: $m_s \approx (2{+}\sqrt{3})^2(m_u{+}m_d)$ & $m_s$ from $m_u{+}m_d$ & $\langle z_k^2\rangle \approx z_0^2$ on $(0,m_u{+}m_d,m_s)$; bloomed \\
 O'Raifeartaigh: $m_c/m_s = (2{+}\sqrt{3})^2$ & $m_c$ from $m_s$ & $W$: $gv/m = \sqrt{3}$ \\
 Bion: $\sqrt{m_b} = 3\sqrt{m_s} + \sqrt{m_c}$ & $m_b$ from $m_s, m_c$ & $K_{\text{bion}}$: minimum \\
-Yukawa: $\langle z_k^2\rangle = z_0^2$ on $(c,b,t)$ & $m_t$ from $m_c, m_b$ & $W_{\text{Yukawa}}$ at $\tan\beta = 1$ \\
-Dual: $\langle\xi_k^2\rangle = \xi_0^2$ on $(d,s,b)$ & $m_d$ from $m_s, m_b$ & Seiberg seesaw \\
+Yukawa: $\langle z_k^2\rangle = z_0^2$ on $(c,b,t)$ & $m_t$ from $m_c, m_b$ & Imposed at $\tan\beta = 1$ \\
+Dual: $\langle\xi_k^2\rangle = \xi_0^2$ on $(d,s,b)$ & $m_d$ from $m_s, m_b$ & Additional inverse condition \\
 Lepton: $\langle z_k^2\rangle = z_0^2$ on $(e,\mu,\tau)$ & $m_\tau$ from $m_e, m_\mu$ & $W_{\text{lepton}}$: O'Raifeartaigh \\
-GST: $\sin\theta_C = \sqrt{m_d/m_s}$ & $\theta_{12}$ from $m_d, m_s$ & Seesaw structure \\
+GST: $\sin\theta_C = \sqrt{m_d/m_s}$ & $\theta_{12}$ from $m_d, m_s$ & Texture assumption \\
 \midrule
 \textbf{Remaining free:} & \multicolumn{2}{l}{$m_u,\, m_e,\, m_\mu,\, \theta_{23},\, \theta_{13},\, \delta_{\rm CP}$ (6 parameters)} \\
 \bottomrule
@@ -2016,8 +1962,8 @@ $m_b$ & $4{,}233\MeV$ & $4{,}180 \pm 30$ ($1.8\sigma$)
   & Bion K\"ahler \\
 $m_t$ & $171.3 \pm 1.5\GeV$ & $172.76 \pm 0.30$
   & Yukawa eigenvalue constraint \\
-$m_d$ & $4.6\MeV$ & $4.67 \pm 0.48$ ($0.1\sigma$)
-  & Dual mass-charge identity \\
+$m_d$ & $4.605\MeV$ & $4.67 \pm 0.48$ ($0.1\sigma$)
+  & Inverse test with measured $m_b$ \\
 $m_u/m_d$ & $0.453$ & $0.46 \pm 0.05$ ($0.2\sigma$)
   & Self-consistency \\
 $m_\tau$ & $1776.97\MeV$ & $1776.86 \pm 0.12$ ($0.9\sigma$)
@@ -2034,15 +1980,12 @@ $\text{STr}[M^2]$ & $18\,\fpi^2$ & --- (not directly measured)
   & Soft mass only \\
 \bottomrule
 \end{tabular}
-\caption{Predictions from the sBootstrap Lagrangian.
-All quark predictions follow from a single input
-$m_u + m_d = 6.83\MeV$ (equivalently $m_\pi$ via GMOR);
-the isospin seed gives $m_s$, the O'Raifeartaigh chain gives $m_c$,
-the bion gives $m_b$, and the dual mass-charge identity gives $m_d$ (hence $m_u$).
-Cross-threshold masses are $\overline{\rm MS}$ at $\mu = m_q$
-(mixed reference-scale convention; common-scale values in the
-paragraph on predictions affected by the scale convention).
-The lepton prediction uses $m_e$ and $m_\mu$ as inputs.}
+\caption{Separate historical comparisons. The $m_s$ and $m_u/m_d$
+rows use the isospin chain of Section~\ref{sec:twochains}.
+The $c,b,t$ rows start at $m_s=93.4\MeV$. The $m_d$ test uses
+$m_s=93.4\MeV$ and $m_b=4180\MeV$, and GST uses the measured
+$m_d$ and $m_s$. The lepton test uses $m_e,m_\mu$. The singlet
+coupling is calibrated with the Higgs mass.}
 \label{tab:predictions}
 \end{table}
 
@@ -2414,26 +2357,12 @@ it may be fixed by the overdetermination of the mass chain
 rather than by a simple potential minimum.
 
 \paragraph{Dual self-consistency.}
-The Seiberg seesaw maps direct charges $\zch_k = \sqrt{m_k}$
-to dual charges $\xi_k = 1/\sqrt{m_k}$. In terms of the
-elementary symmetric polynomials $e_i$ of the~$\zch_k$,
-the dual variance ratio is
-$\langle\xi_k^2\rangle/\xi_0^2 = 1 - 2e_1 e_3/e_2^2$.
-In the angular parametrisation, requiring
-$\langle z_k^2\rangle = z_0^2$ and
-$\langle\xi_k^2\rangle = \xi_0^2$ simultaneously reduces to
-\begin{equation}
-  \cos 3\delta = \frac{5\sqrt{2}}{8}\,,
-\end{equation}
-an isolated angle distinct from the seed ($\delta = 3\pi/4$).
-At the seed itself the identity
-$\langle z_k^2\rangle = z_0^2 \Leftrightarrow
-\langle\xi_k^2\rangle = \xi_0^2$ is automatic (one mass vanishes).
-For the physical down-type quarks $(d,s,b)$,
-$\langle\xi_k^2\rangle/\xi_0^2 = 0.997$ ($0.22\%$ from unity)
-while $\langle z_k^2\rangle/z_0^2 = 1.10$---far from unity.
-The seesaw thus creates an independent near-identity condition
-on the dual charges, constraining $m_d$ from $(m_s, m_b)$.
+For positive mass roots with elementary symmetric polynomials $e_i$,
+$K=1-2e_2/e_1^2$ and $K_{\rm inv}=1-2e_1e_3/e_2^2$.
+The inverse variance divided by the squared mean is $3K_{\rm inv}-1$.
+On the direct cone the simultaneous condition reduces to
+$\cos 3\delta=5\sqrt2/8$. The empirical down triple is off the
+direct cone, so the inverse test is an independent condition.
 
 \subsection{Supermultiplet restoration}
 
@@ -2690,16 +2619,11 @@ boundary condition on the superpotential, not an RG attractor
 (one-loop RG drives $\langle z_k^2\rangle/z_0^2 \to 0$,
 the opposite extreme).
 
-\paragraph{3.\ The quark mass chain from a single input.}
-From the isospin combination $m_u + m_d = 6.83\MeV$
-(equivalently $m_\pi$ via GMOR), the Lagrangian predicts
-$m_s = 95.1\MeV$ ($+1.8\%$),
-$m_c = 1301\MeV$ ($+2.0\%$), $m_b = 4233\MeV$ ($+1.3\%$),
-$m_t = 171.3 \pm 1.5\GeV$ ($-0.9\%$), and $m_d = 4.6\MeV$ ($-1.5\%$),
-via the isospin seed, the O'Raifeartaigh mass ratio $(2{+}\sqrt{3})^2$,
-the bion doubling with coefficient $N_c = 3$, the Yukawa eigenvalue
-constraint $\langle z_k^2\rangle = z_0^2$, and the dual mass-charge identity
-from the Seiberg seesaw.
+\paragraph{3.\ Conditional quark mass chains.}
+Section~\ref{sec:twochains} distinguishes the $93.4\MeV$ strange
+input, which leads to $m_t=171.3\GeV$, from an isospin seed of
+$6.83\MeV$, which leads to $m_t=174.4\GeV$. The additional inverse
+condition gives $m_d=4.700\MeV$ in the second chain.
 
 \paragraph{4.\ The lepton sector from O'Raifeartaigh.}
 The same O'Raifeartaigh algebraic structure applies to the
@@ -2726,11 +2650,10 @@ and the GST relation ($\theta_{12}$ from $m_d, m_s$)
 together constrain seven of the Standard Model's thirteen
 charged-fermion parameters. The remaining six are $m_u$, $m_e$,
 $m_\mu$, $\theta_{23}$, $\theta_{13}$, and $\delta_{\rm CP}$.
-The entire quark mass spectrum ($m_d$ through $m_t$) descends
-from the single isospin combination $m_u + m_d$, with the
-ratio $m_u/m_d = 0.453$ predicted by the self-consistency
-of the coupled system ($\chi^2/\text{dof} = 0.12$,
-$p = 0.97$ against PDG values).
+With the seven assumptions imposed together, the isospin
+combination can replace $m_u$ as the independent light input.
+Section~\ref{sec:twochains} gives $m_u/m_d=0.45328$ without
+a simultaneous fit to the measured masses.
 
 \paragraph{7.\ The diquark obstruction and the hadronic superstring.}
 The symmetric $\mathbf{15}$ requires another exchange label in

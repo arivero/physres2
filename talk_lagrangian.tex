@@ -20,7 +20,7 @@
 $\mathcal{N}=1$ $\mathrm{SU}(3)\times\mathrm{SU}(2)$ theory}
 \author{A.~Rivero}
 \institute{Universidad de Zaragoza}
-\date{2026 \quad / \quad String and spectrum correction, 12 December}
+\date{March 2026 \quad / \quad Revised 1 January 2027}
 
 \begin{document}
 
@@ -196,27 +196,26 @@ needs to be derived.
 \end{frame}
 
 %-------------------------------------------------------------
-\begin{frame}{The mass chain: five quarks from one input}
+\begin{frame}{Two conditional quark chains}
 
-\begin{equation*}
-\boxed{
-\begin{aligned}
-m_u + m_d &= 6.83\MeV \quad\text{(input)}\\[4pt]
-&\xrightarrow{\;\text{isospin seed}\;}
-m_s = 95.1\MeV \quad[+1.8\%]\\[4pt]
-&\xrightarrow{\;R_{\mathrm{OR}} = (2{+}\sqrt{3})^2\;}
-m_c = 1301\MeV \quad[+2.0\%]\\[4pt]
-&\xrightarrow{\;\sqrt{m_b} = 3\sqrt{m_s} + \sqrt{m_c}\;}
-m_b = 4233\MeV \quad[+1.3\%]\\[4pt]
-&\xrightarrow{\;\langle z_k^2\rangle = z_0^2\;\text{on }(c,b,t)\;}
-m_t = 171{,}250\MeV \quad[-0.9\%]\\[4pt]
-&\xrightarrow{\;\text{dual identity on }(d,s,b)\;}
-m_d = 4.6\MeV \quad[-1.5\%]
-\end{aligned}
-}
-\end{equation*}
+Use $R=7+4\sqrt3$, $m_c=R m_s$ and $m_b=(3+\sqrt R)^2m_s$.
+Impose $K(c,b,t)=K(1/d,1/s,1/b)=2/3$ on positive roots.
 
-Spans a factor of $2.5 \times 10^4$ in mass.
+\begin{center}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Input (MeV) & $m_s$ & $m_c$ & $m_b$ & $m_t$ (GeV) & $m_d$ \\
+\midrule
+$m_s=93.4$ & 93.400 & 1300.89 & 4232.94 & 171.252 & 4.6143 \\
+$m_u+m_d=6.83$ & 95.130 & 1324.98 & 4311.32 & 174.423 & 4.6997 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+All entries except $m_t$ use MeV. The second row sets
+$m_s=R(m_u+m_d)$ before evaluating the other masses.
+Both use unrounded intermediate values and the original mixed scales.
 
 \end{frame}
 
@@ -267,11 +266,11 @@ $\xi_k \propto 1/\sqrt{m_k}$.
 For $(d,s,b)$: deviation from $2/3$ is only $0.22\%$.
 
 \medskip
-Predicts $m_d = 4.605\MeV$ \quad (PDG: $4.67 \pm 0.48$, $-0.13\sigma$)
+For $m_s=93.4$, $m_b=4180$ in MeV, $m_d=4.605\MeV$ \quad (PDG: $4.67 \pm 0.48$, $-0.13\sigma$)
 
 \bigskip
-\textbf{Not an independent assumption:} algebraic property
-of the seesaw $F$-term equations.
+The seesaw gives the inversion. The value $2/3$ is an
+additional condition on the triple.
 
 \end{frame}
 
@@ -345,7 +344,7 @@ m_h = \frac{\lambda_S v}{\sqrt{2}} = 125.35\GeV
 \end{equation*}
 
 \bigskip
-\textbf{Cabibbo angle} (GST from seesaw texture):
+\textbf{Cabibbo angle} (GST texture input):
 \begin{equation*}
 \sin\theta_C = \sqrt{m_d/m_s} = 0.2236
 \qquad (\text{PDG:}\; 0.2243,\;\; 0.9\sigma)
@@ -361,7 +360,7 @@ m_h = \frac{\lambda_S v}{\sqrt{2}} = 125.35\GeV
 \end{frame}
 
 %-------------------------------------------------------------
-\begin{frame}{Summary of predictions}
+\begin{frame}{Separate comparisons with March inputs}
 
 \small
 \begin{center}
@@ -377,7 +376,7 @@ $m_b$ & $4233\MeV$ & $4180 \pm 30$ ($1.8\sigma$)
   & Bion K\"ahler \\
 $m_t$ & $171.3\GeV$ & $172.76 \pm 0.30$ ($-0.9\%$)
   & Yukawa constraint \\
-$m_d$ & $4.6\MeV$ & $4.67 \pm 0.48$ ($0.1\sigma$)
+$m_d$ & $4.605\MeV$ & $4.67 \pm 0.48$ ($0.1\sigma$)
   & Dual identity \\
 $m_\tau$ & $1776.97\MeV$ & $1776.86 \pm 0.12$ ($0.9\sigma$)
   & Lepton identity \\
@@ -391,7 +390,8 @@ $\sin^2\theta_W$ & $0.22310$ & $0.22320$ ($0.4\sigma$)
 \end{tabular}
 \end{center}
 
-\textbf{All pulls below $2\sigma$.}
+\footnotesize The heavy chain uses $m_s=93.4\MeV$. The inverse test also
+uses $m_b=4180\MeV$. GST uses measured light masses.
 
 \end{frame}
 
@@ -557,15 +557,14 @@ contribution.
   produces the mass-charge identity as a \emph{theorem}
 
 \bigskip
-\item From $m_u + m_d$ alone: five quark masses predicted to
-  $\leq 2\%$ accuracy
+\item Conditional top mass: $174.4\GeV$ from the isospin seed,
+  $171.3\GeV$ from $m_s=93.4\MeV$
 
 \bigskip
 \item Lepton mass-charge identity: $m_\tau$ to $0.006\%$
 
 \bigskip
-\item Seven of thirteen SM parameters eliminated
-  ($\chi^2/\text{dof} = 0.12$, $p = 0.97$)
+\item Imposing all seven relations leaves six charged-sector inputs
 
 \bigskip
 \item The $SO(32)$ branching supplies the labels. The projected
@@ -671,17 +670,14 @@ $\sqrt{m_k} \to 1/\sqrt{m_k}$:
 Triple & Direct ratio & Dual ratio \\
 \midrule
 $(d,s,b)$ & $0.732$ (far) & $0.665$ ($0.22\%$) \\
-$(u,d,s)$ & seed (exact) & seed (exact) \\
+$(u,d,s)$ & $0.567$ & $0.443$ \\
 \bottomrule
 \end{tabular}
 \end{center}
 
 \bigskip
-At the seed (one mass $= 0$), direct and dual coincide.
-
-After bloom, the seesaw \emph{preserves} the identity much
-better than the direct masses: it maps the bloomed spectrum
-back toward the seed hierarchy.
+Inverting just the nonzero pair preserves a two-entry quotient.
+The full inverse quotient tends to one as a single mass tends to zero.
 
 \medskip
 Dual self-consistency (both $= 2/3$): requires

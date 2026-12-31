@@ -204,12 +204,10 @@ tests proton decay within a specific completion.
 
 ## Manuscript checks
 
-The [root-paper issue](https://github.com/arivero/physres2/issues/34) records the remaining GST classification,
-inconsistent mass scales and the unused Frampton–Glashow entry.
-Give the numerical tables consistent captions and labels. The
-[draft attribution](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/paper_b_intro.md#L65-L68) of “unexplained
-coincidence” and “tantalizing hint” points to M. Ratz, lecture notes
-(2013), and F. Wilczek, *Nature* **439**, 547 (2006). Both remain
-**unverified**. The [provisional bibliography](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/paper_b_intro.md#L244-L268)
-also lists Sheppeard's 2007 thesis, Gatto, Sartori and Tonin (1968)
-and Oakes (1969). Check the sources before attributing quotations.
+The [January corrections](https://github.com/arivero/physres2/issues/34#issuecomment-8268326596)
+separate the two mass chains and the independent inverse test. The original
+[draft bibliography](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/paper_b_intro.md#L244-L268)
+is a record of leads, including Sheppeard, GST and Oakes. It gives no
+page for the alleged Ratz quotation, and [Nature 439, 547](https://www.nature.com/articles/439547a)
+identifies a different author and topic. The revised paper uses
+[Foot's discussion](https://arxiv.org/pdf/hep-ph/9402242#page=2) instead.
