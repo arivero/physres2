@@ -1,0 +1,143 @@
+# PhysRes2 results
+
+Start with the [research guide](../README.md) for the programme or the
+[open questions](open_problems_brainstorm.md) for proposed tests. This
+index identifies the source to edit for each result. A reference note can
+describe a failed route. March examples use their original mass inputs
+unless a later comparison says otherwise.
+
+[Mass relations](#mass-relations) · [Multiplets and symmetry breaking](#multiplets-and-symmetry-breaking) · [Flavour and electroweak tests](#flavour-and-electroweak-tests) · [Colour and strings](#colour-and-strings) · [Porter](#porter-review) · [Pending questions](#pending-questions) · [Builds](#reproduction)
+
+## Mass relations
+
+| Question | Reference and companion material |
+|---|---|
+| Which triples stand out? | [Electroweak and nine-fermion scans](ew_koide_scan.md), [trial sets, errors and meson scans](r2c_statistics.md), [30-mass comparison](meson_koide_scan.md) with disputed ranks in [#32](https://github.com/arivero/physres2/issues/32). |
+| How does the iteration end? | [Branches, echoes and failed second rescaling](r2b_extended_chain.md), [eight simultaneous triples and displacement bounds](mild-susy/README.md). |
+| What changes on inversion? | [Inversion identity](dual_koide.md), [registered down-quark test](inverse-down-registration/README.md), [half-angle test](porter-inverse/README.md). |
+| Which pair defines the seed? | [Charge doubling](v0_doubling.md), [Cartan rotation and sign choices](bloom_dynamics.md), [determinant harmonics](cos9delta_derivation.md). The physical angular potential is open in [#30](https://github.com/arivero/physres2/issues/30). |
+| What do the numerical comparisons establish? | [Audit of the March numbers](numerical_audit.md), [Casimir equation and 582 alternatives](casimir_analysis.md), [cone and Casimir comparison](r3e_geometric.md). The sub-percent uniqueness claim conflicts with the scan's own two alternatives. |
+| Can a symmetry protect the relation? | [Sextic potential](sextic-nonet/README.md), [exchange symmetry and threshold sign](exchange-readout/README.md), [scalar frame and weak-current moment](null-frame/README.md), [spectral resolution](null-frame/spectral-resolution.md). |
+| Which shifts preserve the spectrum? | [Soft breaking and signed exceptions](koide-review/README.md), [rank-two baryonic vacuum](nonet_baryon_branch.md), [local operators in a fold](fold-response/paper.md). |
+| Which assumptions came from the original proposal? | [Unfolding input](unfolding_input.md), [coordination notes](../coordination2.md), [March authorship and decisions](../notes.md#origin-of-the-march-sections). |
+
+## Multiplets and symmetry breaking
+
+| Question | Reference and companion material |
+|---|---|
+| What does the minimal O’Raifeartaigh spectrum fix? | [Tree spectrum and splittings](or_full_spectrum.md), [determinant theorem](oraifeartaigh_detM.tex), [conditional mass chain](or_mass_relations.md). |
+| What fixes the pseudomodulus? | [Coleman–Weinberg minimum, metric boundary and deformations](pseudomodulus_cw.md), [one-loop coefficients](kahler_oneloop.md), [bion coefficient](bion_kahler.md), [metric and doubling ansatz](complete_kahler.md). |
+| Which R-breaking branch is stationary? | [Metastable branch](rbreaking_metastable_branch.tex). The [earlier instability calculation](bloom_instability.tex) is retained with its withdrawal. |
+| What does the SQCD constraint imply? | [Seesaw, mass blocks and chiral limit](sqcd_spectrum.md), [multiplier and dynamical cases](combined_vacuum.md), [free-Higgs search](offdiag_vacuum.md), [baryon deformation](baryon_stabilization.md). A trajectory estimate alone cannot establish a lifetime. |
+| What survives canonical normalization? | [Charge-resolved supertrace](supertrace_by_charge.md), [off-diagonal curvature](cw_offdiag_meson.md), [mesino bounds](mesino_phenomenology.md), [anomalous dimensions](mesino_anomdim.md). The physical metric is open in [#26](https://github.com/arivero/physres2/issues/26). |
+| Can the lepton sector be realized? | [March Lagrangian](lepton_lagrangian.md) with the gauge assignment and rank argument under review in [#23](https://github.com/arivero/physres2/issues/23) and [#24](https://github.com/arivero/physres2/issues/24). See also the [historical transcriptions](pdf_scan_round16.md). |
+| Which meson partners are possible? | [Charged-mass inverse problem](cancellations/README.md), [cofactor mechanism](charged-mesons/README.md) and its [prior comparison](charged-mesons/comparison.md), [fixed neutral meson](fixed-meson/README.md) and its [prior comparison](fixed-meson/comparison.md), [chiral families](chiral-pairs/README.md). |
+| What do currents and decays measure? | [One and two Goldstino sectors](goldstino-pairs/README.md) with the [original protocol](goldstino-pairs/test.md), [screened transition](screened/README.md), [level crossing](current-crossing/README.md), [continuum](current-continuum/README.md), [two-weight chain](two-weight-chain/README.md). |
+| Which loop cancellations are physical? | [Four-pole construction](pole-loops/README.md), [charm slope test](charm-response/README.md), [updated hadronic curvature](hadron-curvature/README.md), [missing response window](loop-window/README.md), [axial vacuum](axial-vacuum/README.md). |
+
+## Flavour and electroweak tests
+
+| Question | Reference and companion material |
+|---|---|
+| Which inputs remain free? | [Conditional parameter counts and charge fits](parameter_count.md), [Higgs potential](higgs_potential.md), [normalization of the multiplier, singlet and μ term](lambda_normalization.md). |
+| What can give CKM mixing? | [Diagonal obstruction and retired mechanisms](ckm_perturbative.md), [Cabibbo comparisons](cabibbo_oakes.md), [Fritzsch texture and inversion](fritzsch_seesaw.md), [Cartan overlap](koide_ckm.md). |
+| Where do Yukawa couplings come from? | [Top source](top-source/README.md), [inverse Yukawa law](inverse-yukawa/README.md), [two quark to lepton maps](quark-lepton-maps/README.md). |
+| How can family currents be tested? | [Gauge vacuum and endpoint test](family-current/README.md), [two portals](two-portal/README.md), [shared quark portal](common-quark/README.md), [rare lepton decays](family-decays/README.md). |
+| What distinguishes the scalar bands? | [Charge-four-thirds messengers](exotic-messengers/README.md) and [three-scalar weak currents](weak-three/README.md). |
+
+## Colour and strings
+
+| Question | Reference and companion material |
+|---|---|
+| Which pair counts give three generations? | [Integer system](agent4_diophantine.md), [flavour and colour, Pauli and Miyazawa](flavour_colour_matching.md), [charge conventions](../sources/bootstrap_charges.md). |
+| Which groups carry the representations? | [SO(32) branching and six-flavour tables](so32_decomposition.md), [SO(30) comparison](so30_vs_so32.md), [exceptional representations](exceptional_lift.md). The [two-factor comparison](so16xso16.md) needs the higher-form check in [#35](https://github.com/arivero/physres2/issues/35). |
+| What can a projection remove? | [Wilson lines and orbifolds](orientifold_projection.md), [D9 character](string-endpoints/README.md), [heterotic reflection](scalar-projection/README.md) and [manuscript](scalar-projection/scalar-projection.tex), [K3 fluxes](k3-photon/README.md) and [manuscript](k3-photon/k3-photon.tex), [four-dimensional projector](projection-twenty/README.md). |
+| Can the two colours reduce to one? | [Confinement and local quiver](junction-confinement/README.md), [parallel orientifold planes](five-stacks/README.md), [four orbits](four-orbits/README.md), [mass and soft terms for the extra pair](fifth-flavour/README.md). |
+| How do the two colour responses differ? | [Static source experiment and reproduction](colour-probe/README.md), [paper](colour-probe/colour-probe.tex), [protocol](colour-probe/protocol.md), [table macros](colour-probe/numbers.tex). |
+| Which spinor carries the charge? | [Diquark map](diquark_fermions.md), [soft pion weights](odd-diquark/README.md), [mixed-pair pole](mixed-pole/README.md), [thermal pole tests](thermal-spinor/README.md). |
+| What changes when the endpoints move? | [Mobile defect](mobile-string/README.md), [gauge string](gauge-string/paper.md), [adjoint recoil](adjoint-recoil/README.md), [pion continuum](adjoint-recoil/pion-channel.md). |
+
+## Porter review
+
+The [forum review](porter-review/README.md) indexes the 24 thread pages.
+The [method](porter-review/method.md) and [source register](porter-review/references/README.md)
+document the evidence. Edit the [data](porter-review/data/) or
+[overview input](porter-review/overview.md.in) for generated material.
+The four checks cover [pairing](porter-review/checks/pairing.md),
+[flavour](porter-review/checks/flavour.md), [scales](porter-review/checks/scales.md)
+and [strings](porter-review/checks/strings.md).
+
+* For masses and family currents see [the potential](porter-potential/README.md),
+  [two matrices](porter-matrices/README.md), [inclusive currents](porter-currents/README.md),
+  [gap residues](porter-gaps/README.md) and [the inverse phase](porter-inverse/README.md).
+* For composite models see [five meson rows](porter-meson/README.md),
+  [resolved colour](porter-colour/README.md), [prebaryons](porter-prebaryons/README.md),
+  [the signed strange root](porter-sign/README.md) and
+  [the two strange channels](porter-strange/README.md).
+
+## Pending questions
+
+These links record the disposition on 31 December 2026. Preserve the
+underlying calculations while the corresponding physical question remains
+open. Earlier notes can contain inconsistent numbers or conventions.
+
+| Issue | What to check | Files retained for that comparison |
+|---|---|---|
+| [#23](https://github.com/arivero/physres2/issues/23) | Doublets, Pfaffian, hypercharge and the spectator | [SU(2) spectrum](su2_oraif_spectrum.tex), [USp(4) vacuum](sp2_vacuum.md), [lepton scale](lepton_sector.md), [alternative constructions](lepton_alternatives.md) |
+| [#24](https://github.com/arivero/physres2/issues/24) | Count each Dirac pair once and test the scale bound | [Kähler scan](kahler_leptons.md), [six-field comparison](lepton_yukawa.md) |
+| [#25](https://github.com/arivero/physres2/issues/25) | Match anomaly mediation across confinement | [Soft spectrum](amsb_spectrum.md) |
+| [#26](https://github.com/arivero/physres2/issues/26) | Normalize the meson metric and resolve the light levels | [Spectrum](particle_spectrum.md), [projected spectrum](particle_spectrum_opus.md), [single-Yukawa scan](sqcd_yukawa_spectrum.md). The last scan also needs a stable diagonalization. |
+| [#27](https://github.com/arivero/physres2/issues/27) | Separate the flavour and unification charges | [Counting equations](agent4_diophantine.md#which-states-are-counted) |
+| [#28](https://github.com/arivero/physres2/issues/28) | Lifetime, dimensions and link fields | [Lifetime](iss_lifetime.md), [other exponent explicitly named in the issue](fterm_breaking.md), [CW transmission](iss_cw_koide.md), [quartic](iss_kahler_oneloop.md) |
+| [#29](https://github.com/arivero/physres2/issues/29) | Normalize the radial slope and specify the map from the determinant | [Three-instanton balance](stabilization_analysis.tex) |
+| [#30](https://github.com/arivero/physres2/issues/30) | Choose a potential and check its sign and curvature | [Harmonics](cos9delta_derivation.md), [angular fits](bloom_dynamics.md) and [bion coefficient](bion_kahler.md) |
+| [#31](https://github.com/arivero/physres2/issues/31) | Check the operator and units before using the kaon bound | [FCNC calculation](fcnc_constraints.md) |
+| [#32](https://github.com/arivero/physres2/issues/32) | Which trial sets and normalization enter the tests? | [Casimir scan](casimir_analysis.md), [quadratic family](r2f_quartic_uniqueness.md), [30 masses](meson_koide_scan.md), [FI convention in the pion comparison](dterm_fi.md) |
+| [#33](https://github.com/arivero/physres2/issues/33) | Match the portal and radial hypotheses to later results | [Scale test](porter-review/checks/scales.md#the-coloured-portal), [strange channels](porter-strange/README.md) |
+| [#34](https://github.com/arivero/physres2/issues/34) | Check the remaining root-paper errata and quotations | [Manuscript questions](open_problems_brainstorm.md#manuscript-checks) |
+| [#35](https://github.com/arivero/physres2/issues/35) | Check exterior powers of the complexified vector and the tensor charges | [SO(16) × SO(16)](so16xso16.md) |
+
+The [historical PDF transcriptions](pdf_scan_round16.md) have no tracked
+copies of the three source articles. Preserve them until the equations
+can be checked. [Issue 36](https://github.com/arivero/physres2/issues/36) lists the eight short remarks retained
+when their source files were consolidated.
+
+### Older names in preserved calculations
+
+Some working notes still cite March filenames in prose. The links on the
+left recover the exact material these notes were discussing.
+
+| Earlier reference at [48b66af747](https://github.com/arivero/physres2/tree/48b66af7476a767111dc94cddc6423a1d4a95d18/results) | Current reading |
+|---|---|
+| [Koide phases](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/koide_phases.md) and [unified superpotential](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/unified_superpotential.md) in the ISS comparison | [Angles](bloom_dynamics.md#cartan-angle-seeds-and-sign-choices), [D terms](dterm_fi.md), [chiral limit](sqcd_spectrum.md) |
+| [Full spectrum](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/full_spectrum.md) in the projected spectrum | [Fixed-background comparison](combined_vacuum.md#comparing-the-earlier-numerical-spectra) and [charge blocks](supertrace_by_charge.md) |
+| [O’Raifeartaigh seed](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/oraifeartaigh_koide.md), [bloom](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/bloom_mechanism.md) and [Lagrangian](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/complete_lagrangian.md) in the lepton notes | [Spectrum](or_full_spectrum.md), [seed choices](v0_doubling.md), [stationary branch](rbreaking_metastable_branch.tex) and [light Yukawa assumptions](open_problems_brainstorm.md#how-are-light-and-heavy-flavours-separated) |
+
+## Reproduction
+
+Run a note's `bash build.sh` from its directory with Pandoc and XeLaTeX.
+The 40 wrappers read the local Markdown and the shared
+[layout](layout.tex) through [build-note.sh](build-note.sh). The research
+note style uses TeX Gyre Pagella, Lato and DejaVu Sans Mono. The Koide
+review also uses `pdftotext`. To inspect standalone TeX without changing
+the PDF, run `bash build.sh --tex > /tmp/note.tex`. For the Porter review
+run `python3 -B render.py --check` and `python3 -B verify.py` from
+`porter-review/`.
+
+Legacy numerical output can differ from corrected text. Seventeen March
+generators now write Markdown to the ignored `tmp/reports/` at the
+checkout root. In particular [the small meson scan](../calculations/meson_koide_scan.py)
+has its own report, separate from the 30-mass table. Four generators
+retained for active issues still write to absolute Markdown paths in
+`/home/codexssh/phys3/results/`, even from another checkout. Inspect
+their output paths before running them.
+
+| Issue | Generator | Output at risk |
+|---|---|---|
+| [#26](https://github.com/arivero/physres2/issues/26) | [Particle spectrum](particle_spectrum.py) | `particle_spectrum.md` |
+| [#28](https://github.com/arivero/physres2/issues/28) | [ISS lifetime](../calculations/iss_lifetime.py) | `iss_lifetime.md` |
+| [#31](https://github.com/arivero/physres2/issues/31) | [FCNC](fcnc_constraints.py) | `fcnc_constraints.md` |
+| [#32](https://github.com/arivero/physres2/issues/32) | [Casimir](../calculations/casimir_eigenvalue_analysis.py) | `casimir_analysis.md` |
+
+The [charge-block generator](../calculations/supertrace_by_charge.py)
+writes its tracked file only with `--write`.

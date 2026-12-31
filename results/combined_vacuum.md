@@ -203,3 +203,38 @@ with the other two at $m_{\rm nh}^2+|B|$.
 The trial displacement $\epsilon_{ab}\propto1/\sqrt{M_aM_b}$
 gives $\arctan\sqrt{m_u/m_d}=34.2^\circ$. A separate singlet with
 no $XH_uH_d$ vertex cannot generate that source by shifting the Higgs.
+
+## Comparing the earlier numerical spectra
+
+For the fixed, **unshifted** diagonal point with no $XH_uH_d$ coupling,
+the [16-field calculation](full_spectrum.py) used $Z=1$ MeV,
+$h=v/\sqrt2$ and $y_{c,b}=2m_{c,b}/v$. In its numerical convention the
+four entries induced by the two Yukawa terms were
+
+| Derivative | Source in canonical fields | Value in MeV$^2$ |
+|---|---|---:|
+| $W_{\Phi_{dd}}$ | $Z y_c h$ | 1796 |
+| $W_{\Phi_{ss}}$ | $Z y_b h$ | 5911 |
+| $W_{H_u}$ | $Z y_c\Phi_{dd}$ | 1949 |
+| $W_{H_d}$ | $Z y_b\Phi_{ss}$ | 321 |
+
+The sum of their squared magnitudes was $4.207\times10^7$ MeV$^4$.
+Using $y=\sqrt2 m/v$ at the same $h$ divides each entry by $\sqrt2$.
+The [original table](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/full_spectrum.md#L103-L115)
+predates the explicit metric convention. These are derivatives at a
+specified background. Replacing the light determinant by the
+$(s,c,b)$ block would give $C_{scb}/v\simeq289.6$ in the old units.
+That substitution led to the [equal-weight Higgsino direction](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/vacuum_structure.md#L112-L125)
+and cannot establish a Goldstino in the three-light-flavour theory.
+
+With $\lambda=0.72$ on the shifted point in the
+[charge-resolved calculation](supertrace_by_charge.md), the four
+negative curvatures in the [early numerical output](nmssm_spectrum.py)
+do not recur. For example, a constraint residual
+$3.814697\times10^{-6}$ produces a spurious charged cross term of
+$0.72\times3.814697\times10^{-6}=2.7466\times10^{-6}$.
+The corrected point still has a nonzero tadpole. The quadratic
+supertrace depends on the explicit soft matrix. The numerical proximity
+of $2\sum m_j^2=17492$ to $2f_\pi^2=16928$ in the March units cannot
+change that trace. The eight negative directions of the preceding
+section refer to a different background.

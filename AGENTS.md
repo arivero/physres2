@@ -1,0 +1,7 @@
+# Maintaining PhysRes2 results
+
+1. Keep one canonical file per result. Look it up in [the result index](results/README.md) and edit it there. Create a file only for a result that has no home. Add it to the index in the same commit.
+2. Before retiring a draft, carry over its unique assumptions, derivations, numerical inputs, dated predictions and credits. Remove the superseded text in the same commit. Check the notes, papers, generators and related repositories for other copies of a corrected number. Update affected links and rebuild the PDFs whose sources changed.
+3. When a file has just one useful remark left, save it in an issue and cite the issue in the deletion commit. If the remark is irrelevant, quote the dropped text in that commit. Keep the file whenever its value is uncertain.
+4. Put unconfirmed physics in an issue in the relevant repository. Record the assumptions, numbers, source revision and what would settle it. Leave files that depend on the answer intact until the issue is closed. Keep prior protocols and registered predictions separate from later outcomes.
+5. Keep round logs, status reports, brainstorming, drafts and generated text such as Pandoc TeX out of `results/`. Retain generated material when a test, publication build or website depends on it. Change the generator or its data and check the output. The [reproduction notes](results/README.md#reproduction) list the legacy writers that can overwrite source files.

@@ -22,6 +22,8 @@ Universal $\ell_i$ drops out even for a signed triple. Mixed charges generally l
 
 ## The coloured portal
 
+**Update, 31 December 2026.** [ConnesKK, theorem 30.4](https://github.com/arivero/conneskk/blob/13a635eeaeaf8aaffc5c10bd1d05df90e883e3c9/results/issues/30.md#L92) gives a pion-decay limit below $1.4\times10^{-9}$ on the lepton mass fraction for local dimension-six tree matching with mass- and gauge-coupling-independent coefficients at leading chiral order. [Issue 33](https://github.com/arivero/physres2/issues/33) asks which hypotheses apply to this portal. The scale estimate below alone does not answer that question.
+
 P44, P47, P126, P145, P158, P161, P185, P323 and K134–136, K143, K148 and K315 raise charge and scale questions. A nonzero coloured elementary VEV generically breaks the colour group. Instead introduce several scalar doublets $R_r\sim(3,2,7/6)$, one fixed up-type quark and the gauge-invariant couplings
 
 $$

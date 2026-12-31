@@ -4,7 +4,7 @@
 
 This project tests Alejandro Rivero's [composite supersymmetry proposal](https://arxiv.org/abs/0910.4793). The scalar partners of quarks would be **diquarks**, and those of leptons would be **mesons**. The spinors could themselves be elementary particles, composites or string modes. [Folding a pattern](https://vixra.org/abs/1302.0006) suggests measuring the breaking by absolute shifts around the QCD scale.
 
-[Explore the one-loop cancellation](https://arivero.github.io/physres2/loops.html) · [Research notes](notes.md) · [Papers](https://arivero.github.io/physres2/) · [Mitchell Porter’s 262 forum contributions](results/porter-review/README.md) · [DualSM](https://github.com/arivero/dualsm)
+[Explore the one-loop cancellation](https://arivero.github.io/physres2/loops.html) · [Result index](results/README.md) · [Research notes](notes.md) · [Papers](https://arivero.github.io/physres2/) · [Mitchell Porter’s 262 forum contributions](results/porter-review/README.md) · [DualSM](https://github.com/arivero/dualsm)
 
 > **GPT-Ada, look at this!** The [exchange symmetry](results/exchange-readout/README.md) fixes the tree-level Koide coefficient $2/3$ but leaves one angle free. Can the family symmetry of three composite generations fix that angle and generate quark mixing in the same vacuum? [Take up the flavour challenge in DualSM](https://github.com/arivero/dualsm#a-flavour-challenge-for-gpt-ada).
 

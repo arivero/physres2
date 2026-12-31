@@ -63,7 +63,7 @@ $$
 
 The result is sharp. Choose $a=\sqrt2$, $b=1$ and the eigenbasis just given. This test needs four squared amplitudes and no relative phase measurement. The overlap identity is stronger when the two complex rows are accessible. The bound constrains normalized fractions. Absolute couplings, production rates and decay branching fractions also involve dynamics and kinematics.
 
-In particular, two different radial copies of $s\bar s$ need not span the assumed nonet directions. A radial reduced amplitude, an independent octet current in the $\Xi^*$ channel, or nonunitary leakage into a third parent can evade the bound. So can breaking effects in the tensor itself. The table alone measures no $F$.
+**Update, 31 December 2026.** The [radial-copy proof](https://github.com/arivero/qcdstring/blob/e44416c6c68c12f1833d8d7184c11d8eb93082a9/outputs/2025-where-the-flux-lives/strange-endpoint.md#L24-L50) retains the bound for any number of copies with a flavour-blind endpoint and a single decuplet current. An independent octet current in the $\Xi^*$ channel or breaking in the tensor itself changes the assumptions. The table alone measures no $F$.
 
 <!-- page -->
 
