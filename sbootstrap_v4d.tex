@@ -3093,13 +3093,10 @@ coupling times the meson VEV is flavour-independent:
   = 5.07\;\MeV\,,
 \]
 where $C = \Lambda^2(m_u m_d m_s)^{1/3}$.
-The quark mass cancels exactly: heavy quarks couple weakly
-(small~$y_j$) but have large meson VEVs (large~$M_j$), and
-vice versa.
-This identity ensures that the Higgs $F$-terms from the meson
-sector are flavour-blind, automatically satisfying the
-Glashow--Weinberg condition for the absence of tree-level
-Higgs-mediated FCNCs.
+Increasing $m_j$ increases $y_j$ and decreases $M_j=C/m_j$.
+Their constant product constrains diagonal entries. Neutral Higgs
+exchange conserves flavor at tree level when the full Yukawa
+matrices align after canonical normalization.
 
 \paragraph{Three Yukawa sectors.}
 The six quarks divide into three sectors with distinct coupling
@@ -3540,36 +3537,40 @@ combination while leaving $m_s$ and $m_c$ to the Koide seed.
 The extension from $\mathbb{R}^3 \times S^1$ to
 $\mathbb{R}^4$ relies on \"Unsal's continuity conjecture.
 
-\subsection{Lepton masses are not mesino masses}
-The fermion mass matrix $W_{IJ}$ at the Seiberg vacuum has
-light eigenvalues ($\sim 10^{-3}$--$10^{-2}\MeV$) from the
-seesaw between the meson and Lagrange-multiplier sectors.
-These are far too small and too degenerate
-($Q_{\text{light}} = 0.48$, not $2/3$) to reproduce lepton masses.
-The bion-induced K\"ahler correction
-$\delta K_{ij} \sim \zeta^2 \sqrt{m_i m_j}/\Lambda^2 \sim 10^{-7}$
-is negligible at the Seiberg vacuum, and a systematic scan over
-flavour-dependent K\"ahler parameters finds $Q \in [0.35,\,0.50]$,
-never reaching~$2/3$.
-The obstruction is structural: K\"ahler rescaling
-$K^{-1/2}\,W_{IJ}\,K^{-1/2}$ is a congruence transformation
-that preserves the rank of~$W_{IJ}$ and cannot generate new
-mass eigenvalues.
-A further dimensionless obstruction: the holomorphic mesino
-mass ratio $m_{\psi_{us}}/m_{\psi_{ud}} = M_d/M_s = m_s/m_d = 20.0$
-is preserved by any universal K\"ahler rescaling, but the target
-ratio $m_\mu/m_e = 206.8$ differs by a factor~$10.3$.  Matching
-both masses simultaneously would require flavour-dependent
-anomalous dimensions ($\gamma_{ud} \approx 0.25$ vs.\
-$\gamma_{us} \approx 0.46$), which are plausible for a
-strongly coupled theory but not calculable with existing methods.
-Moreover, the K\"ahler expansion breaks down at the seesaw
-vacuum: $M_u/\Lambda \approx 1362$, $M_d/\Lambda \approx 630$,
-and $M_s/\Lambda \approx 31$, so the canonical K\"ahler
-$K = \operatorname{Tr}(M^\dagger M)$ is a poor approximation
-and large non-perturbative corrections are expected.
-Lepton masses in this framework therefore require a mechanism
-beyond the confined-phase K\"ahler potential.
+\subsection{Lepton tests of meson fermion masses}
+
+The March neutral trial matrix has off-diagonal blocks $D,D^T$,
+with $D=\Lambda(a,y_c e_d,y_b e_s)$, $a_i=\Lambda^2/(m_jm_k)$
+for distinct $i,j,k$, and zero diagonal blocks. This trial omits
+the meson--meson entries of the determinant Hessian. It has rank
+six and each singular value of $D$ appears twice. Counting one
+per pair and scaling the first column by $K_X^{-1/2}$ gives
+$Q=2/3$ at $\log_{10} K_X=9.04567$, with masses
+$81.0703,3.1322,0.2306\MeV$. The previous bound $Q\le1/2$
+came from counting the largest mass twice.
+
+For diagonal $K_u,K_d,K_s,K_X\ge1$ and unit Higgs metrics the
+normalizations multiply $D$ by contractions on both sides.
+Every ordered singular value is therefore bounded above by its
+value at the identity. The
+\href{https://github.com/arivero/physres2/blob/main/results/kahler_leptons.md}{projected two-dimensional bound}
+gives $\sigma_2<3.133\MeV$, far below the muon mass.
+The quotient crossing alone cannot supply the spectrum.
+
+For the \emph{charged} off-diagonal pairs choose
+$K=\operatorname{Tr}(M^\dagger M)/Z_0^2$, $Z_0=1\MeV$, for the
+historical comparison. Then $m_{ij}^{(0)}=Z_0^2m_i m_j/C$.
+A common wave factor $Z_M=(\Lambda/M_{\rm UV})^{2\gamma}$
+on both legs gives $m_{ij}=m_{ij}^{(0)}/Z_M$.
+The ratio $m_{us}/m_{ud}=20$ survives a universal factor, while
+$m_\mu/m_e=206.8$. Matching the two targets separately for
+$\Lambda=300\MeV$, $M_{\rm UV}=2.4\times10^{21}\MeV$ needs
+$\gamma_{ud}=0.12300$ and $\gamma_{us}=0.14984$.
+These are required effective exponents. The confined metric is
+unknown. The \href{https://github.com/arivero/physres2/blob/main/results/mesino_phenomenology.md}{full vacuum-polarization integral}
+excludes extra pointlike unit-charge Dirac particles at either
+benchmark scale under its stated assumptions.
+
 A natural candidate is a \emph{separate} confining sector.
 $SU(2)$ SQCD with $N_f = 3$ (the s-confining case $N_f = N_c + 1$)
 produces three antisymmetric mesons $L^{ij} = \epsilon^{ab}\Psi^i_a\Psi^j_b$
@@ -3664,21 +3665,24 @@ total mass; it is visible only for $(\pi, \mu)$,
 where the soft term dominates over $|m_u + m_d|^2$.
 
 \subsection{Flavour-changing neutral currents}
-The off-diagonal meson scalars $M^d{}_s$, $M^s{}_d$ are the
-\emph{same particles} as the SM kaon and antikaon---they are not
-new degrees of freedom.  Their tree-level contribution to
-$K$--$\bar K$ mixing is the standard QCD effect already
-included in SM predictions.  The question is whether the
-additional SUSY couplings (the $\lambda_S\,S\,H_u\!\cdot\!H_d$
-vertex, the Yukawa $y_c\,H_u\,M^d{}_d$ and
-$y_b\,H_d\,M^s{}_s$) generate \emph{extra} flavour-violating
-contributions beyond QCD.  Because the mesinos are identified
-with the leptons in the sBootstrap framework, no new particles
-are introduced; the principal source of additional FCNC is the
-Yukawa-meson cross-coupling through Higgs exchange.  A
-quantitative estimate of these effects requires matching the
-effective theory to the measured $K$--$\bar K$ Wilson
-coefficients~\cite{UTfit} and will be addressed in future work.
+We identify the pseudoscalar $d\bar s$ and $s\bar d$ channels with
+the observed kaons. QCD conserves strangeness. Its matrix elements
+enter the local weak $\Delta S=2$ amplitude and the dispersive
+product of two weak $\Delta S=1$ insertions. Adding a local exchange
+of these same kaon poles would double count hadronic states.
+The identification leaves the opposite-parity scalars and the
+fermion partners to be matched separately.
+
+For diagonal spurions and an unbroken vector flavor symmetry,
+$M^i{}_j$ has weight $\alpha_i-\alpha_j$ under independent flavor
+rephasings. Diagonal scalars are neutral. A complex partner carrying
+flavor propagates between a current and its conjugate, with net
+weight zero. Invariant vertices alone therefore give zero extra
+$\Delta S=2$ mixing, including in mesino loops. Additional flavor
+breaking can change the result. A new heavy real scalar couples to
+scalar operators $Q_2,\tilde Q_2,Q_4$ in the basis of~\cite{UTfit}.
+The \href{https://github.com/arivero/physres2/blob/main/results/fcnc_constraints.md}{operator and unit comparison}
+distinguishes this case from light, nonlocal propagation.
 
 \subsection{The Casimir eigenvalue equation}
 The eigenvalue equation $x^2 + C_2 x - C_2 = 0$ produces the
@@ -3947,8 +3951,8 @@ $\mathcal{Q}_{[ij]} \in \overline{\mathbf{10}}$ of $SU(5)_f$ & Derived & Miyazaw
 Casimir structural constraints & Assumed & Reverse-engineered \\
 No tachyons on the constrained branch & Open & Need projected Hessian \\
 $\mu = \lambda_S\langle S\rangle \sim O(v)$ & Free & Standard NMSSM ($S \neq X$) \\
-K\"ahler cannot generate $Q_\ell = 2/3$ & Derived & Rank invariance of $W_{IJ}$ \\
-FCNC: mesons = SM kaons, not extra d.o.f.\ & Noted & Extra SUSY FCNC TBD \\
+Neutral trial block, unit Higgs metrics & Conditional & $\sigma_2<3.133\MeV$ for $K_i\ge1$ \\
+Extra $\Delta S=2$ from the aligned sector & Absent & Unbroken vector flavor charges \\
 $X \neq S$: $\hat\lambda_{\text{Higgs}}/\hat\lambda_{\text{max}} \sim 10^5$ & Derived & Dimensional analysis \\
 O'R--Koide universal (gauge-independent) & Derived & $SU(2)$, $Sp(2)$, $SU(3)$ all give $Q = 2/3$ \\
 $SU(2)$ lepton sector: metastable O'R + Pfaffian & Derived & s-confining, $N_f = 3$ \\

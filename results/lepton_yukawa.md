@@ -1,5 +1,8 @@
 # Lepton Yukawa from SQCD Meson Fermion Mass Matrix
 
+> **1 January 2027.** The six neutral levels here include $X M_k$ cross derivatives. The quoted value 0.481 describes a selection of three of six levels in the old numerical convention. The [three-pair test](kahler_leptons.md) concerns a different matrix, with the meson block set to zero. See also the [normalization of the charged pairs](mesino_phenomenology.md).
+
+
 ## Setup
 
 SU(3) SQCD with N_f = N_c = 3 flavors (u, d, s). Seiberg duality gives mesons
@@ -10,8 +13,8 @@ W = sum_i m_i M^i_i + X(det M - B Btilde - Lambda^6) + y_c Hu0 M^d_d + y_b Hd0 M
 Parameters: m_u = 2.16, m_d = 4.67, m_s = 93.4 MeV, Lambda = 300 MeV,
 v = 246220 MeV, y_c = 1.031598e-02, y_b = 3.395338e-02
 
-Vacuum: M^i_i = C/m_i, X = -C/Lambda^6, Hu0 = Hd0 = v/sqrt(2)
-where C = Lambda^2 (m_u m_d m_s)^(1/3) = 882297.425722 MeV^2
+Trial background: M^i_i = C/m_i, X = -C/Lambda^6, Hu0 = Hd0 = v/sqrt(2)
+where C = Lambda^2 (m_u m_d m_s)^(1/3) = 882297.425722 MeV^3
 
 ## 1. Central-Block Fermion Mass Matrix (6x6)
 
@@ -29,7 +32,7 @@ Nonzero entries:
 
 ## 2. Eigenvalues
 
-| # | Eigenvalue (MeV) | |Eigenvalue| (MeV) |
+| # | Eigenvalue (MeV) | Magnitude (MeV) |
 |---|-----------------|---------------------|
 | 1 | -7.69409336e-04 | 7.69409336e-04 |
 | 2 | 7.79707136e-04 | 7.79707136e-04 |
@@ -137,7 +140,7 @@ For comparison: Q(1/m_d, 1/m_s, 1/m_b) = 0.6652098709 (0.22% from 2/3)
    The heavy eigenvalues are set by the meson VEVs (C/m_i ~ 10^3-10^5 MeV)
    while the light eigenvalues arise from the seesaw with the Yukawa couplings.
 
-2. The Koide quotient for the three light eigenvalues is Q = 0.48101426.
+2. Selecting the three smallest magnitudes gives Q = 0.48101426.
    This is -27.8479% from 2/3.
 
 3. The light eigenvalue mass ratios do NOT match lepton mass ratios.

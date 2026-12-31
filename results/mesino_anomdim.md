@@ -75,47 +75,30 @@ The full wave function renormalization Z_M integrates all of these effects. It i
 
 ## Part (b): Mesino Mass from Anomalous Dimension
 
-### Tree-level mesino masses
+### Two-leg normalization
 
-At the Seiberg seesaw vacuum with (u,d,s) flavors:
+Use the [reference spectrum and electron test](mesino_phenomenology.md)
+with dimension-one $\Phi=M_{\rm hol}/Z_0$ and $Z_0=1$ MeV.
+The power law $Z_M=(\Lambda/M_{\rm UV})^{2\gamma}$ acts on each
+kinetic term. Two wave-function factors give $m=m^{(0)}/Z_M$.
+Here $\gamma$ is a fitted integrated exponent, distinct from the
+scale derivative of the kinetic coefficient used in anomaly mediation.
 
-  C = Lambda^2 (m_u m_d m_s)^{1/3} = 882,297 MeV^2
-  X_0 = -C / Lambda^6 = -1.210 x 10^{-9} MeV^{-4}
+| Effective exponent | ud (MeV) | us (MeV) |
+|---:|---:|---:|
+| 0.1 | 0.068988 | 1.3798 |
+| 0.12 | 0.39346 | 7.8691 |
+| 0.15 | 5.359 | 107.18 |
+| 0.2 | 416.29 | 8325.7 |
+| 0.23 | 5669.9 | 1.134e+05 |
+| 0.26 | 77226 | 1.5445e+06 |
+| 0.3 | 2.5119e+06 | 5.0239e+07 |
 
-The off-diagonal mesino masses (Dirac pairs):
-
-| Mesino | Mass formula | Tree-level mass |
-|--------|-------------|-----------------|
-| psi_{ud} | \|X_0\| M_s | 11.4 eV |
-| psi_{us} | \|X_0\| M_d | 228.7 eV |
-| psi_{ds} | \|X_0\| M_u | 494.4 eV |
-
-### Physical mass with wave function renormalization
-
-The physical mesino mass involves two factors of Z_M^{-1/2} (one per leg of the bilinear):
-
-  m_phys = m_tree / Z_M
-
-With Z_M = (Lambda / M_UV)^{2 gamma}:
-
-| gamma | m(psi_{ud}) phys | m(psi_{us}) phys |
-|-------|-----------------|-----------------|
-| 0.1 | 0.069 MeV | 1.38 MeV |
-| 0.12 | 0.51 MeV | 10.2 MeV |
-| 0.15 | 5.3 MeV | 106 MeV |
-| 0.2 | 416 MeV | 8,326 MeV |
-| 0.23 | 4,700 MeV | 94,000 MeV |
-| 0.26 | 51,000 MeV | 1.0 x 10^6 MeV |
-| 0.3 | 2.5 x 10^6 MeV | 5.0 x 10^7 MeV |
-
-### Phenomenological viability threshold
-
-For the charged mesinos (psi_{ud} and psi_{us}) to be heavier than the LEP limit (approximately 100 GeV):
-
-  gamma > 0.263 (for psi_{ud})
-  gamma > 0.229 (for psi_{us})
-
-So gamma > 0.26 suffices to make ALL charged mesinos heavier than 100 GeV.
+The [reproducer](../calculations/mesino_matching.py) gives exponents
+0.26297 and 0.22856 to reach a 100 GeV illustrative production scale
+for ud and us, respectively. A universal exponent has to reach the
+larger value for both particles to clear that scale. Direct production
+limits depend on the states and decay assumptions.
 
 ### Lepton identification attempt
 
@@ -204,10 +187,9 @@ If SUSY is broken in the QCD sector with F-term F_S = f_pi^2 = (92 MeV)^2 = 8464
   m^2_soft ~ |F_S|^2 / Lambda^2 = 796 MeV^2
   m_soft ~ 28 MeV
 
-**Mesino soft mass** (from A-term or direct superpotential coupling):
-  m_mesino ~ F_S / Lambda = 28.2 MeV
-
-This is 5 orders of magnitude above the tree-level holomorphic masses (eV scale), but still well below the electron mass of 0.511 MeV for the lightest charged mesino. It does not resolve the phenomenological problem.
+The scale $F_S/\Lambda=28.2$ MeV would exceed the electron mass.
+A scalar A term alone supplies no such fermion bilinear. Generating
+one would require a separate coupling.
 
 ### (2) Gauge-mediated contributions through the confined sector
 
@@ -222,33 +204,14 @@ This is 5 orders of magnitude above the tree-level holomorphic masses (eV scale)
 
 Gauge-mediated contributions give masses in the keV-to-MeV range. Insufficient to reach the electroweak scale.
 
-### (3) Anomaly-mediated contributions (AMSB)
+### (3) Anomaly mediation
 
-The AMSB contribution to the mesino mass is:
-
-  m_AMSB = gamma_M * m_{3/2}
-
-where gamma_M is the meson anomalous dimension and m_{3/2} is the gravitino mass.
-
-For m_{3/2} = 30 TeV (typical gravity-mediation scale):
-
-| gamma_M | m_AMSB |
-|---------|--------|
-| 0.01 | 300 MeV |
-| 0.1 | 3 GeV |
-| 0.5 | 15 GeV |
-| 1.0 | 30 GeV |
-| 2.0 | 60 GeV |
-
-The gaugino AMSB mass before confinement:
-  m_gaugino = (b_0 alpha_s / 4pi) m_{3/2} = (6 * 0.3 / 4pi) * 30 TeV = 4.3 GeV
-
-AMSB gives the largest contributions among the alternatives, reaching tens of GeV for O(1) anomalous dimensions. However, AMSB requires a specific UV completion (sequestered sectors, conformal compensator) and the gravitino mass is a free parameter.
-
-For the scalar meson AMSB mass-squared:
-  m^2 ~ (gamma_M * alpha_s / 8pi) * m_{3/2}^2
-
-For gamma_M = 1, m_{3/2} = 30 TeV: m_scalar ~ 3.3 GeV. This is small compared to the TeV scale.
+A parameter proportional to $\gamma_M m_{3/2}$ in a holomorphic
+scalar bilinear is not a mesino mass. The UV gaugino mass magnitude
+$b_0\alpha_s m_{3/2}/(4\pi)$ would be 4.30 **TeV** for $b_0=6$,
+$\alpha_s=0.3$ and $m_{3/2}=30$ TeV. This is a UV illustration.
+The [confined matching question](https://github.com/arivero/physres2/issues/25)
+requires the vacuum and its metric.
 
 ### (4) Higher-dimensional Kahler operators
 
@@ -262,40 +225,11 @@ At the seesaw vacuum, the meson VEVs are:
   M_d = 188,929 MeV >> Lambda
   M_s = 9,446 MeV >> Lambda
 
-The expansion parameter |M|^2 / Lambda^2 ranges from 10^3 to 10^6, far exceeding unity. The perturbative Kahler expansion is DIVERGENT at the seesaw vacuum.
+The expansion parameter $|\Phi|^2/\Lambda^2$ runs from about
+$10^3$ to $10^6$ in this convention. A small-field truncation has no
+controlled error there. Its failure alone fixes neither the size nor
+the sign of the physical metric correction.
 
-This has two implications:
-1. The canonical Kahler potential K = |M|^2 is an extremely poor approximation at the seesaw vacuum.
-2. The physical meson masses and mesino masses receive non-perturbative corrections of unknown sign and magnitude from the full Kahler potential.
-
-The breakdown of the Kahler expansion is itself evidence that large corrections to the mesino masses are EXPECTED. The question is whether these corrections are calculable.
-
----
-
-## Summary Table
-
-| Mechanism | Mesino mass estimate | Comment |
-|-----------|---------------------|---------|
-| Tree-level (holomorphic) | 11 - 494 eV | Exact (superpotential protected) |
-| Soft SUSY-breaking (f_pi) | ~ 28 MeV | Requires specific breaking pattern |
-| Gauge-mediated (EM) | ~ 16 keV | Small (loop-suppressed) |
-| Gauge-mediated (QCD) | ~ 7 MeV | Mesons are color singlets |
-| AMSB (gamma = 1, m_{3/2} = 30 TeV) | ~ 30 GeV | Depends on gravitino mass |
-| Higher-dim Kahler | Non-perturbative | Expansion breaks down at seesaw vacuum |
-| Anom. dim. gamma = 0.23 (Planck cutoff) | ~ 100 GeV | Viable for collider bounds |
-| Anom. dim. gamma = 0.12 - 0.15 | ~ 0.5 - 106 MeV | Lepton mass range |
-| Anom. dim. gamma = 0.26 | > 100 GeV (all charged) | Minimum for LEP exclusion |
-
-## Key Conclusions
-
-1. **The anomalous dimension gamma of Q Q-bar at confinement for N_f = N_c = 3 is not known.** It is not determined by holomorphy, not accessible perturbatively, and has not been computed on the lattice. The NSVZ fixed-point value (gamma* = -2) is unphysical. The R-charge analysis gives Delta(M) = 0, signaling a change of description rather than a finite anomalous dimension.
-
-2. **Even a modest gamma ~ 0.12 - 0.26 produces enormous wave function renormalization** when running from the Planck scale to Lambda. This is because log(M_Planck / Lambda) = 43.6 in natural units, so Z_M = exp(-2 gamma * 43.6) which is exponentially sensitive to gamma.
-
-3. **A universal gamma cannot reproduce lepton masses.** The tree-level mass ratio m(psi_{us})/m(psi_{ud}) = m_s/m_d = 20.0 is preserved by universal Z_M, but the target m_mu/m_e = 206.8 requires a factor of 10.3 from flavor-dependent anomalous dimensions.
-
-4. **The Kahler expansion breaks down at the seesaw vacuum** because M_i >> Lambda for the light flavors. This is both a problem (loss of calculational control) and a feature (large corrections are expected and could bridge the gap between eV and MeV/GeV scales).
-
-5. **Among the alternative mechanisms, AMSB is the most promising** for generating large mesino masses, giving m ~ gamma * m_{3/2} which can reach the tens-of-GeV range. However, it requires a specific UV completion with a gravitino mass as a free parameter. The soft SUSY-breaking spurion gives masses ~ f_pi^2 / Lambda ~ 28 MeV, which is parametrically determined but numerically insufficient.
-
-6. **The honest assessment**: getting mesino masses to the phenomenologically required range (> 100 GeV for charged states, or ~ 0.5 - 106 MeV if identified with leptons) requires either (a) a nonperturbative Kahler potential computation that no existing technique can provide, or (b) a specific SUSY-breaking mechanism (AMSB or gauge mediation) with tuned parameters. The problem is open.
+The [March estimates](https://github.com/arivero/physres2/blob/6d4c20f4ce72e8b162e09039a7deb6d5fa115a0e/results/mesino_anomdim.md#L197-L298)
+record the original assumptions. The two-leg calculation supersedes
+their exponent thresholds and the proposed direct AMSB mass.

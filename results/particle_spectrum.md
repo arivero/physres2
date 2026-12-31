@@ -1,5 +1,8 @@
 # Complete N=1 SUSY Particle Spectrum
 
+> **1 January 2027.** This historical spectrum takes $Z_0=\Lambda=300$ MeV for the mesons. See the [common reference and two-leg conversion](mesino_phenomenology.md) and [canonical soft curvatures](supertrace_by_charge.md). The extra factor of two in some real scalar curvatures is a normalization artefact.
+
+
 ## Theory Setup
 
 SU(3) SQCD with N_f = N_c = 3 (u, d, s), confined at Λ = 300 MeV.

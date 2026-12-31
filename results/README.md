@@ -30,8 +30,8 @@ unless a later comparison says otherwise.
 | What fixes the pseudomodulus? | [Coleman–Weinberg minimum, metric boundary and deformations](pseudomodulus_cw.md), [one-loop coefficients](kahler_oneloop.md), [bion coefficient](bion_kahler.md), [metric and doubling ansatz](complete_kahler.md). |
 | Which R-breaking branch is stationary? | [Metastable branch](rbreaking_metastable_branch.tex). The [earlier instability calculation](bloom_instability.tex) is retained with its withdrawal. |
 | What does the SQCD constraint imply? | [Seesaw, mass blocks and chiral limit](sqcd_spectrum.md), [multiplier and dynamical cases](combined_vacuum.md), [free-Higgs search](offdiag_vacuum.md), [baryon deformation](baryon_stabilization.md). A trajectory estimate alone cannot establish a lifetime. |
-| What survives canonical normalization? | [Charge-resolved supertrace](supertrace_by_charge.md), [off-diagonal curvature](cw_offdiag_meson.md), [mesino bounds](mesino_phenomenology.md), [anomalous dimensions](mesino_anomdim.md). The physical metric is open in [#26](https://github.com/arivero/physres2/issues/26). |
-| Can the lepton sector be realized? | [March Lagrangian](lepton_lagrangian.md) with the gauge assignment and rank argument under review in [#23](https://github.com/arivero/physres2/issues/23) and [#24](https://github.com/arivero/physres2/issues/24). See also the [historical transcriptions](pdf_scan_round16.md). |
+| What survives canonical normalization? | [Charge-resolved supertrace](supertrace_by_charge.md), [off-diagonal curvature](cw_offdiag_meson.md), [mesino bounds](mesino_phenomenology.md), [anomalous dimensions](mesino_anomdim.md). [Issue 26](https://github.com/arivero/physres2/issues/26) specifies the reference metric. The physical matching remains open. |
+| Can the lepton sector be realized? | [March Lagrangian](lepton_lagrangian.md) with the gauge assignment under review in [#23](https://github.com/arivero/physres2/issues/23) and the [neutral scale bound](kahler_leptons.md). See also the [historical transcriptions](pdf_scan_round16.md). |
 | Which meson partners are possible? | [Charged-mass inverse problem](cancellations/README.md), [cofactor mechanism](charged-mesons/README.md) and its [prior comparison](charged-mesons/comparison.md), [fixed neutral meson](fixed-meson/README.md) and its [prior comparison](fixed-meson/comparison.md), [chiral families](chiral-pairs/README.md). |
 | What do currents and decays measure? | [One and two Goldstino sectors](goldstino-pairs/README.md) with the [original protocol](goldstino-pairs/test.md), [screened transition](screened/README.md), [level crossing](current-crossing/README.md), [continuum](current-continuum/README.md), [two-weight chain](two-weight-chain/README.md). |
 | Which loop cancellations are physical? | [Four-pole construction](pole-loops/README.md), [charm slope test](charm-response/README.md), [updated hadronic curvature](hadron-curvature/README.md), [missing response window](loop-window/README.md), [axial vacuum](axial-vacuum/README.md). |
@@ -93,13 +93,10 @@ open. Earlier notes can contain inconsistent numbers or conventions.
 | Issue | What to check | Files retained for that comparison |
 |---|---|---|
 | [#23](https://github.com/arivero/physres2/issues/23) | Doublets, Pfaffian, hypercharge and the spectator | [SU(2) spectrum](su2_oraif_spectrum.tex), [USp(4) vacuum](sp2_vacuum.md), [lepton scale](lepton_sector.md), [alternative constructions](lepton_alternatives.md) |
-| [#24](https://github.com/arivero/physres2/issues/24) | Count each Dirac pair once and test the scale bound | [Kähler scan](kahler_leptons.md), [six-field comparison](lepton_yukawa.md) |
 | [#25](https://github.com/arivero/physres2/issues/25) | Match anomaly mediation across confinement | [Soft spectrum](amsb_spectrum.md) |
-| [#26](https://github.com/arivero/physres2/issues/26) | Normalize the meson metric and resolve the light levels | [Spectrum](particle_spectrum.md), [projected spectrum](particle_spectrum_opus.md), [single-Yukawa scan](sqcd_yukawa_spectrum.md). The last scan also needs a stable diagonalization. |
 | [#28](https://github.com/arivero/physres2/issues/28) | Lifetime, dimensions and link fields | [Lifetime](iss_lifetime.md), [other exponent explicitly named in the issue](fterm_breaking.md), [CW transmission](iss_cw_koide.md), [quartic](iss_kahler_oneloop.md) |
 | [#29](https://github.com/arivero/physres2/issues/29) | Normalize the radial slope and specify the map from the determinant | [Three-instanton balance](stabilization_analysis.tex) |
 | [#30](https://github.com/arivero/physres2/issues/30) | Choose a potential and check its sign and curvature | [Harmonics](cos9delta_derivation.md), [angular fits](bloom_dynamics.md) and [bion coefficient](bion_kahler.md) |
-| [#31](https://github.com/arivero/physres2/issues/31) | Check the operator and units before using the kaon bound | [FCNC calculation](fcnc_constraints.md) |
 | [#32](https://github.com/arivero/physres2/issues/32) | Which trial sets and normalization enter the tests? | [Casimir scan](casimir_analysis.md), [quadratic family](r2f_quartic_uniqueness.md), [30 masses](meson_koide_scan.md), [FI convention in the pion comparison](dterm_fi.md) |
 | [#35](https://github.com/arivero/physres2/issues/35) | Check exterior powers of the complexified vector and the tensor charges | [SO(16) × SO(16)](so16xso16.md) |
 
@@ -109,7 +106,10 @@ can be checked.
 
 ### Resolved checks
 
+* [#24](https://github.com/arivero/physres2/issues/24) · [Three-pair scan](kahler_leptons.md) and [full neutral block](lepton_yukawa.md). The trial reaches 2/3 but its middle mass stays below 3.133 MeV.
+* [#26](https://github.com/arivero/physres2/issues/26) · [Reference masses and electron anomaly](mesino_phenomenology.md), [reproduction](../calculations/mesino_matching.py), [two-leg exponents](mesino_anomdim.md). The [alternate metric](particle_spectrum.md) and [projected example](particle_spectrum_opus.md) remain available. The [single-Yukawa scan](sqcd_yukawa_spectrum.md) still needs a stable diagonalization.
 * [#27](https://github.com/arivero/physres2/issues/27) · The [flavour charge](agent4_diophantine.md#which-states-are-counted) includes a central term. The unification table is a comparison.
+* [#31](https://github.com/arivero/physres2/issues/31) · [Kaon identification and scalar operator table](fcnc_constraints.md). The old 745 MeV comparison in the [AMSB note](amsb_spectrum.md) is superseded. The formal scale is 745 TeV for the historical vector coefficient.
 * [#33](https://github.com/arivero/physres2/issues/33) · [Charged partner of the portal](porter-review/checks/scales.md#the-coloured-portal) and [radial copies](porter-review/checks/strings.md#the-strange-comparison).
 * [#34](https://github.com/arivero/physres2/issues/34) · The [manuscript corrections](open_problems_brainstorm.md#manuscript-checks) separate measured and propagated masses, the GST input and the source of the quotations.
 * [#36](https://github.com/arivero/physres2/issues/36) · The [eight passages](https://github.com/arivero/physres2/issues/36#issuecomment-8268223578) are preserved with their calculations.
@@ -142,7 +142,7 @@ scan](../calculations/meson_koide_scan.py) has its own report, separate
 from the 30-mass table. Legacy plots go to `tmp/figures/<script stem>/`
 so that different calculations using the same plot name stay separate.
 Git ignores both directories. Historical outputs can differ from corrected
-notes. Check the following assumptions before using their numbers.
+notes. Check the following calculations before using their numbers.
 
 | Issue | Generator | Generated report |
 |---|---|---|

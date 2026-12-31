@@ -1,5 +1,8 @@
 # Complete Particle Spectrum: N=1 SUSY SU(3) SQCD + NMSSM
 
+> **1 January 2027.** This historical example uses the $Z_0=1$ MeV numerical convention on the off-diagonal mesons. See the [two-leg conversion](mesino_phenomenology.md) and the [soft-curvature correction](supertrace_by_charge.md). A projection of the multiplier changes the central sector.
+
+
 **Date:** 2026-03-04
 
 ---

@@ -996,14 +996,11 @@ $(u,d,s)$ with $C = 8.8 \times 10^5\MeV^2$:
   \qquad\text{(all confined flavours)}\,.
 \end{equation}
 
-This identity has two consequences. First, it shows that the Yukawa
-couplings are \emph{not free parameters}: they are determined by
-$C$ and $v_{\text{EW}}$, both of which are fixed by the Lagrangian.
-Second, because the Higgs--meson vertex $y_j\langle M_j\rangle$
-is flavour-universal, the Glashow--Weinberg
-condition~\cite{UTfit} for the absence of tree-level
-Higgs-mediated FCNCs is satisfied automatically.
-This is not a tuning; it is a structural consequence of the seesaw.
+This identity cancels the diagonal quark mass between each
+Yukawa coupling and its meson expectation value. It leaves the
+individual couplings and the relative flavor axes free. Tree-level
+neutral-current suppression requires alignment in the canonical
+mass basis.
 
 The two-doublet structure has a direct consequence for the mass
 triples. Since the quark mass triples obligatorily mix up-type
@@ -1687,7 +1684,15 @@ $\psi(M^d_s, M^s_d)$ & $u$ & $4.9 \times 10^{-4}\MeV$ \\
 \end{center}
 
 The $ud$ entry has the heaviest spectator and is the smallest of
-the three. Establishing a radiative mass shift would require the
+the three. With $M_{\rm hol}=Z\Phi$, $K=\operatorname{Tr}\Phi^\dagger\Phi$
+and $C^3=\Lambda^6 m_u m_d m_s$, the parameters are
+$Z^2 m_i m_j/C$. Replacing $Z=1\MeV$ by $300\MeV$ at fixed
+holomorphic data changes the assumed metric and multiplies them
+by 90,000. The
+\href{https://github.com/arivero/physres2/blob/main/results/mesino_phenomenology.md}{two-leg normalization and vacuum-polarization test}
+rules out either illustrative spectrum for extra pointlike charged
+Dirac fermions under the specified anomaly budget.
+Establishing a radiative mass shift would require the
 full background-dependent spectrum in the same normalization.
 
 \subsection{Baryons}
@@ -2402,14 +2407,13 @@ mentioned in the sBootstrap literature refer to the
 $SU(5)$ representation content, not the O'Raifeartaigh
 eigenvalue grouping.
 
-The mesino masses at the Seiberg vacuum ($\sim 10^{-3}$--$10^{-2}\MeV$,
-with $\langle z_k^2\rangle/z_0^2 = 0.44$) are too small and too
-degenerate to serve as lepton masses. This does not mean that
-a separate confining sector is needed; rather, it means that the
-lepton masses are the \emph{tree-level} fermion eigenvalues of
-the O'Raifeartaigh mass matrix --- the same eigenvalues
-$(0,\, m_-,\, m_+)$ that generate the quark spectrum --- transmitted
-to the lepton sector through the Miyazawa superpartner identification.
+The charged off-diagonal entries in the canonical example
+have ratio $m_s/m_d=20$, compared with $m_\mu/m_e=206.8$.
+A common kinetic factor preserves that ratio. The neutral
+meson--Higgs block is a separate calculation. A mechanism
+transmitting the seed to the lepton sector would need to
+supply both the physical mass scale and the quantum numbers.
+
 A preliminary calculation reveals that the $B$-term splitting
 is \emph{non-universal}: it acts only on the $\Phi_1$ direction
 of the O'Raifeartaigh superpotential. The mass eigenstates

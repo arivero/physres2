@@ -1,214 +1,105 @@
-# Kähler Potential Corrections and Lepton Mass Generation
-## SQCD with N_f = N_c = 3: Can Bion-Induced Kähler Produce (m_e, m_mu, m_tau)?
-
-### Setup and Parameters
-
-Superpotential:
-
-    W = sum_i m_i M^i_i + X(det M - Lambda^6) + y_c H_u M^d_d + y_b H_d M^s_s
-
-Parameters:
-
-    m_u = 2.16 MeV,  m_d = 4.67 MeV,  m_s = 93.4 MeV
-    Lambda = 300 MeV,  v = 246220 MeV
-    y_c = 2 * 1270 / v = 1.0316e-02
-    y_b = 2 * 4180 / v = 3.3953e-02
-
-Lepton targets: m_e = 0.511, m_mu = 105.66, m_tau = 1776.86 MeV.
-
-The physical fermion mass matrix is:
-
-    m_phys_{IJ} = e^{K/2} (K^{-1/2})_{II} W_{IJ} (K^{-1/2})_{JJ}
-
-with K^{-1/2} from canonical normalization of the Kähler metric.
-
----
-
-## 1. Tree-Level W_IJ at the Seiberg Vacuum
-
-The SUSY vacuum is the Seiberg seesaw: M_i^vac = Lambda^2 / m_i.
-
-    M_u^vac = Lambda^2 / m_u = 41666.7 MeV
-    M_d^vac = Lambda^2 / m_d = 19271.9 MeV
-    M_s^vac = Lambda^2 / m_s =   963.6 MeV
-
-The W_IJ matrix (in Lambda = 1 units) for the 6-field system (M_u, M_d, M_s, X, H_u, H_d):
-
-    W_{M_i X}   = M_j^vac M_k^vac  (product of the other two meson VEVs)
-    W_{M_d H_u} = y_c
-    W_{M_s H_d} = y_b
-    all other W_{IJ} = 0
-
-Explicitly:
-
-    W_{M_u X} = (1/m_d)(1/m_s) = 206.3  Lambda^2  [= 1.857e+07 MeV^2]
-    W_{M_d X} = (1/m_u)(1/m_s) = 446.1  Lambda^2  [= 4.015e+07 MeV^2]
-    W_{M_s X} = (1/m_u)(1/m_d) = 8922.2 Lambda^2  [= 8.030e+08 MeV^2]
-    W_{M_d H_u} = y_c = 1.032e-02
-    W_{M_s H_d} = y_b = 3.395e-02
-
-The 6x6 W_IJ has rank 6 and gives three Dirac fermion mass pairs. Without Kähler corrections (canonical K), the singular values are:
-
-| Mass pair | Value (MeV) |
-|-----------|-------------|
-| 1st       | 2,680,718   |
-| 2nd       | 3.133       |
-| 3rd       | 0.232       |
-
-This structure comes from the two nearly-degenerate heavy X-meson pairs and the two Yukawa pairs. The hierarchy is 2.68 x 10^6 : 3.1 : 0.23, which is completely unlike (m_tau : m_mu : m_e) = 1777 : 105.7 : 0.511.
-
----
-
-## 2. Bion Kähler Corrections
-
-The bion-induced Kähler potential (from monopole-instanton pairs on R^3 x S^1):
-
-    K_bion = (zeta^2/Lambda^2) |sum_k s_k sqrt(M_k)|^2
-
-where s_k are signs from the monopole zero-mode structure and zeta = exp(-S_0/N_c) is the monopole fugacity.
-
-This generates a Kähler metric correction:
-
-    delta_K_{ij} = epsilon * s_i * s_j / (4 sqrt(M_i^vac) sqrt(M_j^vac))
-
-where epsilon = exp(-2 S_0/N_c).
-
-At the Seiberg vacuum M_i^vac = Lambda^2 / m_i, so:
-
-    1 / sqrt(M_i^vac M_j^vac) = sqrt(m_i m_j) / Lambda^2
-
-    delta_K_{ij} = epsilon * s_i * s_j * sqrt(m_i m_j) / (4 Lambda^2)
-
-Numerical values at alpha_s = 1 (epsilon = 1.516e-02):
-
-| Entry | Value |
-|-------|-------|
-| delta_K_{uu} | 9.10e-08 |
-| delta_K_{ud} | -1.34e-07 |
-| delta_K_{us} | -5.98e-07 |
-| delta_K_{dd} | 1.97e-07 |
-| delta_K_{ds} | 8.80e-07 |
-| delta_K_{ss} | 3.93e-06 |
-
-These corrections are O(epsilon * m_i/Lambda) -- doubly suppressed by both the bion fugacity epsilon and the light quark mass ratio m_i/Lambda. They represent ~10^{-7} - 10^{-6} fractional changes to the Kähler metric.
-
-**Physical masses with bion Kähler (at alpha_s = 1):** The massive pair remains at 2,680,712.7 MeV -- a change of less than 0.001% from the tree-level value. The mass spectrum structure is unchanged. The bion Kähler correction at the Seiberg vacuum is entirely negligible.
-
----
-
-## 3. Uniform Power-Law Kähler Scan
-
-For K = sum_i |M_i|^2 + c * sum_i |M_i|^{2p} / Lambda^{2(p-1)}, the diagonal metric is:
-
-    K_{ii} = 1 + 2p c |M_i^vac|^{2(p-1)} / Lambda^{2(p-1)}
-
-**Key result:** Scanning over c in [10^{-4}, 10^4] and p in [0.25, 4.0] shows that uniform corrections only produce a single nonzero mass in the meson+X sector. The reason is algebraic: W_IJ has rank 1 in the 4x4 (M_u, M_d, M_s, X) sector. The matrix K^{-1/2} W K^{-1/2} is a congruence transformation and cannot increase the rank. The number of nonzero mass eigenvalues is a rank invariant.
-
----
-
-## 4. Flavor-Dependent Kähler Scan
-
-For K_{ii} = 1 + 2 c_i |M_i^vac|^2 / Lambda^2 with different c_i per flavor, the diagonal metric elements are:
-
-    K_{M_u M_u} = 1 + 2 c_u (Lambda/m_u)^2 = 1 + 38580 c_u
-    K_{M_d M_d} = 1 + 2 c_d (Lambda/m_d)^2 = 1 + 8254 c_d
-    K_{M_s M_s} = 1 + 2 c_s (Lambda/m_s)^2 = 1 + 20.6 c_s
-
-A four-parameter scan over K_u, K_d, K_s, K_X (each from 10^0 to 10^{20}) was performed on the full 6x6 system. The top results closest to Q = 2/3:
-
-| Configuration | m1 (MeV) | m2 (MeV) | m3 (MeV) | Q |
-|---------------|-----------|-----------|-----------|---|
-| K=(10^10, 10^10, 1, 1) | 2.677e+06 | 2.677e+06 | 3.14e-05 | 0.500 |
-| K=(1, 10^6, 10^8, 10^{10}) | 6.19e-01 | 6.19e-01 | 3.10e-03 | 0.468 |
-
-No configuration produces Q close to 2/3. The closest values found were Q ~ 0.47 - 0.50, and these configurations do not match the lepton mass ratios.
-
-**Best match to lepton mass ratios:** The closest approach to the lepton hierarchy (m_tau/m_mu = 16.8, m_mu/m_e = 207) gives logarithmic ratio deviation |log10(r_got/r_target)| = 1.24, meaning the obtained mass ratios differ from the lepton ratios by factors of ~17. This is not a match.
-
----
-
-## 5. Why the Kähler Cannot Generate Lepton Masses
-
-### 5a. The rank obstruction
-
-The 4-field system (M_u, M_d, M_s, X) gives W_IJ of rank 2 (one nonzero Dirac pair). Including the two Higgs fields (H_u, H_d) extends this to rank 6, giving three Dirac pairs. Kähler rescaling is a congruence transformation K^{-1/2} W K^{-1/2} and preserves the rank exactly. No Kähler correction can generate masses for states that are massless at tree level.
-
-### 5b. Scale mismatch: X sector
-
-The dominant mass comes from W_{M_s X} = (Lambda^2/m_u)(Lambda^2/m_d) = Lambda^4/(m_u m_d):
-
-    W_{M_s X} * Lambda = Lambda^5 / (m_u m_d) = 2.677e+06 MeV
-
-This is ~1500 times m_tau = 1777 MeV. To suppress this to m_tau requires:
-
-    K_{M_s M_s} ~ (W_{M_s X} * Lambda / m_tau)^2 = 2.27e+06
-
-This requires c_s ~ 10^5 in K = |M_s|^2 + c_s |M_s|^4/Lambda^2. A value c_s >> 1 is outside the domain of validity of any Kähler expansion.
-
-### 5c. Scale mismatch: Yukawa sector
-
-The Yukawa couplings give masses at the scale y * Lambda:
-
-    y_c * Lambda = 3.09 MeV   (should be m_e = 0.511 MeV)
-    y_b * Lambda = 10.19 MeV  (should be m_mu = 105.7 MeV)
-
-These are wrong by factors of 6 and 10, respectively, in opposite directions. A Kähler suppression can reduce y_c * Lambda toward m_e, but simultaneously reduces y_b * Lambda further away from m_mu. The ratio m_mu / m_e = 206.8 requires:
-
-    K_d / K_s = (y_c / y_b)^2 * (m_mu / m_e)^2 = (0.304)^2 * (206.8)^2 = 3945
-
-This ratio of Kähler metrics is achievable in principle, but it does not produce Q = 2/3 (the resulting Q is approximately 0.35 in the Yukawa-dominated limit).
-
-### 5d. Asymptotic behavior of Q
-
-In the limit where X is completely suppressed (K_X -> infinity), the remaining two Yukawa masses become exactly degenerate in pairs: (y_b * Lambda / sqrt(K_s), y_b * Lambda / sqrt(K_s)) and (y_c * Lambda / sqrt(K_d), y_c * Lambda / sqrt(K_d)). The three largest singular values are a degenerate pair from the X sector (suppressed by K_X) and y_b / sqrt(K_s). The Koide ratio of three such masses approaches 1/3 (degenerate limit) or 1/2 (one pair + one distinct), never 2/3.
-
-Numerically: the best Q found scanning all four Kähler parameters is Q = 0.499 ~ 1/2, not 2/3.
-
----
-
-## 6. The Role of Bion Kähler in This Framework
-
-The bion Kähler K_bion = (epsilon/Lambda^2)|sum_k s_k sqrt(M_k)|^2 has the correct interpretation for the QUARK sector, not the lepton sector:
-
-1. At the SUSY vacuum M_i = Lambda^2/m_i, the bion correction is O(epsilon * m_i/Lambda^2) -- negligible.
-
-2. The physically relevant regime is the v0-doubling constraint, which uses the bion structure in the effective potential V_mon ~ |S_bloom - 2 S_seed|^2. This constrains the BOTTOM quark mass via sqrt(m_b) = 3*sqrt(m_s) + sqrt(m_c), giving m_b = 4177 MeV (0.07% from PDG).
-
-3. For lepton masses, the bion contribution delta_K_{ij} ~ epsilon * sqrt(m_i m_j) / Lambda^2 is at the 10^{-7} level -- completely unobservable.
-
----
-
-## 7. Summary Table
-
-| Kähler type | Mechanism | W_IJ rank | Q achievable? | Lepton scale? |
-|-------------|-----------|-----------|---------------|---------------|
-| Canonical | None | 6 (3 pairs) | Q ~ 0.5 only | No |
-| Uniform c (|M|^{2p}) | Power-law | Unchanged | No (rank 2 in meson sector) | No |
-| Flavor-dependent c_i | Different K per field | Unchanged | Q ~ 0.47-0.50 | No |
-| Bion K_bion | Monopole-instanton | Unchanged | No (corrections O(epsilon)) | No |
-| Bion asymptotic (large epsilon) | Strongly coupled | Unchanged | Untested regime | Unknown |
-
----
-
-## 8. Conclusion
-
-**Bion-induced Kähler corrections cannot generate a lepton-like spectrum from the tree-level W_IJ at the Seiberg vacuum.**
-
-The obstructions are structural and scale-based:
-
-**(1) Rank invariance.** The number of nonzero fermion masses is fixed by the rank of W_IJ. Kähler corrections are congruence transformations (K^{-1/2} W K^{-1/2}) and cannot change the rank. With the given superpotential, one gets three Dirac pairs -- not the issue -- but their hierarchy is determined by W_IJ, not K.
-
-**(2) Wrong scales.** The X-sector masses are Lambda^5/(m_j m_k) ~ 10^4 - 10^6 MeV, far above the lepton scale. The Yukawa-sector masses are y * Lambda ~ 3 - 10 MeV, also far from (0.511, 105.7, 1776.9) MeV. No natural Kähler correction bridges these gaps without extreme fine-tuning (c_i ~ 10^5 for the strange-quark sector).
-
-**(3) Q does not reach 2/3.** A complete scan over all flavor-dependent Kähler parameters finds Q in the range [0.35, 0.50]. The value Q = 2/3 is not approached. This is a consequence of the fact that the Koide condition on leptons is not a consequence of the mass formula W_IJ / sqrt(K_{II} K_{JJ}) with this W_IJ.
-
-**(4) Bion suppression is too small.** At the Seiberg vacuum, delta_K_{ij} ~ epsilon * sqrt(m_i m_j)/Lambda^2 ~ 10^{-7} to 10^{-6}. Mass corrections are at the sub-percent level and cannot produce order-of-magnitude hierarchies.
-
-**The correct role of K_bion in this theory:** The bion Kähler generates the effective potential V_mon ~ |S_bloom - 2*S_seed|^2 whose minimum gives the v0-doubling relation sqrt(m_b) = 3*sqrt(m_s) + sqrt(m_c). This constrains bottom quark mass to 4177 MeV (0.07% from PDG). This is a relation among quark masses in the magnetic-frame meson VEVs, not a mechanism for lepton mass generation.
-
-For lepton masses to arise from this SQCD framework, one would need either:
-- A separate SUSY sector for leptons with its own superpotential structure
-- Non-renormalizable operators in W coupling leptons to the meson fields with the right scale suppression
-- The Koide condition imposed as a UV boundary condition (not dynamically generated by the Kähler)
-
-The Kähler correction approach is exhausted: no choice of bion-induced K within the perturbative regime generates Q = 2/3 for the resulting fermion mass eigenvalues.
+# A three-mass Koide crossing and a bound on the middle mass
+
+**1 January 2027 · [Issue 24](https://github.com/arivero/physres2/issues/24).**
+The six-field trial admits $Q=2/3$ at finite positive diagonal metric.
+With the March inputs its second Dirac mass is at most 3.133 MeV if
+all four adjustable kinetic factors are at least one and both Higgs
+metrics are one. This is a fixed-background test. None of the six
+neutral fields by itself carries a charged lepton's electric charge.
+
+## What was counted
+
+Use the [original trial entries](https://github.com/arivero/physres2/blob/6d4c20f4ce72e8b162e09039a7deb6d5fa115a0e/results/kahler_leptons.py#L843-L851).
+In MeV take $\Lambda=300$, $v=246220$ and $(m_u,m_d,m_s)=(2.16,4.67,93.4)$.
+Write $c=2(1270)\Lambda/v$, $b=2(4180)\Lambda/v$,
+$a_i=\Lambda^3/(m_jm_k)$ for distinct $i,j,k$ and
+$D_0=(a,c e_d,b e_s)$, with $e_i$ the coordinate vectors.
+The six-field bilinear in the order $(M_u,M_d,M_s\mid X,H_u,H_d)$ is
+
+$$
+ \mathcal M=\begin{pmatrix}0&D\\D^T&0\end{pmatrix},\qquad
+ D=\operatorname{diag}(K_u,K_d,K_s)^{-1/2}
+ D_0\operatorname{diag}(K_X^{-1/2},1,1).
+$$
+
+This trial gives $\det D_0=a_u c b\ne0$. Squaring the symmetric
+matrix gives two blocks with the same spectrum, so each singular
+value of $D$ occurs twice. Keep one per pair, retaining multiplicity
+if different pairs are degenerate. The meson plus $X$ truncation
+alone has rank two and one massive pair.
+
+The [old selection](https://github.com/arivero/physres2/blob/6d4c20f4ce72e8b162e09039a7deb6d5fa115a0e/results/kahler_leptons.py#L975-L983)
+took the largest three entries in the six-value list. With
+$t=\sqrt{m_2/m_1}\le1$ it necessarily gave
+$(2+t^2)/(2+t)^2\le1/2$ since $t(4-t)\ge0$. This explains the
+reported ceiling without any constraint on the three physical ratios
+of the trial block.
+
+## A uniform scale bound
+
+For $K_i\ge1$ both diagonal factors are contractions. For any
+rank-one approximation $R$ to $D_0$, the transformed $R$ has rank
+at most one and the transformed residual has operator norm at most
+$\|D_0-R\|$. Minimizing gives $\sigma_2(D)\le\sigma_2(D_0)$,
+attained at the identity. The same inequality holds for the other
+singular values by using ranks zero and two.
+
+A convenient analytic upper bound avoids subtracting two large
+numbers. Set $n=a/\|a\|=(m_u,m_d,m_s)/\|(m_u,m_d,m_s)\|$ and
+$P=I-nn^T$. Subtract the rank-one matrix $nn^TD_0$. The residual
+$PD_0$ has zero first column. The Gram matrix of its other two
+columns has trace and determinant
+
+$$
+ T=c^2(1-n_d^2)+b^2(1-n_s^2),\qquad
+ J=c^2b^2 n_u^2.
+$$
+
+Thus $\sigma_2^2\le(T+\sqrt{T^2-4J})/2$. Its square root is
+3.132699563 MeV rounded upward. This proves the scale mismatch
+with 105.66 MeV. The proposed 3.12 MeV ceiling is slightly too low.
+If the Higgs metrics vary, $c,b$ must be replaced by
+$c/\sqrt{K_{H_u}},b/\sqrt{K_{H_d}}$ before applying the bound.
+
+## Reproduction and domain
+
+Run [kahler_leptons.py](kahler_leptons.py) with NumPy and SciPy.
+The original final grid has 1,080 points, with each meson exponent
+in $\{0,2,4,6,8,10\}$ and $X$ exponent in $\{0,5,10,15,20\}$.
+Counting one per pair gives $0.349533\le Q\le0.999991$ to the shown
+precision. On the slice with all meson factors one, continuity gives
+a crossing between exponents 9 and 10.
+
+| $\log_{10}K_X$ | Largest (MeV) | Middle | Smallest | $Q$ |
+|---:|---:|---:|---:|---:|
+| 0 | 2680718 | 3.132700 | 0.232362 | 0.997256 |
+| 9 | 85.37984 | 3.132211 | 0.230744 | 0.672158 |
+| 9.0456699053 | 81.07033 | 3.132157 | 0.230566 | 0.666667 |
+| 10 | 28.67270 | 3.128318 | 0.217549 | 0.555827 |
+
+The trial omits the mixed second derivatives $X M_k$ of $X\det M$.
+They are present in the [six neutral levels](lepton_yukawa.md).
+A related bound survives without asserting exact Dirac degeneracy.
+Take $M_{\rm hol}=\Lambda\Phi$, $C^3=\Lambda^6m_um_dm_s$,
+$X_{\rm hol}=-C/\Lambda^6$ and a propagating $X$. With a constant
+diagonal metric, no Higgsino mass or other terms, and the same Yukawas,
+the additional symmetric meson block is $A_{ij}=-\Lambda^2m_i m_j/C$
+for $i\ne j$ and $A_{ii}=0$. Remove both the $X$ row and column
+couplings, a change of rank at most two. The rest has norm at most
+$\|A\|_\infty+\max(b,c)=75.259$ MeV rounded upward, also after
+the contractions. Hence the **third** singular value of the full
+six-field test is below the muon mass. There cannot be two pairs
+entirely above that scale. Noncanonical connections at a background
+with nonzero auxiliary fields, a constrained multiplier or additional
+mass terms require their own calculation.
+
+The [earlier bion table](https://github.com/arivero/physres2/blob/6d4c20f4ce72e8b162e09039a7deb6d5fa115a0e/results/kahler_leptons.md#L62-L96)
+used $\alpha_s=1$, $\epsilon=0.01516$ and the numerical ansatz
+$\delta K_{ij}=\epsilon s_i s_j\sqrt{m_i m_j}/(4\Lambda^2)$
+in the original MeV convention. Its six entries in order
+$uu,ud,us,dd,ds,ss$ were $(0.091,-0.134,-0.598,0.197,0.880,3.93)$
+in units of $10^{-6}$. The expression needs an additional mass
+normalization to be a dimensionless metric. The old estimate
+$K_s\simeq2.27\times10^6$ suppresses $a_s\simeq2.677\times10^6$ MeV
+to the tau scale for $K_X=1$. That adjustment still obeys the middle
+mass bound. Neither estimate fixes the actual Kähler potential.

@@ -371,8 +371,8 @@ The numbering belongs to the 35-page draft and does not track later revisions.
 
 The [round 11 record](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/assembly_round11.md#L38-L43)
 credits Alejandro Rivero with proposing that the off-diagonal strange
-mesons were the kaons themselves. The implications for additional
-flavour-changing interactions remain [open](https://github.com/arivero/physres2/issues/31).
+mesons were the kaons themselves. The [matching check](results/fcnc_constraints.md) shows why the aligned
+sector needs flavour breaking to produce extra kaon mixing. [Issue 31](https://github.com/arivero/physres2/issues/31) records the historical coefficient conventions.
 The [round 17 record](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/assembly_round17.md#L126)
 attributes the choice of seven inputs versus ten, in place of nine
 versus ten, to Rivero. Those counts used a different scope from the
