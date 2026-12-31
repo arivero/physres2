@@ -1,32 +1,23 @@
-# Mass Relations from the O'Raifeartaigh Vacuum in N=1 SQCD
+# Conditional mass relations from an O'Raifeartaigh seed
 
-## Framework
-
-Consider an $N=1$ supersymmetric theory with two confining sectors:
-
-**Quark sector.** SU(3) SQCD with $N_f = N_c = 3$. The magnetic dual (ISS framework) has superpotential
-
-$$W = f\,X + m\,L_1 L_3 + g\,X\,L_1^2 + W_{\text{inst}} + W_{\text{Yuk}}$$
-
-where $X$ is a pseudo-modulus (Lagrange-multiplier singlet), $L_1, L_2, L_3$ are the confined antisymmetric mesons, $f$ is the SUSY-breaking F-term parameter, $m$ is the bilinear mass, $g$ is the cubic coupling, $W_{\text{inst}}$ denotes the three-instanton (Affleck--Dine--Seiberg) contribution, and $W_{\text{Yuk}}$ contains Yukawa couplings to the electroweak sector.
-
-**Lepton sector.** SU(2) SQCD with $N_f = 3$ (s-confining, $N_f = N_c + 1$), with the same O'Raifeartaigh deformation structure.
-
-At the metastable (O'Raifeartaigh) vacuum, the pseudo-modulus $X$ is stabilized by the one-loop Coleman--Weinberg potential computed in the ISS dual. The stabilized value satisfies
-
-$$\frac{g\langle X\rangle}{m} = \sqrt{3}\,.$$
-
-This is the unique value for which the fermion mass matrix $W_{IJ}$ at the vacuum produces a spectrum with the structural invariant derived below.
+The March calculation uses $W=fX+m L_1 L_3+g X L_1^2$ with a
+dynamical $X$. It imposes $g\langle X\rangle/m=\sqrt3$ on the
+positive ray to obtain a seed with $Q=2/3$. The [canonical one-loop
+minimum](pseudomodulus_cw.md) is at zero. The [three-flavour SQCD
+constraint](combined_vacuum.md) uses a separate multiplier. The
+[lepton embedding](https://github.com/arivero/physres2/issues/23)
+remains open. All mass comparisons below use the historical inputs
+and their separate reference scales.
 
 ---
 
 ## (a) The O'Raifeartaigh Mass Ratio
 
-At the metastable vacuum ($\langle L_1\rangle = \langle L_3\rangle = 0$, $\langle X\rangle = v$), the fermion mass matrix in the $(L_1, L_3)$ sector is
+On the tree-level branch ($\langle L_1\rangle = \langle L_3\rangle = 0$, $\langle X\rangle = v$), the fermion mass matrix in the $(L_1, L_3)$ sector is
 
 $$\mathcal{M} = \begin{pmatrix} 2gv & m \\ m & 0 \end{pmatrix}\,.$$
 
-The $X$ and $L_2$ directions decouple (the goldstino and the pseudo-modulus partner, respectively). The characteristic polynomial of $\mathcal{M}$ is $\lambda^2 - 2gv\,\lambda - m^2 = 0$, giving eigenvalues
+The $X$ fermion is the Goldstino. An extra free $L_2$ would be a spectator. The characteristic polynomial of $\mathcal{M}$ is $\lambda^2 - 2gv\,\lambda - m^2 = 0$, giving eigenvalues
 
 $$\lambda_\pm = gv \pm \sqrt{g^2 v^2 + m^2}\,.$$
 
@@ -46,9 +37,9 @@ $$(m_0,\; m_-,\; m_+) = \bigl(0,\; (2-\sqrt{3})\,m_{\text{OR}},\; (2+\sqrt{3})\,
 
 $$\frac{m_+}{m_-} = \frac{2+\sqrt{3}}{2-\sqrt{3}} = \frac{(2+\sqrt{3})^2}{(2-\sqrt{3})(2+\sqrt{3})} = (2+\sqrt{3})^2 = 7 + 4\sqrt{3} \approx 13.928\,.$$
 
-This is a structural constant of the O'Raifeartaigh superpotential at the Coleman--Weinberg stabilized vacuum $gv/m = \sqrt{3}$. It depends on no free parameters.
+The ratio is independent of the overall scale at the specified value of $gv/m$.
 
-**Numerical check.** If $m_{\text{OR}} = m_s = 93.4$ MeV (the strange quark mass), then
+**Numerical check.** Identify the lighter eigenvalue $m_-=m_s=93.4$ MeV. Then
 
 $$m_+ = 13.928 \times 93.4 = 1301\text{ MeV}\,.$$
 
@@ -62,7 +53,7 @@ Define the ratio
 
 $$Q \equiv \frac{m_0 + m_- + m_+}{\bigl(\sqrt{m_0} + \sqrt{m_-} + \sqrt{m_+}\bigr)^2}\,.$$
 
-**Theorem.** At the O'Raifeartaigh vacuum with $gv/m = \sqrt{3}$, $Q = 2/3$ exactly.
+**Theorem.** On the O'Raifeartaigh branch with $gv/m = \sqrt{3}$, $Q = 2/3$ exactly.
 
 *Proof.* The numerator is
 
@@ -80,7 +71,8 @@ The denominator (with $\sqrt{m_0} = 0$) is therefore $(A+B)^2 = 6\,m_{\text{OR}}
 
 $$Q = \frac{4\,m_{\text{OR}}}{6\,m_{\text{OR}}} = \frac{2}{3}\,.$$
 
-The mass parameter $m_{\text{OR}}$ cancels. This is an algebraic identity at the Coleman--Weinberg stabilized vacuum; it holds for any value of $m_{\text{OR}}$. It is not an empirical observation --- it is a structural invariant of the O'Raifeartaigh superpotential at $gv/m = \sqrt{3}$.
+The mass parameter $m_{\rm OR}$ cancels. This identity at $gv/m=\sqrt3$
+selects a spectrum without fixing the vacuum dynamically.
 
 **Numerical verification.** With $m_{\text{OR}} = 1$ (arbitrary units):
 
@@ -98,13 +90,14 @@ The mass parameter $m_{\text{OR}}$ cancels. This is an algebraic identity at the
 
 ## (c) The Bion Mass Relation
 
-In the quark-sector SU(3) SQCD on $\mathbb{R}^3 \times S^1$, the non-perturbative effective potential receives contributions from bions (monopole-instanton pairs). SU(3) has three bion types related by the $\mathbb{Z}_3$ center symmetry of the extended Dynkin diagram, with magnetic charges $(1,-2,1)$, $(1,1,-2)$, $(-2,1,1)$ and their conjugates. The bion amplitude scales as $e^{-2S_0/N_c}$ where $S_0 = 2\pi/(\alpha_s N_c)$ is the monopole action.
-
-The leading bion correction to the non-perturbative Kahler potential modifies the mass eigenvalue relation. For $N_c = 3$ colors, the correction takes the form
-
-$$\sqrt{m_3} = N_c\,\sqrt{m_1} + \sqrt{m_2}\,,$$
-
-where $(m_1, m_2, m_3)$ are the three eigenvalues ordered by magnitude ($m_1 < m_2 < m_3$). With $N_c = 3$ this reads
+The compactification proposal associates the three magnetic charges
+$(1,-2,1),(1,1,-2),(-2,1,1)$ and their conjugates with monopole pairs
+in $SU(3)$ on $\mathbb R^3\times S^1$. The trial weight is
+$e^{-2S_0/3}$ for $S_0=8\pi^2/g^2$. Here we impose
+[charge doubling](v0_doubling.md). It fixes the relative coefficient
+in the [quadratic potential](complete_kahler.md). The coefficient 3
+below follows from the signed sums, without an identification with
+the number of colours.
 
 $$\sqrt{m_b} = 3\sqrt{m_s} + \sqrt{m_c}\,.$$
 
@@ -118,7 +111,8 @@ The PDG value is $m_b = 4180 \pm 30$ MeV. The prediction deviates by 1.3% (1.8$\
 
 Using PDG inputs $m_s = 93.4$, $m_c = 1275$ MeV directly, one obtains $m_b = 4186$ MeV (0.15% from PDG).
 
-**Q-preservation under the bion correction (signed-sqrt convention).** The seed triple $(0, m_s, m_c)$ has $Q = 2/3$ exactly. The bion correction replaces $m_0 = 0$ with a physical $m_s$ (the bloom rotates the massless eigenvalue into the strange quark mass with a sign flip in the Koide parametrization), producing the triple $(-\sqrt{m_s}, +\sqrt{m_c}, +\sqrt{m_b})$.
+**Signed roots after doubling.** Compare $(0,m_s,m_c)$ with the new
+triple of signed roots $(-\sqrt{m_s},+\sqrt{m_c},+\sqrt{m_b})$.
 
 In the signed-sqrt convention, $Q$ is defined as
 
@@ -148,7 +142,9 @@ This deviates from $2/3$ by 0.90%. The bion correction approximately preserves t
 
 ## (d) The Yukawa Eigenvalue Constraint: Q(c, b, t) = 2/3
 
-At the Yukawa fixed point ($\tan\beta = 1$), the heavy quark mass triple $(m_c, m_b, m_t)$ satisfies the same structural invariant $Q = 2/3$ as a consequence of the SUSY Yukawa structure. Here all square roots are unsigned (positive):
+As a further input impose $Q=2/3$ on the unsigned heavy triple.
+At $\tan\beta=1$ a common conversion to Yukawa couplings cancels
+from the ratio.
 
 $$\frac{m_c + m_b + m_t}{\bigl(\sqrt{m_c} + \sqrt{m_b} + \sqrt{m_t}\bigr)^2} = \frac{2}{3}\,.$$
 
@@ -194,7 +190,7 @@ In both cases, $Q(m_c, m_b, m_t) = 2/3$ to machine precision, confirming that th
 
 ## (e) The $m_s$ Chain
 
-The three Lagrangian mechanisms --- the O'Raifeartaigh mass ratio, the bion mass relation, and the Yukawa eigenvalue constraint --- combine into a chain that predicts three quark masses from a single input.
+The three assumed relations give three quark masses from one input.
 
 **Input**: $m_s = 93.4$ MeV (the strange quark $\overline{\text{MS}}$ mass).
 
@@ -202,7 +198,7 @@ The three Lagrangian mechanisms --- the O'Raifeartaigh mass ratio, the bion mass
 
 $$m_c = (7 + 4\sqrt{3}) \times 93.4 = 1301\text{ MeV}\,.$$
 
-**Step 2** (Bion mass relation). The $N_c = 3$ bion correction gives
+**Step 2.** Doubling gives
 
 $$\sqrt{m_b} = 3\sqrt{93.4} + \sqrt{1301} = 65.06\,, \qquad m_b = 4233\text{ MeV}\,.$$
 
@@ -224,13 +220,31 @@ The deviations accumulate along the chain: $m_c$ is within 1$\sigma$, $m_b$ is w
 
 ---
 
+### Charges along the chain
+
+The four March assignments below use the chain masses, including the
+lepton solution of §(f). The mean $z_0$ and signed roots are in
+$\sqrt{\rm MeV}$. The final column is the variance divided by $z_0^2$,
+or $3Q-1$, before rounding.
+
+| Triple | Signed roots | $z_0$ | Relative variance |
+|---|---|---:|---:|
+| Seed | 0, 9.664, 36.068 | 15.244 | 1 |
+| Strange, charm, bottom | −9.664, 36.068, 65.061 | 30.488 | 1.0179 |
+| Charm, bottom, top | 36.068, 65.061, 413.826 | 171.652 | 1 |
+| Charged leptons | 0.715, 10.279, 42.154 | 17.716 | 1 |
+
+---
+
 ## (f) The Lepton Sector
 
-In the SU(2) confining sector with $N_f = 3$ (s-confining), the same O'Raifeartaigh deformation with $gv/m = \sqrt{3}$ produces the fermion seed $(0, m_-, m_+)$ with $Q = 2/3$ exactly, by the same algebraic argument as Section (b). The O'Raifeartaigh mass parameter is $m_{\text{OR}} = (m_e + m_\mu + m_\tau)/4 \approx 470$ MeV.
+For the same algebraic seed, $m_{\rm OR}=(m_e+m_\mu+m_\tau)/4
+\simeq470$ MeV if one preserves the sum through the rotation.
 
 Two structural differences from the quark sector:
 
-1. **No bion doubling.** The $v_0$ ratio (physical/seed) is 1.0004, compared to 2.0005 for quarks. The SU(2) gauge group has no magnetic bion mechanism analogous to the SU(3) sector.
+1. With the fitted lepton seed the reported charge ratio is 1.0004.
+The ratio depends on the [definition of the seed](v0_doubling.md).
 
 2. **Tiny bloom.** The seed-to-physical rotation in the Koide phase is 2.3 degrees, compared to 22 degrees for quarks. The physical spectrum is very close to the O'Raifeartaigh seed.
 
@@ -258,17 +272,7 @@ deviating from $2/3$ by $6.2 \times 10^{-6}$ in absolute terms, or 0.0009%.
 
 ---
 
-## Summary: All Masses from the Lagrangian
-
-Every mass prediction in this document follows from three structural elements of the $N=1$ SUSY Lagrangian:
-
-1. **The O'Raifeartaigh vacuum at $gv/m = \sqrt{3}$.** This fixes the seed mass ratio $(2+\sqrt{3})^2 = 7 + 4\sqrt{3} \approx 13.93$ and guarantees $Q = 2/3$ as an algebraic identity. No free parameter is involved beyond the overall scale $m_{\text{OR}}$.
-
-2. **The bion mass relation $\sqrt{m_3} = N_c \sqrt{m_1} + \sqrt{m_2}$.** This is a non-perturbative correction from monopole-instanton pairs in SU($N_c$) on $\mathbb{R}^3 \times S^1$, with the integer coefficient set by the number of colors. It approximately preserves the $Q = 2/3$ invariant (to 0.9%).
-
-3. **The Yukawa eigenvalue constraint $Q(m_c, m_b, m_t) = 2/3$.** At the Yukawa fixed point, this reduces to a quadratic equation for $\sqrt{m_t}$.
-
-Together, these predict:
+## Summary under the four imposed relations
 
 | Sector | Input | Output | Mechanism | Deviation from PDG |
 |--------|-------|--------|-----------|--------------------|
@@ -277,4 +281,4 @@ Together, these predict:
 | Quarks | $m_c, m_b$ | $m_t$ | Yukawa eigenvalue constraint | $-$0.9% (5.0$\sigma$) |
 | Leptons | $m_e, m_\mu$ | $m_\tau$ | $Q = 2/3$ (near-seed) | +0.006% (0.9$\sigma$) |
 
-The quark sector requires one input ($m_s$) and three mechanisms. The lepton sector requires two inputs ($m_e, m_\mu$) and one mechanism. In total, five of the nine charged-fermion masses ($m_c, m_b, m_t, m_\tau$, plus the input $m_s$) are determined by the Lagrangian structure from three inputs ($m_s, m_e, m_\mu$).
+Three inputs $(m_s,m_e,m_\mu)$ give four conditional outputs $(m_c,m_b,m_t,m_\tau)$.

@@ -77,24 +77,19 @@ The scalar potential expanded around the minimum gives mass matrices for the rea
 
 The determinants are:
 
-    det(A) = (1 + 2y) m²       (always positive for y > 0)
-    det(B) = (1 − 2y) m²
+    det(A) = (1 + 2y) m⁴       (always positive for y > 0)
+    det(B) = (1 − 2y) m⁴
 
 **Critical observation:** det(B) < 0 for y > 1/2. Since det(B) is constant in x, the Im-sector always has one negative eigenvalue when y > 1/2. This is a tachyonic direction meaning the assumed vacuum (X real, φ = φ̃ = 0) is unstable for y > 1/2.
 
 **Physical regime: y < 1/2.** For gf/m² < 1/2, both sectors are tachyon-free at all x, and the SUSY-breaking vacuum is perturbatively stable.
 
-Boson mass-squared eigenvalues (in units of m²) for y = 0.1:
-
-| x    | mb₁²    | mb₂²    | mb₃²    | mb₄²    |
-|------|---------|---------|---------|---------|
-| 0.00 | 0.800   | 1.000   | 1.000   | 1.200   |
-| 0.50 | 0.652   | 0.796   | 1.625   | 2.323   |
-| 1.00 | 0.567   | 0.609   | 4.239   | 5.585   |
-| √3   | 0.058   | 0.134   | 13.866  | 14.942  |
-| 2.00 | 0.040   | 0.118   | 16.082  | 17.760  |
-
-The lightest boson approaches zero at large x (but det(A) = 1+2y > 0 ensures it never reaches zero for y > 0).
+In units of $m^2$ the two eigenvalues of each block are
+$1+2x^2+s y\pm\sqrt{(2x^2+s y)^2+4x^2}$ with $s=+1$ for A
+and $s=-1$ for B. At $x=1,y=0.1$ the four are approximately
+$0.1414,0.2000,5.659,6.000$. The [spectrum table](kahler_oneloop.md)
+also gives the values at $x=0,\sqrt3$. For fixed $0<y<1/2$
+the smallest eigenvalue tends to zero from above at large $x$.
 
 ---
 
@@ -140,7 +135,9 @@ analytic one-loop curvature μ²_CW = g²m²𝓑(η)/(8π²), η = 2y,
 
 (The residual 10⁻⁶ is the finite-difference step.)
 
-**Note on y ≥ 1:** For y > 1/2, the Im-sector has a tachyon at all x. The minimizer lands at x = 0 because the tachyon mass-squared grows in magnitude (becomes more negative) as x increases — the Im-sector eigenvalue product = det(B) = 1−2y < 0 is constant, and the lighter eigenvalue of B goes as ≈ (1−2y)/(4x²) → 0⁻ as x → ∞. So x = 0 is the "least tachyonic" point, but it is not a true vacuum. For y > 1/2 the analysis needs a field redefinition to find the actual vacuum.
+For $y>1/2$ the negative determinant leaves a tachyon at every finite
+$x$. Its squared mass behaves as $(1-2y)m^2/(4x^2)$ at large $x$.
+Rows above that threshold are formal evaluations on an unstable slice.
 
 **In the physical regime y < 1/2** the CW minimum is at x = 0, with positive curvature 8𝓑(2y) in these units.
 
@@ -152,7 +149,10 @@ Scan of x_min and x_min/√3 over the physical range:
 
 ## Part 4: Is x_min = √3 for Any y?
 
-**No.** For all y the minimum is at x = 0. The derivative dV_CW/dx at x = √3 is positive for every computed y (from 0.09 at y = 0.1 to 85 at y = 3 in these units), so √3 is not a stationary point of V_CW.
+On the stable branch $0<y<1/2$ the minimum is at $x=0$.
+At $x=\sqrt3$ the slope for $y=0.1$ is about 0.091 in the units
+of Part 2. Its use in a three-instanton balance is under review in
+[issue 29](https://github.com/arivero/physres2/issues/29).
 
 The significance of x = √3 is not as a CW minimum; it is where the **fermion** spectrum acquires special properties. See Part 6.
 
@@ -212,9 +212,8 @@ This is the unique solution. The fermion spectrum at x = √3 is:
 
     (m_Goldstino, mf₂, mf₁) = (0,  2 − √3,  2 + √3) × m
 
-    Q(0, 2−√3, 2+√3) = (4/3) / (4/3 + 2/3)...
-
-More explicitly: mf₁ + mf₂ = 4, so Q = 4/(4+2) = 4/6 = **2/3 exactly**.
+With $m_{f1}+m_{f2}=4m$ and $m_{f1}m_{f2}=m^2$ one obtains
+$Q=4/(4+2)=2/3$ exactly.
 
 This is the O'Raifeartaigh-Koide seed: the three fermion masses form a Koide triple with Q = 2/3 when the pseudo-modulus sits at X = √3 · m/g.
 
@@ -275,3 +274,161 @@ The **boson** Koide Q at the CW minimum is 0.33–0.38, far from 2/3.
 ### Interpretation
 
 The O'Raifeartaigh model produces a Koide-exact fermion seed at X = √3·m/g. The CW potential, which dynamically stabilizes X, does not select this point. In the physical parameter range (y < 1/2), the CW minimum lies at the origin, x_min = 0. The Koide condition on the fermion sector is a property of the superpotential geometry, not of the quantum correction that lifts the pseudo-modulus. Any mechanism that pins X to √3·m/g (such as a higher-order term in the Kähler potential, or a different superpotential) would deliver the Koide seed to the low-energy spectrum, but the one-loop CW stabilization in this minimal model does not do so.
+
+## Reference values and the metric boundary
+
+Here $t=x$. The [precision calculation](../calculations/cw_refinements.py)
+uses $U=\operatorname{STr}[(M^2/m^2)^2\log(M^2/m^2)]$.
+Part 2 subtracts a further $\tfrac32(8y^2)$, constant in $t$.
+At $t=\sqrt3$, $y=1/4$ the recorded values are
+
+| $U$ | $U'$ | $U''$ |
+|---:|---:|---:|
+| 1.9941666048349150779 | 0.56784544251764801305 | −0.29861386702013537390 |
+
+Near zero the same convention gives
+$U=0.7390+1.3693t^2-1.2794t^4+1.3650t^6+O(t^8)$.
+
+Put $\mu=m/g$ and $K=|X|^2-|X|^4/(12\mu^2)$. Along the real ray
+$t=|X|/\mu$, $G=K_{X\bar X}=1-t^2/3$. For constant nonzero $W_X=f$,
+$$
+ V_{\rm tree}=|f|^2/G,\qquad
+ \partial_t V_{\rm tree}=2t|f|^2/(3G^2).
+$$
+A finite loop slope cannot cancel this divergence near $\sqrt3$.
+Adding the canonical rising loop term to this tree potential leaves
+the minimum at zero. Such addition is a diagnostic only, since a
+noncanonical metric can change the loop spectrum. Sampling across
+$G=0$ enters a region with negative kinetic energy.
+
+The radial distance in units of $\mu$ is
+$$
+ \frac{\sigma(t)}{\mu}=\int_0^t\sqrt{1-s^2/3}\,ds
+ =\tfrac12\left[t\sqrt{1-t^2/3}+\sqrt3\arcsin(t/\sqrt3)\right].
+$$
+
+| $t$ | $G$ | $\sigma/\mu$ |
+|---:|---:|---:|
+| 0 | 1 | 0 |
+| 0.5 | 0.917 | 0.493 |
+| 1 | 0.667 | 0.941 |
+| 1.5 | 0.250 | 1.282 |
+| $\sqrt3$ | 0 | $\pi\sqrt3/4\simeq1.3604$ |
+
+The old [pole study](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/kahler_pole_potential.md#L3-L10)
+flags the Weyl-weight error in its loop tables. The [historical
+script](kahler_pole_potential.py) should not be used for those values.
+
+### Other metrics
+
+For $u=|X|^2/R$, differentiating $-R\log(1-u)$ gives
+$G=(1-u)^{-2}$ and $V=|f|^2(1-u)^2$ for a constant slope. The disk
+boundary has infinite proper distance. With $R\log(1+u)$ the metric
+is $(1+u)^{-2}$ and the potential grows as $(1+u)^2$, without a
+finite pole. Truncating a series near zero can change the boundary
+qualitatively. On the diagonal slice of $\det M=\Lambda^6$ with
+$M_2$ fixed and flat ambient metric, $M_3=\Lambda^6/(M_1M_2)$ instead
+gives $G_{1\bar1}=1+|\Lambda^6/(M_1^2M_2)|^2$. It cannot vanish.
+
+The March coefficient comparison set $g^4|c_4|/(64\pi^2)=1/12$.
+It requires $g\simeq4.06$ at $y=0.1$ or $g\simeq1.49$ at $y=1$.
+The latter is already on an unstable slice. Comparing a potential
+coefficient to a metric coefficient this way is only a scale estimate.
+See [one-loop coefficients](kahler_oneloop.md) and the separate
+[ISS question](https://github.com/arivero/physres2/issues/28).
+
+## Deformations on a fixed slice
+
+The [scan](pseudomodulus_vev.py) fixes $\Phi_1=\Phi_2=0$,
+$\Phi_0=v=tm/g$, $m=g=1$ and $f/m^2=0.1$. These tables preserve
+the one-dimensional search, including its mesh flags. A row at 0.001
+can be a boundary hit. No sampled polynomial case selected $\sqrt3$.
+Transverse stationarity must be checked separately.
+
+### Extra F terms
+
+For $\epsilon\Phi_0^2\Phi_2$, $W_{02}=2\epsilon v$ and the tree
+potential on the slice is $f^2+\epsilon^2v^4$. At nonzero $v$ even
+$\partial_{\bar\Phi_1}V$ contains $m\epsilon v^2$, so an interior
+flag cannot establish a full vacuum.
+
+| epsilon | t_min  | V_min    | Interior min? |
+|---------|--------|----------|---------------|
+| 0.0     | 0.0010 | 0.010000 | False |
+| 0.1     | 0.0010 | 0.009997 | False |
+| 0.2     | 0.0010 | 0.009989 | False |
+| 0.3     | 0.0010 | 0.009977 | False |
+| 0.5     | 0.0010 | 0.009937 | False |
+| 0.7     | 0.0100 | 0.009878 | True |
+| 1.0     | 0.0010 | 0.009756 | False |
+
+For $\eta\Phi_0^3$, $W_{00}=6\eta v$ and the real-ray tree potential
+is $(f+3\eta v^2)^2$.
+
+| eta  | t_min  | V_min    | Interior min? |
+|------|--------|----------|---------------|
+| 0.00 | 0.0010 | 0.010000 | False |
+| 0.01 | 0.0010 | 0.009999 | False |
+| 0.05 | 0.0010 | 0.009992 | False |
+| 0.10 | 0.0010 | 0.009975 | False |
+| 0.20 | 0.0010 | 0.009917 | False |
+| 0.50 | 0.0010 | 0.009615 | False |
+| 1.00 | 0.0010 | 0.008854 | False |
+
+### Spectrum changes
+
+A cubic $\kappa\Phi_2^3$ leaves the quadratic spectrum on the slice
+unchanged. For $\sigma(\Phi_1\Phi_2)^2/\Lambda_{\rm UV}$ even the
+third derivatives vanish there. In contrast $\lambda\Phi_0\Phi_2^2$
+gives $W_{22}=2\lambda v$. The reported interior locations move
+toward zero as $\lambda$ increases from 0.5 to 2.
+
+| lambda | t_min  | V_min    | Interior min? |
+|--------|--------|----------|---------------|
+| 0.0    | 0.0010 | 0.010000 | False |
+| 0.1    | 0.0010 | 0.010000 | False |
+| 0.3    | 0.0010 | 0.010000 | False |
+| 0.5    | 0.4720 | 0.009951 | True |
+| 1.0    | 0.3256 | 0.009865 | True |
+| 2.0    | 0.1864 | 0.009879 | True |
+
+For $\rho\Phi_0^2\Phi_1^2/\Lambda_{\rm UV}$ the shifts are
+$\Delta W_{11}=2\rho v^2/\Lambda_{\rm UV}$ and
+$\Delta W_{011}=4\rho v/\Lambda_{\rm UV}$. The tree value is unchanged.
+
+| rho  | t_min  | V_min    | Interior min? |
+|------|--------|----------|---------------|
+| 0.00 | 0.0010 | 0.010000 | False |
+| 0.01 | 0.0010 | 0.010000 | False |
+| 0.05 | 0.0010 | 0.010000 | False |
+| 0.10 | 0.0010 | 0.010000 | False |
+| 0.50 | 0.0010 | 0.010000 | False |
+| 1.00 | 0.0010 | 0.010000 | False |
+
+### Tuned exponential
+
+For $A\Phi_0 e^{-\Phi_0/\mu}$ the trial used the **undeformed**
+loop and $F_0=-f-Ae^{-v/\mu}(1-v/\mu)$ in the tree term.
+At $\mu/m=1$, $A/f=0.1$ it found $t=1.611201$, a distance 0.120850
+from the seed. The scan brackets the target between 0.10 and 0.20.
+An interpolated $A/f$ around 0.15 is a fit. The calculation supplies
+neither its microscopic origin nor a full stability test.
+
+| t    | F_0(t)   | V_tree   | V_CW      | V_eff    |
+|------|----------|----------|-----------|----------|
+| 0.001 | -0.109980 | 0.012096 | -0.000000  | 0.012095 |
+| 0.500 | -0.103033 | 0.010616 | 0.000069  | 0.010685 |
+| 1.000 | -0.100000 | 0.010000 | 0.000185  | 0.010185 |
+| 1.732 | -0.098705 | 0.009743 | 0.000315  | 0.010058 |
+| 2.000 | -0.098647 | 0.009731 | 0.000351  | 0.010082 |
+| 3.000 | -0.099004 | 0.009802 | 0.000454  | 0.010256 |
+| 5.000 | -0.099730 | 0.009946 | 0.000583  | 0.010529 |
+
+| A/f  | t_min  | Interior min? |
+|------|--------|---------------|
+| 0.01 | 0.4113 | True |
+| 0.05 | 1.3204 | True |
+| 0.10 | 1.6112 | True |
+| 0.20 | 1.7859 | True |
+| 0.50 | 1.9052 | True |
+| 1.00 | 1.9477 | True |

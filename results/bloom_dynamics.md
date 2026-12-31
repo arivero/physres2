@@ -18,8 +18,9 @@ keeping the system on the Koide manifold?
 
 ## 1. The cos(9 delta) Landscape
 
-A three-instanton superpotential W_3 = c_3 (det M)^3 / Lambda^18 generates a
-potential V ~ -cos(9 delta + phi), since det M ~ e^{3i delta} and cubing gives e^{9i delta}.
+First test the trial potential $-B\cos(9\delta)$ with $B>0$.
+For the mass-root angle, the [determinant expansion](cos9delta_derivation.md)
+contains lower harmonics too.
 
 This potential has 9 equally spaced minima at delta_n = 2 pi n / 9 (n = 0,...,8),
 or equivalently 3 distinct minima within each Koide period [0, 2pi/3):
@@ -66,8 +67,7 @@ regime, so this absolute-value structure is irrelevant for the bloom.
 
 ## 3. The Combined Potential
 
-Since |S_bloom| is constant, the only delta-dependent bion contribution comes from
-the DIFFERENCE term:
+As a separate model, impose a difference term by hand. Its centre and relative phase require independent input.
 
     V_bion = A * |S_bloom(delta) - 2 S_bloom(delta_0)|^2
            = A * (9/2) * [5 - 4 cos(delta_0 - delta)]
@@ -78,9 +78,9 @@ Combined with the instanton term:
 
     V(delta) = A * (9/2) [5 - 4 cos(delta_0 - delta)] + B cos(9 delta + phi)
 
-The bion term pulls delta toward the seed (135 deg). The instanton term has its
-nearest minimum at 120 deg (for phi = 0). The physical equilibrium at 132.7 deg
-arises from competition between these two forces.
+For $A>0$, $B<0$ and zero phase the seed term favours $135^\circ$
+and the nearest harmonic minimum is $120^\circ$. One can fit the
+lepton angle by varying the ratio.
 
 For the stationarity condition dV/ddelta = 0 at the physical delta, the ratio
 B/A depends on the phase phi:
@@ -93,17 +93,9 @@ B/A depends on the phase phi:
 |       250 | -0.988  |          97.7 |
 |       270 | -0.190  |          32.0 |
 
-The solution exists for a continuous family of (B/A, phi). The maximum curvature
-at the minimum (deepest well) occurs near phi = 250 deg with B/A ~ -1.
-
-Physical picture:
-- The bion term provides a restoring force toward the seed
-- The instanton term provides 9-fold periodic kicks
-- Equilibrium sits between seed (135 deg) and nearest instanton minimum (120 deg)
-- The physical delta at 132.7 deg is 2.27 deg from the seed and 12.73 deg from 120 deg
-- This implies the bion term dominates: it holds delta close to the seed,
-  with a small perturbation from the instanton potential
-
+This is a continuous family of fits. The curvature near 250 degrees
+is the largest in the displayed sample. Choosing the phase after seeing
+the lepton masses spends the angular prediction.
 
 ## 4. Precision Delta Measurement
 
@@ -172,19 +164,10 @@ identity of the parametrization, any dynamics that keeps the system parametrized
 by (M_0, delta) automatically preserves Q. The Koide condition is NOT a tuning
 condition on the potential -- it is a geometric property of the mass manifold.
 
-(b) **What selects the physical delta?** The three-instanton cos(9 delta) potential
-provides a landscape of 9 possible phases, but the physical lepton delta does not
-sit at any of the cos(9 delta) minima. A competing term (the bion / seed-centering
-potential) is needed.
-
-The bion term |S_bloom - 2 S_bloom(delta_0)|^2, despite the analytical simplification
-that makes |S_bloom|^2 constant, provides a nontrivial RELATIVE potential when
-anchored to the seed value. This creates a restoring force toward delta_0 = 3pi/4.
-
-The equilibrium between the bion restoring force (toward 135 deg) and the instanton
-landscape (nearest minimum at 120 deg) produces a physical delta at 132.7 deg.
-The dominance of the bion term (2.27 deg displacement vs. 15 deg to the instanton
-minimum) explains why delta sits so close to the seed.
+(b) **What selects the phase?** The anchored term varies even though
+the modulus of the unanchored weighted sum is constant. The anchoring
+and the competing harmonic are assumptions. The observed displacement
+can be fitted but its size remains unexplained.
 
 The bloom rotation (seed to physical) is exactly:
 
@@ -192,8 +175,60 @@ The bloom rotation (seed to physical) is exactly:
         = pi/12 - 2/9  (if 2/9 is exact)
         = 0.03958 rad = 2.268 deg
 
-This is an algebraic number (difference of pi/12 and a rational). The seed phase
+The seed phase
 pi/12 is exact (from 3pi/4 mod 2pi/3); the physical phase 2/9 is empirical.
 
 Whether the closeness of delta mod (2pi/3) to 2/9 (33 ppm, 0.89 sigma) is
 accidental or has a deeper origin remains an open question.
+
+## Cartan angle, seeds and sign choices
+
+The [Yukawa comparison](yukawa_koide.py) uses $y_k=2m_k/v$,
+$v=246.22$ GeV and $\tan\beta=1$. A common rescaling leaves the
+angle unchanged. For signed roots on the cone, expand their diagonal
+matrix on $I,\lambda_3=\mathrm{diag}(1,-1,0)$ and
+$\lambda_8=\mathrm{diag}(1,1,-2)/\sqrt3$. Relative to the identity
+coefficient $\sqrt{y_0}$ the other two coefficients are
+$\sqrt6(\cos\theta,\sin\theta)/2$. The cosine difference is
+$\sqrt3\sin(\pi/3+\delta)$ and the sum of the first two cosines minus
+twice the third is $3\cos(\pi/3+\delta)$. Hence $\theta=\pi/6-\delta$.
+The angle formula persists off the cone but the radius changes.
+
+The [March fits](bloom_delta.py) measure the rotation from $135^\circ$.
+Here $y_0=2M_0/v$. None of these three angles or the seed angle
+$-105^\circ$ is an exact multiple of $30^\circ$ at these inputs.
+
+| Triple | M0 (MeV) | y0 | delta (deg) | Delta_delta (deg) | theta (deg) |
+|--------|----------|-----|-------------|-------------------|-------------|
+| (e, mu, tau) | 313.8409 | 2.5493e-03 | 132.7328 | -2.2672 | -102.7328 |
+| (-s, c, b) | 912.5557 | 7.4125e-03 | 157.2106 | 22.2106 | -127.2106 |
+| (c, b, t) | 29576.4391 | 2.4024e-01 | 123.9330 | -11.0670 | -93.9330 |
+
+The ratio of the two quark rotations is $-2.0069$. Their combination
+$\Delta_{scb}+2\Delta_{cbt}=0.001336$ radians changes by about 0.001
+under a 4% shift of $m_s$. For the preceding pair $(s,c,0)$ the
+reference angle instead is $255^\circ$, giving $-97.789^\circ$.
+The charges $15.100476$ and $30.208537$ have ratio 2.000502 and
+squared ratio 4.002010. See [the seed comparison](v0_doubling.md).
+
+For the [unweighted sum](bloom_bion_potential.py), put $v_0=1$ and
+$z_k=1+\sqrt2\cos(\delta+2\pi k/3)$. Adiabatic signs give
+$\sum s_k|z_k|=\sum z_k=3$ exactly. Frozen positive signs instead give
+$(\sum|z_k|)^2=9$ throughout $[-15,15]$, $[105,135]$ and $[225,255]$
+in degrees modulo 360. The zeros are at $(135,225)$ for $k=0$,
+$(15,105)$ for $k=1$ and $(255,345)$ for $k=2$. In each remaining
+interval precisely one $z_j$ is negative. The square is then
+$(3-2z_j)^2$, with maximum $(1+2\sqrt2)^2\simeq14.657$ at
+$60,180,300$ degrees. The corner at $135^\circ$ has values 9 and
+9.1198 at offsets of $-0.01$ and $+0.01$ radians. The value 13.015
+at $157.21^\circ$ gives a restoring force towards the seed.
+Flipping just the first sign gives
+$(-|z_0|+|z_1|+|z_2|)^2$, which equals $(3-2z_0)^2$ when all roots
+are positive and 9 when only $z_0$ is negative.
+
+The dynamics would have to explain why signs freeze. The proposal
+also needs a reason to retain a charge-three contribution in a setting
+with fractional monopole charge $1/3$. [Issue 30](https://github.com/arivero/physres2/issues/30)
+compares the single-harmonic stationarity condition with the full
+determinant potential. The two tests use different functions of the
+angle. The frozen-sign map alone cannot establish a stable vacuum.

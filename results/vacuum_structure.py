@@ -136,10 +136,7 @@ print()
 
 # The mechanism: tree-level V = |F_X|^2 is flat in X (pseudo-modulus).
 # One-loop CW potential rises monotonically from X=0.
-# The Kahler correction makes V_tree diverge at the pole.
-# Between V_CW(0) and V_tree(pole), V_eff develops a minimum.
-# As shown in pseudomodulus_vev.md, the minimum is pinned at the pole:
-# <X> = sqrt(3) mu  EXACTLY (from the c = -1/12 analysis).
+# See pseudomodulus_cw.md for the corrected metric boundary.
 
 print("Effective potential analysis:")
 print()
@@ -149,9 +146,9 @@ print()
 print("  With Kahler correction (c = -1/12):")
 print("  V_tree = |F_X|^2 / (1 - |X|^2/(3mu^2)) diverges at |X| = sqrt(3) mu.")
 print("  The CW potential contributes a rising term from X = 0.")
-print("  The competition pins the minimum at the Kahler pole:")
+print("  Both rise from the origin. The old pole identification fails.")
 print()
-print("  <X> = sqrt(3) mu    [EXACT, from pole condition]")
+print("  |X| = sqrt(3) mu is the metric boundary.")
 print()
 
 # Numerical illustration
@@ -566,7 +563,7 @@ print()
 print("  (1) Constraint: det M3 = Lambda^6  (from F_X = 0)")
 print("  (2) Seesaw:     M_j = C / mhat_j   (from F_{M_j} = 0)")
 print("  (3) Baryons:    B = Btilde = 0      (from F_B, F_Btilde = 0)")
-print("  (4) Pseudo-mod: <X> = sqrt(3) mu    (from Kahler pole)")
+print("  (4) Pseudo-modulus boundary: |X| = sqrt(3) mu")
 print("  (5) Higgs:      <H_u> = <H_d> = 0   (before EWSB)")
 print("  (6) Yukawa:     F_{H_u} = y_c M_cc, F_{H_d} = y_b M_bb")
 print()
@@ -588,7 +585,7 @@ X_seesaw = -C / Lambda6
 mu_required = abs(X_seesaw) / np.sqrt(3)
 
 # But wait: X has dimensions mass^{-3}, and mu is a mass.
-# The Kahler pole gives <X> = sqrt(3) mu.
+# The following comparison tests the historical pole ansatz.
 # From the superpotential: X = -C/Lambda^6 has dim mass^3 / mass^6 = mass^{-3}
 # So <X> = sqrt(3) mu with [X] = mass^{-3} requires [mu] = mass^{-3}.
 # Actually, in the Kahler potential K = |X|^2 - |X|^4/(12 mu^2),
@@ -745,7 +742,7 @@ print(f"{'M_d = C/m_d':>30} | {M_vev[1]:>20.2f} | {'MeV':>10}")
 print(f"{'M_s = C/m_s':>30} | {M_vev[2]:>20.2f} | {'MeV':>10}")
 print(f"{'X = -C/Lambda^6':>30} | {X_vev:>20.6e} | {'MeV^{-4}':>10}")
 print(f"{'det M / Lambda^6':>30} | {det_M/Lambda6:>20.12f} | {'':>10}")
-print(f"{'<X> = sqrt(3) mu':>30} | {np.sqrt(3)*mu_required:>20.6e} | {'MeV^{-3}':>10}")
+print(f"{'|X_pole| = sqrt(3) mu':>30} | {np.sqrt(3)*mu_required:>20.6e} | {'MeV^{-3}':>10}")
 print(f"{'mu (from pole)':>30} | {mu_required:>20.6e} | {'MeV^{-3}':>10}")
 print(f"{'y_c':>30} | {y_c:>20.6e} | {'':>10}")
 print(f"{'y_b':>30} | {y_b:>20.6e} | {'':>10}")

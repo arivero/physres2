@@ -4,7 +4,7 @@ We consider the O'Raifeartaigh superpotential with three chiral superfields $\Ph
 $$W = f\,\Phi_0 + m\,\Phi_1\Phi_2 + g\,\Phi_0\Phi_1^2$$
 with real positive parameters $f$, $m$, $g$. The dimensionless coupling ratio is $t \equiv gv/m$, where $v = \langle\phi_0\rangle$ is the pseudo-modulus VEV. A second dimensionless parameter $y \equiv gf/m^2$ controls the SUSY-breaking scale relative to the supersymmetric mass.
 
-The SUSY-breaking vacuum has $\phi_1 = 0$, $\phi_0 = v$ (pseudo-modulus), $\phi_2 = 0$ (flat direction set to zero without loss of generality). The nonvanishing $F$-term is $F_0^* = f$, giving vacuum energy $V_0 = |f|^2$.
+The SUSY-breaking vacuum has $\phi_1 = 0$, $\phi_0 = v$ (pseudo-modulus), $\phi_2 = 0$ (fixed by $W_1=m\phi_2$ when $\phi_1=0$). The nonvanishing $F$-term is $F_0^* = f$, giving vacuum energy $V_0 = |f|^2$.
 
 ## Fermion masses
 
@@ -52,9 +52,12 @@ The full spectrum of six real scalars:
 | $\beta_{-}$ | $(1{+}2t^2)-y - \sqrt{(y{-}2t^2)^2+4t^2}$ |
 | $\beta_{+}$ | $(1{+}2t^2)-y + \sqrt{(y{-}2t^2)^2+4t^2}$ |
 
-The pseudo-modulus $\alpha_0 = \mathrm{Re}(\phi_0)$ and R-axion $\beta_0 = \mathrm{Im}(\phi_0)$ are massless at tree level. The former acquires a one-loop Coleman--Weinberg mass; the latter remains massless unless $R$-symmetry is explicitly broken.
-
-The tree-level vacuum is stable (no tachyonic eigenvalue) provided all $M^2 \geq 0$. The most dangerous eigenvalue is $M^2_{I,-}$; the stability bound constrains the allowed range of $y$ for given $t$.
+Both components of $\phi_0$ are flat at tree level. At the
+[one-loop minimum](pseudomodulus_cw.md) $v=0$ the R symmetry is unbroken
+and the two components acquire the same curvature. In units of $m^4$
+the determinants of the two massive blocks are $1\pm2y$, independently
+of $t$. Both blocks are positive for $0\le y<1/2$. One eigenvalue
+vanishes at equality and becomes negative above it.
 
 ## Supertrace
 
@@ -156,73 +159,26 @@ Q(t) & 1/2 & 2{-}\sqrt{2} & 2/3
 
 The energy-balance condition $Q = 2/3$ selects uniquely $t = \sqrt{3}$, equivalently $gv/m = \sqrt{3}$.
 
-## LaTeX-ready tables
+### Splittings at the seed
 
-### Fermion spectrum
+For $t=\sqrt3$, $y=1/4$ the two scalars of $\Phi_0$ and the Goldstino
+remain massless at tree level. The other squared masses in units of $m^2$
+bracket their fermion values.
 
-```latex
-\begin{table}[h]
-\centering
-\begin{tabular}{lccc}
-\toprule
-& $t=0$ & $t=1$ & $t=\sqrt{3}$ \\
-\midrule
-$m_0/m$ & $0$ & $0$ & $0$ \\[2pt]
-$m_{-}/m$ & $1$ & $\sqrt{2}-1$ & $2-\sqrt{3}$ \\[2pt]
-$m_{+}/m$ & $1$ & $\sqrt{2}+1$ & $2+\sqrt{3}$ \\[2pt]
-$m_+m_-/m^2$ & $1$ & $1$ & $1$ \\[2pt]
-$Q$ & $\tfrac{1}{2}$ & $2-\sqrt{2}$ & $\tfrac{2}{3}$ \\
-\bottomrule
-\end{tabular}
-\caption{Fermion masses in the O'Raifeartaigh model at three values of $t = gv/m$.
-The energy-balance parameter $Q = \sqrt{t^2+1}/(\sqrt{t^2+1}+1)$ equals $2/3$
-uniquely at $t = \sqrt{3}$.}
-\end{table}
-```
+| Pair | Imaginary scalar | Weyl fermion | Real scalar |
+|---|---:|---:|---:|
+| Light | 0.037 | 0.072 | 0.104 |
+| Heavy | 13.463 | 13.928 | 14.396 |
 
-### Scalar spectrum
-
-```latex
-\begin{table}[h]
-\centering
-\begin{tabular}{lc}
-\toprule
-Real scalar & $M^2/m^2$ \\
-\midrule
-$\alpha_0$ (pseudo-modulus) & $0$ \\[2pt]
-$\beta_0$ (R-axion) & $0$ \\[2pt]
-$\alpha_{\pm}$ & $(1{+}2t^2) + y \pm \sqrt{(y{+}2t^2)^2 + 4t^2}$ \\[2pt]
-$\beta_{\pm}$ & $(1{+}2t^2) - y \pm \sqrt{(y{-}2t^2)^2 + 4t^2}$ \\
-\bottomrule
-\end{tabular}
-\caption{Tree-level scalar mass-squared spectrum of the O'Raifeartaigh model,
-where $t = gv/m$ and $y = gf/m^2$.}
-\end{table}
-```
-
-### Mass charges at $t = \sqrt{3}$
-
-```latex
-\begin{table}[h]
-\centering
-\begin{tabular}{lccc}
-\toprule
-& $k = 0$ & $k = -$ & $k = +$ \\
-\midrule
-$m_k/m$ & $0$ & $2{-}\sqrt{3}$ & $2{+}\sqrt{3}$ \\[3pt]
-$\mathfrak{z}_k/\sqrt{m}$ & $0$ & $\frac{\sqrt{6}-\sqrt{2}}{2}$
-  & $\frac{\sqrt{6}+\sqrt{2}}{2}$ \\[5pt]
-$z_k/\sqrt{m}$ & $-\frac{\sqrt{6}}{3}$ & $\frac{\sqrt{6}-3\sqrt{2}}{6}$
-  & $\frac{\sqrt{6}+3\sqrt{2}}{6}$ \\[5pt]
-$z_k^2/m$ & $\frac{2}{3}$ & $\frac{2-\sqrt{3}}{3}$
-  & $\frac{2+\sqrt{3}}{3}$ \\
-\bottomrule
-\end{tabular}
-\caption{Mass charges and deviations at $t = \sqrt{3}$. The mean $\bar{z} = \sqrt{6}/3$
-satisfies $\bar{z}^2 = \langle z_k^2\rangle = 2/3$, equivalent to the energy-balance
-condition $Q = 2/3$.}
-\end{table}
-```
+Expanding $7+s y\pm\sqrt{48+12s y+y^2}$ gives
+$7\pm4\sqrt3+s(1\pm\sqrt3/2)y+O(y^2)$, with $s=+1$ for the real
+field and $-1$ for the imaginary one. The inner sign is positive for
+the heavy pair. Equivalently, the diagonal perturbation $2s y$
+is weighted by the squared first component $(1\pm\sqrt3/2)/2$.
+The two first-order shifts within each pair cancel. The
+[original typeset table](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/oraifeartaigh_spectrum.tex#L62-L104)
+and [standalone table fragments](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/or_full_spectrum.md#L159-L225)
+are available in the March revision.
 
 ## Computational verification
 

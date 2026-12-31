@@ -112,7 +112,7 @@ W = Tr(m M) + X(det M - BB-bar - Lambda^6)
 For diagonal M with B = B-bar = 0:
   F_i = dW/dM_i = m_i + X * (det M) * (M^{-1})_ii
 
-At the SUSY vacuum: F_i = 0 => M_i^{vac} = Lambda^2 / m_i (Seiberg seesaw)
+At the SUSY vacuum: F_i = 0 => M_i^{vac} = C / m_i, C^3 = Lambda^6 m_1 m_2 m_3 (Seiberg seesaw)
 
 ### Bion-modified scalar potential
 
@@ -375,7 +375,8 @@ The diagonal terms s_k^2 M_k = M_k are monopole--antimonopole self-pairs.
 
 6. **Cross-bion coupling**: Bions with one monopole from the seed sector and one
    from the bloom sector generate a cross-coupling lambda_3 * Re(S_seed * S_bloom*).
-   The bion amplitude calculation gives lambda_3 = -4*lambda_2.
+   Doubling imposes lambda_3 = -4*lambda_2 in this convention.
+   No bion amplitude fixing this ratio is calculated here.
 
 7. **Minimum**: The effective potential becomes
    V_eff = const + lambda_2 * |S_bloom - 2*S_seed|^2
@@ -442,3 +443,42 @@ The v_0-doubling relation (from minimizing V_eff):
   m_b / m_c = 3.2890
   m_b / m_s = 44.7222
 
+## What an unsigned monopole term can select
+
+For real positive $m_i$ and $A\ne0$, stationarity of
+$A(\sum_j\sqrt{m_j})^2+B\sum_jm_j$ requires
+$A\sum_j\sqrt{m_j}/\sqrt{m_i}+B=0$ for every $i$.
+Subtracting the equations forces equal masses. Unequal masses
+require more structure. For the cross term written above as
+$\lambda_3\operatorname{Re}(S_s S_a^*)$, doubling takes
+$\lambda_3=-4\lambda_2$. With the product plus its conjugate the
+same coefficient is $-2\lambda_2$.
+
+The [suppression table](../calculations/monopole_kahler.py) uses
+$S_0=8\pi^2/g^2$ and $g^2=4\pi\alpha_s$. The entries are the formal
+weights at the indicated couplings. They do not establish semiclassical
+control at strong coupling.
+
+```text
+alpha_s |      g^2 |    S_0/3 |    exp(-S_0/3) |   exp(-2S_0/3)
+  -------- | -------- | -------- | -------------- | --------------
+       0.3 |    3.770 |   6.9813 |   9.290788e-04 |   8.631874e-07
+       0.5 |    6.283 |   4.1888 |   1.516462e-02 |   2.299657e-04
+       1.0 |   12.566 |   2.0944 |   1.231447e-01 |   1.516462e-02
+       2.0 |   25.133 |   1.0472 |   3.509198e-01 |   1.231447e-01
+       3.0 |   37.699 |   0.6981 |   4.975139e-01 |   2.475201e-01
+       5.0 |   62.832 |   0.4189 |   6.577838e-01 |   4.326795e-01
+```
+
+A separate [proposal for three diagonal entries](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/monopole_v0.md#L18-L30)
+combines a linear source, a square-root sum and a determinant term,
+
+$$
+ V=\sum_k\left|-h\mu^2+\frac{\eta}{2\sqrt{M_k}}
+       +\frac{3\kappa(M_1M_2M_3)^3}{\Lambda^{18}M_k}\right|^2 .
+$$
+
+This formal expression presupposes a consistent field normalization,
+dimensionful coefficients and the assignment of one flavour to each
+monopole. Integrating out a fourth flavour, matching the three-flavour
+constraint, and finding a stationary point remain to be done.
