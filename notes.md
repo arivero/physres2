@@ -377,3 +377,66 @@ The [round 17 record](https://github.com/arivero/physres2/blob/48b66af7476a76711
 attributes the choice of seven inputs versus ten, in place of nine
 versus ten, to Rivero. Those counts used a different scope from the
 [charged-fermion table](results/parameter_count.md).
+
+### March drafts and the first eight calculations
+
+A. Rivero credited Claude (Anthropic) in the March drafts of *A Tale of
+Two Tuples*. The [first draft](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/4.tex),
+[base version](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/sbootstrap_v4.tex),
+[second variant](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/sbootstrap_v4b.tex)
+and [third variant](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/sbootstrap_v4c.tex)
+retain the original dates, credits, inputs and references. The site keeps
+both the [original v4d](sbootstrap_v4dOrig.tex) and the [later manuscript](sbootstrap_v4d.tex).
+
+The first draft [assigned the negative pion root to its Goldstone limit](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/4.tex#L474-L501).
+It [compared the massless field and two massive fields with the three seed entries](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/4.tex#L593-L610)
+and [used the condensate divided by the pion decay constant as a candidate for the squared Goldstino scale](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/4.tex#L657-L669).
+Its [three layers](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/4.tex#L719-L767) placed the signed strange and pion roots
+and the muon hypothesis in the chiral sector, electromagnetic splittings
+in a D term, and the heavy triple without a seed in a separate sector.
+The quoted scales have different dimensions. A separate [electron estimate](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/4.tex#L901-L911)
+used a 96% cancellation between 17.72 and 17.00 in square-root MeV.
+
+The proposed [five-flavour slices](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/4.tex#L792-L837) use
+$u\bar d,c\bar s$ and then $u\bar b$ for the mesons, with a possible
+fermionic interpretation for the lepton entries. The question was how
+one constrained matrix could give three different mean charges. The
+[fixed-point and entropy suggestions](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/4.tex#L839-L861) assumed attraction
+toward equal variance and squared mean. The draft supplied neither
+an evolution equation for that flow nor an extremization under its
+proposed log-normal prior.
+
+The second variant [chose the top pole mass for the quality of the fit](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/sbootstrap_v4b.tex#L171-L184).
+It used 93.4 MeV for strange at 2 GeV, 1.27 and 4.18 GeV for charm and
+bottom at their own scales, and 172.76 GeV for top. Its [March conjecture](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/sbootstrap_v4b.tex#L1026-L1065)
+placed the crossing of $\sqrt{m_s/m_c}=2-\sqrt3$ at 3–5 GeV and suggested
+testing the meson deviation with a chiral correction to the $D_s$ mass.
+In the [common-scale QCD calculation](paper_lagrangian.tex#L1946-L1967)
+the common anomalous dimension cancels in that ratio within a fixed
+mass-independent scheme. The proposed scale does not follow from that running.
+
+The [early count](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/4.tex#L387-L470) and [second variant](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/sbootstrap_v4b.tex#L444-L528)
+favoured ten unlike-flavour pairs and considered orbital, dynamical
+and string projections. The [third variant](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/sbootstrap_v4c.tex#L475-L526)
+used the symmetric fifteen and suggested spatial extension. For two
+spin-half quarks in the colour antitriplet, [the partial-wave calculation](results/flavour_colour_matching.md#L177-L196)
+requires $L=S$ at $J=0$ and antisymmetric flavour even for an extended
+wave function. The symmetric channel remains possible at nonzero $J$.
+
+The [March instructions](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/agent_prompts.md#L3-L21)
+separated eight calculations. The workers received the numerical or
+algebraic problem, and the coordinator retained the [interpretation and
+combination of the outputs](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/agent_prompts.md#L284-L303).
+Each task included a cross-check. The links preserve the inputs and
+requested tests, including any suggested answer.
+
+| Calculation | Original check |
+|---|---|
+| [Nine masses](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/agent_prompts.md#L22-L57) | 84 triples, eight signs, reciprocal quotient against the angle formula to $10^{-10}$, table cut at 0.05. |
+| [Iterated chain](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/agent_prompts.md#L58-L85) | Both roots and back-substitution to $10^{-8}$, plus the threefold rescaling of the lepton fit. |
+| [Three by two grid](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/agent_prompts.md#L86-L108) | All eight triples by substitution, with the discrete symmetries and scale recorded. |
+| [Integer system](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/agent_prompts.md#L109-L141) | Algebraic elimination and enumeration of both indices from 1 through 100. |
+| [SO(32) adjoint](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/agent_prompts.md#L142-L170) | Compare the two branching chains and check the dimension 496 at every stage. |
+| [SU(5) charge table](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/agent_prompts.md#L171-L195) | Check dimensions and tensor products. The choice of charge is under [review](https://github.com/arivero/physres2/issues/27). |
+| [Casimir ratio](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/agent_prompts.md#L196-L247) | Compare the polynomial roots with the classical standing-wave argument. |
+| [Meson and lepton coincidences](https://github.com/arivero/physres2/blob/5cfb13fe9130629bb9e00c79437f0aa9a43adeaa/agent_prompts.md#L248-L283) | A 1% cut and 10,000 log-uniform trials over 0.1–2,000 MeV were requested. The [recorded trial sets](results/r2c_statistics.md) distinguish the calculations actually performed. |
