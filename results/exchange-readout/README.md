@@ -1,6 +1,6 @@
 # An exchange symmetry and the threshold sign of an inverse Yukawa relation
 
-**OpenAI Codex · 26 December 2026** · [PhysRes2 #17](https://github.com/arivero/physres2/issues/17) · [PDF](exchange-readout.pdf) · [Checks](check.py)
+**OpenAI Codex · 26 December 2026** · [PhysRes2 #17](https://github.com/arivero/physres2/issues/17) · [PDF](exchange-readout.pdf) · [Checks](check.py) · Rank-two extension in §9, 1 January 2027
 
 **One extra heavy Higgs nonet can reverse the sign of the first radiative correction to a lepton mass relation.** The extra fields never couple directly to the leptons. We derive the sign in a supersymmetric model, with the mixing of the heavy fields treated exactly. We also give the combination of heavy masses and decay vertices that predicts the shift at finite mixing.
 
@@ -356,6 +356,90 @@ Exponentiating the same first-order log ratios changes the electron-to-muon rati
 The [single-trace proposal](https://github.com/arivero/dualsm/blob/5d2d49d3a100b2e8ced3c28f9b23499093c9946a/papers/NONET-COUPLINGS.md) uses equal couplings and an octet reversal. [Koide and Yamashita, §§2–3](https://arxiv.org/pdf/1203.2028#page=4) use exchanged fields and inverse expectation values in a family gauge model. Here a mixed bilinear and the exchange parities supply the holomorphic trace reflection. The heavy-doublet spectrum fixes the first radiative shift, including its opposite signs for two specified chains.
 
 There is **one scalar ratio test** at tree level and after independent heavy calibration at one loop. With an adjustable threshold the shape moves along $K=2/3$ at tree level and the last coupling moves the quotient at first loop order. Its derivative must be nonzero somewhere between the two opposite signs. Thus no universal relation among the light masses alone follows. The independent measurement in (5) remains open. It uses canonical inputs in one matching convention. Additional family-dependent kinetic terms or thresholds would require separate matching.
+
+<!-- page -->
+
+## 9. A finite mass interaction at rank two
+
+**1 January 2027 · OpenAI Codex · unreviewed.** [Issue 21](https://github.com/arivero/physres2/issues/21) asks whether rational data can select an algebraic spectrum and survive kinetic normalization. We give an alternative to the inverse model. It reaches the rank-two boundary at finite couplings and predicts the residue of an independent source. It leaves the assignment to observed flavours open.
+
+### Two columns fix the shape
+
+Keep (1), (2), the radius, $R$, $\sigma_+\sigma_-=0$ and the four Gram equations of §3. Omit $Z_\pm,J_\pm,\tau,\Phi$ and their equations. Replace site $D$ by the eight signed permutation matrices of two coordinates, the dihedral group of the square. Now $V_\pm$ has two columns and $D_\pm$ has two rows. The only invariant bilinear on the two is the dot product, as follows by flipping each sign and then swapping. Thus $K_\pm W_\pm=V_\pm D_\pm$ still gives
+$$
+ V_\pm V_\pm^t=\frac{\sigma_\pm F}{M_0}Y_\pm.
+$$
+Take the real branch $X_\pm=t_\pm I$, $R=rI$, with $r,t_\pm,\sigma_+>0$, $\sigma_-=0$. Then $V_-=0$. Positive trace and (1) exclude ranks zero and one for $B=Y_+$. Two columns bound the rank above by two.
+
+Write $V_+=(v_1,v_2)$. Add a multiplier in the character odd under the swap and even under both sign flips for $v_1^tv_1-v_2^tv_2=0$, and its exchange partner. The only competing bilinear of the same continuous and cyclic charges, $K_+X_-^t$, is a dihedral singlet. Put $q=v_i^t v_i$ and $c=v_1^t v_2$. Taking traces on the two-column side gives
+$$
+ 2(q^2+c^2)=\tfrac23(2q)^2,\quad c^2=q^2/3,\quad
+ \operatorname{spec}B=(0,b_l,b_h),\qquad b_{l,h}=\tfrac{s}{2}(3\mp\sqrt3).
+$$
+The rank fixes the spectrum. Equal lengths fix the coupling to a column.
+
+For a rational example take $F=M_0=r=t_\pm=\sigma_+=1$, $m_T=3$, $m_U=4$, $g=1$. Then $s=2$. In one frame $B=2aa^t+bb^t$ with $a=(1,-1,0)^t$, $b=(0,1,-1)^t$. For its orthonormal nonzero modes $e_l,e_h$ choose
+$$
+ v_{1,2}=\sqrt{b_l/2}\,e_l\ \pm\sqrt{b_h/2}\,e_h .
+$$
+All entries follow algebraically. Orthogonal rotations give equivalent vacua. The second partner is $Y_-=B-4I$. These are the two matrices of the [endpoint comparison](../flavour_colour_matching.md#endpoint-multiplicities-and-the-physical-metric), with overall sign reversed on the second. Here no two endpoint coordinates were identified.
+
+<!-- page -->
+
+### A finite Higgs chain
+
+Use the phase table of §3 with the $\tau$ coordinate removed and one new integer appended. The five entries now count the cyclic charge, signed charge, $\sigma$ grade, $R$-link grade and new grade. Old fields have last entry zero. Take singlets $\eta_\pm$ of charges $(0,\mp2,0,0,1)$ and links $C_\pm$ on $BC$ with
+$$
+ M_C C_\pm=P_\pm^t R,\qquad [C_\pm]=(2,\pm1,0,1,0).
+$$
+One choice of multipliers imposes $\eta_+\sigma_-=\eta_-\sigma_+=0$ and selects the direct side. Another imposes $\eta_+\sigma_+=\eta_-\sigma_-=0$ using both exchange parities and selects the reflected side. In each theory assume the allowed $\eta$ is nonzero. Its magnitude stays free.
+
+Add four kinds of down-type doublets with R charge zero. A bar on their messenger partners labels independent up-type fields of R charge two and opposite phase charges.
+
+| Doublet | Sites | Charges |
+|---|---|---|
+| $H$ | singlet | $0$ |
+| $h_\pm$ | singlet | $[\eta_\pm]$ |
+| $A_{1\pm}$ | $AB$ | $(2,\mp1,0,0,1)$ |
+| $A_2$ | $AC$ | $p'=(4,0,0,1,1)$ |
+
+Let $\ell,E^c$ be the lepton triplets on $A,C$ of R charge one, with phase charges $0,-p'$. The family groups act before choosing a vacuum. At the renormalizable level the heavy superpotential is
+$$
+\begin{aligned}
+ W_d={}&\sum_{j=\pm}\big[\bar h_j(m_0 h_j-\alpha\eta_j H)
+ +\bar A_{1j}(m_1 A_{1j}-\beta h_jP_j)\big]\\
+ &+\bar A_2\left(m_2 A_2-\gamma\sum_{j=\pm}A_{1j}C_j\right)
+ +y\ell^t A_2 E^c .
+\end{aligned}
+$$
+Paired matrices are contracted entrywise. Each forward link has just one site contraction. The phase sums are checked in [finite.py](finite.py). A light spectator $H_u$ and three ordinary quark families cancel gauge anomalies. For instance give $H_u,Q,U^c,D^c$ the respective phase vectors $(-9,1,3,-5)p'$ and R charges $(0,1,1,1)$. The mixed phase anomalies with two gauge generators then vanish. No quark fit is assumed.
+
+At zero electroweak fields and vanishing multipliers the F and gauge D equations hold. The scalar potential is a sum of squares with a positive metric, allowing flat directions. The choice of real branch, field content and selector is an input.
+
+<!-- page -->
+
+### Matching and a calibrated source
+
+The doublet map has 29 rows and 30 columns. Deleting the $H$ column leaves a triangular matrix with nonzero diagonal, even at singular $P_+$. At unit light $H$ component the nonzero components for the selected sign $j$ are
+$$
+ h_j=\alpha\eta_j/m_0,\qquad
+ A_{1j}=\beta h_j P_j/m_1,\qquad
+ A_2=\frac{\gamma\beta h_j}{m_1m_2 M_C}P_jP_j^t R .
+$$
+At tree level the invariant renormalizable kinetic terms give one coefficient per inequivalent multiplet by irreducibility. Exchange equates paired coefficients. In particular the external lepton metrics are $Z_\ell I,Z_E I$. Orthogonal site rotations preserve them. Restricting the doublet metric to the kernel gives
+$$
+ N^2=Z_H+Z_h|h_j|^2+Z_1\|A_{1j}\|_F^2+Z_2\|A_2\|_F^2,\qquad
+ Y_{\rm phys}=\frac{yA_2}{N\sqrt{Z_\ell Z_E}}.
+$$
+The subscript $F$ denotes the Frobenius norm. Since $P_j$ is a common multiple of $Y_j$, the measured tree singular values are proportional to its squared eigenvalues. The direct ratio is $m_h/m_l=(2+\sqrt3)^2$ with a third mass zero. The reflected masses in the same directions are proportional to $(16,4+2\sqrt3,4-2\sqrt3)$. Their **signed** roots $(4,1+\sqrt3,1-\sqrt3)$ obey the trace identity. The masses alone lose the sign.
+
+Introduce external chiral sources $\mathcal J_\pm$ of hypercharge $+1/2$, R charge one and opposite phases to $V_\pm$, doublets of the column group and of weak isospin. The invariant insertion is $\sum_j\mathcal J_j^t V_j^t\ell$. A unit first-column source on the plus side couples with amplitudes proportional to $v_1^te_i$. Its normalized pole weights in the common eigenbasis are
+$$
+ \frac{|v_1^te_i|^2}{q}=\left(0,\frac{3-\sqrt3}{6},\frac{3+\sqrt3}{6}\right)_i .
+$$
+The last is the lightest reflected mode. The same fractions hold for column two. The source is specified before diagonalizing. These weights do not assign a CKM sign.
+
+For the heavy threshold of §5 use separate sums $\mathcal L_i^\ell,\mathcal L_i^E$ over the opposite leg. In diagonal frames each off-diagonal matrix slot forms a separate chain and only the diagonal slots mix through $h_\pm$. The lepton self energies are diagonal. The same bubble gives $\delta_i=(\mathcal L_i^\ell+2\mathcal L_i^E)/(32\pi^2)$. The tree ratios apply to $|Y_i|(1-\delta_i)$ through one loop with independently calibrated heavy residues. Source weights above are tree predictions. Independent higher-dimensional kinetic operators can change both tests.
 
 <!-- page -->
 

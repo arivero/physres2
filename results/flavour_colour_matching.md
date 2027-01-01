@@ -74,6 +74,29 @@ $$
 $$
 The reference $m_*$ cancels. Using $\alpha(0)^{-1}=137.036$ and pole inputs $(0.51099895,105.6583755,1776.93)$ MeV gives $+0.00115$ at this order. Once all three leptons are active in a common mass-independent pure-QED scheme, their common anomalous dimension drops out of $Q$. Assigning a difference between two tabulations to running from $m_\tau$ to $M_Z$ needs their matching, thresholds and other interactions. [Sumino, one-loop pole-mass logarithm](https://arxiv.org/abs/0812.2103)
 
+## Rational amplitudes and integral matrices
+
+The following classification and witnesses are due to Dot in [issue 21](https://github.com/arivero/physres2/issues/21). Let $S=\sum q_i\ne0$, $Q=\sum q_i^2/S^2$ for three real signed amplitudes. Take $x=(q_1-q_2)/S$, $y=(q_1+q_2-2q_3)/S$. Then
+$$
+ 6Q-2=y^2+3x^2,\qquad
+ (q_1,q_2,q_3)/S=((2+y+3x)/6,(2+y-3x)/6,(1-y)/3).
+$$
+For rational $Q>1/3$ rational amplitudes exist exactly when every prime $p\equiv2\bmod3$ has even valuation in $6Q-2$, counting denominators. Indeed this quadratic is the norm of $y+x\sqrt{-3}$. In the Euclidean Eisenstein ring inert primes occur to even order in a norm, split primes are norms of prime elements and $3$ is a norm. Even inert powers are norms of rationals. Products and inverses give sufficiency. At $Q=1/3$ all amplitudes coincide. Smaller values are impossible. Strict positivity requires also $Q<1$. This suffices since the positive arc is nonempty by continuity from equal amplitudes towards a vertex, and lines of rational slope through one rational point yield a dense set on the conic.
+
+In particular $Q=2/3$ would require the inert norm factor 2 to odd order. Alternatively clear denominators in $3\sum q_i^2=2S^2$. The sum $S$ is even, so the three squares sum to zero modulo four and all three are even, giving descent. For $\sum a_i=0,\ \sum a_i^2=nz^2$ this singles out three among $n\ge2$. Use $(1,-1)$ at $z=1$ and $(3,1,0,-1,-3)$ at $z=2$, then append cancelling pairs $(z,-z)$. The arithmetic does not select a physical generation count.
+
+**Mass ratios.** Suppose a common rescaling makes $m_i=q_i^2$ rational and $1/3\le Q<1$ is rational. Write $A=\sum m_i$ and $c=(Q^{-1}-1)A/2=\sum_{i<j}q_iq_j>0$. Squaring $c-q_1q_2=q_3(q_1+q_2)$ gives
+$$
+ 2(c+m_3)q_1q_2=c^2+m_1m_2-m_3(m_1+m_2).
+$$
+The coefficient is positive. Cycling and dividing by a nonzero $m_j$ gives rational amplitude ratios. The converse follows by squaring rational amplitudes. Thus the same criterion applies in this range, excluding exact direct and inverse Koide for three positive rational mass ratios.
+
+**Integral couplings.** A positive symmetric integer amplitude matrix can still have algebraic eigenvalues. The matrix
+$$
+ M=\begin{pmatrix}2&1&2\\1&5&4\\2&4&5\end{pmatrix}
+$$
+has leading minors $2,9,9$, trace 12, squared trace norm 96 and irreducible characteristic polynomial $t^3-12t^2+24t-9$ by the rational root test. Its trace is minimal in the positive definite symmetric integer class. The trace identity implies divisibility by three, and $\operatorname{tr}M^2\equiv\operatorname{tr}M\bmod2$ forces even trace. At trace six the diagonal partitions $(2,2,2),(1,2,3),(1,1,4)$ require the three off-diagonal squares to sum to $6,5,3$ respectively. In the first and last a principal minor vanishes. In the middle the magnitudes are $2,1,0$. Only the $(2,3)$ diagonal pair can take the 2, leaving determinant zero or negative. This is a witness for the trace, with no mass fit or scale choice.
+
 ## Endpoint multiplicities and the physical metric
 
 A rank-two Gram amplitude on the Koide cone fixes the **reflected mass ratios**. Those ratios alone leave the row multiplicities and the current couplings undetermined. This test extends [the integral matrix question](https://github.com/arivero/physres2/issues/21). Work in units of one common amplitude and assume masses proportional to squared eigenvalues.
@@ -127,7 +150,7 @@ The [exchange equations (1)–(3)](exchange-readout/README.md#2-a-holomorphic-re
 $$
  2+2\sqrt2\cos(\theta+2\pi k/3),\qquad k=0,1,2,\qquad 0<\theta<\pi/12 .
 $$
-Their sum of squares is 24. They approach the spectrum of $L$ at $\theta=\pi/12$, precisely where the inverse fails. The signed reflection therefore needs a separate mass coupling.
+Their sum of squares is 24. They approach the spectrum of $L$ at $\theta=\pi/12$, precisely where the inverse fails. The signed reflection therefore needs a separate mass coupling. The [finite two-column alternative](exchange-readout/README.md#9-a-finite-mass-interaction-at-rank-two) supplies it and predicts a source overlap. Its two field columns have no assumed identification with quark edges.
 
 For the proposed rows with $G=W=I$,
 $$

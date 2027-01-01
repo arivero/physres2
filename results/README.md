@@ -18,7 +18,7 @@ unless a later comparison says otherwise.
 | Which pair defines the seed? | [Charge doubling](v0_doubling.md), [Cartan rotation and sign choices](bloom_dynamics.md), [determinant harmonics](cos9delta_derivation.md). The [angular fit](https://github.com/arivero/physres2/issues/30) needs an independent source. |
 | What do the numerical comparisons establish? | [Audit of the March numbers](numerical_audit.md), [Casimir equation and 582 cases](casimir_analysis.md), [cone and Casimir comparison](#closed-routes). Two quartics also meet the one-percent cut. |
 | Can a symmetry protect the relation? | [Sextic potential](sextic-nonet/README.md), [exchange symmetry and threshold sign](exchange-readout/README.md), [scalar frame and weak-current moment](null-frame/README.md), [spectral resolution](null-frame/spectral-resolution.md). |
-| What distinguishes equal reflected spectra? | [Integer root counts, kinetic normalization and light-mode weight](flavour_colour_matching.md#endpoint-multiplicities-and-the-physical-metric), [charged-current interference after removing the CKM phase](flavour_colour_matching.md#closing-the-charged-current-rectangle). The microscopic matching is open in [#21](https://github.com/arivero/physres2/issues/21). |
+| What distinguishes equal reflected spectra? | [Integer root counts, kinetic normalization and light-mode weight](flavour_colour_matching.md#endpoint-multiplicities-and-the-physical-metric), [charged-current interference after removing the CKM phase](flavour_colour_matching.md#closing-the-charged-current-rectangle). The [two-column interaction](exchange-readout/README.md#9-a-finite-mass-interaction-at-rank-two) fixes a source in its own frame. Quark assignments remain open. |
 | Which shifts preserve the spectrum? | [Soft breaking and signed exceptions](koide-review/README.md), [rank-two baryonic vacuum](nonet_baryon_branch.md), [local operators in a fold](fold-response/paper.md). |
 | Which assumptions came from the original proposal? | [Unfolding input](unfolding_input.md), [coordination notes](../coordination2.md), [March authorship and decisions](../notes.md#origin-of-the-march-sections). |
 
@@ -92,7 +92,7 @@ open. Earlier notes can contain inconsistent numbers or conventions.
 
 | Issue | What to check | Files retained for that comparison |
 |---|---|---|
-| [#25](https://github.com/arivero/physres2/issues/25) | Match anomaly mediation across confinement | [Soft spectrum](amsb_spectrum.md) |
+| [#25](https://github.com/arivero/physres2/issues/25) | Determine the confined kinetic metric at finite breaking. The [ultraviolet sign and small-breaking branch](https://github.com/arivero/physres2/issues/25#issuecomment-8269106251) constrain the continuation. | [Soft spectrum](amsb_spectrum.md), historical sign under review |
 
 The [historical PDF transcriptions](pdf_scan_round16.md) have no tracked
 copies of the three source articles. Preserve them until the equations
@@ -100,6 +100,7 @@ can be checked.
 
 ### Resolved checks
 
+* [#21](https://github.com/arivero/physres2/issues/21) · [Rational quotients and integral couplings](flavour_colour_matching.md#rational-amplitudes-and-integral-matrices), [finite tree matching and source weights](exchange-readout/README.md#9-a-finite-mass-interaction-at-rank-two), [charge and kinetic checks](exchange-readout/finite.py).
 * [#23](https://github.com/arivero/physres2/issues/23) · [Six-doublet construction and charged messenger test](lepton_lagrangian.md), [symbolic checks](../calculations/lepton_seed.py), [spectrum](su2_oraif_spectrum.tex), [other rank](sp2_vacuum.md), [scales](lepton_sector.md) and [alternatives](lepton_alternatives.md).
 * [#24](https://github.com/arivero/physres2/issues/24) · [Three-pair scan](kahler_leptons.md) and [full neutral block](lepton_yukawa.md). The trial reaches 2/3 but its middle mass stays below 3.133 MeV.
 * [#26](https://github.com/arivero/physres2/issues/26) · [Reference masses and electron anomaly](mesino_phenomenology.md), [reproduction](../calculations/mesino_matching.py), [two-leg exponents](mesino_anomdim.md). The [alternate metric](particle_spectrum.md) and [projected example](particle_spectrum_opus.md) remain available. The [single-Yukawa scan](sqcd_yukawa_spectrum.md) still needs a stable diagonalization.
