@@ -1,96 +1,76 @@
-# Comprehensive Koide Scan: 30 Particles, All Signs
+# Thirty masses, one rank per unordered triple
 
-## Setup
+**1 January 2027 · [Issue 32](https://github.com/arivero/physres2/issues/32).**
+The [original table](https://github.com/arivero/physres2/blob/83912b404eca204372334e467683e69d8f405ea0/results/meson_koide_scan.md)
+mixed signed-row ranks with collapsed counts. Use
+$K=\sum m_i/(\sum s_i\sqrt{m_i})^2$ and score $|K/(2/3)-1|$.
+A simultaneous sign flip preserves $K$. With one sign fixed there
+are four choices per unordered triple. Rank only the smallest error
+for each of the 4,060 triples, using the unrounded scores.
 
-**30 particles**: 9 fundamental fermions (e, μ, τ, u, d, s, c, b, t), 4 EW bosons/scales (W, Z, H, v_EW), f_π, and 16 mesons (π, K, η, η', D, D_s, η_c, B, B_s, B_c, η_b, ρ, ω, φ, J/ψ, Υ).
+## Ranking audit
 
-**All 8 sign combinations** tested per triple (flipping signs on √m_k independently). C(30,3) = 4060 unique triples × ~7 sign combos = ~28400 valid entries.
+| Inputs | e, μ, τ | c, b, t | −s, c, b | τ, v, Bc | Below 0.1% | Below 0.5% | Below 1% |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Original March | 1 | 77 | 213 | 2 | 21 | 96 | 178 |
+| Only ηb changed to 9398.7 | 1 | 80 | 214 | 4 | 22 | 95 | 177 |
+| 2026 mass comparison | 1 | 76 | 203 | 4 | 21 | 94 | 178 |
 
-**Formula**: Q = (m₁ + m₂ + m₃) / (±√m₁ ± √m₂ ± √m₃)²
+The [reproducer](../calculations/koide_30.py) records all thirty
+original numerical inputs in MeV. They reproduce the first twenty
+March rows below and the historical indices **113 and 324** when
+one skips only the all-negative sign pattern, sorts all 28,420
+remaining signed rows by error, quotient and label and looks up the
+two particular signed labels. Those positions are not ranks out of
+4,060. Retaining the best sign per triple gives 77 and 213.
+The provisional rank 75 does not reproduce this input list.
 
----
+The original list assigned 9460.40 MeV to ηb and 9460.30 to Υ.
+The second row changes only the former. The third uses the
+[2026 summary](https://github.com/arivero/pdghist/blob/74a18eb4108a5e7d4f0450538e1e0e105266d8b3/data/2026/summary.yaml)
+and [meson table](https://github.com/arivero/pdghist/blob/74a18eb4108a5e7d4f0450538e1e0e105266d8b3/data/2026/masses.yaml),
+retaining the March comparison scales $f_\pi=92$ MeV and
+$v=246220$ MeV. Quark reference scales remain mixed. These ranks
+describe the declared pool only. A meson can share constituents
+with other entries and signed quotients can exceed one. The old
+uniform-score argument for a 12% chance probability is withdrawn.
 
-## Top 20 Unique Triples (Best Sign Per Triple)
+## March top twenty
 
-| Rank | Triple | Q | % dev from 2/3 | Type |
-|------|--------|---|----------------|------|
-| 1 | **(+e, +μ, +τ)** | **0.66665909** | **0.0011%** | **FUND** |
-| 2 | (+τ, +v_EW, +B_c) | 0.66669171 | 0.0038% | MES+ |
-| 3 | (+d, −W, −B_c) | 0.66656233 | 0.016% | MES+ |
-| 4 | (+f_π, −D, −η_b) | 0.66647256 | 0.029% | MES+ |
-| 5 | (+f_π, −D, −Υ) | 0.66647196 | 0.029% | MES+ |
-| 6 | (+b, +Z, +π) | 0.66687249 | 0.031% | MES+ |
-| 7 | (+b, +v_EW, +J/ψ) | 0.66695229 | 0.043% | MES+ |
-| 8 | (+H, +η', +J/ψ) | 0.66636684 | 0.045% | MES+ |
-| 9 | (+u, −η, −B_c) | 0.66704219 | 0.056% | MES+ |
-| 10 | (+e, −s, −φ) | 0.66626933 | 0.060% | MES+ |
-| 11 | (+s, +f_π, +B_c) | 0.66625000 | 0.063% | MES+ |
-| 12 | (+H, +η_c, +φ) | 0.66623920 | 0.064% | MES+ |
-| 13 | (+d, +W, +B) | 0.66713576 | 0.070% | MES+ |
-| 14 | (+u, −H, −Υ) | 0.66613120 | 0.080% | MES+ |
-| 15 | (+u, −H, −η_b) | 0.66613017 | 0.081% | MES+ |
-| 16 | (+μ, +t, +Υ) | 0.66609196 | 0.086% | MES+ |
-| 17 | (+μ, +t, +η_b) | 0.66609102 | 0.086% | MES+ |
-| 18 | (+e, −K, −B_c) | 0.66728152 | 0.092% | MES+ |
-| 19 | (+s, −D, −Υ) | 0.66729463 | 0.094% | MES+ |
-| 20 | (+s, −D, −η_b) | 0.66729523 | 0.094% | MES+ |
+The signs correspond to the convention with the first root positive.
+The last column is a percentage.
 
----
+| Rank | Triple | K | Error (%) |
+|---:|---|---:|---:|
+| 1 | +e,+mu,+tau | 0.66665909 | 0.0011 |
+| 2 | +tau,+vEW,+Bc | 0.66669171 | 0.0038 |
+| 3 | +d,-W,-Bc | 0.66656233 | 0.0157 |
+| 4 | +fpi,-D,-etab | 0.66647256 | 0.0291 |
+| 5 | +fpi,-D,-Ups | 0.66647196 | 0.0292 |
+| 6 | +b,+Z,+pi | 0.66687249 | 0.0309 |
+| 7 | +b,+vEW,+Jpsi | 0.66695229 | 0.0428 |
+| 8 | +H,+etap,+Jpsi | 0.66636684 | 0.0450 |
+| 9 | +u,-eta,-Bc | 0.66704219 | 0.0563 |
+| 10 | +e,-s,-phi | 0.66626933 | 0.0596 |
+| 11 | +s,+fpi,+Bc | 0.66625000 | 0.0625 |
+| 12 | +H,+etac,+phi | 0.66623920 | 0.0641 |
+| 13 | +d,+W,+B | 0.66713576 | 0.0704 |
+| 14 | +u,-H,-Ups | 0.66613120 | 0.0803 |
+| 15 | +u,-H,-etab | 0.66613017 | 0.0805 |
+| 16 | +mu,+t,+Ups | 0.66609196 | 0.0862 |
+| 17 | +mu,+t,+etab | 0.66609102 | 0.0863 |
+| 18 | +e,-K,-Bc | 0.66728152 | 0.0922 |
+| 19 | +s,-D,-Ups | 0.66729463 | 0.0942 |
+| 20 | +s,-D,-etab | 0.66729523 | 0.0943 |
 
-## Known Koide Triples — Ranking in Full Pool
+## Separate pseudoscalar test
 
-| Triple | Q | % dev | Rank (of 4060) |
-|--------|---|-------|----------------|
-| **(e, μ, τ)** | **0.66666** | **0.001%** | **1** |
-| (c, b, t) | 0.66949 | 0.42% | 113 |
-| (−s, c, b) | 0.67495 | 1.24% | 324 |
+Using [the eleven-entry list](../calculations/meson_koide_scan.py)
+and the charged pion gives two signs-and-triple assignments below
+0.2% among 660. The errors are 0.103863% for $(-\pi,D_s,B)$ and
+0.144797% for $(-\pi,D_s,B_s)$. Replacing only the pion mass by
+134.9768 MeV gives just $(-\pi^0,D_s,\eta_c)$ at 0.042444%.
+The [nine-, eleven- and fifteen-mass tests](r2c_statistics.md)
+use separate trial sets.
 
-**(c, b, t) drops to rank 113** when mesons are included. 112 meson-containing triples are closer to Q = 2/3.
-
----
-
-## Look-Elsewhere Statistics
-
-| Threshold | Unique triples within |
-|-----------|----------------------|
-| < 0.1% | 21 |
-| < 0.5% | 96 |
-| < 1.0% | 178 |
-
-With 4060 unique triples and Q ∈ [1/3, 1], the expected number within 0.1% of any target by chance is ~12. We find 21 — about 1.7× expectation. Not statistically remarkable.
-
-For (e, μ, τ) specifically: P(one trial within 0.001%) = 3×10⁻⁵. With 4060 trials: P(≥1) ≈ 12%. So even (e, μ, τ) is only ~2σ with full LEE from 30 particles.
-
----
-
-## Notable Triples
-
-### (τ, v_EW, B_c): Rank 2, Q = 0.66669 (0.004%)
-
-The tauon, the Fermi scale, and the B_c meson (b c̄ bound state). Only 3× worse than (e, μ, τ). The B_c connects the two quarks whose masses the sBootstrap predicts (Koide → m_c, v₀-doubling → m_b).
-
-### (b, Z, π): Rank 6, Q = 0.66687 (0.031%)
-
-Unsigned. Mixes a quark mass, an EW boson, and the lightest meson.
-
-### (H, η', J/ψ): Rank 8, Q = 0.66637 (0.045%)
-
-The Higgs, η' meson, and J/ψ (charmonium). All three are bosonic.
-
-### Meson-only: (+π, −D_s, −B): Q = 0.66736 (0.10%)
-
-Best pure-meson triple. The pion, D_s (cs̄), and B (bū) — one meson from each heavy-quark sector.
-
----
-
-## Assessment
-
-**Mesons are NOT independent masses.** They are composite states: m_meson = f(m_quark, Λ_QCD, binding). A meson triple near Q = 2/3 is a statement about QCD dynamics + quark masses falling into a particular ratio, not about a new Koide symmetry.
-
-**(e, μ, τ) remains the only triple involving three independent fundamental parameters.** The (c, b, t) triple — previously rank 2 — drops to rank 113 when composites are included, showing that its 0.42% closeness to 2/3 is not statistically exceptional in a 30-particle pool.
-
-The Koide relation for (e, μ, τ) is distinguished not by its rank alone (which survives LEE at ~2σ), but by the fact that it involves three truly fundamental, same-type particles whose masses have no known theoretical connection to each other.
-
----
-
-*Generated by all-signs Koide scan, 30 particles, C(30,3) × 7 ≈ 28400 entries*
+Run `python3 -B calculations/koide_30.py` from the repository root.

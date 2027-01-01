@@ -86,26 +86,30 @@ $$\cos^2\theta_W = 1 - R = \frac{-3 + 3\sqrt{19} + \sqrt{57} - 3\sqrt{3}}{16}$$
 
 ## Search for alternative forms
 
-Searched 582 polynomial equations including:
-- Quadratics x^2 + f(s)*x + g(s) = 0 with 10 different Casimir-like functions for f, g
-- Cubics x^3 + f(s)*x + g(s) = 0 (depressed cubics)
-- Quartics x^4 + f(s)*x + g(s) = 0
-- Rational coefficient variations x^2 + (p/q)C_2*x + (r/t)C_2 = 0 with |p|,|r| <= 3
-- Alternative spin assignments (s1, s2) from {0.5, 1, 1.5, 2, 2.5, 3}
+The [original script](../calculations/casimir_eigenvalue_analysis.py)
+counts **582 cases**, comprising 114 quadratic forms, 100 cubics, 238
+rational coefficient choices, 30 ordered spin pairs and 100 quartics.
+This includes repeated parameterizations. The scan target is 0.22306.
+Of 13 entries passing its 1% cut, eleven reduce to the same quadratic
+and spin choice. The remaining two are genuine quartics.
 
-### Results
+| Monic equation | $1-x_+(1/2)/x_+(1)$ | Relative error from 0.22306 |
+|---|---:|---:|
+| $x^2+s(s+1)x-s(s+1)=0$ | 0.2231013223 | 0.0185% |
+| $x^4+sx-s(s+1)=0$ | 0.2242600841 | 0.5380% |
+| $x^4+s(s+1)x/2-s(2s+1)=0$ | 0.2251615905 | 0.9422% |
 
-Of the 13 forms found within 1% of sin^2(theta_W):
+The quadratic wins within this list. It is fixed in the
+[restricted linear family](r2f_quartic_uniqueness.md) only after
+specifying the three constraints and the normalization. The search
+space was chosen by hand and its size is not a number of independent
+statistical trials.
 
-- **11 are equivalent** to the original equation x^2 + C_2*x - C_2 = 0 (they are the same equation with rational coefficients that simplify to 1 and -1, e.g. (2/2)C_2 = C_2). All give R = 0.2231013223 (0.019% from PDG central value).
-
-- **2 genuinely different quartic forms** appear, but with worse agreement:
-  - x^4 + s*x - s(s+1) = 0: R = 0.2243 (0.54% deviation)
-  - x^4 + s(s+1)/2*x - s(2s+1) = 0: R = 0.2252 (0.94% deviation)
-
-No alternative spin pair (s1, s2) with the original equation gives a value within 1%.
-
-**The original equation x^2 + C_2*x - C_2 = 0 with (s=1/2, s=1) is unique** among the forms tested in matching the observed weak mixing angle to sub-percent accuracy.
+Using the [2026 masses](https://github.com/arivero/pdghist/blob/74a18eb4108a5e7d4f0450538e1e0e105266d8b3/data/2026/summary.yaml#L105-L118),
+$M_Z=91.1879(20)$ GeV gives $M_Z\sqrt{1-R}=80.37471$ GeV.
+Compared with $80.3625(77)$ GeV this is 1.55 combined standard
+uncertainties, assuming independent mass errors. This on-shell
+comparison differs from the effective weak angle.
 
 ## Representation-theoretic interpretation
 

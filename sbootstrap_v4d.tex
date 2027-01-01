@@ -516,8 +516,7 @@ Q(-\pi, D_s, B) =
 \frac{m_\pi + m_{D_s} + m_B}{(-\sqrt{m_\pi} + \sqrt{m_{D_s}} + \sqrt{m_B})^2}
 = 0.6674\,,
 \end{equation}
-deviating from $2/3$ by $0.10\%$---the second most precise Koide 
-triple known. The energy balance:
+deviating from $2/3$ by $0.10\%$. The energy balance:
 \begin{equation}
 \frac{\langle z_k^2\rangle}{z_0^2} = 1.002\,.
 \end{equation}
@@ -539,19 +538,14 @@ territory during chiral symmetry breaking.
 Eleven pseudoscalar mesons ($\pi$, $K$, $\eta$, $\eta'$, $D$,
 $D_s$, $B$, $B_s$, $B_c$, $\eta_c$, $\eta_b$) yield
 $\binom{11}{3} = 165$ triples, times
-four independent sign patterns, giving 660 combinations.
-Scanning all 660, only $(-\pi, D_s, B)$ and the closely related
-$(-\pi, D_s, B_s)$ (deviation $0.14\%$) lie within $0.2\%$ of
-$Q = 2/3$. A Monte Carlo with $10^7$ random triples drawn
-from $[100,10{,}000]\MeV$ gives $p_{\text{single}} = 2.1 \times 10^{-4}$
-for a match at $0.10\%$; correcting for 660 trials yields
-$p_{\text{LEE}} = 0.13$ ($1.1\sigma$). The meson Koide triple
-is therefore \emph{not} statistically significant on its own,
-unlike the lepton triple ($2.8\sigma$ after LEE). Its interest
-lies in the structural pattern: all six closest hits share the
-sign assignment $(-\pi, D_{(s)}, B_{(s,c)})$, i.e.\ a negative
-pion paired with charm-containing and bottom-containing mesons---the
-combination predicted by the sBootstrap's $SU(5)$ flavor structure.
+four relative sign assignments per unordered triple give 660
+tests. With the charged pion, only $(-\pi,D_s,B)$ and
+$(-\pi,D_s,B_s)$ lie within $0.2\%$ of $2/3$, at $0.104\%$
+and $0.145\%$. Replacing that pion by $\pi^0$ instead leaves
+$(-\pi^0,D_s,\eta_c)$ alone, at $0.042\%$. The earlier
+per-assignment estimate $0.00021$ gives about $0.13$ on treating
+all 660 trials as independent. Shared masses violate that assumption.
+This number is an illustration of the independence approximation.
 
 %======================================================================
 \section{The Third Tuple: $(c, b, t)$}
@@ -664,21 +658,30 @@ unlikely to be a pure accident, but the evidence does not reach the
 discovery threshold.
 
 \paragraph{Extended scan with mesons.}
-Enlarging the pool to 30~particles (9~fundamental fermions, $W$, $Z$,
-$H$, $\fpi$, $v_{\text{EW}}$, and 16~pseudoscalar and vector mesons)
-with all $2^3$~sign combinations per triple yields $\binom{30}{3} = 4060$
-unique triples.  The lepton triple remains rank~1
-($|Q-3/2| = 1.4\times 10^{-5}$, $0.001\%$), but $(c,b,t)$ drops to
-rank~113 ($0.42\%$) and $(-s,c,b)$ to rank~324 ($1.24\%$): 112~meson-containing
-triples are closer to $Q = 3/2$ than $(c,b,t)$.  Twenty-one triples
-fall within $0.1\%$ of $3/2$, versus $\sim 12$~expected from a uniform
-distribution---a ratio of $1.7$, not statistically remarkable.  The
-second-ranked triple $(\tau, v_{\text{EW}}, B_c)$ reaches $Q = 1.50001$
-($0.004\%$), only~$3\times$ worse than the leptons, but involves a
-composite meson and a scale rather than three fundamental masses.
-\emph{Only $(e,\mu,\tau)$ involves three independent fundamental
-parameters; the significance of quark Koide triples is diluted by the
-composite-meson pool.}
+The \href{https://github.com/arivero/physres2/blob/main/results/meson_koide_scan.md}{thirty-mass comparison}
+ranks triples by the relative deviation of the following quotient:
+\[
+ K=\sum m_i/(\sum s_i\sqrt{m_i})^2,\qquad d=|K/(2/3)-1|.
+\] This is the reciprocal of the preceding $3/2$
+convention. Retain the best relative sign for each of the 4,060
+unordered triples. The March inputs give ranks $1,77,213$ for
+$(e,\mu,\tau)$, $(c,b,t)$ and $(-s,c,b)$, with 21, 96 and 178
+triples inside $0.1,0.5,1$ percent. The earlier ranks 113 and 324
+counted signed rows before collapsing repetitions.
+The old $\eta_b$ entry was close to the $\Upsilon$ mass. Correcting
+that entry alone gives ranks $1,80,214$ and counts $22,95,177$.
+The $(\tau,v_{\rm EW},B_c)$ row moves from second to fourth.
+These are descriptive ranks in a mixed-scale population.
+
+\paragraph{Overlapping triples.}
+In a \href{https://github.com/arivero/physres2/issues/32\#issuecomment-8268866801}{specified retrospective test},
+two million draws of six independently labelled log-uniform masses
+in $[2,180000]$ MeV were tested at relative tolerance $1.5\%$.
+Requiring the two signed assignments above involving quarks gave
+172 hits. Allowing any signs and two distinct outer labels while
+holding $c,b$ common gave 47,230. Allowing any shared pair gave
+493,215. Each draw counted at most once per test. The answer
+depends sharply on the choices allowed after observing the masses.
 
 \subsection{The Koide angle parametrization}
 Any triple satisfying $Q = 3/2$ exactly can be written
@@ -1433,26 +1436,32 @@ x_{\pm}(s) = \frac{-C_2 \pm \sqrt{C_2^2 + 4C_2}}{2}\,.
 \end{equation}
 
 \paragraph{Structural constraints (codimension analysis).}
-The most general two-parameter family of such equations is
+A four-coefficient monic quadratic family is
 \begin{equation}
 x^2 + (f_0 + f_1 C_2)\,x + (g_0 + g_1 C_2) = 0\,,
 \end{equation}
 with four real coefficients $(f_0, f_1, g_0, g_1)$.  Three
-structural conditions pin the polynomial to \eqref{eq:casimir_quartic}:
+structural assumptions restrict this family:
 \begin{enumerate}
 \item $f_0 = 0$: no spin-independent mass term;
 \item $g_0 = 0$: a massless eigenstate exists at $s = 0$;
 \item $g_1 = -f_1$: coefficient antisymmetry
   (the constant and linear terms in $C_2$ are related).
 \end{enumerate}
-Together with the normalization $f_1 = 1$, these exhaust the
-freedom.  A systematic scan of 582 polynomial alternatives
-(quadratics, cubics, quartics with Casimir-type functions and
-rational coefficients) confirms uniqueness: no other
-equation of this class reproduces $\sin^2\!\theta_W$ to
-sub-percent accuracy at $(s_1, s_2) = (1/2, 1)$.
-The ratio derived below is therefore a
-\emph{consequence} of these constraints, not a free parameter.
+The three conditions leave $f_1$ free. With $f_1=1$ the
+quadratic is fixed. The wider
+\href{https://github.com/arivero/physres2/blob/main/results/casimir_analysis.md}{582-case scan}
+includes repeated parameterizations and alternative spins.
+Two other equations lie within one percent of its reference $0.22306$:
+\[
+ \begin{array}{ll}
+ x^4+sx-s(s+1)=0 & R=0.22426008,\\
+ x^4+\tfrac12s(s+1)x-s(2s+1)=0 & R=0.22516159 .
+ \end{array}
+\]
+They use the positive roots at spins $1/2$ and 1. Thus the
+normalized quadratic has the closest agreement in this search,
+without uniqueness at the one-percent cut.
 
 \subsection{The electroweak ratio}
 Define the ratio
@@ -1513,6 +1522,11 @@ which lies $0.39\sigma$ from the PDG average
 $M_W = 80.369 \pm 0.013\GeV$ and strongly disfavors the
 anomalous CDF-II measurement $M_W^{\text{CDF}} = 80.4335 \pm
 0.0094\GeV$ (6.2$\sigma$ tension with $R$).
+With the \href{https://github.com/arivero/pdghist/blob/74a18eb4108a5e7d4f0450538e1e0e105266d8b3/data/2026/summary.yaml\#L105-L118}{2026 inputs}
+$M_Z=91.1879(20)\GeV$ and $M_W=80.3625(77)\GeV$,
+the same equation gives $80.3747\GeV$, about $1.55$ combined
+standard uncertainties above the measurement if the two mass
+errors are independent.
 
 \paragraph{Scale parameter.}
 Setting $x_+(1)\,m^2 = M_Z^2$ gives
@@ -3830,7 +3844,7 @@ Cartan angle $\theta = \pi/6 - \delta$ & Derived & Exact trigonometric identity 
 Equal products $y_j M_j$ & Conditional & Aligned seesaw inputs \\
 \midrule
 Lepton Koide $Q = 2/3$ to $0.001\%$ & Observed & $2.8\sigma$ after LEE \\
-Meson triple $(-\pi,D_s,B)$ to $0.10\%$ & Observed & $1.1\sigma$ after LEE \\
+Meson triple $(-\pi,D_s,B)$ to $0.10\%$ & Observed & Independent-trial approximation \\
 $v_0$-doubling: $v_0^{(f)}/v_0^{(s)} = 2.0005$ ($0.025\%$); $m_b$ to $0.07\%$ & Observed & Derived via bion K\"ahler \\
 $\delta_\ell \bmod 2\pi/3 = 2/9$ to 33~ppm & Observed & $3.1\sigma$ after LEE \\
 Casimir $R = 0.22310$ vs $\sin^2\theta_W$ & Observed & Scheme-dependent \\
@@ -3919,11 +3933,11 @@ This combination is anomaly-free and asymptotically free.
 
 \paragraph{6.\ An algebraic electroweak ratio.}
 The eigenvalue equation $x^2 + s(s+1)\,x - s(s+1) = 0$, with
-$s$ the spin Casimir, predicts
+$s$ the spin, predicts
 $R = 1 - x_+(1/2)/x_+(1) = 0.22310$, matching the on-shell
 $\sin^2\theta_W = 0.22320$ to $0.4\sigma$ and giving
-$M_W = 80.374\GeV$ ($0.39\sigma$ from PDG). The equation is
-pinned by three structural constraints; $R$ follows as a
+$M_W = 80.374\GeV$ ($0.39\sigma$ from the 2024 input). The equation is
+fixed by three conditions and a normalization, $R$ follows as a
 consequence, not a free parameter. The dynamical origin of the
 equation and the choice of renormalization scheme remain open.
 

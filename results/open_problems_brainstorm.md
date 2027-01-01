@@ -149,19 +149,11 @@ is a boundary. Higher powers of the field can be important there.
 
 ## What would independent data test?
 
-* Fix the candidate masses, powers, decay constants, signs and errors
-  before estimating a chance probability for $m_\pi^2-m_\mu^2=f_\pi^2$.
-  In the [March comparison](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/lepton_susy.md#L5-L32) the respective
-  ratios to $8501$ MeV$^2$ were 0.98, 27.4, 39.8 and 3279 for
-  pion–muon, kaon–muon, D–tau and B–electron. The common shift would
-  give about 140.2, 1779 and 92.2 MeV for the pion, D and B.
-  Include unsuccessful assignments in the trial set. The
-  [four-pair question](https://github.com/arivero/physres2/issues/32) remains open.
-* In each six-quark draw, test for **two triples sharing two members**
-  both within 1.5% of $2/3$. Distinguish fixing $b,c$ in advance from
-  selecting any shared pair. This is a proposed test. The [existing
-  experiments](r2c_statistics.md) do not answer it. A separate
-  lattice spectrum could test doubling and the meson comparisons.
+* The [four-pair and overlapping-triple tests](r2c_statistics.md#pion-muon-splitting-under-fixed-trial-choices)
+  now compare explicit null families. The [March assignments](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/lepton_susy.md#L5-L32)
+  were already known. A genuinely independent test needs new inputs
+  or a previously specified measurement. A separate lattice spectrum
+  could test doubling and the meson comparisons.
 * Test sensitivity to the denominator cutoff in the $2/9$ comparison.
   The quoted 3.1 standard deviations at 20 depend on the search
   window. The review estimates fall to about 2.5 at 50 and 2.0 at 100.

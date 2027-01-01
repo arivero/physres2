@@ -12,11 +12,11 @@ unless a later comparison says otherwise.
 
 | Question | Reference and companion material |
 |---|---|
-| Which triples stand out? | [Electroweak and nine-fermion scans](ew_koide_scan.md), [trial sets, errors and meson scans](r2c_statistics.md), [30-mass comparison](meson_koide_scan.md) with disputed ranks in [#32](https://github.com/arivero/physres2/issues/32). |
+| Which triples stand out? | [Electroweak and nine-fermion scans](ew_koide_scan.md), [trial sets, errors and meson scans](r2c_statistics.md), [30-mass comparison](meson_koide_scan.md) with reproduced ranks in [#32](https://github.com/arivero/physres2/issues/32). |
 | How does the iteration end? | [Branches, echoes and failed second rescaling](r2b_extended_chain.md), [eight simultaneous triples and displacement bounds](mild-susy/README.md). |
 | What changes on inversion? | [Inversion identity](dual_koide.md), [registered down-quark test](inverse-down-registration/README.md), [half-angle test](porter-inverse/README.md). |
 | Which pair defines the seed? | [Charge doubling](v0_doubling.md), [Cartan rotation and sign choices](bloom_dynamics.md), [determinant harmonics](cos9delta_derivation.md). The [angular fit](https://github.com/arivero/physres2/issues/30) needs an independent source. |
-| What do the numerical comparisons establish? | [Audit of the March numbers](numerical_audit.md), [Casimir equation and 582 alternatives](casimir_analysis.md), [cone and Casimir comparison](#closed-routes). The sub-percent uniqueness claim conflicts with the scan's own two alternatives. |
+| What do the numerical comparisons establish? | [Audit of the March numbers](numerical_audit.md), [Casimir equation and 582 cases](casimir_analysis.md), [cone and Casimir comparison](#closed-routes). Two quartics also meet the one-percent cut. |
 | Can a symmetry protect the relation? | [Sextic potential](sextic-nonet/README.md), [exchange symmetry and threshold sign](exchange-readout/README.md), [scalar frame and weak-current moment](null-frame/README.md), [spectral resolution](null-frame/spectral-resolution.md). |
 | What distinguishes equal reflected spectra? | [Integer root counts, kinetic normalization and light-mode weight](flavour_colour_matching.md#endpoint-multiplicities-and-the-physical-metric), [charged-current interference after removing the CKM phase](flavour_colour_matching.md#closing-the-charged-current-rectangle). The microscopic matching is open in [#21](https://github.com/arivero/physres2/issues/21). |
 | Which shifts preserve the spectrum? | [Soft breaking and signed exceptions](koide-review/README.md), [rank-two baryonic vacuum](nonet_baryon_branch.md), [local operators in a fold](fold-response/paper.md). |
@@ -93,7 +93,6 @@ open. Earlier notes can contain inconsistent numbers or conventions.
 | Issue | What to check | Files retained for that comparison |
 |---|---|---|
 | [#25](https://github.com/arivero/physres2/issues/25) | Match anomaly mediation across confinement | [Soft spectrum](amsb_spectrum.md) |
-| [#32](https://github.com/arivero/physres2/issues/32) | Which trial sets and normalization enter the tests? | [Casimir scan](casimir_analysis.md), [quadratic family](r2f_quartic_uniqueness.md), [30 masses](meson_koide_scan.md), [FI convention in the pion comparison](dterm_fi.md) |
 
 The [historical PDF transcriptions](pdf_scan_round16.md) have no tracked
 copies of the three source articles. Preserve them until the equations
@@ -109,6 +108,7 @@ can be checked.
 * [#29](https://github.com/arivero/physres2/issues/29) · [Radial balance](stabilization_analysis.tex). The fixed determinant has zero tangent force. The varying trial map gives a saddle.
 * [#30](https://github.com/arivero/physres2/issues/30) · [Angular stability](bloom_dynamics.md#angular-stability-with-all-determinant-harmonics), [harmonics](cos9delta_derivation.md) and [holonomy coefficient](bion_kahler.md). The fitted potential does not predict the phase.
 * [#31](https://github.com/arivero/physres2/issues/31) · [Kaon identification and scalar operator table](fcnc_constraints.md). The old 745 MeV comparison in the [AMSB note](amsb_spectrum.md) is superseded. The formal scale is 745 TeV for the historical vector coefficient.
+* [#32](https://github.com/arivero/physres2/issues/32) · [Four-pair and overlap trials](r2c_statistics.md#pion-muon-splitting-under-fixed-trial-choices), [30-mass ranks](meson_koide_scan.md), [quadratic family](r2f_quartic_uniqueness.md) and [FI convention](dterm_fi.md).
 * [#33](https://github.com/arivero/physres2/issues/33) · [Charged partner of the portal](porter-review/checks/scales.md#the-coloured-portal) and [radial copies](porter-review/checks/strings.md#the-strange-comparison).
 * [#34](https://github.com/arivero/physres2/issues/34) · The [manuscript corrections](open_problems_brainstorm.md#manuscript-checks) separate measured and propagated masses, the GST input and the source of the quotations.
 * [#35](https://github.com/arivero/physres2/issues/35) · [SO(16) representations](so16xso16.md) and [exact character check](../calculations/so16_branching.py). The 800 and 8008 have different charges and string projections.

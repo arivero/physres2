@@ -88,7 +88,7 @@ In 50,000 log-uniform sets of 15 masses in $[100,10000]$ MeV, scanning
 the same seven strings, 44.7% had an entry at least as close as the
 **charged** target. For a separate normalization test see the
 [flavour comparison](flavour_colour_matching.md). The [30-mass
-scan](meson_koide_scan.md) has different inputs and disputed ranks
+scan](meson_koide_scan.md) has different inputs and a corrected distinction between signed rows and unordered ranks
 ([issue 32](https://github.com/arivero/physres2/issues/32)).
 
 ## Mixed lepton products and meson differences
@@ -113,3 +113,62 @@ evidence. The quantities were chosen retrospectively, and the squares
 of the two products near 433 MeV differ by only $m_e(m_\tau-m_\mu)$.
 The original [comparison table and simulation summary](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/agent8_meson_lepton.md#L44-L70)
 retain the individual residuals.
+
+
+## Pion-muon splitting under fixed trial choices
+
+The [protocol](https://github.com/arivero/physres2/issues/32#issuecomment-8268866801)
+was recorded before these null calculations. The comparisons and their
+approximate sizes were already known in March. This is a retrospective
+sensitivity analysis. The four pairs, in order, are
+$(\pi^\pm,\mu),(K^\pm,\mu),(D^\pm,\tau),(B^\pm,e)$. Use
+[charged.tsv](cancellations/charged.tsv) and the paper's 92.2 MeV
+convention for $f_\pi$. Only the difference of squared masses in the
+indicated order, one decay constant, this normalization and unit
+coefficient qualify. The corresponding ratios to $f_\pi^2$ are
+0.978280, 27.3565, 39.7782 and 3278.75. The event is a residual from
+one no greater than the observed pion residual $t=0.02172004$.
+
+For a meson of mass $M$ the successful interval for the lepton is
+$$
+ \sqrt{[M^2-(1+t)f_\pi^2]_+}\le m\le
+ \sqrt{[M^2-(1-t)f_\pi^2]_+}.
+$$
+Intersect with the specified positive draw range. For each label take
+the union of all its intervals before dividing their total logarithmic
+length by the log range. In particular reuse the same muon for both rows.
+The probability for the family is $1-\prod_\ell(1-p_\ell)$ for
+independently drawn labels.
+
+| Null with hadrons fixed | Family probability |
+|---|---:|
+| All six permutations of the measured lepton labels | 2/6 |
+| Independent log-uniform labels in [0.1, 2000] MeV | 0.00178288 |
+| Upper endpoint extended to 10000 MeV | 0.00153422 |
+| First log model with muon alone restricted to [50, 200] MeV | 0.01213758 |
+
+The B pair has empty support in the 2000 MeV model. Extending the
+interval restores that trial. Under permutations the two successful
+assignments both keep the muon label. The models ask different
+questions about how much of the observed mass hierarchy to condition on.
+
+## Two overlapping quark triples
+
+Draw six labelled masses independently log-uniform on [2,180000] MeV.
+Require $|K/(2/3)-1|\le0.015$ for each of two distinct triples sharing
+two labels. The [calculation](../calculations/trial_families.py) uses
+NumPy PCG64 seed 20270101 in order $u,d,s,c,b,t$. Each draw counts
+at most once per test. With free relative signs the same label can
+enter different triples with different signs. No mass ordering is
+imposed. The standard errors below describe Monte Carlo noise only.
+
+| Choice | Hits in 2,000,000 | Frequency | Standard error |
+|---|---:|---:|---:|
+| Signed $(-s,c,b)$ and $(c,b,t)$ fixed | 172 | 0.0000860 | 0.0000066 |
+| Fixed shared $c,b$, other labels and signs free | 47,230 | 0.023615 | 0.000107 |
+| Shared pair, other labels and signs free | 493,215 | 0.2466075 | 0.000305 |
+
+A blind selection of the shared labels and signs would be needed to
+interpret the first row as the sole trial. These examples do not
+establish such a selection. Run `python3 -B calculations/trial_families.py`
+for both families.

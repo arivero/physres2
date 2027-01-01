@@ -17,9 +17,16 @@ General form: x² + f(C)·x + g(C) = 0, with f = f₀ + f₁C, g = g₀ + g₁C.
 |---|---|---|
 | (f₀, f₁, g₀, g₁) | 4 | 1 (hypersurface) |
 | f = αC, g = βC | 2 | 1 (curve) |
-| f = αC, g = −αC | 1 | **0 (isolated)** |
+| f = αC, g = −αC | 1 | **1 (isolated solution in one dimension)** |
 
-**R is NOT unique** in the general 4-parameter family. It becomes isolated only after imposing g = −f.
+**R is NOT unique** in the general 4-parameter family. On the line $f=\alpha C,\ g=-\alpha C$ with $\alpha>0$, the
+unrounded reference selects $\alpha=1$. Indeed the positive root
+satisfies $x^2/(1-x)=\alpha C$, so
+$d\log x/d\log\alpha=(1-x)/(2-x)$. This decreases with $x$ and
+$x(1/2)<x(1)$. Thus $R$ decreases strictly with $\alpha$.
+Specifying $f_1=1$ fixes the result without using the target.
+The [wider scan](casimir_analysis.md) contains two quartic alternatives
+within one percent.
 
 ### R varies with α in the g = −f subfamily:
 
@@ -36,9 +43,9 @@ General form: x² + f(C)·x + g(C) = 0, with f = f₀ + f₁C, g = g₀ + g₁C.
 2. **g₀ = 0**: when C = 0 (spin-0), the only solution is x = 0
 3. **g₁ = −f₁**: antisymmetry between linear and constant coefficients in x
 
-Plus normalization (f₁ = 1). These 3 constraints on 4 parameters fully determine the polynomial.
+Plus normalization (f₁ = 1). The three constraints leave one coefficient, which this normalization fixes.
 
-**Referee implication**: The value R = 0.2231 is not a free parameter — it is a *consequence* of three structural constraints. But those constraints must themselves be justified from first principles (the simplest polynomial derivation remains open).
+**Referee implication**: The value R = 0.2231 is not a free parameter — it is a *consequence* of the three structural assumptions and the normalization. But those constraints must themselves be justified from first principles (the simplest polynomial derivation remains open).
 
 ## Numerical Verification
 

@@ -8,15 +8,18 @@
 - 6 with Q=-1 (conjugates)
 - No fractional charges in meson sector
 
-### FI parameter from π-μ splitting
-- ξ = -80.34 MeV² (small, negative)
-- 0.95% of f²_π = 8477 MeV²
-- D-term partially cancels F-term for charged states
+### FI convention and the four proposed pairs
 
-### Meson-lepton pairings (folding pattern)
-- Row 3: μ ↔ π±, K± (works: Δm² ≈ f²_π)
-- Row 2: τ ↔ D±, D_s± (fails: QCD dominates)
-- Row 1: e ↔ B±, B_c± (fails badly: QCD dominates)
+The charged pion and muon give $m_\pi^2-m_\mu^2\simeq8316.2$ MeV².
+For an equation $\Delta m^2=f_\pi^2+q\xi$, $q=+1$, this requires
+$\xi\simeq-184.6$ MeV² at $f_\pi=92.2$ MeV. For a common shift
+of the form $2q\xi$ divide that value by two. With the earlier
+$f_\pi=92.07$ MeV, the latter convention gives about $-80.34$ MeV².
+A D insertion reverses sign with charge. The normalization must
+therefore be specified before interpreting a fitted residual.
+The [four-pair test](r2c_statistics.md#pion-muon-splitting-under-fixed-trial-choices)
+uses no fitted shift. Only the pion–muon pair is close. In particular
+the kaon–muon difference is about 27 times $f_\pi^2$.
 
 ### Critical finding: Koide immunity to D-terms
 - In N=1 SUSY, D-terms shift scalar masses but leave fermion masses untouched
