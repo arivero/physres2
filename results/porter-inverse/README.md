@@ -141,6 +141,8 @@ with $P_{01}=1$. At $r=1/\sqrt2$ and $\alpha=2/9$ all eigenvalues are positive. 
 
 [Nem and Eguchi, 31 December 2026, v13, §3.2.1](https://doi.org/10.5281/zenodo.25822681) call the January shape M1. Their M2 imposes the exact inverse relation on the reference masses before flavour-dependent corrections. It is the same point computed [here on 12 December](https://github.com/arivero/physres2/blob/cf8f7c0ce5b59b2fb414a305cd92563f3e9e66d4/results/porter-inverse/README.md) and tabulated in the [16 December record](https://github.com/arivero/physres2/blob/9d11ad25de7e6df8e44d153229666c69088eca00/results/inverse-down-registration/README.md) cited in their Ref. 18.
 
+**Earlier M2 versions (bibliographic correction, 1 January 2027).** [Nem and Eguchi, 2 May 2026, v2, §S.8 (p. 27)](https://doi.org/10.5281/zenodo.19969191) already impose the direct angle $\phi_d/3=1/9$ and exact $K_{\rm inv}=2/3$ together (M2, $T_d\simeq0.77197$). [Their 15 November 2026 version, v6, Eqs. (17)–(18) (p. 7)](https://doi.org/10.5281/zenodo.24236371) makes this the main formula, with $T_d=0.7719717910$ and $\cos\delta_d=0.1918808924$. Thus M2 itself, not just M1's angle, predates our December calculation. This is a precedence of the reference-mass shape, not an independent common-scale mass measurement.
+
 **Three shapes at one angle.** In their notation $\alpha=\phi_d/3$, $r=T_d$ and $c=\cos\delta_d=2r^2-1=3K_{\rm dir}-2$. The auxiliary $\delta_d$ differs from our inverse angle $\beta$. Squaring $1+2r\cos(\alpha+2\pi n/3)$ for $n=1,2,3$ gives $d,s,b$ up to a common factor.
 
 | Shape | $c$ | $K_{\rm dir}$ | $m_s/m_d$ | $m_b/m_s$ | $K_{\rm inv}$ |
