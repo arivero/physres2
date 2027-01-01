@@ -47,3 +47,11 @@ Both named structures fail on the phase. The exit of issue 4 is therefore **narr
 
 1. The held-out comparison above, once a post-registration lattice average exists.
 2. A structure that outputs $\delta_d$ from inputs other than the down-quark masses. The [porter-inverse note](../porter-inverse/README.md) lists the routes examined so far (modular weights at level three, Shulga's Green sum, Rousselle's Hermitian square). None yet supplies a derived angle.
+
+---
+
+## Bibliographic addendum · 1 January 2027
+
+[Stafy Nem (12 August 2025, §1.5)](https://doi.org/10.20944/preprints202508.0881.v1) and [Stafy Nem and Tetsuro Eguchi (28 January 2026, §3.3)](https://doi.org/10.5281/zenodo.18407698) used the direct angle $1/9$ before Ndiaye v3 and Porter #326. The Porter link above identifies the discussion that prompted the calculation. The earlier formula gives $K_{\rm inv}=0.66621855$. [Nem and Eguchi (31 December 2026, v13, §3.2.1)](https://doi.org/10.5281/zenodo.25822681) distinguish that shape (M1) from the exact inverse-cone point in the table (M2). Their Ref. 18 cites the [16 December record](https://github.com/arivero/physres2/blob/9d11ad25de7e6df8e44d153229666c69088eca00/results/inverse-down-registration/README.md). See the [mass and CKM comparison](../porter-inverse/README.md#addendum-of-1-january-2027-on-the-down-quark-half-angle).
+
+The 9 December registration fixes $B$ given $A$, leaving the angle free. In December v13, Eqs. (52)–(55) use this same map with the authors' fixed QCD transport factor $0.8446244311$. Their inputs give $A=4186/(92.90\times0.8446244311)=53.34821$, hence $B=19.72764$ and $m_d(2\,\mathrm{GeV})=4.70913$ MeV. This differs from fixing $B=20.32172$ by preserving the M2 light ratio. The comparison reuses existing inputs and leaves the registered map, benchmarks and held-out test unchanged.

@@ -132,3 +132,40 @@ with $P_{01}=1$. At $r=1/\sqrt2$ and $\alpha=2/9$ all eigenvalues are positive. 
 **Two alternative routes.** [Post 327](https://www.physicsforums.com/threads/what-is-new-with-koide-sum-rules.551549/post-7309747) discusses [Shulga v1, Eqs. 15–19 and 55](https://arxiv.org/abs/2605.10245v1). Real sampling still needs the coherent rank-one condition. The Green sum is $(3/2)(1-1/9)\zeta(2)/\pi^2=2/9$. [Version 2, Eqs. 42–43](https://arxiv.org/abs/2605.10245v2) retains the free response coefficient $\lambda_B$, giving $2\lambda_B/9$. A UV calculation of that coefficient and the bare holonomy would test this route.
 
 [Post 347](https://www.physicsforums.com/threads/what-is-new-with-koide-sum-rules.551549/post-7319961) summarizes Rousselle. [Version 1, Eq. 2](https://arxiv.org/pdf/2608.19277v1#page=2) uses $S^\dagger S$. A literal transpose would pair the two nontrivial Fourier eigenvalues into a repeated product. [Version 3, Eqs. 4–13 and §3](https://arxiv.org/abs/2608.19277v3) uses a Hermitian square and extracts the angle from masses. Its potential depends on two radii. At their nonzero minimum the octet orientation spans a seven-sphere. Six tangent directions are the generic conjugation orbit. The seventh varies the spectrum at fixed radii. A determinant interaction can lift this flat direction, but its coefficient and the positive-root selection then matter. [Checks of the comparisons](comparisons.py).
+
+<!-- page -->
+
+## Addendum of 1 January 2027 on the down-quark half-angle
+
+[Stafy Nem, 12 August 2025, §§1.3–1.5](https://doi.org/10.20944/preprints202508.0881.v1) already used the direct angle $\alpha=1/9$ and a specific radius. [Stafy Nem and Tetsuro Eguchi, 28 January 2026, §§3.2–3.3](https://doi.org/10.5281/zenodo.18407698) used the same pair. Both precede Ndiaye v3 (23 March 2026) and Porter's observation near $1/9$ (8 May 2026). These dates document use of the angle. They establish neither priority for the inverse relation nor dependence between authors.
+
+[Nem and Eguchi, 31 December 2026, v13, §3.2.1](https://doi.org/10.5281/zenodo.25822681) call the January shape M1. Their M2 imposes the exact inverse relation on the reference masses before flavour-dependent corrections. It is the same point computed [here on 12 December](https://github.com/arivero/physres2/blob/cf8f7c0ce5b59b2fb414a305cd92563f3e9e66d4/results/porter-inverse/README.md) and tabulated in the [16 December record](https://github.com/arivero/physres2/blob/9d11ad25de7e6df8e44d153229666c69088eca00/results/inverse-down-registration/README.md) cited in their Ref. 18.
+
+**Three shapes at one angle.** In their notation $\alpha=\phi_d/3$, $r=T_d$ and $c=\cos\delta_d=2r^2-1=3K_{\rm dir}-2$. The auxiliary $\delta_d$ differs from our inverse angle $\beta$. Squaring $1+2r\cos(\alpha+2\pi n/3)$ for $n=1,2,3$ gives $d,s,b$ up to a common factor.
+
+| Shape | $c$ | $K_{\rm dir}$ | $m_s/m_d$ | $m_b/m_s$ | $K_{\rm inv}$ |
+|---|---:|---:|---:|---:|---:|
+| M1 | 0.19134172 | 0.73044724 | 20.23737 | 44.19348 | 0.66621855 |
+| M2 | 0.19188089 | 0.73062696 | 20.32172 | 44.23808 | $2/3$ |
+| Ndiaye v3 | 0.20000000 | $11/15$ | 21.66407 | 44.91518 | 0.67353082 |
+
+M1 fixes $c=\tfrac12\cos(3\pi/8)$, giving $K_{\rm inv}-2/3=-0.00044811$. Both M1 and M2 miss the common-scale lattice $H=53.941(110)$. The January normalization gives $(4.687,94.862,4192.291)$ MeV for M1. December instead fixes $m_b(m_b)=4186$ MeV and compares the light entries with inputs at 2 GeV. This mixed-scale comparison differs from a common-scale test. A common rescaling preserves both ratios. A correction shared by $d,s$ alone preserves $B$ but changes $H$.
+
+**The CKM test.** Write $R_{ij}(\theta,\delta)$ for a rotation with $ij$ entry $e^{-i\delta}\sin\theta$. In January §§4.3–4.5, $V_{d23}=R_{23}(\alpha,-\delta_d)$ and $V_{u23}=R_{23}(-\alpha,\delta_d)$ with $\delta_d=\arccos c$. For $\sin h=\tfrac12\tan(2/9)$ and real 1–2 rotations, multiplication gives
+
+$$
+ W=V_{u23}^\dagger V_{d23},\qquad V=V_{u31}^\dagger R_{12}(h)\,W\,R_{12}(h),
+$$
+
+$$
+ W_{23}=c\sin(2/9),\qquad |V_{cb}|=\cos h\,|W_{23}|.
+$$
+
+The two 1–2 factors give $|V_{ts}|=|V_{cb}|$ before the final left 3–1 rotation. That rotation leaves row two invariant. For the last column we use the empirical January §4.5.1 prescription with $(m_u,m_t)=(2.16,172570)$ MeV and $\delta_{u31}=\pi/4$.
+
+| January rotations | $W_{23}$ | $\lvert V_{cb}\rvert$ | $\lvert V_{ts}\rvert$ |
+|---|---:|---:|---:|
+| M1 (§5.1) | 0.04217128 | 0.04190129 | 0.04111263 |
+| M2 substituted for M1 | 0.04229012 | 0.04201936 | 0.04123068 |
+
+The second row changes only $c$. This is our conditional comparison. December §4.11 supplies only $|\delta_d|$, distinct from the CKM CP phase. [Numerical checks](comparisons.py).
