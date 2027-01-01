@@ -151,8 +151,10 @@ Scan of x_min and x_min/√3 over the physical range:
 
 On the stable branch $0<y<1/2$ the minimum is at $x=0$.
 At $x=\sqrt3$ the slope for $y=0.1$ is about 0.091 in the units
-of Part 2. Its use in a three-instanton balance is under review in
-[issue 29](https://github.com/arivero/physres2/issues/29).
+of Part 2. On the zero-baryon branch with a strict multiplier,
+[the fixed determinant](stabilization_analysis.tex) supplies no tangent
+force. The varying trial map in [issue 29](https://github.com/arivero/physres2/issues/29)
+gives a saddle.
 
 The significance of x = √3 is not as a CW minimum; it is where the **fermion** spectrum acquires special properties. See Part 6.
 

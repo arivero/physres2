@@ -105,8 +105,9 @@ F_X = 0. No B-terms. All masses positive.
 
 These are positive curvatures on the diagonal background. A nonzero
 [tadpole](cw_offdiag_meson.md) with soft masses prevents inferring a
-minimum from this block. The physical normalization is under review
-in [issue 26](https://github.com/arivero/physres2/issues/26).
+minimum from this block. This table uses $Z_0=\Lambda$ in the
+[metric comparison](mesino_phenomenology.md#dirac-blocks-and-units).
+The physical metric remains undetermined.
 
 ### Off-Diagonal Mass-Squared: Case B
 

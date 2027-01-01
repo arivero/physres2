@@ -72,8 +72,8 @@ Thus $m_h=125400$ MeV requires $\lambda_S\simeq0.72$.
 The [positive diagonal branch](combined_vacuum.md) instead requires
 $\hat\lambda<2\Lambda^2/v^2=2.97\times10^{-6}$ for a positive coupling
 and the stated sign of the Higgs product. Identifying the two needs a
-factor $2.4\times10^5$. The competing root-paper convention is tracked
-in [issue 34](https://github.com/arivero/physres2/issues/34).
+factor $2.4\times10^5$. The [manuscript corrections](https://github.com/arivero/physres2/issues/34#issuecomment-8268326596)
+use the same Higgs normalization.
 
 ### Independent check from the effective μ term
 

@@ -240,8 +240,8 @@ The [4 March 2026 proposal](https://github.com/arivero/physres2/blob/48b66af7476
 inverted the sine form with 0.2257 and $m_s=93.4$ MeV to get
 $m_d\simeq4.76$ MeV (recorded as 4.759). A separate lattice mass ratio
 can test $m_d/m_s=\sin^2\theta_C$. Feeding in the angle uses it as an
-input. The competing dual inference is tracked in
-[issue 34](https://github.com/arivero/physres2/issues/34).
+input. The [inverse Koide comparison](../paper_experimental.tex) fixes
+$m_s,m_b$ and yields $m_d=4.605$ MeV with its historical inputs.
 
 The [exploratory look-elsewhere calculation](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/brainstorm_r15.md#L72-L116)
 used the three ratios of $u,d,s$, their square and cube roots and

@@ -92,7 +92,7 @@ open. Earlier notes can contain inconsistent numbers or conventions.
 
 | Issue | What to check | Files retained for that comparison |
 |---|---|---|
-| [#25](https://github.com/arivero/physres2/issues/25) | Determine the confined kinetic metric at finite breaking. The [ultraviolet sign and small-breaking branch](https://github.com/arivero/physres2/issues/25#issuecomment-8269106251) constrain the continuation. | [Soft spectrum](amsb_spectrum.md), historical sign under review |
+| [#25](https://github.com/arivero/physres2/issues/25) | Determine the confined kinetic metric at finite breaking. The [small-breaking branch](https://github.com/arivero/physres2/issues/25#issuecomment-8269106251) and the [hierarchical Higgs vacuum](https://github.com/arivero/physres2/issues/25#issuecomment-8269543725) are controlled limits. | [Historical soft spectrum](amsb_spectrum.md), [vacuum and curvature checks](../calculations/amsb_higgs.py). The corrected positive ultraviolet sign holds per squark. |
 
 The [historical PDF transcriptions](pdf_scan_round16.md) have no tracked
 copies of the three source articles. Preserve them until the equations

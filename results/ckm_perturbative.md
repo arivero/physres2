@@ -41,8 +41,9 @@ In the old $Z=1$ MeV convention the three positive corrections to
 8464 MeV$^2$ are about $1.31\times10^{-10}$, $5.23\times10^{-8}$
 and $2.44\times10^{-7}$ MeV$^2$ for $ud,us,ds$. The
 [March table](https://github.com/arivero/physres2/blob/48b66af7476a767111dc94cddc6423a1d4a95d18/results/ckm_perturbative.md#L41-L56)
-counted the two equal entries together. The [normalization
-question](https://github.com/arivero/physres2/issues/26) is open.
+counted the two equal entries together. The [normalization comparison](mesino_phenomenology.md#dirac-blocks-and-units)
+shows how the corrections scale with the kinetic input. Its physical
+value remains undetermined.
 
 In a dynamical-$X$ test the term $|M_k ab|^2$ can contaminate a
 one-sided mixed difference by $M_k^2h^2$ in those numerical units.
@@ -155,6 +156,6 @@ $\xi$ preserves the obstruction. A generic off-diagonal one changes
 the singular values as well as the axes. Preserving $Q$ would require
 further restrictions. The resulting flavour-changing coupling must
 also be tested. A $d\bar s$ meson in the aligned basis has no automatic
-CKM suppression in its own channel. Whether the state already
-represents the physical kaon and which interactions add to its mixing
-are tracked in [issue 31](https://github.com/arivero/physres2/issues/31).
+CKM suppression in its own channel. In the [hadronic matching](fcnc_constraints.md) the pseudoscalar
+poles already represent the neutral kaons. Additional scalar exchange
+requires its own flavour operators.
