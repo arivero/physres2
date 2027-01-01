@@ -31,7 +31,7 @@ unless a later comparison says otherwise.
 | Which R-breaking branch is stationary? | [Metastable branch](rbreaking_metastable_branch.tex). The [earlier instability calculation](bloom_instability.tex) is retained with its withdrawal. |
 | What does the SQCD constraint imply? | [Seesaw, mass blocks and chiral limit](sqcd_spectrum.md), [multiplier and dynamical cases](combined_vacuum.md), [free-Higgs search](offdiag_vacuum.md), [baryon deformation](baryon_stabilization.md). A trajectory estimate alone cannot establish a lifetime. |
 | What survives canonical normalization? | [Charge-resolved supertrace](supertrace_by_charge.md), [off-diagonal curvature](cw_offdiag_meson.md), [mesino bounds](mesino_phenomenology.md), [anomalous dimensions](mesino_anomdim.md). [Issue 26](https://github.com/arivero/physres2/issues/26) specifies the reference metric. The physical matching remains open. |
-| Can the lepton sector be realized? | [March Lagrangian](lepton_lagrangian.md) with the gauge assignment under review in [#23](https://github.com/arivero/physres2/issues/23) and the [neutral scale bound](kahler_leptons.md). See also the [historical transcriptions](pdf_scan_round16.md). |
+| Can the lepton sector be realized? | [Six hidden doublets, twelve spectators and a charged Yukawa map](lepton_lagrangian.md) and the [neutral scale bound](kahler_leptons.md). See also the [historical transcriptions](pdf_scan_round16.md). |
 | Which meson partners are possible? | [Charged-mass inverse problem](cancellations/README.md), [cofactor mechanism](charged-mesons/README.md) and its [prior comparison](charged-mesons/comparison.md), [fixed neutral meson](fixed-meson/README.md) and its [prior comparison](fixed-meson/comparison.md), [chiral families](chiral-pairs/README.md). |
 | What do currents and decays measure? | [One and two Goldstino sectors](goldstino-pairs/README.md) with the [original protocol](goldstino-pairs/test.md), [screened transition](screened/README.md), [level crossing](current-crossing/README.md), [continuum](current-continuum/README.md), [two-weight chain](two-weight-chain/README.md). |
 | Which loop cancellations are physical? | [Four-pole construction](pole-loops/README.md), [charm slope test](charm-response/README.md), [updated hadronic curvature](hadron-curvature/README.md), [missing response window](loop-window/README.md), [axial vacuum](axial-vacuum/README.md). |
@@ -92,7 +92,6 @@ open. Earlier notes can contain inconsistent numbers or conventions.
 
 | Issue | What to check | Files retained for that comparison |
 |---|---|---|
-| [#23](https://github.com/arivero/physres2/issues/23) | Doublets, Pfaffian, hypercharge and the spectator | [SU(2) spectrum](su2_oraif_spectrum.tex), [USp(4) vacuum](sp2_vacuum.md), [lepton scale](lepton_sector.md), [alternative constructions](lepton_alternatives.md) |
 | [#25](https://github.com/arivero/physres2/issues/25) | Match anomaly mediation across confinement | [Soft spectrum](amsb_spectrum.md) |
 | [#28](https://github.com/arivero/physres2/issues/28) | Lifetime, dimensions and link fields | [Lifetime](iss_lifetime.md), [other exponent explicitly named in the issue](fterm_breaking.md), [CW transmission](iss_cw_koide.md), [quartic](iss_kahler_oneloop.md) |
 | [#29](https://github.com/arivero/physres2/issues/29) | Normalize the radial slope and specify the map from the determinant | [Three-instanton balance](stabilization_analysis.tex) |
@@ -105,6 +104,7 @@ can be checked.
 
 ### Resolved checks
 
+* [#23](https://github.com/arivero/physres2/issues/23) · [Six-doublet construction and charged messenger test](lepton_lagrangian.md), [symbolic checks](../calculations/lepton_seed.py), [spectrum](su2_oraif_spectrum.tex), [other rank](sp2_vacuum.md), [scales](lepton_sector.md) and [alternatives](lepton_alternatives.md).
 * [#24](https://github.com/arivero/physres2/issues/24) · [Three-pair scan](kahler_leptons.md) and [full neutral block](lepton_yukawa.md). The trial reaches 2/3 but its middle mass stays below 3.133 MeV.
 * [#26](https://github.com/arivero/physres2/issues/26) · [Reference masses and electron anomaly](mesino_phenomenology.md), [reproduction](../calculations/mesino_matching.py), [two-leg exponents](mesino_anomdim.md). The [alternate metric](particle_spectrum.md) and [projected example](particle_spectrum_opus.md) remain available. The [single-Yukawa scan](sqcd_yukawa_spectrum.md) still needs a stable diagonalization.
 * [#27](https://github.com/arivero/physres2/issues/27) · The [flavour charge](agent4_diophantine.md#which-states-are-counted) includes a central term. The unification table is a comparison.

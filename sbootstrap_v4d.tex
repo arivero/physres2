@@ -105,9 +105,8 @@ The Gatto--Sartori--Tonin relation
 $\sin\theta_C = \sqrt{m_d/m_s}$ is a structural property of the
 assumed quark texture. The seesaw by itself leaves mixing undetermined.
 The isospin-summed mass $m_u + m_d$ satisfies $Q(0,\,m_u{+}m_d,\,m_s) = 0.665$ ($0.27\%$ from $2/3$), extending the Koide chain to the first generation.
-A separate $SU(2)$ confining sector (s-confining, $N_f = 3$) with an
-O'Raifeartaigh deformation generates the lepton Koide seed
-via the same universal mechanism.
+A six-doublet $SU(2)$ sector can supply a neutral seed. A
+vectorlike messenger coupling transmits its ratio at tree level.
 After these constraints, only two to three
 free parameters remain ($m_u$, $m_d$, $m_s$), with $m_u$ and
 $m_d$ connected to the Cabibbo angle via the GST relation.
@@ -3571,35 +3570,28 @@ unknown. The \href{https://github.com/arivero/physres2/blob/main/results/mesino_
 excludes extra pointlike unit-charge Dirac particles at either
 benchmark scale under its stated assumptions.
 
-A natural candidate is a \emph{separate} confining sector.
-$SU(2)$ SQCD with $N_f = 3$ (the s-confining case $N_f = N_c + 1$)
-produces three antisymmetric mesons $L^{ij} = \epsilon^{ab}\Psi^i_a\Psi^j_b$
-with dynamical superpotential
-$W_{\text{dyn}} = L^{12}L^{13}L^{23}/\Lambda_L^5$ (the Pfaffian).
-An O'Raifeartaigh deformation
+A separate hidden $SU(2)$ theory with three flavors has six doublets
+$P_i$ and fifteen antisymmetric mesons $V_{ij}=P_i\cdot P_j$.
+Take every $P_i$ neutral under the Standard Model. The
+\href{https://arxiv.org/pdf/hep-th/9402044\#page=15}{confining interaction}
+is $-\operatorname{Pf}V/\Lambda_h^3$. Keep the disjoint pairs
+$12,34,56$, denoted by $A,D,B$ after normalization by $\Lambda_h$.
+Twelve singlets with couplings $\lambda_{ij}S_{ij}V_{ij}$ lift all
+other pairs. The reduced superpotential is
 \[
-  W = f X_L + m\,L^{12}L^{23} + g\,X_L(L^{12})^2
-    + \frac{\epsilon}{\Lambda_L^5}\,L^{12}L^{13}L^{23}
+ W=fX_L+(m-\kappa D)AB+gX_L A^2 .
 \]
-breaks SUSY at a metastable vacuum ($F_{X_L} = f$) while the
-Pfaffian provides a distant SUSY-restoring vacuum.
-At $t \equiv g\langle X_L\rangle/m = \sqrt{3}$
-(a supplied seed radius, as in the quark-sector comparison),
-the fermion mass matrix has the spectrum
-$(0,\,(2-\sqrt{3})m,\,(2+\sqrt{3})m)$
-with $Q = 2/3$ \emph{exactly}.
-This is the same O'Raifeartaigh--Koide seed that generates the quark
-Koide triples; the mechanism is universal, independent of gauge group.
-The bloom rotation handles the mass hierarchy, and a
-confinement scale $\Lambda_L \sim 300\MeV$ gives the
-observed $M_0 = 313.8\MeV$.
-Below $\Lambda_L$, QED running is nearly flavour-universal
-and preserves $Q = 2/3$ to $O(\alpha^2/\pi^2) \sim 10^{-5}$,
-consistent with the observed $9$~ppm deviation.
-A complete specification of the lepton sector---in particular
-the mediation mechanism coupling $L^{ij}$ to the Higgs doublets
-and the derivation of the overall lepton mass scale---is deferred
-to future work.
+The three-doublet proposal would have the global anomaly, and
+its three overlapping pairs cannot form a term of the Pfaffian.
+Here $X_L,A,D,B$ are neutral. At $A=B=D=0$ the two nonzero
+fermion singular values at $gX_L/m=\sqrt3$ are $(2\pm\sqrt3)m$.
+The unlifted $D$ direction has a one-loop tadpole in the example.
+An additional neutral pair mass $\mu YD$ removes it at low energies.
+The \href{https://github.com/arivero/physres2/blob/main/results/lepton_lagrangian.md}{six-doublet calculation}
+gives an explicit charged Yukawa interaction using two sets of
+vectorlike messengers with a common induced light metric.
+Choosing the radius dynamically and obtaining the electron mass
+still require additional interactions.
 
 \subsection{The baryon sector}
 \label{subsec:baryon_open}
@@ -3954,8 +3946,8 @@ $\mu = \lambda_S\langle S\rangle \sim O(v)$ & Free & Standard NMSSM ($S \neq X$)
 Neutral trial block, unit Higgs metrics & Conditional & $\sigma_2<3.133\MeV$ for $K_i\ge1$ \\
 Extra $\Delta S=2$ from the aligned sector & Absent & Unbroken vector flavor charges \\
 $X \neq S$: $\hat\lambda_{\text{Higgs}}/\hat\lambda_{\text{max}} \sim 10^5$ & Derived & Dimensional analysis \\
-O'R--Koide universal (gauge-independent) & Derived & $SU(2)$, $Sp(2)$, $SU(3)$ all give $Q = 2/3$ \\
-$SU(2)$ lepton sector: metastable O'R + Pfaffian & Derived & s-confining, $N_f = 3$ \\
+Neutral seed at $gX_L/m=\sqrt3$ & Conditional & Algebra of the two-field block \\
+$SU(2)$ lepton construction & Conditional & Six doublets and spectator couplings \\
 Seesaw lifetime & Open & Require stationary vacuum \\
 $m_B\,B\tilde B$ lifts baryon vacuum, no meson changes & Derived & $m_B \gtrsim 1\;\MeV$ suffices \\
 Adiabatic bion flat on Koide manifold & Derived & $\sum s_k|z_k| = 3v_0$ \\

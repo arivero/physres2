@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """
+Historical dimensional scan only. Issue 23 found a spectator tadpole.
+See lepton_seed.py for the derivative. The powers below are hypothetical
+inputs and the scan does not predict a neutrino mass.
+
 Neutrino mass from CW pseudo-modulus in SU(2) lepton O'Raifeartaigh sector.
 
 The lepton sector has an O'R superpotential:

@@ -5,8 +5,8 @@ dynamical $X$. It imposes $g\langle X\rangle/m=\sqrt3$ on the
 positive ray to obtain a seed with $Q=2/3$. The [canonical one-loop
 minimum](pseudomodulus_cw.md) is at zero. The [three-flavour SQCD
 constraint](combined_vacuum.md) uses a separate multiplier. The
-[lepton embedding](https://github.com/arivero/physres2/issues/23)
-remains open. All mass comparisons below use the historical inputs
+[lepton example](lepton_lagrangian.md) requires messenger couplings
+and a choice of radius. All mass comparisons below use the historical inputs
 and their separate reference scales.
 
 ---

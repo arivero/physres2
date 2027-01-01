@@ -56,8 +56,9 @@ light quarks carry an $\mathrm{SU}(5)$ flavor symmetry under which the
 composites fill $\mathbf{24}\oplus\mathbf{15}\oplus\overline{\mathbf{15}}$,
 a real sum of flavour representations. The running of a gauge coupling depends on the full field content.
 The proposed quark sector uses the $N_f=N_c=3$ quantum-modified
-meson and baryon constraint. The lepton sector uses the $s$-confining
-$SU(2)$ theory with three flavours. The O'Raifeartaigh calculation
+meson and baryon constraint. A separate six-doublet $SU(2)$ construction gives neutral
+mesons with a spectator deformation. A vectorlike messenger
+interaction transfers their mass ratios to a charged Yukawa block. The O'Raifeartaigh calculation
 at the assumed background $gv/m=\sqrt3$ gives a mass ratio
 $(2+\sqrt3)^2$ and a condition on the signed mass charges.
 With $m_s=93.4\MeV$ as input, the conditional chain gives
@@ -179,12 +180,11 @@ gives $m_t = 171\,250$ MeV (PDG: $172\,760 \pm 300$ MeV, 0.9\%
 deviation). This calculation starts with $m_s=93.4\MeV$.
 Below we also propagate the separate isospin seed without resetting $m_s$.
 
-The lepton sector is governed by the same algebraic structure.
-In the sBootstrap, charged leptons are the fermionic partners of
-mesons; their mass matrix therefore inherits the O'Raifeartaigh
-form, evaluated at the same assumed $gv/m = \sqrt{3}$.  Because the
-lepton sector has no magnetic bion mechanism, the physical spectrum
-stays close to the O'Raifeartaigh seed. The mass-charge identity
+The neutral lepton seed has the same algebraic form. A common
+normalization transmits it to the charged masses at leading order
+in the Higgs expectation value. The measured triple still calls
+for a deformation by about $2.3^\circ$.
+The mass-charge identity
 $\langle z_k^2 \rangle = z_0^2$ applied to $(m_e, m_\mu, m_\tau)$
 directly predicts $m_\tau = 1776.97$ MeV
 from the inputs $m_e$ and $m_\mu$, matching the PDG value $1776.86 \pm
@@ -218,8 +218,7 @@ background, and derives the mass-charge identity $\langle z_k^2\rangle = z_0^2$.
 Section~\ref{sec:predictions} derives the bion mass relation and the
 Yukawa eigenvalue constraint, assembling the complete $m_s$ chain that
 predicts $m_c$, $m_b$, and $m_t$. Section~\ref{sec:leptons} presents the
-lepton sector, whose O'Raifeartaigh structure mirrors the quark sector
-through the Miyazawa superpartner identification. Section~\ref{sec:electroweak} discusses the NMSSM Higgs
+lepton sector and the neutral seed coupled to charged messengers. Section~\ref{sec:electroweak} discusses the NMSSM Higgs
 sector, the Cabibbo angle, and the electroweak predictions.
 Section~\ref{sec:spectrum} presents the complete particle spectrum and
 parameter budget.
@@ -1275,68 +1274,63 @@ $m_d$ do not propagate this chain.
 \label{sec:leptons}
 %======================================================================
 
-\subsection{The O'Raifeartaigh structure for leptons}
+\subsection{Six doublets and a neutral deformation}
 
-In the sBootstrap, the charged leptons are the fermionic partners
-of the mesons: they sit in the same supermultiplets split by
-SUSY breaking at scale~$\fpi$.  The same O'Raifeartaigh
-algebraic structure that generates the quark mass hierarchy
-should therefore apply to the lepton sector, with three chiral
-superfields $L_1, L_2, L_3$ playing the role of the lepton
-generation eigenstates.  The identification of these fields
-with specific meson superfields (i.e.\ the supermultiplet
-restoration problem) remains open
-(Section~\ref{sec:open}).
-
-\subsection{O'Raifeartaigh deformation}
-
-The O'Raifeartaigh superpotential for the lepton sector has
-the same algebraic form as the quark sector
-(Section~\ref{sec:lagrangian}):
+Use a hidden $SU(2)_h$ with six doublets $P_i$ neutral under the
+Standard Model. This is three flavors, with even doublet count.
+The antisymmetric $V_{ij}=P_i\cdot P_j$ has fifteen coordinates.
+Its \href{https://arxiv.org/pdf/hep-th/9402044\#page=15}{confining
+superpotential} is $-\operatorname{Pf}V/\Lambda_h^3$. For
+dimension-one mesons $\Phi\propto V/\Lambda_h$ the cubic
+coefficient $-\kappa$ is dimensionless. Keep the three disjoint
+pairs $A=\Phi_{12},D=\Phi_{34},B=\Phi_{56}$. Give the twelve
+other pairs neutral singlets with couplings $\lambda_{ij}S_{ij}V_{ij}$.
+At the origin these are massive pairs. Their equations set all
+cross mesons and spectators to zero because no perfect matching
+uses just one cross pair. The singlet deformations give
 \begin{equation}
-W_{\text{lepton}} = f\, X_L + m\, L_1 L_3 + g\, X_L L_1^2\,.
+ W=f X_L+(m-\kappa D)AB+gX_LA^2 .
 \end{equation}
+The last two independent UV operators can be written as $mV_{12}V_{56}/
+\Lambda_h^2$ and $gX_LV_{12}^2/\Lambda_h^2$. The linear source fixes
+$X_L$ to be neutral, and gauge invariance of the two monomials requires
+$A$ and $B$ neutral as well.
 
-The metastable SUSY-breaking vacuum sits at
-$\langle L_1\rangle = \langle L_3\rangle = 0$,
-$\langle X_L\rangle = v$, with $F_{X_L} = f \neq 0$.
-The fermion mass matrix at this vacuum has the $2\times 2$ block
+At $A=B=D=0$ and real $X_L=v$, assume a canonical local metric.
+The active fermion block, in the order $A,B$, is
 \begin{equation}
-M_{2\times 2} = \begin{pmatrix} 2gv & m \\ m & 0 \end{pmatrix}
+ T=\begin{pmatrix}2gv&m\\m&0\end{pmatrix},\qquad
+ m_\pm=\sqrt{g^2v^2+m^2}\pm gv .
 \end{equation}
-in the $(L_1, L_3)$ subspace, with eigenvalues
-$m_\pm = \sqrt{g^2v^2 + m^2} \pm gv$.
-At $gv/m = \sqrt{3}$, the spectrum is
-$(0,\; 0,\; (2-\sqrt{3})m,\; (2+\sqrt{3})m)$,
-where the two zero eigenvalues correspond to the goldstino ($\psi_{X_L}$)
-and the pseudo-modulus fermion ($\psi_{L_2}$).
+There are two zero tree masses in the unlifted variant, from $X_L$
+and $D$. The active scalar determinants are $m^4(1\pm2gf/m^2)$
+and the quadratic supertrace vanishes. At the supplied radius
+$gv/m=\sqrt3$ the singular values are $(2\pm\sqrt3)m$.
+The metric from $K=|X_L|^2(1-|X_L|^2/(3\mu_K^2))$ vanishes there
+for $\mu_K=2m/g$. That singular point cannot serve as the canonical
+background. Selecting the radius with a regular metric remains open.
 
-The K\"ahler potential has the same pole structure:
-\begin{equation}
-K_{\text{lepton}} = |X_L|^2\!\left(1 - \frac{|X_L|^2}{3\mu_K^2}\right)
-  + |L_1|^2 + |L_2|^2 + |L_3|^2\,,
-\end{equation}
-with metric $1-4|X_L|^2/(3\mu_K^2)$. Placing its zero at
-$g|X_L|/m=\sqrt3$ requires $\mu_K=2m/g$ for this coefficient.
-The zero is a boundary, so an interior vacuum needs additional dynamics.
-The spectrum is precisely the SU(3) O'Raifeartaigh spectrum of
-Section~\ref{sec:lagrangian}, plus one extra massless
-chiral multiplet ($L_2$), which is a pseudo-modulus stabilised by the
-CW potential with a mass suppressed by $(m/\Lambda_L)^6$.
-The scalar $B$-term structure ($\pm 2gf$ splitting between
-$\sigma$ and $\pi$ sectors) and the identity
-$\mathrm{STr}[\mathcal{M}^2] = 0$ carry over identically.
+\subsection{Charged Yukawa matching}
 
-This algebraic identity between the quark and lepton sectors
-is the \emph{consequence} of the Miyazawa superpartner
-identification: the leptons and mesons sit in the same
-supermultiplets, so their mass matrices share the same
-O'Raifeartaigh structure. The different mass scale
-($m_{\text{OR}}^{\text{leptons}} = 471\MeV$ versus
-$m_{\text{OR}}^{\text{quarks}} = 93\MeV$) reflects the
-Seiberg seesaw inversion $\langle M_j\rangle \propto 1/m_j$,
-which maps the quark mass hierarchy to the inverse meson
-mass hierarchy.
+Take two ordinary weak lepton doublets $\ell$ and singlets $E^c$.
+Give two sets of vectorlike doublets $F,G$ of hypercharge $-1/2$
+and their conjugates a common mass $M$. Use the additional couplings
+\[
+ \bar F^t T(X_L)\ell+\bar G^t\operatorname{adj} T(X_L)\ell
+       +h E^{c\,t}(H_d\cdot F).
+\]
+At a real background $T^\dagger T+(\operatorname{adj}T)^\dagger
+\operatorname{adj}T=(4g^2v^2+2m^2)I$. Eliminating the heavy fields
+and normalizing the light doublets gives
+\[
+ y_\pm=\frac{|h|m_\pm}{\sqrt{M^2+4g^2v^2+2m^2}} .
+\]
+Leave the first family uncoupled.
+These assumptions transmit the ratio at tree level. At finite Higgs
+expectation value the exact ratio applies to products including both
+heavy partners in each block. The
+\href{https://github.com/arivero/physres2/blob/main/results/lepton_lagrangian.md}{mass and current calculation}
+specifies the charge assignments and the scalar stability assumptions.
 
 \subsection{Lepton mass prediction}
 
@@ -1345,10 +1339,8 @@ $(0,\, (2-\sqrt{3})m_{\text{OR}},\, (2+\sqrt{3})m_{\text{OR}})$
 with $m_{\text{OR}} = (m_e + m_\mu + m_\tau)/4 = 470.76\MeV$.
 The mass-charge identity $\langle z_k^2\rangle = z_0^2$ is satisfied exactly at the seed.
 
-Because the lepton sector has no magnetic bion mechanism (the
-bion-driven $v_0$-doubling requires $N_c = 3$ color, absent for
-leptons), the physical spectrum stays close to the
-O'Raifeartaigh seed. The bloom is a tiny $2.3^\circ$ rotation in
+In the lepton comparison no separate doubling is assumed.
+The displacement from the seed is a $2.3^\circ$ rotation in
 the angular parameter $\delta$, at nearly fixed $v_0$. The
 mass-charge identity applied to the charged lepton masses gives:
 \begin{equation}
@@ -1378,45 +1370,20 @@ This is the most precise prediction in the programme. Unlike the quark
 triples, the lepton triple uses unambiguous pole masses and requires no
 $\overline{\mathrm{MS}}$ conventions.
 
-\paragraph{Neutrino mass (schematic).}
-The pseudo-modulus $L_2$ is massless at tree level. If a higher-order
-coupling $L_1 L_2 L_3/\Lambda_L^3$ is present (as would arise from
-a confining UV completion), the Coleman--Weinberg mass is
-suppressed by $(m/\Lambda_L)^6$:
-$$
-  m_{L_2} \sim \frac{g^2 m}{4\pi}
-    \left(\frac{m}{\Lambda_L}\right)^{\!6}\,.
-$$
-With $m \sim z_0^2 \approx 314\MeV$ and
-$g \sim O(1)$, a scale $\Lambda_L \sim 9$--$12\GeV$
-places $m_{L_2}$ in the atmospheric neutrino window $9$--$50$\,meV.
-The suppression is a power law, not an exponential.
-Whether this pseudo-modulus can be identified with a
-physical neutrino depends on its quantum numbers under the
-electroweak group.
-
-\paragraph{Quark--lepton mixing contrast.}
-In the quark sector, the Seiberg
-seesaw $\langle M_j\rangle = C/m_j$ creates a hierarchical
-texture (the Fritzsch matrix) that produces small CKM angles
-via $\sin\theta_C = \sqrt{m_d/m_s}$.  In the lepton sector,
-if the cubic coupling $L_1 L_2 L_3$ is present, it treats
-all three fields democratically (invariant under~$S_3$),
-providing a natural source of large PMNS mixing angles:
-\begin{center}
-\begin{tabular}{lll}
-\toprule
-Sector & Texture & Mixing \\
-\midrule
-Quarks & Seiberg seesaw (hierarchical) & small CKM \\
-Leptons & $L_1 L_2 L_3$ coupling (democratic) & large PMNS \\
-\bottomrule
-\end{tabular}
-\end{center}
+\paragraph{The spectator and mixing.}
+With the cubic retained, $m_{\rm eff}=m-\kappa D$ enters the
+Coleman--Weinberg potential. At $gv/m=\sqrt3$ and $gf/m^2=0.1$
+its derivative along real $m_{\rm eff}$ at $D=0$ is
+$0.00274793\,m^3/(64\pi^2)$ at fixed $gv,gf$. This tadpole
+precludes a mass estimate from the curvature alone. An extra
+singlet term $\mu YD$ instead removes the spectator pair below
+$|\mu|$. The earlier neutrino estimate and purported prediction
+of large mixing are withdrawn. A neutrino mass requires its own
+charged-current and mass operators.
 
 \subsection{Parameter counting for the lepton sector}
 
-Two parameters determine three lepton masses:
+Two phenomenological coordinates specify a triple on the cone. The messenger couplings and the choice of background are additional model inputs.
 \begin{center}
 \begin{tabular}{llc}
 \toprule
@@ -2630,9 +2597,8 @@ $6.83\MeV$, which leads to $m_t=174.4\GeV$. The additional inverse
 condition gives $m_d=4.700\MeV$ in the second chain.
 
 \paragraph{4.\ The lepton sector from O'Raifeartaigh.}
-The same O'Raifeartaigh algebraic structure applies to the
-lepton sector --- as expected from the Miyazawa superpartner
-identification of leptons with mesons --- predicting
+A neutral seed can be transmitted to the charged leptons.
+Imposing the additional observed three-mass identity gives
 $m_\tau = 1776.97\MeV$ ($+0.006\%$, $0.9\sigma$) from
 $m_e$ and $m_\mu$.
 

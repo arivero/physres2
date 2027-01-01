@@ -2,9 +2,12 @@
 
 ## Convention
 
-Sp(2) denotes the rank-2 symplectic group, equivalent to Sp(4) in the matrix convention (4x4 antisymmetric symplectic form). The fundamental representation is 4-dimensional. With N_f = 3 flavors of quarks Q^i (i = 1,...,3) in the fundamental, the meson matrix M^{ij} = Q^i J Q^j carries 2N_f = 6 flavor indices (from the pseudo-real doubling). The antisymmetric 6x6 matrix M has 15 independent components.
+Sp(2) denotes the rank-2 symplectic group, equivalent to Sp(4) in the matrix convention (4x4 antisymmetric symplectic form). The fundamental representation is 4-dimensional. With N_f = 3 flavors of quarks Q^i (i = 1,...,6) in the fundamental, the meson matrix M^{ij} = Q^i J Q^j carries 2N_f = 6 flavor indices (from the pseudo-real doubling). The antisymmetric 6x6 matrix M has 15 independent components.
 
-This is the s-confining case: N_f = N_c + 1 for Sp(N_c) with N_c = 2.
+This is the **quantum-modified** case, $N_f=N_c+1$ in the rank
+convention. It has six fundamentals. The [six-doublet construction](lepton_lagrangian.md)
+uses rank one with $N_f=N_c+2$ and a dynamical Pfaffian instead.
+Compare [Intriligator and Pouliot, sections 3–4](https://arxiv.org/abs/hep-th/9505006).
 
 
 ## 1. Confined Spectrum
@@ -32,9 +35,9 @@ where X is a Lagrange multiplier superfield enforcing the quantum constraint. Th
 
 ### Naive deformation (SUSY preserved)
 
-Adding W_tree = g Tr(M A) + m Tr(M) with antisymmetric background A = diag(a_1 J_2, a_2 J_2, a_3 J_2), the total superpotential is:
+Use an antisymmetric source A = diag(a_1 J_2, a_2 J_2, a_3 J_2) and absorb the block trace factor into the coefficients g and m. The superpotential is
 
-    W = X(Pf(M) - Lambda^6) + g Tr(M A) + m Tr(M J)
+    W = X(Pf(M) - Lambda^6) - (g/2) Tr(M A) - (m/2) Tr(M J)
 
 F-term equations in the Pfaffian-eigenvalue basis:
 
@@ -45,86 +48,22 @@ From the second equation: lambda_k = -X Lambda^6 / (g a_k + m). Substituting int
 
     X^3 = -Prod_k(g a_k + m) / Lambda^{12}
 
-This cubic always has a real solution. **SUSY is preserved.** The naive construction fails because the Pfaffian structure is too accommodating -- unlike the ISS mechanism, there is no rank condition (no magnetic quarks in the s-confining theory).
+For all three skew masses nonzero, this has three complex solutions counted with multiplicity. **Supersymmetric vacua exist.** The naive construction fails because the Pfaffian structure is too accommodating -- unlike the ISS mechanism, there is no rank condition (no magnetic quarks in the s-confining theory).
 
-### Working construction (SUSY broken)
+### Why the trial origin must be replaced
 
-Embed a standard O'Raifeartaigh model into the meson sector:
+For the proposed background with all mesons zero, $\operatorname{Pf}M=0$
+violates the constraint. A single vanishing skew eigenvalue is already
+impossible at a finite point with nonzero $\Lambda$. Adding a multiple
+of the Pfaffian alone shifts the multiplier plus a constant. The
+[March model](https://github.com/arivero/physres2/blob/f1b6454769cb99a9d9228d346ae48851def6e4d8/results/sp2_vacuum.md#L50-L126)
+dropped this equation when substituting the unconstrained
+O'Raifeartaigh block. The independent [block calculation](or_full_spectrum.md)
+still gives the spectrum at the assumed radius.
 
-    W = f X + m M_{12} M_{34} + g X M_{12}^2 + (eps/Lambda^3) Pf(M)
+## 3. Historical kinematic comparison
 
-At eps = 0 (pure O'Raifeartaigh):
-
-    F_X    = f + g M_{12}^2  => wants M_{12} != 0
-    F_{M34} = m M_{12}        => wants M_{12} = 0
-    CONFLICT => SUSY BROKEN
-
-The vacuum is at M_{12} = M_{34} = 0, X = v (pseudo-modulus, flat at tree level). The vacuum energy is V = |f|^2.
-
-At eps != 0: A distant SUSY-restoring vacuum appears at M ~ Lambda^3/eps, but the metastable SUSY-breaking vacuum at the origin persists. The tunneling rate Gamma ~ exp(-(Lambda^3/eps)^4) is exponentially suppressed for small eps. The Pfaffian deformation is cubic in the meson fields, so all its second derivatives vanish at M = 0 -- it does NOT modify the fermion mass matrix at the metastable vacuum.
-
-**SUSY-breaking conditions:**
-1. f, g, m all nonzero
-2. F_X and F_{M34} are incompatible (quadratic vs linear in M_{12})
-3. Stability: gf/m^2 < 1/2 (no tachyons)
-
-
-## 3. Pfaffian Eigenvalues
-
-The antisymmetric 6x6 matrix M is brought to Darboux (Williamson) normal form by a congruence U^T M U:
-
-    M_canonical = diag(lambda_1 J_2, lambda_2 J_2, lambda_3 J_2)
-
-with J_2 = [[0,1],[-1,0]] and lambda_k >= 0 the **Pfaffian eigenvalues**. These are related to the ordinary (purely imaginary) eigenvalues by: eig(M) = {+/- i lambda_k, k = 1,2,3}.
-
-**Pfaffian:** Pf(M) = lambda_1 lambda_2 lambda_3
-
-**Quantum constraint:** lambda_1 lambda_2 lambda_3 = Lambda^6
-
-**At the O'Raifeartaigh vacuum:**
-- The naive construction gives lambda_k = -X Lambda^6/(g a_k + m)
-- With a_k = 0 (no flavor breaking): all equal, lambda_k = Lambda^2
-- With nonzero a_k: eigenvalues split according to the background
-
-
-## 4. Koide Condition at gv/m = sqrt(3)
-
-At the metastable O'Raifeartaigh vacuum, the fermion mass matrix in the (M_{12}, M_{34}) sector is:
-
-    W_F = [[2gv,  m],
-           [m,    0]]
-
-with eigenvalues m_{pm} = m(t +/- sqrt(t^2 + 1)), t = gv/m.
-
-Full fermion spectrum: **(0 [Goldstino], 0 [flat directions], m_-, m_+)**
-
-The Koide quality factor for the triple (0, m_-, m_+):
-
-    Q = (m_- + m_+) / (sqrt(m_-) + sqrt(m_+))^2
-      = sqrt(t^2+1) / (sqrt(t^2+1) + 1)
-
-**Q = 2/3 uniquely at t = sqrt(3):**
-
-Setting Q = 2/3: sqrt(t^2+1) = 2, so t^2 = 3, t = sqrt(3).
-
-At t = sqrt(3):
-
-    m_+ = (2 + sqrt(3)) m = 3.7321 m
-    m_- = (2 - sqrt(3)) m = 0.2679 m
-    m_+ m_- = m^2
-
-**Proof that Q = 2/3 exactly:**
-- Sum(m_i) = 0 + (2 - sqrt(3)) + (2 + sqrt(3)) = 4 (in units of m)
-- sqrt(m_-) sqrt(m_+) = sqrt(m_- m_+) = sqrt(1) = 1
-- (Sum sqrt(m_i))^2 = (sqrt(2-sqrt(3)) + sqrt(2+sqrt(3)))^2 = 4 + 2 = 6
-- Q = 4/6 = 2/3. QED.
-
-**Numerically:** |Q - 2/3| < 10^{-15} (machine epsilon).
-
-The Koide condition gv/m = sqrt(3) is a single algebraic constraint linking the Yukawa coupling g, the pseudo-modulus VEV v, and the mass parameter m.
-
-
-## 5. Bloom Rotation
+These are kinematic trial inputs. They do not follow from a vacuum of USp(4).
 
 ### 5a. Q-preserving rotation
 
@@ -167,7 +106,7 @@ The seed spectrum at delta = 3 pi/4:
     (0, (2-sqrt(3)) M_0, (2+sqrt(3)) M_0) = (0, 84.09, 1171.27) MeV
 
 
-## 6. Bion Corrections: Sp(2) vs SU(3)
+## 4. Bion Corrections: Sp(2) vs SU(3)
 
 ### Root structure comparison
 
@@ -175,7 +114,7 @@ The seed spectrum at delta = 3 pi/4:
 - Extended Dynkin diagram: triangle (all 3 pairs of nodes adjacent)
 - Center symmetry: Z_3
 - Magnetic bion types: 3 (related by Z_3)
-- Bion potential in delta-space: V ~ cos(3 delta), with 3 equivalent minima per period
+- A trial cos(3 delta) also requires a phase assignment.
 
 **Sp(2) = USp(4) (C_2):**
 - Simple roots: alpha_1 = e_1 - e_2 (short), alpha_2 = 2 e_2 (long)
@@ -183,7 +122,7 @@ The seed spectrum at delta = 3 pi/4:
 - Extended Dynkin diagram: **chain** (alpha_0 =>= alpha_1 =<= alpha_2), NOT a cycle
 - Center symmetry: Z_2
 - Magnetic bion types: **2** (only adjacent pairs: B_{01} and B_{12}; alpha_0 and alpha_2 are NOT adjacent)
-- Bion potential in delta-space: V ~ cos(2 delta), with 2 equivalent minima per period
+- The old cos(2 delta) ansatz needs an additional identification of the phase. The Dynkin diagram fixes adjacency alone.
 - Dual Coxeter number: h^v = 3 (comarks all equal to 1)
 
 ### v_0-doubling ratio
@@ -210,22 +149,3 @@ The gauge group affects the dynamical mechanism of the bloom (which potential V(
 The Sp(2) bloom rotation toward the nearest bion minimum is shorter (45 deg vs 75 deg), suggesting the Sp(2) dynamics may be more "natural" for the bloom, but the endpoint mass spectrum and v_0 ratio are determined by the physical masses, not the gauge group.
 
 For comparison, the lepton sector has v_0(full)/v_0(seed) = 1.014 (not 2), because the sign flip is absent and sqrt(m_e) is negligible compared to the other roots.
-
-
-## Summary of Main Results
-
-| Part | Result |
-|---|---|
-| 1. Mesons | 15 independent components (antisymmetric 6x6) |
-| 1. Constraint | Pf(M) = Lambda^6 |
-| 1. Superpotential | W = X(Pf(M) - Lambda^6) |
-| 2. SUSY breaking | W = fX + m M_{12} M_{34} + g X M_{12}^2 (O'R mechanism) |
-| 2. F-term | F_X = f != 0 at metastable vacuum |
-| 3. Pfaffian evals | lambda_1 lambda_2 lambda_3 = Lambda^6; split by background |
-| 4. Koide Q | Q = 2/3 exactly at gv/m = sqrt(3) |
-| 4. Spectrum | (0, (2-sqrt(3))m, (2+sqrt(3))m) |
-| 5a. Q-preserving | All delta-rotations at fixed M_0 preserve Q = 2/3 |
-| 5b. Lepton bloom | delta = 132.73 deg, bloom = -2.27 deg from seed |
-| 5c. Lepton M_0 | 313.84 MeV |
-| 6. Sp(2) bions | 2 types (chain Dynkin), Z_2 center, cos(2 delta) potential |
-| 6. v_0 doubling | 2.0005 (same as SU(3); kinematic, not gauge-dependent) |
