@@ -440,9 +440,12 @@ in the [comparison of the two pictures](https://github.com/arivero/physres2/blob
 also has limited scope. Masses of different generations with fixed spin
 test a different relation from varying the spin at fixed flavour.
 
-The [two-factor comparison](so16xso16.md) is separate. Its extension
-from the adjoint to higher exterior powers is under review in
-[issue 35](https://github.com/arivero/physres2/issues/35).
+The [two-factor calculation](so16xso16.md) distinguishes the two
+spinors from the exterior algebra of the complexified vector.
+For the displayed embedding the minimum single-factor joint tensor
+is the traceless symmetric cube of dimension 800, with charge 11.
+The six-form contains the target at charge −4. The level-one
+projection treats them differently. See [issue 35](https://github.com/arivero/physres2/issues/35).
 
 ### Six flavours and the top
 

@@ -51,7 +51,7 @@ unless a later comparison says otherwise.
 | Question | Reference and companion material |
 |---|---|
 | Which pair counts give three generations? | [Integer system](agent4_diophantine.md), [flavour and colour, Pauli and Miyazawa](flavour_colour_matching.md), [charge conventions](../sources/bootstrap_charges.md). |
-| Which groups carry the representations? | [SO(32) branching and six-flavour tables](so32_decomposition.md), [SO(30) comparison](so30_vs_so32.md), [exceptional representations](exceptional_lift.md). The [two-factor comparison](so16xso16.md) needs the higher-form check in [#35](https://github.com/arivero/physres2/issues/35). |
+| Which groups carry the representations? | [SO(32) branching and six-flavour tables](so32_decomposition.md), [SO(30) comparison](so30_vs_so32.md), [exceptional representations](exceptional_lift.md). [Two orthogonal factors, higher tensors and string levels](so16xso16.md). |
 | What can a projection remove? | [Wilson lines and orbifolds](orientifold_projection.md), [D9 character](string-endpoints/README.md), [heterotic reflection](scalar-projection/README.md) and [manuscript](scalar-projection/scalar-projection.tex), [K3 fluxes](k3-photon/README.md) and [manuscript](k3-photon/k3-photon.tex), [four-dimensional projector](projection-twenty/README.md). |
 | Can the two colours reduce to one? | [Confinement and local quiver](junction-confinement/README.md), [parallel orientifold planes](five-stacks/README.md), [four orbits](four-orbits/README.md), [mass and soft terms for the extra pair](fifth-flavour/README.md). |
 | How do the two colour responses differ? | [Static source experiment and reproduction](colour-probe/README.md), [paper](colour-probe/colour-probe.tex), [protocol](colour-probe/protocol.md), [table macros](colour-probe/numbers.tex). |
@@ -98,7 +98,6 @@ open. Earlier notes can contain inconsistent numbers or conventions.
 | [#29](https://github.com/arivero/physres2/issues/29) | Normalize the radial slope and specify the map from the determinant | [Three-instanton balance](stabilization_analysis.tex) |
 | [#30](https://github.com/arivero/physres2/issues/30) | Choose a potential and check its sign and curvature | [Harmonics](cos9delta_derivation.md), [angular fits](bloom_dynamics.md) and [bion coefficient](bion_kahler.md) |
 | [#32](https://github.com/arivero/physres2/issues/32) | Which trial sets and normalization enter the tests? | [Casimir scan](casimir_analysis.md), [quadratic family](r2f_quartic_uniqueness.md), [30 masses](meson_koide_scan.md), [FI convention in the pion comparison](dterm_fi.md) |
-| [#35](https://github.com/arivero/physres2/issues/35) | Check exterior powers of the complexified vector and the tensor charges | [SO(16) × SO(16)](so16xso16.md) |
 
 The [historical PDF transcriptions](pdf_scan_round16.md) have no tracked
 copies of the three source articles. Preserve them until the equations
@@ -112,6 +111,7 @@ can be checked.
 * [#31](https://github.com/arivero/physres2/issues/31) · [Kaon identification and scalar operator table](fcnc_constraints.md). The old 745 MeV comparison in the [AMSB note](amsb_spectrum.md) is superseded. The formal scale is 745 TeV for the historical vector coefficient.
 * [#33](https://github.com/arivero/physres2/issues/33) · [Charged partner of the portal](porter-review/checks/scales.md#the-coloured-portal) and [radial copies](porter-review/checks/strings.md#the-strange-comparison).
 * [#34](https://github.com/arivero/physres2/issues/34) · The [manuscript corrections](open_problems_brainstorm.md#manuscript-checks) separate measured and propagated masses, the GST input and the source of the quotations.
+* [#35](https://github.com/arivero/physres2/issues/35) · [SO(16) representations](so16xso16.md) and [exact character check](../calculations/so16_branching.py). The 800 and 8008 have different charges and string projections.
 * [#36](https://github.com/arivero/physres2/issues/36) · The [eight passages](https://github.com/arivero/physres2/issues/36#issuecomment-8268223578) are preserved with their calculations.
 
 ### Older names in preserved calculations
