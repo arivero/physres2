@@ -75,15 +75,18 @@ $$V_{\mathrm{CW}}(\chi) = \frac{1}{64\pi^2}\,\mathrm{STr}\left[\mathcal{M}^4(\ch
 
 which has a minimum at $\chi = 0$ (Intriligator, Seiberg, and Shih, 2006).
 
-### 1.5 Stability of the Meta-Stable Vacuum
+### 1.5 Tunnelling at small comparable masses
 
-This vacuum is meta-stable: the true vacuum is the SUSY-preserving one at large field values $\langle\Phi\rangle \sim \Lambda$. The meta-stable vacuum is separated from the SUSY vacuum by a potential barrier, and the tunneling rate is parametrically suppressed:
-
-$$\Gamma \sim e^{-S_B}\,, \qquad S_B \sim \left(\frac{\Lambda}{\mu}\right)^{2(3N_c - N_f)/(N_f - N_c)} \gg 1$$
-
-for $\mu \ll \Lambda$. The vacuum is therefore parametrically long-lived.
-
----
+Let $N=N_f-N_c$ be the magnetic rank parameter. For
+$\epsilon=\mu/\Lambda$ the small-source scaling in
+[ISS Eq. (7.4)](https://arxiv.org/pdf/hep-th/0602239#page=29) is
+$S\sim|\epsilon|^{-4(N_f-3N)/(N_f-N)}$.
+At $N_c=3,N_f=4$, $N=1$ the power is $4/3$.
+With $\mu^2\propto m\Lambda$ this is a $2/3$ power in $\Lambda/m$.
+The [canonical symmetric-path calculation](iss_lifetime.md) gives
+an explicit path coefficient and the limits of the estimate.
+It supersedes the earlier power ten. Unequal masses select the
+[largest source for condensation](iss_cw_koide.md).
 
 ## Part 2: $N_f = N_c = 3$ with the Quantum Constraint
 
@@ -139,35 +142,24 @@ $$M_j = \frac{\Lambda^2\,(m_1 m_2 m_3)^{1/3}}{m_j}\,.$$
 
 For instance, with three quark masses $m_1 \ll m_2 \ll m_3$, the lightest quark gives the heaviest meson: $M_1 \gg M_2 \gg M_3$.
 
-### 2.4 The O'Raifeartaigh Deformation
+### 2.4 A shifted constraint and an independent breaking sector
 
-Now deform the superpotential by adding terms that promote $X$ from a Lagrange multiplier to a dynamical pseudo-modulus with F-term SUSY breaking:
+With a genuine multiplier, the old deformation adds
+$X[f+(g/2)\phi^2]$. Varying $X$ imposes
+$\det M-B\tilde B=\Lambda^6-f-(g/2)\phi^2$ in consistent
+holomorphic units. In particular at $\phi=0$ the determinant
+shifts. Imposing the old constraint as a second independent
+equation led to a spurious nonzero $F_X$. If the shifted right
+side and all three masses are nonzero, the diagonal supersymmetric
+solution above persists with the corresponding replacement of
+$\Lambda^6$.
 
-$$W = X\bigl(\det M - B\tilde{B} - \Lambda^6\bigr) + \mathrm{Tr}(\hat{m}\,M) + f\,X + \tfrac{1}{2}g\,X\,\phi^2\,,$$
+### 2.5 A separate dynamical field
 
-where $\phi$ is one of the meson fields (say $M^1{}_2$ or a combination), and $f$, $g$ are parameters.
-
-The F-term for $X$ is
-
-$$F_X^* = \frac{\partial W}{\partial X} = \bigl(\det M - B\tilde{B} - \Lambda^6\bigr) + f + \tfrac{1}{2}g\,\phi^2\,.$$
-
-**At the meta-stable vacuum** where the constraint is approximately satisfied ($\det M - B\tilde{B} \approx \Lambda^6$) and the meson fluctuation is at the origin ($\phi = 0$):
-
-$$\boxed{F_X^* = f \neq 0\,.}$$
-
-The constraint term vanishes, but the linear $f\,X$ term gives a nonzero F-term. SUSY is broken by the O'Raifeartaigh mechanism.
-
-**Why $F_X \neq 0$ cannot be avoided.** The equation $F_X = 0$ would require $\det M - B\tilde{B} - \Lambda^6 = -f - \frac{1}{2}g\phi^2$. But the other F-term equations ($\partial W/\partial M = 0$, $\partial W/\partial \phi = 0$) drive $\phi \to 0$ and $\det M \to \Lambda^6$, leaving $F_X^* = f$. There is no solution with all F-terms zero simultaneously when $f \neq 0$.
-
-### 2.5 Vacuum Energy
-
-The vacuum energy is determined by the nonzero F-terms. At the meta-stable minimum with $\phi = 0$ and the constraint satisfied:
-
-$$V_0 = |F_X|^2 = |f|^2\,.$$
-
-All other F-terms vanish at the vacuum: $F_{M_j} = 0$ (the meson equations are satisfied), $F_\phi = 0$ (since $\phi = 0$ and $gX\phi = 0$). Therefore
-
-$$\boxed{V_0 = |f|^2\,.}$$
+The remaining sections instead use a dimension-one singlet with
+canonical kinetic term, also denoted by $X$. Its $f$ has mass
+dimension two and gives energy $|f|^2$ on the broken branch.
+This is the [minimal model](or_full_spectrum.md).
 
 ### 2.6 Fermion Mass Matrix in the $(X, \phi_1, \phi_2)$ Sector
 
@@ -301,7 +293,7 @@ In the Koide parametrization $\mathfrak{z}_k = z_0(1 + \sqrt{2}\cos(\tfrac{2\pi 
 | Vacuum energy | $V_0 = N_c\,|h\mu^2|^2$ |
 | Pseudo-modulus | $\chi_{N_c\times N_c}$ block: tree-level flat, CW-stabilized at origin |
 
-### Part 2 ($N_f = N_c = 3$)
+### Part 2 (constrained SQCD in the first two rows and the separate dynamical example below)
 
 | Result | Expression |
 |--------|-----------|
@@ -365,17 +357,3 @@ In the mass-charge decomposition $\sqrt{m_k} = z_0 + z_k$ with $\sum z_k = 0$, t
 stating that the variance of the square-root masses equals the square of their mean. In the Koide parametrization $\sqrt{m_k} = z_0(1 + \sqrt{2}\cos(\frac{2\pi k}{3}+\delta))$, this holds identically by the trigonometric sum $\sum\cos^2(\frac{2\pi k}{3}+\delta) = \frac{3}{2}$. The seed spectrum corresponds to $\delta = 3\pi/4$, at which $\cos\delta = -1/\sqrt{2}$ forces $m_0 = 0$.
 
 ---
-
-### Embedding in $N_f = N_c = 3$ SQCD
-
-For $SU(3)$ SQCD with three flavors, the confined description uses the meson matrix $M^i{}_j$ and baryons $B$, $\tilde{B}$, subject to the quantum constraint $\det M - B\tilde{B} = \Lambda^6$. With quark masses $\hat{m} = \mathrm{diag}(m_1,m_2,m_3)$, the superpotential
-\begin{equation}
-W = X(\det M - B\tilde{B} - \Lambda^6) + \mathrm{Tr}(\hat{m}\,M) + f\,X + \tfrac{1}{2}g\,X\,\phi^2
-\end{equation}
-combines the Lagrange-multiplier enforcement of the constraint with the O'Raifeartaigh deformation. The vacuum equations $\partial W/\partial M^j{}_j = 0$ yield the Seiberg seesaw
-\begin{equation}
-M_j = \frac{C}{m_j}\,, \qquad C = \Lambda^2(m_1 m_2 m_3)^{1/3}\,,
-\end{equation}
-while the F-term $F_X = f \neq 0$ breaks SUSY at the meta-stable vacuum with energy $V_0 = |f|^2$.
-
-The Lagrange multiplier $X$ plays the role of the O'Raifeartaigh pseudo-modulus. Its VEV, stabilized by the Coleman--Weinberg potential at $gv/m = \sqrt{3}$, generates the fermion seed spectrum $(0,(2-\sqrt{3})m,(2+\sqrt{3})m)$ with $Q = 2/3$ as a structural invariant of the Lagrangian.

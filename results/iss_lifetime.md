@@ -1,98 +1,71 @@
-# ISS Metastable Vacuum Lifetime Estimation
+# A reduced bounce estimate at the four-flavour edge
 
-## Setup
+**1 January 2027 · [Issue 28](https://github.com/arivero/physres2/issues/28).**
+[ISS Eq. (7.4)](https://arxiv.org/pdf/hep-th/0602239#page=29) gives
+$S\sim|\epsilon|^{-4(N_f-3N)/(N_f-N)}$ at small comparable masses,
+$N=N_f-N_c$. For $N_f=4,N_c=3$ this is $|\epsilon|^{-4/3}$,
+with $\epsilon=\mu/\Lambda$. Here the magnetic gauge group is
+trivial. The [edge superpotential](https://arxiv.org/pdf/hep-th/0602239#page=17)
+retains the determinant away from the origin.
 
-SQCD with $N_c = 3$, $N_f = 4$. The ISS mechanism requires
-$N_c < N_f < \frac{3}{2}N_c$, i.e., $3 < N_f < 4.5$.
-With the four lightest quarks $(u, d, s, c)$, $N_f = 4$ is the
-unique integer in this window.
+## Specified path and normalization
 
-The metastable SUSY-breaking vacuum decays by quantum tunneling
-with bounce action:
+Take canonical dimension-one coordinates, equal positive sources,
+$W=h(q\Phi\tilde q-\mu^2\operatorname{tr}\Phi)+\kappa\det\Phi/\Lambda$
+and $h,\kappa>0$. The rank-one false state has energy $3h^2\mu^4$.
+On the outer path $\Phi=aI_4$, $q=\tilde q=0$ the supersymmetric
+point has $a_0^3=h\mu^2\Lambda/\kappa$. Follow its positive real ray.
+The real canonical field is $\sqrt8\,a$ from four complex diagonals.
+Use $z=a/a_0$, $\rho=R h\mu^2/(\sqrt8 a_0)$ for Euclidean radius $R$.
+For the reduced O(4) problem the dimensionless potential is
+$U=4(1-z^3)^2$.
 
-$$S_{\rm bounce} = \frac{8\pi^2}{3}\, N_c \left(\frac{\Lambda_{\rm mag}}{h\,\mu}\right)^4$$
+Near zero the baryon pair turns on. On the equal-diagonal slice,
+minimizing over a real amplitude $b=q_0=\tilde q_0$ gives
+$b^2=\max(0,\mu^2-a^2-\kappa a^3/(h\Lambda))$.
+The transition layer has field width $O(\mu/a_0)$ in $z$.
+In the small-$\epsilon$ limit replace it by a step from $U=4$ to
+the false energy 3. Conservation of the mechanical energy
+$z'^2/2-U$ through that thin layer requires $z'=-\sqrt2$ on the
+outer side. This approximation neglects the finite width, kinetic
+bending, and loop and metric corrections. In particular it fixes the
+path through a region where less symmetric trajectories are possible.
 
-where $\Lambda_{\rm mag} \sim \Lambda_{\rm QCD} \approx 300$ MeV is the magnetic
-scale, $\mu$ is the quark mass parameter, and $h$ is the magnetic Yukawa coupling.
+Shoot from $z'(0)=0$ using
+$$
+ z''+\frac3\rho z'=-24z^2(1-z^3).
+$$
+Matching at the first zero gives $z(0)=0.9997269504$ and
+$\rho_{\rm end}=1.743493667$. With the false energy subtracted,
+$$
+ J=\int_0^{\rho_{\rm end}}\rho^3
+ \left[\frac12 z'^2+4(1-z^3)^2-3\right]\,d\rho
+ =2.45873471-1.22936736=1.22936736 .
+$$
+The kinetic and potential terms satisfy $2K+4U_{\rm int}=0$
+to numerical precision. Restoring the measure and kinetic normalization,
+$$
+ S_{\rm path}=128\pi^2 J h^{-2/3}\kappa^{-4/3}
+                |\mu/\Lambda|^{-4/3}.
+$$
 
-The vacuum lifetime is:
+The dimensionless geometric coefficient is about 1553 with the stated
+normalization. This is a reduced-path estimate. It is neither a universal
+coefficient nor the fluctuation prefactor in the decay rate. No
+least-action or physical lifetime claim follows.
 
-$$\tau \sim \frac{1}{\Lambda_{\rm mag}^4 \cdot V_3^{\rm Hubble}} \cdot e^{S_{\rm bounce}}$$
+## Scales and controls
 
-## Parameters
+For the convention $h\mu^2=m\Lambda$ the mass-ratio power is $2/3$.
+For $h=1$, $m=93$ MeV and $\Lambda=300$ MeV the bare power is 2.183.
+If one instead sets $\mu=93$ MeV the power is 4.766. Neither example
+has the scale separation used for the numerical coefficient. Using
+the physical charm as a light flavour is even further outside the
+regime. The [historical actions and critical masses](https://github.com/arivero/physres2/blob/d5e7ab0961dbd90fe513a094c49b87f4fb596831/results/iss_lifetime.md)
+used a fourth power and are withdrawn, as is the exponent ten from
+the [rank-condition note](fterm_breaking.md). The three-flavour
+baryonic trajectory belongs to a different theory.
 
-| Parameter | Value |
-|-----------|-------|
-| $N_c$ | 3 |
-| $N_f$ | 4 |
-| $\Lambda_{\rm mag}$ | 300 MeV |
-| $m_u$ | 2.16 MeV |
-| $m_s$ | 93 MeV |
-| $m_c$ | 1270 MeV |
-| $h$ | $\sqrt{3} \approx 1.7321$ |
-| $H_0$ | $1.44e-42$ GeV |
-| $T_{\rm universe}$ | $4.35e+17$ s |
-
-## Results
-
-### Formula 1: Simple ($h = 1$)
-
-$$S_{\rm bounce} = \frac{8\pi^2}{3}\, N_c \left(\frac{\Lambda_{\rm mag}}{\mu}\right)^4$$
-
-| Scenario | $\mu$ (MeV) | $\Lambda/\mu$ | $S_{\rm bounce}$ | $\log_{10}(\tau/\text{s})$ | $\log_{10}(\tau/T_U)$ | Verdict |
-|----------|------------|---------------|-------------------|---------------------------|----------------------|---------|
-| mu = m_s (strange quark) | 93.00 | 3.23 | 8.55e+03 | 3565 | 3548 | Stable |
-| mu = m_c (charm quark) | 1270.00 | 0.24 | 2.46e-01 | -148 | -165 | Unstable |
-| mu = m_u (up quark) | 2.16 | 138.89 | 2.94e+10 | 12759805457 | 12759805439 | Stable |
-
-### Formula 2: With magnetic Yukawa $h = \sqrt{3}$
-
-$$S_{\rm bounce} = \frac{8\pi^2}{3}\, N_c \left(\frac{\Lambda_{\rm mag}}{h\,\mu}\right)^4$$
-
-| Scenario | $\mu$ (MeV) | $h$ | $\Lambda/(h\mu)$ | $S_{\rm bounce}$ | $\log_{10}(\tau/\text{s})$ | $\log_{10}(\tau/T_U)$ | Verdict |
-|----------|------------|-----|-----------------|-------------------|---------------------------|----------------------|---------|
-| mu = m_s (strange quark), h = sqrt(3) | 93.00 | 1.73 | 1.86 | 9.50e+02 | 265 | 247 | Stable |
-| mu = m_c (charm quark), h = sqrt(3) | 1270.00 | 1.73 | 0.14 | 2.73e-02 | -148 | -165 | Unstable |
-| mu = m_u (up quark), h = sqrt(3) | 2.16 | 1.73 | 80.19 | 3.26e+09 | 1417756031 | 1417756013 | Stable |
-| mu = m_s, h = 1 (reference) | 93.00 | 1.00 | 3.23 | 8.55e+03 | 3565 | 3548 | Stable |
-
-### Critical quark mass
-
-The critical mass $\mu_{\rm crit}$ at which $\tau = T_{\rm universe}$:
-
-- Simple formula: $\mu_{\rm crit} = 202.5$ MeV
-- With $h = \sqrt{3}$: $\mu_{\rm crit} = 116.9$ MeV
-
-All physical quark masses satisfy $\mu \ll \mu_{\rm crit}$,
-so the metastable vacuum is cosmologically stable regardless
-of which quark mass controls the tunneling.
-
-## Discussion
-
-1. **ISS window uniqueness**: $N_f = 4$ is the unique integer satisfying
-   $N_c < N_f < \frac{3}{2}N_c$ for $N_c = 3$. This gives a dynamical
-   rationale for exactly four light flavors $(u, d, s, c)$ in the sBootstrap.
-
-2. **Cosmological stability**: The bounce action $S_{\rm bounce} \gg 1$ for
-   all physical quark masses. The vacuum lifetime exceeds the age of the
-   universe by hundreds of orders of magnitude. The metastable SUSY-breaking
-   vacuum is safe.
-
-3. **Sensitivity to $h$**: The magnetic Yukawa $h = \sqrt{3}$ from the
-   O'Raifeartaigh-Koide connection reduces $S_{\rm bounce}$ by a factor
-   $h^4 = 9$ relative to $h = 1$. This is a modest effect that does not
-   change the qualitative conclusion.
-
-4. **Controlling mass**: In the ISS model with a mass matrix
-   $m = \text{diag}(m_u, m_d, m_s, m_c)$, the tunneling is controlled by
-   the direction with the weakest restoring force, i.e., the smallest
-   nonzero mass eigenvalue. If $m_u, m_d \neq 0$, then $\mu_{\rm eff} = m_u$.
-   If $m_u = 0$ (chiral limit), then $\mu_{\rm eff} = m_d$, and there is an
-   exact flat direction that must be lifted by nonperturbative effects.
-   In either case, the lifetime is enormous.
-
-5. **Rank condition**: The ISS SUSY-breaking is driven by the rank condition:
-   the meson matrix $\Phi$ is $N_f \times N_f = 4 \times 4$ but the SUSY
-   vacuum constraint $\Phi = -\mu^2/h$ has rank $N_c = 3$. The mismatch
-   $N_f - N_c = 1$ gives exactly one Goldstino direction, appropriate for
-   single-scale SUSY breaking.
+Run `python3 -B calculations/iss_lifetime.py --check` with SciPy to
+repeat the shooting at two tolerances and check the virial identity.
+Without the flag it writes under `tmp/reports/`.

@@ -121,7 +121,10 @@ Eigenvalues: $\pm |X| M_k$.
 | $(M_{us}, M_{su})$ | $d$ | $|X| M_d$ | $2.287 \times 10^{-4}$ |
 | $(M_{ds}, M_{sd})$ | $u$ | $|X| M_u$ | $4.944 \times 10^{-4}$ |
 
-These masses are $\sim 10^{-5}$--$10^{-4}$ MeV because $|X| = 1.21 \times 10^{-9}$ MeV$^{-4}$ is extremely small.
+These are [reference parameters](mesino_phenomenology.md) at
+$Z_0=1$ MeV. For dimension-two holomorphic mesons $[X]=-3$
+in mass units and each off-diagonal mass carries a factor $Z_0^2$.
+The following four-by-four calculation treats $X$ as dynamical.
 
 ### Diagonal + X block (4x4)
 
@@ -184,57 +187,24 @@ This is **identically zero** -- not a numerical result but a consequence of unbr
 
 ---
 
-## 5. ISS Regime ($N_f = 4$, $N_c = 3$)
+## 5. Rank one for four flavours
 
-Taking $(u,d,s,c)$ as the active flavors, with $N_c^{\text{mag}} = N_f - N_c = 1$.
-
-Parameters: $h = \sqrt{3}$, $\mu^2 = 8464$ MeV$^2$, $\phi_0 = 92.0$ MeV.
-
-### Tree-level spectrum
-
-**Sector A (pseudo-modulus):**
-
-| State | Mass |
-|-------|------|
-| Goldstino | 0 |
-| Heavy fermion | $\sqrt{2}\, h\, \phi_0 = 225.3$ MeV |
-| Pseudo-modulus scalar | $m^2 = 0$ (tree-level flat) |
-
-**Sector B (link fields), per broken flavor $a = d, s, c$:**
-
-| Flavor | $m_q$ (MeV) | $F_a$ (MeV$^2$) | $m^2_{B+}$ (MeV$^2$) | $m^2_{B-}$ (MeV$^2$) | $m_F$ (MeV) |
-|--------|-------------|-----------------|----------------------|----------------------|------------|
-| $d$ | 4.67 | 14655 | 50772 | 4.35 | 159.3 |
-| $s$ | 93.4 | 14567 | 50618 | 158 | 159.3 |
-| $c$ | 1270 | 13390 | 48581 | 2196 | 159.3 |
-
-The fermion mass is flavor-universal: $m_F = h\,\phi_0 = 159.3$ MeV.
-The scalar masses are split: $m^2_{B\pm} = h^2 \phi_0^2 \pm h\, F_a$.
-
-**Sector C (broken mesons $\chi_a$):**
-- Tree-level: **flat** (massless)
-- One-loop CW: $m_{\text{CW}} \approx 24$--$27$ MeV for all flavors (nearly degenerate)
-
-### ISS Supertrace
-
-$$\text{STr}[M^2]_{\text{tree}} = (m^2_{B+} + m^2_{B-}) - 2 m_F^2 = 0 \quad \text{(per flavor, exact)}$$
-
-Despite broken SUSY ($F_a \neq 0$), the tree-level supertrace vanishes because the theory has canonical Kahler potential and F-term breaking only.
-
-### Koide transmission
-
-The ISS CW spectrum does **not** transmit Koide: the CW masses are nearly degenerate ($Q_{\text{CW}} \to 1/3$, the degenerate limit) because all quark masses are small compared to $h\mu^2$.
-
-The Seiberg seesaw (SUSY vacuum, not ISS vacuum) **does** transmit Koide via $M_j \propto 1/m_j$ and scale invariance of $Q$.
-
----
+At the four-flavour edge the baryons cancel the **largest** of
+$h\mu_i^2=m_i\Lambda$ at tree level. Three independent sources remain.
+The [nine one-loop curvatures](iss_cw_koide.md) depend on the ratios
+$r_i=m_i/m_{\max}$ through $I(r_i)+I(r_j)$, with $I(r)\sim r^2/3$.
+The [equal-mass expansion](iss_kahler_oneloop.md) keeps the links
+and the [bounce estimate](iss_lifetime.md) assumes a different,
+permutation-symmetric path. The historical 27 MeV comparison used a
+dimensionally inconsistent subtraction. The charm input exceeds the
+300 MeV scale, outside the controlled small-mass expansion.
 
 ## 6. $N_f = 5$ classification
 
 | $N_f$ | Phase | Mechanism |
 |-------|-------|-----------|
 | 3 ($= N_c$) | Confining | Quantum-modified moduli space, $\det M = \Lambda^6$ |
-| 4 | Free magnetic ($N_c < N_f < 3N_c/2$) | ISS metastable SUSY breaking |
+| 4 | Confined edge ($N=1$) | ISS branch for sufficiently small sources |
 | 5 | Conformal window ($3N_c/2 < N_f < 3N_c$) | Magnetic dual with $N_c^{\text{mag}} = 2$ |
 
 The Seiberg seesaw $M_j = C/m_j$ applies only for $N_f = N_c = 3$. For 5 flavors, the sBootstrap approach uses overlapping $N_c = 3$ blocks: $(u,d,s)$, $(d,s,b)$, $(s,c,b)$, etc.

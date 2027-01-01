@@ -388,62 +388,9 @@ for combo in combinations(range(5), 3):
 
 
 # ============================================================
-# PART 6: ISS REGIME (N_f = 4, N_c = 3)
-# ============================================================
-print("\n\n" + "=" * 80)
-print("PART 6: ISS REGIME (N_f = 4, N_c = 3)")
-print("=" * 80)
+# The separate four-flavour calculation keeps the link fields and their units.
+print("ISS at four flavours: run results/iss_kahler_oneloop.py for the rank-one spectrum.")
 
-h = np.sqrt(3.0)
-mu_sq = 92.0**2
-m_ISS = np.array([m_u, m_d, m_s, m_c])
-flav_ISS = ['u', 'd', 's', 'c']
-
-phi_0 = np.sqrt(mu_sq - m_ISS[0]/h)
-
-print(f"\n  Parameters:")
-print(f"    h = sqrt(3) = {h:.6f}")
-print(f"    mu^2 = {mu_sq:.2f} MeV^2")
-print(f"    phi_0 = {phi_0:.4f} MeV")
-print(f"    h*phi_0 = {h*phi_0:.4f} MeV")
-print(f"    h*mu^2 = {h*mu_sq:.4f} MeV^2")
-
-print(f"\n  SUSY-breaking F-terms:")
-for a in range(1, 4):
-    F_a = h * mu_sq - m_ISS[a]
-    print(f"    F_{flav_ISS[a]} = h*mu^2 - m_{flav_ISS[a]} = {F_a:.2f} MeV^2")
-
-print(f"\n  --- Tree-level spectrum ---")
-print(f"\n  SECTOR A (pseudo-modulus):")
-print(f"    Goldstino: m = 0")
-print(f"    Heavy fermion: m = sqrt(2)*h*phi_0 = {np.sqrt(2)*h*phi_0:.2f} MeV")
-print(f"    Pseudo-modulus scalar: m^2 = 0 (CW-lifted)")
-
-print(f"\n  SECTOR B (link fields):")
-print(f"    {'Flav':>6s} {'m_q':>8s} {'F_a':>12s} {'m^2_B+':>14s} {'m^2_B-':>14s} {'m_F':>10s}")
-for a in range(1, 4):
-    F_a = h * mu_sq - m_ISS[a]
-    m2p = h**2 * phi_0**2 + h * F_a
-    m2m = h**2 * phi_0**2 - h * F_a
-    mF = h * phi_0
-    print(f"    {flav_ISS[a]:>6s} {m_ISS[a]:>8.2f} {F_a:>12.2f} {m2p:>14.2f} {m2m:>14.2f} {mF:>10.2f}")
-
-print(f"\n  SECTOR C (broken mesons):")
-print(f"    Tree-level: FLAT")
-print(f"    CW masses: m_CW ~ 24-27 MeV (nearly degenerate, Q -> 1/3)")
-
-print(f"\n  SUPERTRACE:")
-for a in range(1, 4):
-    F_a = h * mu_sq - m_ISS[a]
-    m2p = h**2 * phi_0**2 + h * F_a
-    m2m = h**2 * phi_0**2 - h * F_a
-    mF2 = (h * phi_0)**2
-    str_b = m2p + m2m - 2*mF2  # = 0 exactly
-    print(f"    STr[M^2] (sector {flav_ISS[a]}): {str_b:.4e}")
-print(f"    STr[M^2] = 0 (exact, F-term breaking + canonical Kahler)")
-
-
-# ============================================================
 # PART 7: N_f = 5 DISCUSSION
 # ============================================================
 print("\n\n" + "=" * 80)
@@ -508,7 +455,6 @@ print(f"""
 
 6. ISS (N_f = 4):
    SUSY broken by rank condition. STr[M^2] = 0 at tree level.
-   CW masses ~ 24-27 MeV (nearly degenerate, Q -> 1/3).
-   Seesaw (SUSY vacuum) transmits dual Koide exactly.
-   CW (ISS vacuum) does NOT transmit Koide.
+   The diagonal CW masses track small unequal sources at leading order.
+   See results/iss_cw_koide.md for the extra assumptions.
 """)

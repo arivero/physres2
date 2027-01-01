@@ -94,9 +94,8 @@ The Seiberg Lagrange multiplier~$X$ has no kinetic term
 off-diagonal meson masses are positive ($\sim 2\fpi^2$);
 a fundamental block-diagonal obstruction prevents any polynomial
 K\"ahler correction from generating cross-flavour meson
-condensates.  The seesaw vacuum is cosmologically stable
-($S_{\text{bounce}} > 10^7$), and dimensional analysis forces
-the NMSSM singlet~$S$ to be a separate field from~$X$
+condensates.  A lifetime requires a stationary point. Dimensional analysis separates
+the NMSSM singlet~$S$ from~$X$
 ($\lambda_{\text{Higgs}} / \lambda_{\text{max}} \sim 10^5$).
 The Gatto--Sartori--Tonin relation
 $\sin\theta_C = \sqrt{m_d/m_s}$ is a structural property of the
@@ -2246,16 +2245,13 @@ paper.
 \label{subsec:oraif_iss}
 
 \paragraph{The pseudo-modulus and the Koide seed.}
-In the ISS magnetic dual, the tree-level superpotential contains a
-Yukawa coupling $h\,\mathrm{Tr}(q\,M\,\tilde q)$ between the magnetic
-quarks $q$, $\tilde q$ and the meson matrix $M$. The O'Raifeartaigh
-parameters map as $g \to h$, $m \to h\mu$, $v \to \langle X\rangle$
-(the pseudo-modulus VEV), so the seed Koide condition
-$gv/m = \sqrt{3}$ becomes $\langle X\rangle/\mu = \sqrt{3}$---the
-magnetic Yukawa~$h$ cancels. The Koide seed fixes the
-pseudo-modulus VEV, not the coupling~$h$.
-At one-loop Coleman--Weinberg level $\langle X\rangle = 0$; a
-non-canonical K\"ahler correction provides the mechanism.
+The rank-condition model has a different messenger block from
+the minimal O'Raifeartaigh model. In an equal-mass ISS block the
+two-by-two fermion matrix in link units is
+$\left(\begin{smallmatrix}X/\mu&1\\1&0\end{smallmatrix}\right)$.
+The O'Raifeartaigh entry is $2t$, so matching these particular
+singular values would require $X/\mu=2t$. Neither a specified
+radius nor a value of $h$ follows from the rank condition.
 
 \paragraph{K\"ahler stabilization of the pseudo-modulus.}
 In the minimal O'Raifeartaigh model ($W = fX + m\phi\tilde\phi
@@ -2294,40 +2290,34 @@ $Q=2/3$ if $g^2s_0=3m^2$. The example establishes local radial stability
 with that input. Predicting $s_0$, its loop shift and the phase requires
 a microscopic action.
 
-The ISS mechanism (Intriligator--Seiberg--Shih \cite{ISS2006}) 
-establishes metastable SUSY-breaking vacua for $N_c < N_f < 3N_c/2$, 
-where the rank condition in the magnetic dual prevents all $F$-terms 
-from vanishing. The sBootstrap case $N_f = N_c = 3$ is strictly 
-\emph{below} the ISS window---at $N_f = N_c$ the low-energy 
-description is qualitatively different, governed by the 
-quantum-modified constraint \eqref{eq:seiberg} on the moduli space 
-rather than by a free magnetic dual. However, physical QCD has
-$N_f = 3$ light flavors and $N_f = 4$--$5$ if charm and bottom are
-included at their respective thresholds. With charm included,
-$N_f = 4$ falls within the ISS window ($3 < 4 < 4.5$); with both
-charm and bottom, $N_f = 5$ falls in the conformal window
-($4.5 < 5 < 9$), where the Seiberg seesaw constraint does not apply
-directly. The sBootstrap's multi-scale structure---with
-the seed triples involving $s$, $c$, and $b$ quarks at different
-scales---requires treating the effective $N_f$ as
-scale-dependent: $N_f = 3$ below $m_c$ (confining, Seiberg
-constraint), $N_f = 4$ above $m_c$ (ISS metastable SUSY breaking),
-and $N_f = 5$ above $m_b$ (conformal window).
-Note that $N_f = 4$ is the \emph{unique} integer satisfying
-$3 < N_f < 4.5$ for $N_c = 3$, providing a dynamical rationale for
-exactly four light flavors $(u,d,s,c)$ in the SUSY-breaking sector.
+For $N_c=3$ the only integer in $3<N_f<4.5$ is four.
+At this edge $N=N_f-N_c=1$, the magnetic gauge group is trivial,
+and the confined coordinates are mesons and baryons~\cite{ISS2006}.
+Use a locally canonical metric and small positive source masses:
+\[
+ W=h(q\Phi\tilde q-\sum_i\mu_i^2\Phi_{ii})
+     +\kappa\det\Phi/\Lambda,\qquad h\mu_i^2=m_i\Lambda .
+\]
+The rank-one product cancels the largest source, labelled zero.
+The three others give $V_{\rm false}=h^2\sum_{i\ne0}\mu_i^4$.
+The Goldstino is the corresponding weighted combination of diagonal
+meson fermions. Including a physical charm heavier than $\Lambda$
+does not realize the required small-mass regime. Three flavors obey
+the separate quantum constraint. Five massless flavors lie in the
+conformal window.
 
 \paragraph{ISS vacuum lifetime.}
-The metastable ISS vacuum decays to the SUSY-preserving ground state
-by tunneling with bounce action
-$S_{\text{bounce}} \sim (8\pi^2/3)\,N_c\,(\Lambda_{\text{mag}}/h\mu)^4$,
-where $\mu$ is the lightest quark mass controlling the tunneling.
-For $\mu = m_s = 93\MeV$, $h \sim O(1)$, and
-$\Lambda_{\text{mag}} \sim 300\MeV$:
-$S_{\text{bounce}} \sim 10^2$--$10^3$ (depending on~$h$),
-giving a lifetime exceeding the age of the universe by hundreds of
-orders of magnitude for any $h$ of order unity.
-The metastable vacuum is cosmologically acceptable.
+For equal sources, $\epsilon=\mu/\Lambda$, the parametric bounce
+exponent of Eq.~(7.4) of Ref.~\cite{ISS2006} is
+$4(N_f-3N)/(N_f-N)=4/3$. For example, on the permutation-symmetric
+outer path $\Phi=aI_4$, $q=\tilde q=0$ the supersymmetric endpoint
+is $a_0^3=h\mu^2\Lambda/\kappa$. The
+\href{https://github.com/arivero/physres2/blob/main/results/iss_lifetime.md}{canonical reduced-path estimate}
+is $128\pi^2(1.22937) h^{-2/3}\kappa^{-4/3}
+|\epsilon|^{-4/3}$ as $|\epsilon|\to0$.
+This path neglects metric and loop corrections and is not a
+least-action proof. Neither this coefficient nor the bare power
+establishes a cosmological lifetime for the March inputs.
 
 \paragraph{The Seiberg seesaw and dual Koide.}
 At the Seiberg vacuum with $B = \bar B = 0$, the diagonal meson VEVs
@@ -3166,13 +3156,10 @@ physical splittings when states mix or their kinetic factors differ.
 The parameters of this construction separate into those fixed by
 structure and those that remain free.
 
-\paragraph{Fixed by the Koide seed.}
-The O'Raifeartaigh condition $gv/m = \sqrt{3}$ translates, in the
-ISS magnetic dual, into $\langle X\rangle = \sqrt{3}\,\mu$ for the
-pseudo-modulus.
-This fixes the mass ratio $m_c/m_s = (2+\sqrt{3})^2$
-within the seed triple, predicting $m_c = 1{,}301\MeV$ from $m_s$ alone
-(PDG: $1{,}270\MeV$, 2.4\% deviation).
+\paragraph{Conditional seed.}
+Supplying $gv/m=\sqrt3$ in the O'Raifeartaigh model gives
+$m_c/m_s=(2+\sqrt3)^2$ in the proposed mass assignment.
+For $m_s=93.4\MeV$ this gives $m_c=1301\MeV$.
 
 \paragraph{Fixed by the vacuum-charge doubling.}
 The bloom from seed to full triple doubles $v_0$, giving
@@ -3439,19 +3426,21 @@ leading order. The radial curvature is then negative. The
 \href{https://github.com/arivero/physres2/blob/main/results/stabilization_analysis.tex}{force calculation}
 requires a varying determinant, absent on the mesonic constraint.
 
-More broadly, the ISS Coleman--Weinberg potential does \emph{not}
-transmit the Koide condition from the UV quark masses to the IR
-meson spectrum.  In the $N_f = 4$ ISS model, the one-loop CW
-masses for the broken mesons $\chi_a$ are nearly degenerate
-($m_{\text{CW}} \approx 27\MeV$ for all four flavors), because
-the CW mass depends on $m_a$ through the affine map
-$F_a = h\mu^2 - m_a$, and all quark masses satisfy
-$m_a \ll h\mu^2$.  The resulting spectrum gives
-$Q \approx 1/3$ (the degenerate limit), regardless of the UV
-value.  This confirms that flavor-sensitive mass structure must
-arise from non-perturbative effects---the bion K\"ahler
-correction (\S\ref{subsec:fterm}), which directly involves
-$\sqrt{m_k}$, rather than the one-loop effective potential.
+For the rank-one ISS branch above put $r_i=\mu_i^2/\mu_0^2$.
+The two link masses $h\mu_0$ must be retained for each unfilled
+flavor. For the nine complex meson entries the leading one-loop
+curvatures in the renormalizable model are
+\[
+ m_{ij}^2=\frac{h^4\mu_0^2}{16\pi^2}\,[I(r_i)+I(r_j)],\qquad
+ I(r)=r^2\int_0^1\frac{(1-x)^2}{1-r^2 x^2}\,dx .
+\]
+For equal sources $I(1)=\log4-1$. For hierarchical sources
+$I(r)=r^2/3+O(r^4)$, so the diagonal masses can track the input
+ratios closely. The \href{https://github.com/arivero/physres2/blob/main/results/iss_cw_koide.md}{unequal-mass derivation}
+gives $Q=0.567074$ for a common small rescaling of the March
+ratios compared with $0.567043$ for the three unfilled quarks.
+The near-degeneracy previously attributed to a universal additive
+shift came from subtracting quantities of different dimensions.
 
 \subsection{Connecting the three tuples}
 The unified superpotential (\S\ref{subsec:superpotential}) connects
@@ -3708,25 +3697,13 @@ sees the isospin-summed mass $m_u + m_d = 6.83\MeV$ as a single
 seed entry; the splitting into $m_u \neq m_d$ is the remaining
 freedom parametrised by~$\theta_C$.
 
-Without a baryon mass term, the global minimum lies at
-$M = 0$, $B\tilde B = -\Lambda^6$, with
-$V = \sum m_i^2 \approx 8{,}750\;\MeV^2$.
-However, the seesaw vacuum is cosmologically stable:
-Coleman--de~Luccia bounce-action estimates give
-$S_4 \sim 2 \times 10^7$ (thick-wall) to $10^9$ (thin-wall),
-both far above the threshold $S_4 > 400$ required for a lifetime
-exceeding the age of the universe.
-Adding a baryon mass term
-$W_B = m_B\,B\tilde B$ to the superpotential lifts the baryonic
-flat direction without affecting the seesaw vacuum
-(since $B = \tilde B = 0$ there): the meson masses $M_i$, the off-diagonal meson spectrum,
-and the Higgs sector are all unchanged.
-Conditional on independent regular stabilization of $X$ near $X_{\text{seesaw}}$,
-any $m_B \gtrsim 1\;\MeV$ eliminates vacuum~(B) entirely.
-The natural scale $m_B \sim \Lambda = 300\;\MeV$
-(arising from instanton corrections in the confining phase) lifts
-the baryino mass from $|X_0| \sim 10^{-9}\;\MeV$ to $\sim 300\;\MeV$
-and makes $V_B \sim 10^{20}\;\MeV^2 \gg V_A$.
+The three-flavor baryonic point at $M=0$ has
+$B\tilde B=-\Lambda^6$. Earlier one-dimensional trajectory estimates
+did not establish a stationary false vacuum of the full softened
+theory. A mass term $m_BB\tilde B$ leaves the meson equations
+unchanged at zero baryons. Lifting the baryonic solution also
+requires specifying how the multiplier is fixed. The four-flavor
+ISS lifetime concerns a different potential.
 
 \subsection{The bloom mechanism}
 
@@ -3844,7 +3821,7 @@ $Q = 2/3$ iff $\langle z_k^2\rangle = z_0^2$ & Derived & Algebra (\S\ref{sec:koi
 Seed ratio $= 2-\sqrt{3}$ & Derived & From $Q = 2/3$ + one zero \\
 O'R seed at $gv/m = \sqrt{3}$ & Derived & Fermion eigenvalues \\
 Regular radial stabilization & Conditional & Radius $s_0$ in Eq.~\eqref{eq:regular-seed-metric} \\
-$\langle X\rangle/\mu = \sqrt{3}$ in magnetic dual & Input & Seed spectrum at this radius \\
+Link spectrum at $|X|/\mu=2\sqrt3$ & Input & Single equal-mass ISS block \\
 Two-spinor exchange bound & Derived & Angular momentum \\
 Diophantine: $(N,r,s) = (3,3,2)$ unique & Derived & Number theory \\
 Cyclic echo ($t \to c \to s \to \text{stall} \to c$) & Derived & Algebraic necessity \\
@@ -3867,8 +3844,8 @@ $f_{\text{VA}} = f_\pi$ identification & Assumed & Central ansatz \\
 SU(5) flavor symmetry & Assumed & 5 light quarks \\
 $m_b = 4{,}177 \pm 40\MeV$ from bion minimum & Derived & $0.06\sigma$; requires \"Unsal conjecture \\
 $N_f = 4$ unique in ISS window & Derived & Only integer in $(3, 4.5)$ \\
-ISS vacuum cosmologically stable & Derived & $S_{\text{bounce}} \gg 1$ for $h \sim O(1)$ \\
-ISS CW does not transmit Koide & Derived & $Q_{\text{CW}} \to 1/3$ (affine map) \\
+ISS lifetime & Conditional & Power $4/3$ in $\mu/\Lambda$ at four flavors \\
+ISS loop masses & Derived & Canonical rank-one model, small sources \\
 Holonomy quartic & Conditional & Metric matching remains open \\
 $\text{STr}[M^2] = 18\,\fpi^2$ & Derived & Canonical auxiliary model \\
 $m_h = \lambda_S v/\sqrt{2} = 125\GeV$ & Input & NMSSM singlet $S \neq X$; $\lambda_S = 0.72$ \\
@@ -3883,7 +3860,7 @@ $X \neq S$: $\hat\lambda_{\text{Higgs}}/\hat\lambda_{\text{max}} \sim 10^5$ & De
 Neutral seed at $gX_L/m=\sqrt3$ & Conditional & Algebra of the two-field block \\
 $SU(2)$ lepton construction & Conditional & Six doublets and spectator couplings \\
 Seesaw lifetime & Open & Require stationary vacuum \\
-$m_B\,B\tilde B$ lifts baryon vacuum, no meson changes & Derived & $m_B \gtrsim 1\;\MeV$ suffices \\
+Baryon mass term & Conditional & Requires fixing the multiplier \\
 Adiabatic bion flat on Koide manifold & Derived & $\sum s_k|z_k| = 3v_0$ \\
 Angular minimum & Fitted & Independent singlet source \\
 \bottomrule
@@ -4010,8 +3987,7 @@ The unified superpotential has a layered structure:
 for $m_u = m_d = 0$ it has no finite vacuum and runs away along the
 Affleck--Dine--Seiberg direction, so SUSY breaking in the light sector
 is an input (\S\ref{subsec:sqcd_runaway});
-(ii)~the O'Raifeartaigh condition $gv/m = \sqrt{3}$ (equivalently
-$\langle X\rangle = \sqrt{3}\,\mu$ in the magnetic dual) fixes the seed Koide ratio,
+(ii)~the O'Raifeartaigh condition $gv/m = \sqrt{3}$ fixes the seed Koide ratio,
 predicting $m_c$ from $m_s$;
 (iii)~the bion K\"ahler correction
 $|\!\sum s_k\sqrt{\hat m_k}|^2$ predicts

@@ -1,211 +1,120 @@
-# ISS Coleman-Weinberg Potential and Koide Transmission
-
-## Setup
-
-SQCD with $N_c = 3$, $N_f = 4$. ISS window: $N_c < N_f < \frac{3}{2}N_c$, i.e., $3 < 4 < 4.5$.
-
-Magnetic dual: $N_c^{\text{mag}} = N_f - N_c = 1$ magnetic color.
-
-Fields:
-- Meson singlet: $\Phi^i_j$ ($4 \times 4$ matrix)
-- Magnetic quarks: $q^i$, $\tilde{q}_j$ (single magnetic color, 4 flavors)
-
-Superpotential:
-$$W = h \, q^i \Phi_i^j \tilde{q}_j - h\mu^2 \operatorname{Tr}\Phi + \operatorname{Tr}(m\,\Phi)$$
-
-Parameters:
-| Parameter | Value | Units |
-|-----------|-------|-------|
-| $h$ (magnetic Yukawa) | $\sqrt{3} = 1.7321$ | |
-| $\mu$ (SUSY-breaking) | 92.0 | MeV |
-| $\mu^2$ | 8464 | MeV$^2$ |
-| $h\mu^2$ | 14660 | MeV$^2$ |
-| $\Lambda$ (cutoff) | 300 | MeV |
-| $m_u$ | 2.16 | MeV |
-| $m_d$ | 4.67 | MeV |
-| $m_s$ | 93.4 | MeV |
-| $m_c$ | 1270 | MeV |
-
-## 1. Tree-Level Spectrum
-
-### Vacuum structure
-
-The ISS metastable vacuum has the magnetic quark VEV aligned with the lightest flavor (up):
-$$\langle q^1 \rangle = \langle \tilde{q}_1 \rangle = \phi_0 = \sqrt{\mu^2 - m_u/h} = 91.993 \text{ MeV}$$
-
-The rank condition ($N_f - N_c^{\text{mag}} = 3$ directions have $F \neq 0$) gives SUSY breaking with F-terms:
-$$F_a = h\mu^2 - m_a \quad (a = 2, 3, 4 \text{ for d, s, c})$$
-
-### Field decomposition
-
-Decompose into sectors at the ISS vacuum:
-
-**Sector A (pseudo-modulus):** $X = \Phi^1_1$, $\rho = q^1$, $\tilde{\rho} = \tilde{q}_1$
-- Goldstino: mass 0
-- Heavy fermion pair: mass $\sqrt{2}\,h\,\phi_0 = 225.3$ MeV
-- Pseudo-modulus $X$: tree-level FLAT direction
-
-**Sector B (link fields):** For each broken flavor $a = d, s, c$:
-$\psi_a = q^a$, $\tilde{\psi}_a = \tilde{q}_a$, $Y_a = \Phi^1_a$, $\tilde{Y}_a = \Phi^a_1$
-
-| Flavor | $m^2_{B+}$ (MeV$^2$) | $m^2_{B-}$ (MeV$^2$) | $m_F$ (MeV) |
-|--------|-----------------------|-----------------------|--------------|
-| d | 50772 | 4.35 | 159.3 |
-| s | 50618 | 158.0 | 159.3 |
-| c | 48581 | 2196 | 159.3 |
-
-Boson masses: $m^2_{B\pm} = h^2\phi_0^2 \pm h\,F_a$
-
-Fermion mass: $m_F = h\,\phi_0 = 159.3$ MeV (flavor-universal)
-
-Y fields: $m^2_Y = h^2\phi_0^2 = 25388$ MeV$^2$ (no SUSY-breaking splitting)
-
-**Sector C (broken mesons):** $\chi_a = \Phi^a_a$ for $a = d, s, c$
-- Tree-level MASSLESS (both scalar and fermion)
-- Lifted by one-loop CW potential
-
-### Supertrace check
-
-$$\text{STr}[M^0] = 0, \quad \text{STr}[M^2] = 0 \quad \text{(verified for each flavor)}$$
-
-$$\text{STr}[M^4] \neq 0 \quad \text{(drives the CW potential)}$$
-
-| Flavor | STr$[M^4]$ (MeV$^4$) |
-|--------|----------------------|
-| u | $2.578 \times 10^9$ |
-| d | $2.577 \times 10^9$ |
-| s | $2.546 \times 10^9$ |
-| c | $2.152 \times 10^9$ |
-
-## 2. Coleman-Weinberg Potential
-
-$$V_{\text{CW}} = \frac{1}{64\pi^2} \operatorname{STr}\left[M^4\left(\log\frac{M^2}{\Lambda^2} - \frac{3}{2}\right)\right]$$
-
-### CW mass for broken mesons $\chi_a$
-
-The CW potential lifts the $\chi_a$ flat directions. Computing $m^2_{\text{CW}} = d^2 V_{\text{CW}} / d\chi_a^2|_{\chi_a=0}$ numerically (5-point stencil):
-
-| Flavor | $m_q$ (MeV) | $m^2_{\text{CW}}$ (MeV$^2$) | $m_{\text{CW}}$ (MeV) | $m_{\text{CW}}/m_q$ |
-|--------|-------------|------------------------------|------------------------|----------------------|
-| u | 2.16 | 745.3 | 27.300 | 12.64 |
-| d | 4.67 | 744.9 | 27.294 | 5.844 |
-| s | 93.4 | 733.5 | 27.082 | 0.290 |
-| c | 1270 | 599.1 | 24.477 | 0.019 |
-
-### Key observation: near-degeneracy
-
-The CW masses are nearly DEGENERATE (within 10%) despite the UV quark masses spanning 3 orders of magnitude. This is because:
-
-$$m^2_{\text{CW}} \propto F_a^2 = (h\mu^2 - m_a)^2 \approx (h\mu^2)^2\left(1 - \frac{2m_a}{h\mu^2}\right)$$
-
-The fractional flavor dependence is $\Delta m^2 / m^2 \approx -2m_a/(h\mu^2)$:
-
-| Flavor | $m_a/(h\mu^2)$ | Fractional correction |
-|--------|-----------------|----------------------|
-| u | 0.015% | negligible |
-| d | 0.032% | negligible |
-| s | 0.64% | small |
-| c | 8.7% | moderate |
-
-## 3. Koide Analysis
-
-### UV quark Koide vs CW meson Koide
-
-| Triple | $Q$ (UV quarks) | $Q$ (CW mesons) | $Q$ (Seesaw $M \sim 1/m$) |
-|--------|----------------|-----------------|---------------------------|
-| $(u,d,s)$ | 0.5670 | 0.3333 | 0.4426 |
-| $(d,s,c)$ | 0.6073 | 0.3335 | 0.6389 |
-| $(u,s,c)$ | 0.6242 | 0.3335 | 0.7197 |
-| $(u,d,c)$ | 0.8281 | 0.3335 | 0.4942 |
-
-The CW meson spectrum gives $Q \approx 1/3$ (degenerate limit), independent of the UV Koide ratio.
-
-### Flavor-dependence of CW shift
-
-The ISS CW maps quark masses through $f(m_a) = h\mu^2 - m_a$ (affine shift). This does NOT preserve the Koide condition because:
-
-1. Koide $Q = 2/3$ is preserved by rescaling $m_a \to \alpha\,m_a$
-2. Koide $Q = 2/3$ is NOT preserved by affine shifts $m_a \to m_0 - m_a$
-3. The ISS CW mass depends on $m_a$ through an affine shift
-
-Therefore: **the CW shift is flavor-dependent but pushes $Q$ toward 1/3, not 2/3**.
-
-### Sensitivity to $\mu$
-
-| $\mu$ (MeV) | $m_{\text{CW}}(u)$ | $m_{\text{CW}}(c)$ | $Q(u,d,s)$ | $Q(d,s,c)$ |
-|-------------|---------------------|---------------------|-------------|-------------|
-| 50 | 37.50 | 36.15 | 0.3333 | 0.3336 |
-| 92 | 27.30 | 24.48 | 0.3333 | 0.3335 |
-| 150 | 15.67 | 14.29 | 0.3333 | 0.3335 |
-| 500 | 148.4 | 147.8 | 0.3333 | 0.3333 |
-| 5000 | 1484 | 1484 | 0.3333 | 0.3333 |
-
-For ALL values of $\mu$, the CW spectrum gives $Q \approx 1/3$. Increasing $\mu$ makes the spectrum more degenerate.
-
-## 4. Connection to Seiberg Seesaw and Dual Koide
-
-In the SUSY vacuum (not the ISS metastable vacuum), the Seiberg seesaw gives:
-$$M_i^{\text{meson}} = \frac{\Lambda^2}{m_i^{\text{quark}}}$$
-
-This maps the "dual Koide" condition to a standard Koide condition:
-$$Q\left(\frac{1}{m_d}, \frac{1}{m_s}, \frac{1}{m_b}\right) = Q(M_d, M_s, M_b) = 0.6652$$
-
-This is 0.22% from 2/3. The seesaw transmits dual Koide exactly (the Koide formula is scale-invariant).
-
-However, this applies to the SUSY vacuum, not the ISS metastable vacuum where the CW potential operates.
-
-## 5. Pseudo-Modulus and Koide Phase
-
-The pseudo-modulus $X = \Phi^1_1$ is stabilized at $X = 0$ by the CW potential (Shih 2007).
-
-The Koide phase $\delta$ parametrizes the mass eigenstates:
-$$\sqrt{m_k} = \sqrt{M_0}\left(1 + \sqrt{2}\cos\left(\frac{2\pi k}{3} + \delta\right)\right)$$
-
-At the CW vacuum ($X = 0$):
-- SUSY is unbroken in sector A $\Rightarrow$ no CW potential for $X$ from sector A alone
-- The CW potential for $X$ comes from sector B loops (mixed $X$-$\psi$ diagrams)
-- The CW potential depends on $|X|$ only, not on the phase of $X$
-- Therefore: **the Koide phase $\delta$ is a flat direction of the CW potential**
-
-This confirms the finding in koide_phases.md: a $Z_9$-breaking term in the potential (beyond one-loop CW) is needed to select $\delta$.
-
-## 6. Summary
-
-### Main results
-
-1. **Tree-level spectrum**: The ISS metastable vacuum has
-   - 1 Goldstino (massless)
-   - Heavy SUSY pairs at mass $\sim h\phi_0 \approx 160$ MeV
-   - SUSY-breaking splitting $\pm h\,F_a$ in the link sector
-   - Broken mesons $\chi_a$: tree-level FLAT (massless)
-
-2. **CW masses are nearly degenerate**: $m_{\text{CW}} \approx 27$ MeV for all flavors (within 10%), because all quark masses are small compared to $h\mu^2 = 14660$ MeV$^2$.
-
-3. **CW does NOT transmit Koide**: The CW spectrum gives $Q \approx 1/3$ (degenerate limit), regardless of the UV Koide ratio. This is because the CW mass depends on $m_a$ through an affine shift $f_a = h\mu^2 - m_a$, which does not preserve Koide.
-
-4. **Seiberg seesaw DOES transmit dual Koide**: The SUSY vacuum seesaw $M_i \propto 1/m_i$ maps dual Koide to standard Koide exactly. But this is the wrong vacuum for ISS.
-
-5. **Koide phase is CW-flat**: The one-loop CW potential depends on $|X|$ only, so $\delta$ is not selected. A $Z_9$-breaking mechanism beyond one-loop CW is needed.
-
-### Implications for the sBootstrap program
-
-The ISS CW potential is NOT the mechanism for Koide transmission from UV to IR. The relevant mechanisms are:
-
-(a) **Bion Kahler potential** (complete_kahler.md): Non-perturbative monopole-instanton effects generate a Kahler potential $K_{\text{bion}} \propto |\sum_k s_k \sqrt{m_k}|^2$ that directly involves $\sqrt{m_k}$ and implements $v_0$-doubling.
-
-(b) **D-term immunity** (unified_superpotential.md): Koide is a fermion mass condition. D-terms shift scalar masses but not fermion masses in $N=1$ SUSY, so the Koide condition is naturally protected.
-
-(c) **Seiberg seesaw** (SUSY vacuum): The dual Koide $Q(1/m_d, 1/m_s, 1/m_b) = 0.665 \approx 2/3$ would become a standard Koide condition for seesaw meson masses.
-
-The CW potential's role is limited to:
-- Stabilizing the pseudo-modulus $X$ at the origin
-- Lifting the $\chi_a$ flat directions (giving them mass $\sim 27$ MeV)
-- NOT transmitting flavor structure from UV to IR
-
-### Numerical verification
-
-All computations verified with:
-- 5-point stencil numerical differentiation (convergence tested)
-- Supertrace checks: STr$[M^0] = 0$, STr$[M^2] = 0$ (exact)
-- Multiple $\mu$ values confirming the degeneracy trend
-- Dual Koide = Seesaw Koide identity (verified to machine precision)
+# Unequal flavour sources in the rank-one ISS model
+
+**1 January 2027 · [Issue 28](https://github.com/arivero/physres2/issues/28).**
+In the canonical weak-field calculation the three diagonal pseudo-modulus
+masses track hierarchical quark inputs. A common shift of all sources
+is absent. The limit of equal masses has quotient $1/3$.
+
+## Source and spectrum
+
+For $N_c=3$, $N_f=4$, the magnetic rank parameter is $N=1$.
+There are baryon fields $q,\tilde q$ and a meson matrix $\Phi$, with
+no magnetic gauge bosons. Take canonical dimension-one coordinates near
+the origin and real $h>0$. Use
+
+$$
+ W=h(q\Phi\tilde q-\sum_i\mu_i^2\Phi_{ii})
+      +\kappa\det\Phi/\Lambda,\qquad h\mu_i^2=m_i\Lambda .
+$$
+
+This defines the matching convention. See [ISS (5.8)–(5.9)](https://arxiv.org/pdf/hep-th/0602239#page=17).
+The determinant is important at the [supersymmetric endpoint](iss_lifetime.md).
+For the following leading local loop calculation drop operators suppressed
+by the cutoff. Take $\mu_0/\Lambda\ll1$ with fixed positive mass ratios,
+perturbative $h$ and a nonsingular metric.
+
+A rank-one product minimizes the squared Frobenius residual by cancelling
+the largest source, labelled 0. At $\Phi=0$, $q_0=\tilde q_0=\mu_0$,
+the unfilled sources are $|F_i|=h\mu_i^2$. The vacuum energy is
+$\sum_{i\ne0}|F_i|^2$. The Goldstino is the diagonal meson-fermion
+combination weighted by these $F_i$, divided by their Euclidean norm.
+The $\Phi_{00}$ field pairs with the symmetric baryon fluctuation at
+$\sqrt2 h\mu_0$. The antisymmetric baryon direction contains a
+Goldstone phase and a real tree-flat coordinate.
+
+Let $X$ be the unfilled three-by-three block, $r_i=\mu_i^2/\mu_0^2$
+and $M=h\mu_0$. The fields responsible for the loop couple as
+
+$$
+ W_{\rm link}/h=\rho_i X_{ij}\tilde\rho_j
+       +\mu_0(\rho_i Z_i+\tilde\rho_i\tilde Z_i)-\sum_i\mu_i^2 X_{ii}.
+$$
+
+Repeated indices on products are summed. At $X=0$, per flavour the
+four Weyl fields have mass $M$. The real scalar squared masses in units
+of $M^2$ are $1+r_i,1-r_i,1,1$, each twice. Thus the quadratic
+supertrace vanishes. The equal-source limit has a zero mode, with no
+negative eigenvalue. Choosing a lighter direction to condense would
+give $r_i>1$ and a negative curvature.
+
+## All nine curvatures
+
+Put $k=p_E^2/M^2$, $L=1+k$ and vary only $x=X_{ij}/\mu_0$.
+In either real scalar block the two diagonal propagator entries for
+$\rho_i,\tilde\rho_j$ equal $L/(L^2-r_i^2)$ and $L/(L^2-r_j^2)$
+at zero background. The fermionic entries are $1/L$.
+Eliminating the link fields by a Schur complement adds
+$|x|^2(1-1/L)$ on those two diagonal slots. The factor $-1/L$
+is the effect of the linear mixing with the links. Each real block
+has weight $1/2$ in the log determinant. Expanding the subtracted
+trace with radial measure $M^4 k\,dk/(16\pi^2)$ gives
+
+$$
+ m_{ij}^2 = \frac{h^4\mu_0^2}{16\pi^2}\,[I(r_i)+I(r_j)],\quad
+ I(r)=\int_0^\infty\frac{k^2r^2\,dk}{L^2(L^2-r^2)}
+     =r^2\int_0^1\frac{(1-u)^2}{1-r^2u^2}\,du .
+$$
+
+Here $u=1/L$. At quadratic order the row and column insertions are
+$XX^\dagger$ and $X^\dagger X$. The unperturbed propagators on each
+of these subspaces are diagonal, so the trace gives the displayed
+entrywise result, including for the three neutral diagonal entries.
+The renormalizable model has no holomorphic $X^2$ term at this order.
+For $0<r<1$, $I=(r+1/r)\operatorname{atanh}r+\log(1-r^2)-1$.
+Its continuous limits are $I(0)=0$ and $I(1)=\log4-1$.
+
+For $q_0=\mu_0e^s,\tilde q_0=\mu_0e^{-s}$ with real $s$, the denominator
+in the logarithm becomes $(k+e^{2s})(k+e^{-2s})=L^2+4ks^2+\cdots$.
+The real canonical fluctuation is $2\mu_0 s$. Its squared mass is
+$2h^4\mu_0^2\sum_i I(r_i)/(16\pi^2)$. The baryon phase remains flat.
+
+## A quotient inequality
+
+The series $I(r)=r^2/3+r^4/30+\cdots$ has positive coefficients.
+The diagonal scalar masses are proportional to $\sqrt{I(r_i)}$.
+Relative to the input roots $\sqrt{r_i}$ their roots therefore acquire
+weights proportional to $[I(r_i)/r_i^2]^{1/4}$, strictly increasing in
+$r_i$. Sort the inputs in decreasing order. Every initial segment
+has at least the overall weighted mean of the multipliers, so its
+share of the sum can only grow after reweighting. The normalized new
+roots majorize the old ones. Strict convexity of the sum of squares
+then gives $Q_{\rm loop}>Q_{\rm input}$ for unequal positive masses.
+This statement concerns three **diagonal scalar masses**. It does
+not apply to signed triples, squared masses or the Goldstino.
+
+## Numerical check and limits
+
+With $h=\sqrt3$, $\Lambda=300$ and $(m_u,m_d,m_s,m_c)=(2.16,4.67,93.4,1270)$
+in MeV, the formal condensate is along charm. The remaining auxiliary
+magnitudes are 648, 1401 and 28020 MeV². The predicted leading-order
+matrix of scalar masses in MeV, extrapolating the formula, is
+
+| | u | d | s |
+|---|---:|---:|---:|
+| u | 0.155488 | 0.261905 | 4.756743 |
+| d | 0.261905 | 0.336172 | 4.761410 |
+| s | 4.756743 | 4.761410 | 6.725254 |
+
+The real baryon mode gives 6.73545 MeV. The input and diagonal-loop
+quotients are 0.56704280 and 0.56707422. The absolute numbers use
+$\mu_0=469.01$ MeV, above the cutoff. A controlled comparison of
+the **ratios** is obtained by scaling all quark masses by a common
+factor tending to zero. At fixed $h$ the displayed loop masses then
+scale with its square root. Corrections from the Kähler potential,
+higher operators and running have to be bounded in any finite model.
+
+The [reproducer](iss_kahler_oneloop.py) compares independent quadrature
+with the exact kernel and with the eigenvalue supertraces for all
+nine entries and the baryon direction. The [March derivation](https://github.com/arivero/physres2/blob/d5e7ab0961dbd90fe513a094c49b87f4fb596831/results/iss_cw_koide.md)
+subtracted a mass from a squared mass. Its 27 MeV near-degeneracy,
+choice of condensate and inferred loss of the hierarchy are withdrawn.

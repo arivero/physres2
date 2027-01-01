@@ -855,17 +855,14 @@ Thus this term alone does not force supersymmetry breaking. A separate
 O'Raifeartaigh sector requires a dynamical chiral field and its own
 F-term equations. An ISS rank condition concerns a different branch.
 
-\paragraph{ISS parameter map.}
-In the ISS magnetic dual with gauge group $SU(N_f - N_c)$,
-the rank condition provides an independent argument:
-$\tilde q \, q$ is an $N_f \times N_f$ matrix of rank
-$\tilde N_c = N_f - N_c < N_f$, so it cannot equal
-$\mu^2\,\mathbb{1}_{N_f}$. The $N_c$ frustrated F-terms
-give $V_0 = N_c|h\mu^2|^2$.
-The O'Raifeartaigh parameters map as
-$g \to h$, $m \to h\mu$, $v \to \langle X\rangle$, so the
-condition $gv/m = \sqrt{3}$ becomes
-$\langle X\rangle/\mu = \sqrt{3}$---the magnetic Yukawa~$h$ cancels.
+\paragraph{Comparison with the ISS rank condition.}
+For $N_c=3$, $N_f=4$, one baryon pair cancels one of the four
+sources $h\mu_i^2=m_i\Lambda$. The magnetic gauge group is trivial.
+At equal small masses the three remaining sources give
+$V_0=3|h\mu^2|^2$. Each fermion link block has entries
+$h\left(\begin{smallmatrix}X&\mu\\\mu&0\end{smallmatrix}\right)$,
+so identifying it with the minimal seed block would give $t=X/(2\mu)$.
+This conditional analogy supplies no radius selection.
 
 \subsection{The mass-charge identity is not an RG attractor}
 
@@ -1514,7 +1511,7 @@ seed.  The scale parameter $z_0$ remains separate.
 
 This interpretation assumes both a point on the down-type cone and
 the GST ansatz. Away from the cone the radial amplitude also enters.
-The ISS model with $N_f = 4$ confines four flavors $(u,d,s,c)$.
+The formal four-flavor ISS comparison uses $(u,d,s,c)$ labels.
 The CKM matrix is determined by off-diagonal entries in the UV mass
 matrix $\hat\mu$ \emph{within} each electroweak sector: cross-block
 entries connecting up-type to down-type give zero CKM mixing
@@ -1522,7 +1519,7 @@ entries connecting up-type to down-type give zero CKM mixing
 With only four flavors, the maximum CKM structure is $2\times 2$
 (the Cabibbo angle). The 2--3 mixing $V_{cb}$ requires the
 top and bottom quarks, but $N_f = 5$ lies outside the
-ISS conformal window $N_c < N_f < 3N_c/2 = 4.5$.
+ISS small-mass window $N_c < N_f < 3N_c/2 = 4.5$.
 The six-texture-zero Fritzsch ansatz, applied formally to
 the $3\times 3$ case, gives
 $|V_{cb}| = |\sqrt{m_s/m_b} - e^{i\psi}\sqrt{m_c/m_t}| \geq 0.064$,
@@ -2369,21 +2366,11 @@ Turning $f$ back on splits each pair by the $B$-term~$\pm 2gf$,
 and the founding relation $m_\pi^2 - m_\mu^2 \approx \fpi^2$
 is precisely this SUSY-breaking mass splitting for one such pair.
 
-Within the $N_f = 4$ ISS sector, the O'Raifeartaigh eigenvalue
-structure groups quarks as $(u,d)$ at eigenvalue~$0$ and $(c,s)$
-at eigenvalues~$(m_+, m_-)$ --- consistent with the standard
-generations and with $|V_{ud}| \approx |V_{cs}| \approx 1$.
-The Cabibbo angle is the rotation between the eigenvalue basis
-and the mass eigenbasis within this $2\times 2$ block.
-The bottom quark enters through the bion mechanism, with
-$\sqrt{m_b} = 3\sqrt{m_s} + \sqrt{m_c}$ mixing the~$m_-$
-and~$m_+$ eigenvalues.  The $V_{cb}$ element of the CKM matrix
-measures this mixing: it arises because~$b$ is a coherent
-superposition of ISS eigenstates, not a pure eigenvalue.
-The cross-generation pairings $(t,s)$, $(u,b)$, $(c,d)$
-mentioned in the sBootstrap literature refer to the
-$SU(5)$ representation content, not the O'Raifeartaigh
-eigenvalue grouping.
+In the four-flavor ISS comparison, the largest source selects
+the rank-one baryon direction. The remaining flavor labels index
+a three-by-three matrix of meson pseudo-moduli. They carry no
+automatic identification with quark generations or CKM angles.
+See the \href{https://github.com/arivero/physres2/blob/main/results/iss_cw_koide.md}{one-loop eigenvalues}.
 
 The charged off-diagonal entries in the canonical example
 have ratio $m_s/m_d=20$, compared with $m_\mu/m_e=206.8$.

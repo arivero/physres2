@@ -9,6 +9,18 @@ Focus on:
 4. Connection to Koide phase delta
 """
 
+# The original dimensionally mixed experiments are kept for comparison only.
+import sys
+import runpy
+from pathlib import Path
+
+if __name__ == "__main__" and "--historical" not in sys.argv:
+    runpy.run_path(str(Path(__file__).resolve().parents[1] /
+                       "results" / "iss_kahler_oneloop.py"), run_name="__main__")
+    raise SystemExit(0)
+
+print("WITHDRAWN March calculation: mixed mass dimensions, see issue 28", file=sys.stderr)
+
 import numpy as np
 from numpy import sqrt, log, pi, diag
 

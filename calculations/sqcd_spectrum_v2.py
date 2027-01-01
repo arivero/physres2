@@ -447,70 +447,9 @@ print(f"  (-s,c,b) [overlap]: Q = {koide_Q(m_s, m_c, m_b):.6f}")
 print(f"  (c,b,t) with m_t=173000: Q = {koide_Q(m_c, m_b, 173000.):.6f}")
 
 # ============================================================
-# PART 7: ISS REGIME (N_f = 4)
-# ============================================================
-print("\n\n" + "=" * 80)
-print("PART 7: ISS REGIME (N_f = 4, N_c = 3)")
-print("=" * 80)
+# The separate four-flavour calculation keeps the link fields and their units.
+print("ISS at four flavours: run results/iss_kahler_oneloop.py for the rank-one spectrum.")
 
-h = np.sqrt(3.0)
-mu_sq = 92.0**2  # MeV^2 (from matching)
-m_ISS = np.array([m_u, m_d, m_s, m_c])
-flav_ISS = ['u', 'd', 's', 'c']
-
-phi_0 = np.sqrt(mu_sq - m_ISS[0] / h)
-print(f"\nphi_0 = {phi_0:.4f} MeV")
-print(f"h = sqrt(3) = {h:.6f}")
-print(f"mu^2 = {mu_sq:.2f} MeV^2")
-print(f"h*mu^2 = {h*mu_sq:.2f} MeV^2")
-
-# F-terms
-print(f"\nF-terms:")
-for a in range(4):
-    if a == 0:
-        F_a = 0  # u direction is the aligned direction (B=0 to leading order)
-        print(f"  F_{flav_ISS[a]} = 0 (aligned direction)")
-    else:
-        F_a = h * mu_sq - m_ISS[a]
-        print(f"  F_{flav_ISS[a]} = h*mu^2 - m_{flav_ISS[a]} = {F_a:.4f} MeV^2")
-
-print(f"\n--- Full ISS tree-level spectrum ---")
-print()
-
-# Sector A: pseudo-modulus
-print("SECTOR A (pseudo-modulus sector):")
-m_heavy = np.sqrt(2) * h * phi_0
-print(f"  Goldstino: m = 0")
-print(f"  Heavy fermion: m = sqrt(2)*h*phi_0 = {m_heavy:.4f} MeV")
-print(f"  Pseudo-modulus (scalar): m^2 = 0 (flat, lifted by CW)")
-print()
-
-# Sector B: link fields
-print("SECTOR B (link fields, one per broken flavor):")
-print(f"{'Flav':>6s} {'m_q':>8s} {'F_a':>12s} {'m^2_B+':>14s} {'m^2_B-':>14s} {'m_F':>10s} {'STr_B':>12s}")
-for a in range(1, 4):
-    F_a = h * mu_sq - m_ISS[a]
-    m2_plus = h**2 * phi_0**2 + h * F_a
-    m2_minus = h**2 * phi_0**2 - h * F_a
-    m_F = h * phi_0
-    str_B = m2_plus + m2_minus - 2 * m_F**2
-    print(f"{flav_ISS[a]:>6s} {m_ISS[a]:>8.2f} {F_a:>12.2f} {m2_plus:>14.2f} {m2_minus:>14.2f} {m_F:>10.2f} {str_B:>12.6f}")
-
-print()
-
-# Sector C: broken mesons
-print("SECTOR C (broken mesons chi_a):")
-print("  Tree-level: FLAT (massless)")
-print("  CW-lifted masses (from iss_cw_koide.md):")
-cw_masses = {'u': 27.30, 'd': 27.29, 's': 27.08, 'c': 24.48}
-for f in ['u', 'd', 's', 'c']:
-    print(f"    m_CW({f}) = {cw_masses[f]:.2f} MeV")
-
-print(f"\n--- ISS Supertrace ---")
-print(f"  STr[M^2] = 0 at tree level (exact, by construction)")
-print(f"  STr[M^4] != 0 (drives CW potential)")
-
-# ============================================================
 # PART 8: SEIBERG SEESAW WITH ALL 5 FLAVORS
 # ============================================================
 print("\n\n" + "=" * 80)
@@ -625,7 +564,6 @@ print(f"""
    SUSY IS broken (rank condition), but STr[M^2] = 0 at tree level
    (canonical Kahler + F-term breaking).
 
-   The CW potential gives m_CW ~ 24-27 MeV for broken mesons (nearly degenerate).
-   CW does NOT transmit Koide (pushes Q -> 1/3 = degenerate limit).
-   The seesaw DOES transmit Koide (exactly, by scale invariance).
+   The diagonal CW masses track small unequal sources at leading order.
+   See results/iss_cw_koide.md for the extra assumptions.
 """)

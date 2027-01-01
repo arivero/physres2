@@ -93,7 +93,6 @@ open. Earlier notes can contain inconsistent numbers or conventions.
 | Issue | What to check | Files retained for that comparison |
 |---|---|---|
 | [#25](https://github.com/arivero/physres2/issues/25) | Match anomaly mediation across confinement | [Soft spectrum](amsb_spectrum.md) |
-| [#28](https://github.com/arivero/physres2/issues/28) | Lifetime, dimensions and link fields | [Lifetime](iss_lifetime.md), [other exponent explicitly named in the issue](fterm_breaking.md), [CW transmission](iss_cw_koide.md), [quartic](iss_kahler_oneloop.md) |
 | [#32](https://github.com/arivero/physres2/issues/32) | Which trial sets and normalization enter the tests? | [Casimir scan](casimir_analysis.md), [quadratic family](r2f_quartic_uniqueness.md), [30 masses](meson_koide_scan.md), [FI convention in the pion comparison](dterm_fi.md) |
 
 The [historical PDF transcriptions](pdf_scan_round16.md) have no tracked
@@ -106,6 +105,7 @@ can be checked.
 * [#24](https://github.com/arivero/physres2/issues/24) · [Three-pair scan](kahler_leptons.md) and [full neutral block](lepton_yukawa.md). The trial reaches 2/3 but its middle mass stays below 3.133 MeV.
 * [#26](https://github.com/arivero/physres2/issues/26) · [Reference masses and electron anomaly](mesino_phenomenology.md), [reproduction](../calculations/mesino_matching.py), [two-leg exponents](mesino_anomdim.md). The [alternate metric](particle_spectrum.md) and [projected example](particle_spectrum_opus.md) remain available. The [single-Yukawa scan](sqcd_yukawa_spectrum.md) still needs a stable diagonalization.
 * [#27](https://github.com/arivero/physres2/issues/27) · The [flavour charge](agent4_diophantine.md#which-states-are-counted) includes a central term. The unification table is a comparison.
+* [#28](https://github.com/arivero/physres2/issues/28) · [Unequal-mass ISS block](iss_cw_koide.md), [equal-source quartic](iss_kahler_oneloop.md), [rank condition](fterm_breaking.md) and [symmetric bounce path](iss_lifetime.md). The action gives no lifetime for the historical charm input.
 * [#29](https://github.com/arivero/physres2/issues/29) · [Radial balance](stabilization_analysis.tex). The fixed determinant has zero tangent force. The varying trial map gives a saddle.
 * [#30](https://github.com/arivero/physres2/issues/30) · [Angular stability](bloom_dynamics.md#angular-stability-with-all-determinant-harmonics), [harmonics](cos9delta_derivation.md) and [holonomy coefficient](bion_kahler.md). The fitted potential does not predict the phase.
 * [#31](https://github.com/arivero/physres2/issues/31) · [Kaon identification and scalar operator table](fcnc_constraints.md). The old 745 MeV comparison in the [AMSB note](amsb_spectrum.md) is superseded. The formal scale is 745 TeV for the historical vector coefficient.
@@ -150,6 +150,10 @@ notes. Check the following calculations before using their numbers.
 | [#28](https://github.com/arivero/physres2/issues/28) | [ISS lifetime](../calculations/iss_lifetime.py) | `iss_lifetime.md` |
 | [#31](https://github.com/arivero/physres2/issues/31) | [FCNC](fcnc_constraints.py) | `fcnc_constraints.md` |
 | [#32](https://github.com/arivero/physres2/issues/32) | [Casimir](../calculations/casimir_eigenvalue_analysis.py) | `casimir_analysis.md` |
+
+The [ISS one-loop check](iss_kahler_oneloop.py) replaces the old scans
+in `iss_cw_computation.py` and `iss_cw_refined.py`. Both run the corrected
+calculation unless explicitly invoked with `--historical`.
 
 The [charge-block generator](../calculations/supertrace_by_charge.py)
 writes its tracked file only with `--write`.

@@ -136,11 +136,12 @@ Single field (M_u only):
 
 **All estimates give S >> 400 by many orders of magnitude.**
 
-The tunneling rate Gamma ~ exp(-S_bounce). Even the most conservative estimate gives S ~ 2 x 10^7, corresponding to a lifetime exceeding the age of the universe by 10^{10^7} orders of magnitude.
-
-**Conclusion**: The seesaw vacuum (A) is cosmologically stable against tunneling to (B) even WITHOUT the baryon mass term. The enormous field displacement (Delta phi ~ 4 x 10^5 MeV) compared to the soft scale (f_pi = 92 MeV) creates an essentially infinite barrier. The metastability of the ISS vacuum (computed separately in iss_lifetime.md with S ~ 10^3) is a much tighter constraint.
-
----
+**Scope correction, 1 January 2027.** These three numbers are
+trajectory estimates. The [diagonal background](supertrace_by_charge.md)
+has a tadpole with the soft term. A bounce must start from a
+stationary metastable vacuum of the same theory, so these numbers
+cannot establish a lifetime. For the distinct rank-one four-flavour
+calculation see [the reduced bounce](iss_lifetime.md).
 
 ## Task 3: Seesaw Vacuum with W_B Added
 
@@ -269,20 +270,12 @@ Also eliminates vacuum (B), but by a smaller margin.
 
 ---
 
-## Overall Conclusions
+## Scope of the baryon mass
 
-1. **Without m_B**: The seesaw vacuum is already cosmologically stable (S_bounce ~ 10^7), but vacuum (B) exists as a deeper global minimum. In the canonical theory, this is a problem.
-
-2. **With m_B and Kahler pole**: The combination of a baryon mass term and the Kahler constraint on X eliminates vacuum (B) entirely. The threshold is m_B > 1.1 MeV (no lambda) or m_B > 572 MeV (with lambda). Both are easily satisfied by m_B ~ Lambda.
-
-3. **No impact on predictions**: m_B is a spectator for all meson/Higgs/mixing observables. It only affects the baryonic sector, lifting an ultra-light baryino to m ~ m_B.
-
-4. **Natural scale**: m_B ~ Lambda = 300 MeV from instanton dynamics. This makes the baryon mass term a natural consequence of the confining dynamics, not an additional free parameter.
-
-5. **The Kahler pole is essential**: Without the Kahler constraint, X adjusts to absorb m_B at vacuum (B), and the baryon mass term has no effect. The non-canonical Kahler metric K_X = |X|^2 - |X|^4/(12 mu^2) is what makes m_B effective --- it confines X near X_seesaw ~ 10^{-9} and prevents it from reaching X = m_B.
-
----
-
-## Computation
-
-Full numerical verification in `results/baryon_stabilization.py`.
+For a dynamical unconstrained $X$ its adjustment can cancel the
+extra baryon mass. With an independent restriction on $X$ the
+thresholds in Task 1 differ between the cases with and without
+the Higgs coupling. In particular 300 MeV is below the higher
+threshold. At $B=\tilde B=0$ the additional mass leaves the
+tree-level meson equations unchanged. Stationarity, possible
+baryon condensation and loop effects must be checked separately.
