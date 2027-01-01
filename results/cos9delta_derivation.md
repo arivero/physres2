@@ -1,4 +1,4 @@
-# How (det M)³/Λ¹⁸ Generates a δ-Dependent Potential
+# Harmonics of a determinant cube on a mass-angle slice
 
 ## Key Formula
 f(δ) = ∏_k [1 + √2 cos(δ + 2πk/3)] = −1/2 + cos(3δ)/√2
@@ -20,16 +20,21 @@ det M = z₀⁶ [f(δ)]², so (det M)³ = z₀¹⁸ [f(δ)]⁶
 
 ## Result: cos(9δ) is NOT dominant
 - cos(3δ) is 3× larger than cos(9δ)
-- Actual potential [f(δ)]⁶ has 6 local minima, not 9
+- The positive function [f(δ)]⁶ has six zero minima per turn
 - For pure Z₉ structure, lower harmonics must cancel
 
 ## Implication
 The statement "(det M)³ generates a cos(9δ) potential" is misleading.
 It generates a potential with ALL harmonics cos(3nδ), n=0,...,6.
 Both $\cos9\delta$ and $\cos18\delta$ have period $2\pi/9$.
-The table expands $f^6$ only. Squaring the amplitude changes its
-coefficients. The sign of the potential and the curvature test remain
-separate questions in [issue 30](https://github.com/arivero/physres2/issues/30).
+With $w=e^{3i\delta}$, raise $-1/2+\sqrt2(w+w^{-1})/4$ to
+the sixth or twelfth power. The [exact coefficient calculation](../calculations/bloom_equilibrium.py)
+gives $a_9/a_3=35/102$ in the first case and $17831/30771$ in the
+second. The latter includes harmonics through $36\delta$.
+The [full-square trial](bloom_dynamics.md#angular-stability-with-all-determinant-harmonics)
+uses both. A nonzero phase potential needs a varying determinant or
+a separate order parameter. At zero baryons on the quantum-modified
+constraint a pure function of the determinant is constant.
 
 ## Phase of a field and angle of a mass triple
 

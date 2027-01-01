@@ -226,9 +226,74 @@ Flipping just the first sign gives
 $(-|z_0|+|z_1|+|z_2|)^2$, which equals $(3-2z_0)^2$ when all roots
 are positive and 9 when only $z_0$ is negative.
 
-The dynamics would have to explain why signs freeze. The proposal
-also needs a reason to retain a charge-three contribution in a setting
-with fractional monopole charge $1/3$. [Issue 30](https://github.com/arivero/physres2/issues/30)
-compares the single-harmonic stationarity condition with the full
-determinant potential. The two tests use different functions of the
-angle. The frozen-sign map alone cannot establish a stable vacuum.
+## Angular stability with all determinant harmonics
+
+**1 January 2027 · [Issue 30](https://github.com/arivero/physres2/issues/30).**
+Use the direction of the traceless projection of the signed roots,
+even when the data lie slightly off the cone. For
+$(x_0,x_1,x_2)=(-\sqrt{93.4},\sqrt{1270},\sqrt{4180})$ set
+$$
+ \delta_*=\operatorname{atan2}\!\left(\sqrt3(x_2-x_1),2x_0-x_1-x_2\right)
+          =157.2106386^\circ .
+$$
+The older angle near 159 degrees inverted only the first entry while
+fixing the ideal radius. The following trial operates at fixed unit
+mean and ideal radius $\sqrt2$, using only the fitted angle.
+
+**Choice of potential.** At zero baryons the actual SQCD determinant
+is fixed. For an independent order parameter on a real slice take
+$\Sigma/M=\operatorname{diag}(z_0^2,z_1^2,z_2^2)$ with
+$z_k=1+\sqrt2\cos(\delta+2\pi k/3)$. A singlet field $P$ with
+$W_{\rm aux}=P\sqrt{V_0}[u-(\det\Sigma/M^3)^3]$ gives a positive
+square at $P=0$ in a canonical metric. Add a separate, phenomenological
+penalty for changing the sum of magnitudes at fixed signs. With $V_0>0$,
+
+$$
+ f=-1/2+\cos(3\delta)/\sqrt2,\quad G=f^6,\quad
+ S=\sum_k|z_k|,\quad W=(S-3)^2,\quad V/V_0=rW+(u-G)^2 .
+$$
+
+Here $u$ is real and $r\ge0$. This ansatz needs both the independent
+field and the sign prescription. It includes the interference and
+absolute square. In $G$ and $G^2$ the [ninth-to-third coefficient
+ratios](cos9delta_derivation.md) are $35/102$ and $17831/30771$.
+There is no selection rule here for dropping the lower harmonics.
+
+**Local test.** Near $\delta_*$ only the first root is negative, so
+$S=1-2\sqrt2\cos\delta$. With primes in radians and $G'\ne0$ the
+stationary family and its curvature are
+$$
+ u=G+\frac{rW'}{2G'}=0.193720773+0.220931896r,\qquad
+ \frac{V''}{V_0}=2(G')^2+r\left(W''-\frac{W'G''}{G'}\right).
+$$
+It is an angular minimum for $r<1.10439950$ and an angular maximum
+above that threshold, to the displayed precision. At $r=0.1$,
+$u=0.21581396$ and $V''/V_0=16.51395$. At equality the quadratic test
+is inconclusive. The fitted angle by itself says nothing about radial
+curvature, tunnelling or a minimum in all fields.
+
+**Why the old answers differed.** For $AS^2-B\cos9\delta$ with $A>0$,
+$B/A=-(S^2)'/(9\sin9\delta_*)=+2.07020$ and $V''/A=135.432$.
+Using $(S-3)^2$ instead gives $+0.34868$ and $24.8068$. These are
+two different restoring terms. In the archived trial
+$-f^{2p}+rW$, first choose $r=(f^{2p})'/W'$ for stationarity.
+
+| $p$ | $r$ | Angular second derivative |
+|---:|---:|---:|
+| 1 | 2.25323 | −5.93910 |
+| 2 | 2.60752 | −24.87243 |
+| 3 | 2.26314 | −37.20970 |
+| 6 | 0.87683 | −32.57470 |
+
+In fact the derivative divided by $(f^{2p})'$ equals
+$W''/W'-(2p-1)f'/f-f''/f'$ for the second-derivative test at a
+stationary point. It decreases with $p$ at this angle. A negative
+absolute square needs independent justification. The measured
+lepton value near $2/9$ radians has $9\sin(9\delta)\simeq9\sin 2$
+and is not stationary under an unshifted negative ninth cosine.
+
+[Reproducer](../calculations/bloom_equilibrium.py) · [comparison plot](../calculations/bloom_equilibrium.png)
+· [early sign scan](bloom_bion_potential.py). Run `python3 -B calculations/bloom_equilibrium.py --plot`
+to write a fresh figure under `tmp/figures/bloom_equilibrium/`. The
+[March comparisons](https://github.com/arivero/physres2/blob/d5e7ab0961dbd90fe513a094c49b87f4fb596831/calculations/bloom_equilibrium.py)
+retain their original single-entry angle.

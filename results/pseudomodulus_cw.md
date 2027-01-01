@@ -432,3 +432,15 @@ neither its microscopic origin nor a full stability test.
 | 0.20 | 1.7859 | True |
 | 0.50 | 1.9052 | True |
 | 1.00 | 1.9477 | True |
+
+## Radial balance with an independent determinant
+
+At $y=0.1$ the canonical one-loop rise and slope at the seed in
+units $m^4/(64\pi^2)$ are 0.19936 and 0.09080. A holomorphic
+function of the constrained determinant is constant at zero baryons.
+For the separate map $D/\Lambda^6=1+(gX/m)^2/3$ the
+[leading balance](stabilization_analysis.tex) instead gives
+$c_3(\Lambda/m)^3=-2.995\times10^{-5}$ for
+$\Delta W=c_3 D^3/\Lambda^{15}$. The radial curvature there is
+negative. The [derivative check](../calculations/bloom_equilibrium.py)
+also gives the transverse curvature and the [angular comparison](bloom_dynamics.md).

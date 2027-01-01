@@ -710,14 +710,14 @@ print()
 
 # For the combined potential: need A/B ratio.
 # At the physical quark delta, dV/ddelta = 0 requires:
-# A * dDelta_V/ddelta = B * 9 * sin(9*delta)
+# A * dDelta_V/ddelta = -B * 9 * sin(9*delta)
 # At physical quark delta:
 d_phys = delta_quarks_pos
 eps = 1e-6
 dDeltaV = (V_bion_frozen_positive(d_phys + eps) - V_bion_frozen_positive(d_phys - eps)) / (2*eps)
 sin9_phys_q = 9.0 * np.sin(9.0 * d_phys)
 if abs(sin9_phys_q) > 1e-10 and abs(dDeltaV) > 1e-10:
-    BA_ratio = dDeltaV / sin9_phys_q
+    BA_ratio = -dDeltaV / sin9_phys_q
     print(f"Required B/A for minimum at physical quark delta:")
     print(f"  dDelta_V/ddelta = {dDeltaV:.6f}")
     print(f"  9 sin(9*delta) = {sin9_phys_q:.6f}")
@@ -727,7 +727,7 @@ if abs(sin9_phys_q) > 1e-10 and abs(dDeltaV) > 1e-10:
     # Check second derivative (stability)
     d2DeltaV = (V_bion_frozen_positive(d_phys + eps) - 2*V_bion_frozen_positive(d_phys)
                 + V_bion_frozen_positive(d_phys - eps)) / eps**2
-    d2cos9 = -81.0 * np.cos(9.0 * d_phys)
+    d2cos9 = 81.0 * np.cos(9.0 * d_phys)
     d2V_total = d2DeltaV + BA_ratio * d2cos9
     print(f"  d^2 V_bion / ddelta^2 = {d2DeltaV:.4f}")
     print(f"  d^2 (-cos9d) / ddelta^2 = {d2cos9:.4f}")
@@ -810,19 +810,5 @@ print("   (b) With frozen signs: V has its minimum at/before the seed (135 deg)"
 print("       and RISES at the physical quark delta (~157 deg). The bion potential")
 print("       acts as a RESTORING force toward the seed, opposing the bloom.")
 print()
-print("   The bloom must therefore be driven by a DIFFERENT mechanism. The")
-print("   three-instanton potential V ~ -cos(9 delta) is the natural candidate:")
-print(f"   its nearest minimum to the physical quark delta is at")
-print(f"   delta = {np.degrees(d_nearest_q):.1f} deg (distance {abs(np.degrees(dist_q)):.1f} deg).")
-print()
-print("   The physical picture is: the three-instanton potential provides the")
-print("   attractive force that drives delta away from the seed toward a cos(9delta)")
-print("   minimum, while the bion potential provides a restoring force that keeps")
-print("   delta from going too far. The equilibrium is the physical bloom position.")
-print()
-print("   This is consistent with the existing result that the bloom must be")
-print("   NONPERTURBATIVE -- it is driven by multi-instanton effects (the")
-print("   cos(9 delta) landscape) rather than by the semiclassical bion potential.")
-
-print()
-print("Done.")
+print("   An isolated ninth harmonic can be tuned to a minimum here.")
+print("   See calculations/bloom_equilibrium.py for the full-square comparison.")
