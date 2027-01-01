@@ -11,6 +11,7 @@ There is a useful result even with this failure. Along a family of flat displace
 * Sections 1–3 reconstruct the actual 32-entry projection and an embedding of the matter labels. The complete chiral count fails. The standard orbifold does not produce the horizontal $U(5)$ of an earlier proposal.
 * Sections 4–5 show why an unbroken photon leaves two colour rotations when the only order parameters are ordinary two-ended open strings. A neutral object with four endpoints is a possible way around this. The additional neutral plane in the orthogonal construction then has a concrete use.
 * Sections 6–10 derive the mass multiplicities, soft classification and radiative response. Both a rank test on the full matrices and a separate calculation with the roots are included. A finite stationary point is tested against all four movable complex coordinates. It does not have the Standard Model gauge group.
+* Sections 13–16 (OpenAI Codex, 1 January 2027) derive the four-fermion disk factors and test the neutral currents in an explicit four-dimensional tensor sector.
 * The calculation uses the low-energy open action with canonical disk normalization. No full string background with these soft terms, all moduli stabilized and the measured particle spectrum is claimed.
 
 [Projection](https://github.com/arivero/physres2/blob/main/calculations/orientifold_15vs10.py) · [Character](spectrum.tsv) · [Mass matrices](branch.py) · [Loop determinant](determinant.py)
@@ -287,7 +288,172 @@ There are three distinct statements.
 
 A small soft mass $M$ does not require a small fundamental string tension. In an unwarped D9 construction the gauge and gravitational terms both integrate over the entire internal space. Eliminating its volume in [Blumenhagen et al., Eq. (3)](https://arxiv.org/pdf/hep-th/0502005#page=9) gives $M_P^2\sim M_s^2/(g_4^2 g_s)$ in that convention. A GeV fundamental tension with fixed gauge strength would require an extremely small coupling and a correspondingly tiny dimensionless volume. A hadronic flux tube and a weak large-volume D9 vacuum are separate physical proposals.
 
+<!-- page -->
+
+# 13 · Four Ramond states on the projected disk
+
+**1 January 2027 · OpenAI Codex · unreviewed.** [Issue 22](https://github.com/arivero/physres2/issues/22) supplied the isotropic sets and trial Gram matrices. Here we factorize the amplitudes, construct a four-dimensional matching sector and derive a helicity relation that survives centre mixing. We keep the chiral excess of §3. The disk calculation precedes symmetry breaking.
+
+Use all incoming legs $(X_i,Y_j,X_i^\dagger,Y_j^\dagger)$ with $s,t,u=s_{12},s_{13},s_{14}$ and massless external states. The subscripts label internal oscillators. Work at zero internal momentum with untwisted 99 vertices on the same stack. For twist $(1,1,-2)/3$, the internal spin weights
+$$
+ w_i=e_i-\tfrac12(1,1,1),\qquad i=1,2,3
+$$
+have phase $\omega$. They pair with grade two. Opposite helicity gives $-w_i$ and grade one. The fourth weight $(1,1,1)/2$ is invariant and belongs to the vector multiplet. Thus a vector pole requires $w_i-w_j=0$. Two equal chiralities can couple through an internal scalar for $i\ne j$, since $w_i+w_j=-e_k$ for the remaining $k$. Antisymmetry gives exactly the $\epsilon_{ijk}$ of §3. These tests apply separately at the two ends of the pole.
+
+The amplitude is a sum over cyclic orders. Each term is its Chan–Paton trace times the corresponding ordered parent super Yang–Mills amplitude times
+$$
+ V(x,y)=\frac{\Gamma(1-\alpha' x)\Gamma(1-\alpha' y)}
+                   {\Gamma(1-\alpha'(x+y))}
+       =1-\frac{\pi^2}{6}\alpha'^2xy+O(\alpha'^3).
+$$
+Here $x,y$ are the adjacent channels of **that order**. Projection acts on each external vertex. There are no boundary-changing operators. The four-open disk degenerates through open states. See [Cullen, Perelstein and Peskin, §2](https://arxiv.org/pdf/hep-ph/0001166#page=6), [Mafra, Schlotterer and Stieberger, (5.22)](https://arxiv.org/pdf/1106.2645#page=37) and [the four-point integral](https://arxiv.org/pdf/1106.2646#page=12).
+
+Write $v\wedge w=vw^\flat-wv^\flat$ with the orthogonal pairing. Negative leptons have legs in $\{\bar A_u,A_d,B,D\}$, oriented quarks in $\{\bar A_u,\bar A_d,B,C,\bar D\}$. Within either set every pair contracts to zero. Consequently $XY=YX=0$ and likewise for their daggers. Only $1324$ and $1423$ can survive. Both give $V(t,u)$, including for opposite helicities. Some state pairs have zero trace in both orders.
+
+<!-- page -->
+
+## Separate the poles before taking the low-energy limit
+
+For unit matrices in $\|X\|^2=\operatorname{tr}(X^\dagger X)/2$, let $h_X=[X,X^\dagger]$ and $(H,K)=\operatorname{tr}(HK)/2$. The vector vertex on a Hermitian generator $T$ is proportional to $(X^\dagger,[T,X])=(T,h_X)$. Summing the orthonormal grade-zero generators sews the two vertices to $(h_X,h_Y)$, in units of the common squared coupling and vector spin contraction. In an isotropic set,
+$$
+ (h_X,h_Y)=\tfrac12\operatorname{tr}(XX^\dagger YY^\dagger+XY^\dagger YX^\dagger)
+ =\|[X,Y^\dagger]\|^2 .
+$$
+The second pole still depends on helicity. With the common spin factor stripped, the denominators are as follows for nonzero trace. Entries omit an overall sign fixed by external ordering.
+
+| Pair and order | Same copy | Different copies |
+|---|---|---|
+| Two left, $1324$ | $1/t+1/u$ | $1/t$ |
+| Left and right, $1324$ | $1/t$ | $1/t+1/u$ |
+| Mixed example below, $1243$ | $1/t$ | $1/t+1/s$ |
+
+In the first row the $u$ pole is a vector. In the second it is a scalar. For example $X=\sum_a\bar A_{u,a}\wedge D_a/\sqrt3$ and $Y=\sum_a B_a\wedge D_a/\sqrt3$ give squared bracket $1/3$. The scalar pole vanishes for equal copies despite that nonzero trace.
+
+One direct derivation takes the four-point parent component. A negative-helicity fermion of index $i$ carries the three Grassmann indices complementary to $i$, a positive one carries $i$. For each of the four indices take the angle bracket of its two legs. The product divided by the cyclic product of angle brackets gives the ordered component up to external sign. For two left legs its numerator is $\langle12\rangle^3\langle34\rangle$ for $i=j$ and $\langle12\rangle^2\langle23\rangle\langle14\rangle$ otherwise. Interchange the helicities on 2 and 4 for the second row. [The check](scattering.py) divides out the common helicity numerator and tests all nine copy pairs.
+
+**Mixed control.** Keep $X$ and take $Y=\sum_{ab}\epsilon_{mab}\bar A_{d,a}\wedge\bar D_b/\sqrt2$. Now $XY^\dagger=0$ and $\|[X,Y]\|^2=1/3$. The vector coefficient is $-1/3$. The orders $1243,1342$ give $V(s,t)$, with a $\chi_{AA}$ scalar in the $s$ channel for distinct copies. The common factor within each set therefore has no universal extension to mixed scattering.
+
+<!-- page -->
+
+# 14 · The neutral residues
+
+Use five coordinates along $a_u,a_d,b,c,d$, the means of the three orthonormal colour weights of each block. The scalar product is one third the coordinate dot product. A single wedge of two orthogonal unit legs has current equal to the sum of their weights. A colour singlet sums three such wedges with coefficients $1/\sqrt3$. A quark sums two with opposite signs and magnitude $1/\sqrt2$. The cross terms vanish in each diagonal commutator. Average the quark current over the three colours and, for $Q$, the two weak components **before** multiplying currents.
+
+For a normalized negative lepton let $r$ be the sum of probabilities on $\chi_{AB}$ over its three copies. The copies are orthogonal at the vector vertex, and the two doublet representations have zero cross commutator there. In the notation below $R,D_R,U_R$ denote the conjugates of $E^c,D^c,U^c$.
+$$
+\begin{aligned}
+ h_L&=(1-r)(d-a_u)+r(a_d+b), &h_R&=b+d,\\
+ h_Q&=-(a_u+a_d)/2-d, & h_{D_R}&=b-d,\qquad h_{U_R}=c-d .
+\end{aligned}
+$$
+Remove the mutually orthogonal directions
+$$
+ a=a_u+a_d+b+c,\quad e=a_u-a_d,\quad y=a_u+a_d-4b+2c-2d.
+$$
+They span the centre, $T_3$ and hypercharge, respectively. With $P=I-\sum_{v=a,e,y}v(v,\cdot)/(v,v)$ the projected Gram matrix on $(R,Q,L)$ is
+$$
+ G=\frac1{156}\begin{pmatrix}
+ 19&-27&29-39r\\
+ -27&63&39r-33\\
+ 29-39r&39r-33&91r^2-130r+47
+ \end{pmatrix}.
+$$
+Hence $\|P(h_L-h_R)\|^2=7(r-2/7)^2/12+1/273$, $\det G_{LR}=(2r-1)^2/468$ and $\det G_{RQ}=1/52$. At $r=1/2$ the first two lepton currents are proportional. Adding the doublet quark keeps rank two throughout.
+
+The centre subtraction defines a comparison. Its physical vector couples to twisted RR axions and has a Stückelberg mass, as in [Antoniadis, Kiritsis and Rizos, (4.3)–(4.8)](https://arxiv.org/pdf/hep-th/0204153#page=15). Its tree residue fixes a coupling. It must enter the massive propagator when matching. At the original point even after removing the measured gauge directions, the additional nonabelian gauge fields give light poles. The analytic first oscillator correction to the massless amplitude starts at dimension eight.
+
+<!-- page -->
+
+# 15 · A tensor sector with one colour group
+
+Here is an explicit four-dimensional matching assumption below the string scale. Take a nonlinear sigma model on the common $U(12)\times SO(8)$ orbit of the tensors below. Keep the disk currents as minimally coupled spectators, with canonical gauge kinetic terms and common coupling $g$. Take a sum of positive squared covariant derivatives of the normalized tensors. This realizes independent higher representations. A compactification producing this sector is unknown.
+
+A Hermitian adjoint with three distinct eigenvalues on $A,B,C$ fixes the blocks. Fix an ordered orthonormal pair of real vectors in the neutral plane and an orthogonal complex structure on the other six real directions of the 8. The stabilizer is $U(6)_A\times U(3)_B\times U(3)_C\times U(3)_D$. Use the following three directions, normalized to unit norm, with $n$ one of the neutral vectors. Repeated indices are summed. Tensor slots are ordered.
+$$
+\begin{aligned}
+ T_0&\propto\epsilon_{\alpha\beta} A_{i\alpha}\otimes A_{j\beta}\otimes B_i\otimes C_j,\\
+ T_1&\propto C_i\otimes D_i,\\
+ T_2&\propto\epsilon_{ijk} B_i\otimes C_j\otimes\bar D_k\otimes n .
+\end{aligned}
+$$
+The hypercharges in sixths sum to $1+1-4+2$, $2-2$ and $-4+2+2+0$. Each vanishes. The support on the first $A,B$ slots of $T_0$ is the two-dimensional span of $\sum_i A_{i\alpha}\otimes B_i$. Invariance of this support forces $g_A=\bar g_B\otimes V$ with $V$ unitary on the weak index. The second pair then gives $g_C=(\det V)^{-1}g_B$. The second tensor requires $g_D=\bar g_C$. The third preserves the common special unitary colour and fixes the last relative phase.
+
+Indeed the three phase covectors are
+$$
+ k_0=a,\qquad k_1=c+d,\qquad k_2=b+c-d .
+$$
+On the four block phases they have rank three and common kernel hypercharge. Thus the connected stabilizer has exactly one colour octet, the weak triplet and one abelian generator. The [tangent calculation](scattering.py) has real rank 51 on the 63 block generators. The RR mass leaves hypercharge intact. Ordinary two-ended expectation values would still obey §4. In particular the factorized product in §5 has zero determinant for a single $Y$, as shown in [the junction calculation](../junction-confinement/README.md#1--why-expectation-values-fail). Here $T_0$ and $T_2$ are independent order parameters.
+
+<!-- page -->
+
+## A prediction from three calibrated channels
+
+Use $\tfrac12 f_i^2\|D_\mu T_i\|^2$ for the orbit terms. In the singlet block orthogonal to the measured poles the mass operator is
+$$
+ M^2=\sum_{i=0}^2\lambda_i k_i\otimes k_i,\qquad
+ \lambda_i=g^2 f_i^2+\delta_{i0}M_A^2/\|a\|^2,
+$$
+where $M_A$ is the Stückelberg mass on a unit centre and the outer product uses the physical scalar product. Other broken generators carry nontrivial subgroup labels, apart from the neutral-plane rotation. It rotates $n$ to an orthogonal vector with zero cross term. No measured current above couples to that plane. The three $k_i$ are independent and generally nonorthogonal, so the centre mixes.
+
+Define $C$ by the local term $-J^t C J/2$ for these vector currents, below all three masses. Use vector pole residues before crossing and expanding the amplitudes. Crossed scalar exchange can Fierz into a local vector structure and must be separated by its pole or calibrated independently. Strip spin factors and work before electroweak breaking.
+
+Expand the five currents modulo $e,y$ in the basis $k_i$. The coefficient matrix $n$ with columns $R,Q,L,D_R,U_R$ obeys
+$$
+ 13 n=\begin{pmatrix}
+ 3&-7&13r-5&1&-2\\
+ 5&-3&9-13r&-7&1\\
+ -2&9&-1&8&10
+ \end{pmatrix}.
+$$
+Inverting the mass map cancels both basis matrices against the two vertices. With $d_i=g^2/\lambda_i$,
+$$
+ C=n^t\operatorname{diag}(d_i)n,\qquad
+ \det C_{RQ}=(9d_1d_2+4d_0d_1+d_0d_2)/169 .
+$$
+In particular $-9/2<C_{RQ}^{\rm cross}/C_{RR}<-3/5$ for finite positive coefficients, since the ratio averages $-7/3,-3/5,-9/2$ with positive weights. Here $C_{RQ}^{\rm cross}$ means the single off-diagonal entry.
+
+Three channels determine all three inverse scales. Write $A=C_{RR}, B=C_{RQ}^{\rm cross}, D=C_{R D_R}$. Then
+$$
+ (d_0,d_1,d_2)=\frac{13}{2}
+ (A-2B/3+D,\ A+2B/5-D/5,\ -2A-B-D).
+$$
+Each must be positive. In particular the first combination measures the inverse centre coefficient even in the presence of the other two tensors. Its vanishing is the decoupling limit. These tests depend on the specified orbit metric.
+
+<!-- page -->
+
+# 16 · A helicity relation independent of the heavy masses
+
+A more general test uses a current identity before removing the centre,
+$$
+ h_L-\tfrac12 h_R=(1-2r)(\tfrac12 h_R+h_Q-h_{D_R})-\tfrac12 e .
+$$
+For any common symmetric heavy exchange kernel annihilating the weak direction $e$, put
+$$
+ D_j=C_{Lj}-C_{Rj}/2,\qquad F_j=C_{Rj}/2+C_{Qj}-C_{D_R j}.
+$$
+It follows that $D_j=(1-2r)F_j$. Eliminating the unknown probability gives the observable
+$$
+ \boxed{ D_R F_L-D_L F_R=0,\qquad |D_j|\le |F_j| . }
+$$
+Here subscripts $R,L$ label the two lepton helicities. This uses only leptonic and semileptonic entries, including the weak average for $Q$. It needs no division at $r=1/2$ or a zero of a calibration channel. Every nonzero $F_j$ independently gives $r=(1-D_j/F_j)/2$. The relation survives arbitrary mixing with the anomalous vector and subtraction of additional measured poles provided every entry uses the same kernel and the external rows retain their current assignments.
+
+If the centre contribution really is absent, $Ph_L=(2-3r)Ph_R+(1-2r)Ph_Q/3$. The same test then uses $F_j=3C_{Rj}/2+C_{Qj}/3$, dropping the right-handed down input. Also $\det C_{LR}=(1-2r)^2\det C_{RQ}/9$ for the two principal minors.
+
+**Rank and scales.** Let $\mathcal H$ project onto the included canonical heavy eigenvectors. If their masses are bounded above by $M_{\max}$, positivity gives
+$$
+ \det C_{RQ}\ \ge\ \frac{g^4}{M_{\max}^4}
+ \det\operatorname{Gram}(\mathcal H h_R,\mathcal H h_Q).
+$$
+Indeed the inverse propagator weights in the exchange sum are at least $1/M_{\max}^2$, and the determinant is monotone on positive matrices. If the entire two-dimensional $P$ plane is included, the Gram determinant is at least $1/52$. With the centre also included it is $4/117$. An extra light combination removed from the heavy sum can lower the rank to one. In that case retain its pole explicitly. Noncanonical vertices require the Gram test on the matched couplings.
+
+A symmetry projection preserving these external states and the parent cubic also preserves their vector currents. The commutator summed over the contracted oscillator index is equivariant, even under a unitary rotation of copies. Keeping the same $R,Q$ currents and the measured and centre directions therefore retains their two independent projections. A change of external states or of the disk vertex requires recomputing the test. Giving the extra vectors finite masses instead produces dimension-six exchange.
+
+
+<!-- page -->
+
 ## Reproduction
+
+For §§13–16 run `python3 -B scattering.py` with NumPy and SymPy. It reads the tracked character, constructs the external matrices, tests the helicity components and checks the tensor stabilizer and neutral mass inverse.
 
 From this directory run `python3 ../../calculations/orientifold_15vs10.py --check`, `python3 branch.py --check` and `python3 determinant.py --check`. They use NumPy and SciPy. [The plot](branches.py) also uses Matplotlib. The determinant test compares a direct Euclidean integral with the Coleman–Weinberg eigenvalue sum and checks the stationary points and the abelian correction independently.
 
